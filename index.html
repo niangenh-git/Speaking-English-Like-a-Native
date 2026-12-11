@@ -125,7 +125,7 @@ body.hide-text .line:not(.open) .en{filter:blur(7px);user-select:none}
   --tp-bg:#FFF3E0;--tp-line:#EFD3A8;--tp-card:#FFFBF4;--tp-acc:#B3520A;--tp-soft:#FCE5C8;
   --st-bg:#FFFFFF;--st-line:#BFD2EC;--st-head:#E8F1FD;--sp0:#FFF0F3;--sp1:#ECF4FF;
   --lg-bg:#F0EBFB;--lg-line:#D3C6F0;--lg-acc:#6544BD;
-  --pg:#E9F1EE;
+  --pg:#E6F3E9;
 }
 @media (prefers-color-scheme:dark){:root:not([data-theme="light"]){
   --g1:#0F2A52;--g2:#1C4F8C;
@@ -133,18 +133,15 @@ body.hide-text .line:not(.open) .en{filter:blur(7px);user-select:none}
   --tp-bg:#33271A;--tp-line:#58432A;--tp-card:#3C2F20;--tp-acc:#FFB066;--tp-soft:#4A3822;
   --st-bg:#172131;--st-line:#2B3D58;--st-head:#1B2C47;--sp0:#2D2030;--sp1:#18273D;
   --lg-bg:#2A2340;--lg-line:#463B6B;--lg-acc:#B9A2FF;
-  --pg:#0E1520}}
+  --pg:#0F1B16}}
 :root[data-theme="dark"]{
   --g1:#0F2A52;--g2:#1C4F8C;
   --lv-bg:#12302B;--lv-line:#21493F;--lv-acc:#5FD3BD;--lv-soft:#1A423A;
   --tp-bg:#33271A;--tp-line:#58432A;--tp-card:#3C2F20;--tp-acc:#FFB066;--tp-soft:#4A3822;
   --st-bg:#172131;--st-line:#2B3D58;--st-head:#1B2C47;--sp0:#2D2030;--sp1:#18273D;
   --lg-bg:#2A2340;--lg-line:#463B6B;--lg-acc:#B9A2FF;
-  --pg:#0E1520}
-body{font-size:15px;line-height:1.4;background-color:var(--pg);
-  background-image:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='160' height='160' viewBox='0 0 160 160' fill='none' stroke='%231F5F96' stroke-opacity='.10' stroke-width='2'><path d='M18 22h40a6 6 0 016 6v18a6 6 0 01-6 6H38l-10 9v-9h-10a6 6 0 01-6-6V28a6 6 0 016-6z'/><path d='M96 92h42a6 6 0 016 6v16a6 6 0 01-6 6h-8v9l-10-9H96a6 6 0 01-6-6V98a6 6 0 016-6z'/><circle cx='120' cy='34' r='4'/><circle cx='34' cy='116' r='3'/></svg>");
-  background-attachment:fixed}
-@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) body{background-image:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='160' height='160' viewBox='0 0 160 160' fill='none' stroke='%238CB4FF' stroke-opacity='.08' stroke-width='2'><path d='M18 22h40a6 6 0 016 6v18a6 6 0 01-6 6H38l-10 9v-9h-10a6 6 0 01-6-6V28a6 6 0 016-6z'/><path d='M96 92h42a6 6 0 016 6v16a6 6 0 01-6 6h-8v9l-10-9H96a6 6 0 01-6-6V98a6 6 0 016-6z'/><circle cx='120' cy='34' r='4'/><circle cx='34' cy='116' r='3'/></svg>")}}
+  --pg:#0F1B16}
+body{font-size:15px;line-height:1.4;background:var(--pg)}
 .wrap{max-width:1120px;padding-block:10px 28px}
 h1{font-size:1.45rem}
 .ic{font-style:normal;margin-right:6px}
@@ -156,8 +153,7 @@ h1{font-size:1.45rem}
 .top{position:relative;overflow:hidden;gap:6px 16px;align-items:center;padding:10px 16px;border-radius:14px;
   background:linear-gradient(115deg,var(--g1),var(--g2));color:#fff;box-shadow:0 2px 10px rgba(20,60,120,.18)}
 .top .brand,.top .tools,.top .micout{position:relative;z-index:1}
-.top h1{display:flex;align-items:center;gap:8px;color:#fff}
-.logo{width:26px;height:26px;flex:none;background:rgba(255,255,255,.18);border-radius:50%;padding:4px}
+.top h1{color:#fff}
 .top .sub{color:rgba(255,255,255,.85);margin:1px 0 0;font-size:.82rem}
 .tools{gap:6px 10px}
 .tools label,.tools .lab{font-size:.66rem;gap:1px;color:rgba(255,255,255,.8)}
@@ -167,12 +163,6 @@ h1{font-size:1.45rem}
 .tools .btn.sm{min-height:28px}
 .natchip{min-height:28px;padding:0 8px;font-size:.78rem;border-radius:7px}
 .micout{color:rgba(255,255,255,.92);font-size:.8rem}
-.deco{position:absolute;inset:0;pointer-events:none;z-index:0}
-.bub{position:absolute;padding:2px 12px;border-radius:14px 14px 14px 3px;background:rgba(255,255,255,.14);color:rgba(255,255,255,.55);font-size:.8rem;white-space:nowrap}
-.b1{left:27%;top:6px}.b2{left:38%;top:14px;border-radius:14px 14px 3px 14px}.b4{left:29%;bottom:5px}.b3,.b5{display:none}
-@media (prefers-reduced-motion:no-preference){.bub{animation:fl 6s ease-in-out infinite}.b2{animation-delay:-1.5s}.b3{animation-delay:-3s}.b4{animation-delay:-4.2s}.b5{animation-delay:-2.2s}}
-@keyframes fl{50%{transform:translateY(-4px)}}
-@media (max-width:1100px){.deco{display:none}}
 .levels{margin:8px 0;gap:6px;padding:5px 10px;border-radius:12px;background:var(--lv-bg);border:1px solid var(--lv-line);--accent:var(--lv-acc);--accent-soft:var(--lv-soft)}
 .lvl-label{font-size:.68rem;color:var(--lv-acc);font-weight:700}
 .lvl{padding:2px 12px;min-height:28px;font-size:.84rem}
@@ -218,12 +208,24 @@ h1{font-size:1.45rem}
 @media (max-width:560px){.line{grid-template-columns:minmax(0,1fr)}.stage-head{flex-direction:column;align-items:flex-start}}
 .top .btn,.tools .seg button{color:var(--ink)}
 .tools .seg button[aria-pressed="true"]{color:var(--accent-ink)}
+
+.linkbtn{background:none;border:0;padding:0;color:var(--accent);text-decoration:underline;font:inherit;cursor:pointer}
+.foot{color:var(--muted)}
+dialog#helpDlg:focus,dialog#helpDlg:focus-visible{outline:none}
+dialog#helpDlg{max-width:720px;width:calc(100% - 28px);max-height:86vh;overflow:auto;border:1.5px solid var(--st-line);border-radius:14px;background:var(--st-bg);color:var(--ink);padding:14px 20px 16px;font-size:.92rem;line-height:1.45}
+dialog#helpDlg::backdrop{background:rgba(10,20,30,.45)}
+#helpDlg h2{font-size:1.2rem;margin:0 0 4px}
+#helpDlg h3{font-size:.95rem;margin:12px 0 3px;color:var(--accent)}
+#helpDlg p,#helpDlg ol,#helpDlg ul{margin:3px 0}
+#helpDlg ol,#helpDlg ul{padding-left:20px}
+#helpDlg .small{font-size:.8rem;color:var(--muted)}
+#helpDlg a{color:var(--accent)}
+.dlgclose{position:sticky;top:0;float:right}
 </style>
 <div class="wrap">
   <header class="top">
-    <div class="deco" aria-hidden="true"><span class="bub b1">Hello!</span><span class="bub b2">你好</span><span class="bub b4">Nice to meet you</span></div>
     <div class="brand">
-      <h1><svg class="logo" viewBox="0 0 32 32" aria-hidden="true"><rect x="11" y="3" width="10" height="17" rx="5" fill="#fff"/><path d="M7 15a9 9 0 0018 0M16 24v5M11 29h10" stroke="#fff" stroke-width="2.4" fill="none" stroke-linecap="round"/></svg>Speak Like a Native</h1>
+      <h1>Speak Like a Native</h1>
       <p class="sub">Everyday English practice · 说地道英语</p>
     </div>
     <div class="tools" role="group" aria-label="Sound settings">
@@ -232,7 +234,8 @@ h1{font-size:1.45rem}
       <div class="lab">Speed<div class="seg" id="pace" role="group" aria-label="Speed">
         <button data-r="0.75" aria-pressed="false">0.75</button><button data-r="1" aria-pressed="true">1</button><button data-r="1.25" aria-pressed="false">1.25</button></div></div>
       <div class="lab">Voice engine<span id="nat" class="natchip">Browser voices</span></div>
-      <div class="lab">Microphone<button class="btn sm" id="micTest" type="button">Test</button></div>
+      <div class="lab">Microphone<button class="btn sm" id="micTest" type="button" title="Check that your microphone works">Test</button></div>
+      <div class="lab">Help<button class="btn sm" id="helpBtn" type="button" title="How to use, tips, sending feedback, licence">Help ?</button></div>
     </div>
     <p class="micout" id="micOut" aria-live="polite"></p>
   </header>
@@ -240,12 +243,13 @@ h1{font-size:1.45rem}
   <nav class="levels" id="levels" aria-label="Level"></nav>
   <section class="picker" id="picker"></section>
   <main id="stage" class="stage"></main>
-  <details class="log" id="log"><summary>My practice log (for teachers)</summary>
+  <details class="log" id="log"><summary title="Your rounds and best scores, saved on this device only. Copy the report and send it to your teacher.">My practice log (for teachers)</summary>
     <p class="sub" style="margin:0 0 8px">Saved on this device only. Copy the report and send it to your teacher.</p>
     <textarea id="report" readonly aria-label="Practice report"></textarea>
-    <p><button class="btn sm" id="copyRep">Copy report</button> <button class="btn sm" id="clearRep">Clear my log</button> <span class="status" id="repMsg"></span></p>
+    <p><button class="btn sm" id="copyRep" title="Copy the report, then paste it into an email or message to your teacher">Copy report</button> <button class="btn sm" id="clearRep">Clear my log</button> <span class="status" id="repMsg"></span></p>
   </details>
-  <p class="foot">Level 1 is open. Levels 2 and 3 and the other formats will be added after this version is tested.</p>
+  <p class="foot">© 2026 Prof. Neil Huang · Built with Claude AI · Non-commercial use only · <button class="linkbtn" id="helpBtn2" type="button">Help &amp; licence</button></p>
+  <dialog id="helpDlg" aria-labelledby="helpTitle"><button class="btn sm dlgclose" id="helpClose" type="button">Close ✕</button><h2 id="helpTitle">Help &amp; About 帮助</h2><h3>How to use</h3><ol><li>Choose a topic. Its subtopics appear right below it.</li><li>Choose a subtopic, then a format: <b>Conversations</b> or <b>Key Phrases</b>.</li><li>Pick a mode and press <b>Start</b>: <b>Listen</b> plays the whole conversation (tap Listen on any line to hear it again). <b>Repeat after me</b> plays a line, then you say it and your words are scored. <b>Role-play</b>: choose Mia or Ben; the page speaks the other part and waits for you.</li><li>Tick <b>中文 Show Chinese</b> for translations, or <b>Hide English</b> for a listening challenge.</li><li><b>Speed</b> (0.75, 1, 1.25) sets how fast the voices speak.</li></ol><h3>Tips</h3><ul><li>Use <b>Google Chrome</b> or <b>Microsoft Edge</b> on a computer. Allow the microphone when asked.</li><li>Speak right after the beep. If scoring does not work, press <b>Test</b> (top right) to check the microphone.</li><li>Scoring needs an internet connection.</li><li>For more natural voices, use Microsoft Edge and choose a voice marked ★ in the Voice menus.</li><li>A score of <b>70% or more</b> on a line is a good result.</li><li>Safari on iPhone is not fully supported yet.</li></ul><h3>Sending your practice to a teacher</h3><ul><li><b>My practice log</b> (at the bottom of the page) keeps your rounds and best scores on this device only.</li><li>Press <b>Copy report</b> and send it to your teacher by email or message.</li><li>Questions, corrections or suggestions about this site: email <b>niangenh@gmail.com</b>.</li></ul><h3>For teachers</h3><p>Each conversation has three tabs: <i>What it is about</i>, <i>Practice points</i> and <i>For teachers</i>. Ask learners to aim for 70% or more on each line in Repeat mode, and to send you their copied practice report.</p><h3>About &amp; licence</h3><p>Designed by <b>Prof. Neil Huang</b> (designer). Built with <b>Claude AI</b>, Anthropic (contributor). © 2026 Neil Huang.</p><p>Free for personal study and non-commercial classroom teaching, as long as this credit is kept. <b>No commercial use, sale or resale. No adaptation, copying into other products or republishing without the designer's written permission</b> (niangenh@gmail.com). Terms follow Creative Commons BY-NC-ND 4.0 (creativecommons.org/licenses/by-nc-nd/4.0), and permission for more can be requested.</p><p class="small">Some expressions and example sentences may be selected or adapted from common usage and from published English-language reference materials. Those materials remain the property of their authors and publishers, and no ownership of them is claimed here. This site is for learning and is provided “as is”, with no guarantee that content or scores are error-free. To report an error or ask for a passage to be changed or removed, email niangenh@gmail.com.</p><p class="small"><a href="https://github.com/niangenh-git/Speaking-English-Like-a-Native#readme" target="_blank" rel="noopener">Full guide (README)</a> · <a href="https://github.com/niangenh-git/Speaking-English-Like-a-Native/blob/main/LICENSE.md" target="_blank" rel="noopener">Licence text</a> · <a href="mailto:niangenh@gmail.com">niangenh@gmail.com</a></p></dialog>
 </div>
 <script>
 // Level 1 content. Speaker 0 = female voice, 1 = male voice.
@@ -824,6 +828,12 @@ if(!("speechSynthesis" in window))setNotice("This browser cannot read aloud. Try
 else{loadVoices();speechSynthesis.onvoiceschanged=loadVoices;setTimeout(loadVoices,600)}
 document.querySelectorAll("#pace button").forEach(x=>x.setAttribute("aria-pressed",String(+x.dataset.r===S.rate)));
 renderReport();renderLevels();renderPicker();renderStage();
+(function(){const d=$("#helpDlg");if(!d)return;
+  const open=()=>{try{d.showModal()}catch(e){d.setAttribute("open","")}};
+  ["#helpBtn","#helpBtn2"].forEach(i=>{const x=$(i);if(x)x.addEventListener("click",open)});
+  $("#helpClose").addEventListener("click",()=>d.close());
+  d.addEventListener("click",e=>{if(e.target===d)d.close()});
+})();
 window.__S=S;window.__Mic=Mic;
 })();
 
