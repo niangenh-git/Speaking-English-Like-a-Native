@@ -37,6 +37,8 @@ button:focus-visible,select:focus-visible,input:focus-visible{outline:3px solid 
 .tools{display:flex;flex-wrap:wrap;gap:8px 14px;align-items:flex-end;justify-content:flex-end;margin-left:auto}
 .tools label,.tools .lab{display:flex;flex-direction:column;gap:2px;font-size:.74rem;color:var(--muted);min-width:0}
 .tools select{font:inherit;font-size:.9rem;color:var(--ink);background:var(--surface);border:1px solid var(--line);border-radius:8px;padding:4px 6px;min-height:36px;max-width:170px}
+.natchip{display:inline-flex;align-items:center;min-height:36px;padding:0 10px;border:1px solid var(--line);border-radius:8px;font-size:.85rem;color:var(--muted);background:var(--surface);white-space:nowrap}
+.natchip.on{color:var(--ok,#1a7f4b);border-color:currentColor;font-weight:600}
 .tools .seg button{min-height:36px;padding:4px 10px;font-size:.9rem}
 .micout{flex-basis:100%;margin:0;text-align:right;font-size:.88rem;color:var(--muted)}
 .micout:empty{display:none}
@@ -115,11 +117,113 @@ body.hide-text .line:not(.open) .en{filter:blur(7px);user-select:none}
   .acts{justify-content:flex-start}
 }
 @media (prefers-reduced-motion:no-preference){.line{transition:background .15s,border-color .15s}}
+
+/* ===== v6: sectioned colours, compact layout ===== */
+:root{
+  --g1:#17407A;--g2:#2B78C8;
+  --lv-bg:#E2F4EE;--lv-line:#B9DFD3;--lv-acc:#0E7566;--lv-soft:#CDEDE4;
+  --tp-bg:#FFF3E0;--tp-line:#EFD3A8;--tp-card:#FFFBF4;--tp-acc:#B3520A;--tp-soft:#FCE5C8;
+  --st-bg:#FFFFFF;--st-line:#BFD2EC;--st-head:#E8F1FD;--sp0:#FFF0F3;--sp1:#ECF4FF;
+  --lg-bg:#F0EBFB;--lg-line:#D3C6F0;--lg-acc:#6544BD;
+  --pg:#E9F1EE;
+}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){
+  --g1:#0F2A52;--g2:#1C4F8C;
+  --lv-bg:#12302B;--lv-line:#21493F;--lv-acc:#5FD3BD;--lv-soft:#1A423A;
+  --tp-bg:#33271A;--tp-line:#58432A;--tp-card:#3C2F20;--tp-acc:#FFB066;--tp-soft:#4A3822;
+  --st-bg:#172131;--st-line:#2B3D58;--st-head:#1B2C47;--sp0:#2D2030;--sp1:#18273D;
+  --lg-bg:#2A2340;--lg-line:#463B6B;--lg-acc:#B9A2FF;
+  --pg:#0E1520}}
+:root[data-theme="dark"]{
+  --g1:#0F2A52;--g2:#1C4F8C;
+  --lv-bg:#12302B;--lv-line:#21493F;--lv-acc:#5FD3BD;--lv-soft:#1A423A;
+  --tp-bg:#33271A;--tp-line:#58432A;--tp-card:#3C2F20;--tp-acc:#FFB066;--tp-soft:#4A3822;
+  --st-bg:#172131;--st-line:#2B3D58;--st-head:#1B2C47;--sp0:#2D2030;--sp1:#18273D;
+  --lg-bg:#2A2340;--lg-line:#463B6B;--lg-acc:#B9A2FF;
+  --pg:#0E1520}
+body{font-size:15px;line-height:1.4;background-color:var(--pg);
+  background-image:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='160' height='160' viewBox='0 0 160 160' fill='none' stroke='%231F5F96' stroke-opacity='.10' stroke-width='2'><path d='M18 22h40a6 6 0 016 6v18a6 6 0 01-6 6H38l-10 9v-9h-10a6 6 0 01-6-6V28a6 6 0 016-6z'/><path d='M96 92h42a6 6 0 016 6v16a6 6 0 01-6 6h-8v9l-10-9H96a6 6 0 01-6-6V98a6 6 0 016-6z'/><circle cx='120' cy='34' r='4'/><circle cx='34' cy='116' r='3'/></svg>");
+  background-attachment:fixed}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) body{background-image:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='160' height='160' viewBox='0 0 160 160' fill='none' stroke='%238CB4FF' stroke-opacity='.08' stroke-width='2'><path d='M18 22h40a6 6 0 016 6v18a6 6 0 01-6 6H38l-10 9v-9h-10a6 6 0 01-6-6V28a6 6 0 016-6z'/><path d='M96 92h42a6 6 0 016 6v16a6 6 0 01-6 6h-8v9l-10-9H96a6 6 0 01-6-6V98a6 6 0 016-6z'/><circle cx='120' cy='34' r='4'/><circle cx='34' cy='116' r='3'/></svg>")}}
+.wrap{max-width:1120px;padding-block:10px 28px}
+h1{font-size:1.45rem}
+.ic{font-style:normal;margin-right:6px}
+.btn{min-height:30px;padding:3px 10px;font-size:.84rem;border-radius:8px;gap:6px}
+.btn.sm{min-height:26px;padding:2px 8px;font-size:.78rem;border-radius:7px}
+.seg button{min-height:30px;padding:3px 10px;font-size:.84rem}
+.chk{min-height:30px;font-size:.84rem;gap:6px}.chk input{width:16px;height:16px}
+.tag{font-size:.62rem;padding:0 5px}
+.top{position:relative;overflow:hidden;gap:6px 16px;align-items:center;padding:10px 16px;border-radius:14px;
+  background:linear-gradient(115deg,var(--g1),var(--g2));color:#fff;box-shadow:0 2px 10px rgba(20,60,120,.18)}
+.top .brand,.top .tools,.top .micout{position:relative;z-index:1}
+.top h1{display:flex;align-items:center;gap:8px;color:#fff}
+.logo{width:26px;height:26px;flex:none;background:rgba(255,255,255,.18);border-radius:50%;padding:4px}
+.top .sub{color:rgba(255,255,255,.85);margin:1px 0 0;font-size:.82rem}
+.tools{gap:6px 10px}
+.tools label,.tools .lab{font-size:.66rem;gap:1px;color:rgba(255,255,255,.8)}
+.tools select{font-size:.8rem;min-height:28px;padding:2px 5px;max-width:140px;border-radius:7px}
+.tools .seg{border-color:rgba(255,255,255,.35)}
+.tools .seg button{min-height:28px;padding:2px 9px;font-size:.8rem}
+.tools .btn.sm{min-height:28px}
+.natchip{min-height:28px;padding:0 8px;font-size:.78rem;border-radius:7px}
+.micout{color:rgba(255,255,255,.92);font-size:.8rem}
+.deco{position:absolute;inset:0;pointer-events:none;z-index:0}
+.bub{position:absolute;padding:2px 12px;border-radius:14px 14px 14px 3px;background:rgba(255,255,255,.14);color:rgba(255,255,255,.55);font-size:.8rem;white-space:nowrap}
+.b1{left:27%;top:6px}.b2{left:38%;top:14px;border-radius:14px 14px 3px 14px}.b4{left:29%;bottom:5px}.b3,.b5{display:none}
+@media (prefers-reduced-motion:no-preference){.bub{animation:fl 6s ease-in-out infinite}.b2{animation-delay:-1.5s}.b3{animation-delay:-3s}.b4{animation-delay:-4.2s}.b5{animation-delay:-2.2s}}
+@keyframes fl{50%{transform:translateY(-4px)}}
+@media (max-width:1100px){.deco{display:none}}
+.levels{margin:8px 0;gap:6px;padding:5px 10px;border-radius:12px;background:var(--lv-bg);border:1px solid var(--lv-line);--accent:var(--lv-acc);--accent-soft:var(--lv-soft)}
+.lvl-label{font-size:.68rem;color:var(--lv-acc);font-weight:700}
+.lvl{padding:2px 12px;min-height:28px;font-size:.84rem}
+.lvl.on{background:var(--lv-acc);border-color:var(--lv-acc);color:#fff}
+.picker{padding:8px 12px 10px;border-radius:12px;background:var(--tp-bg);border-color:var(--tp-line);--accent:var(--tp-acc);--accent-soft:var(--tp-soft);--bg:var(--tp-card);--line:var(--tp-line)}
+.picker h2{font-size:.9rem;margin-bottom:6px;color:var(--tp-acc)}
+.tgrid{grid-template-columns:repeat(auto-fill,minmax(190px,1fr));gap:6px}
+.tcard,.scard{padding:5px 10px;min-height:0;border-radius:9px;display:flex;flex-wrap:wrap;align-items:baseline;gap:0 8px;line-height:1.25}
+.tcard b,.scard b{display:inline;font-size:.86rem}
+.tcard span,.scard span{display:inline;font-size:.76rem}
+.subpanel{margin:2px 0;padding:7px 10px;border-radius:10px}
+.subhead{margin-bottom:5px;font-size:.84rem}
+.subs{grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:6px}
+.scard{background:var(--tp-card)}
+.stage{margin-top:8px;padding:10px 14px 14px;border-radius:14px;background:var(--st-bg);border:1.5px solid var(--st-line);box-shadow:0 2px 10px rgba(30,80,160,.08)}
+.stage-head{margin:-10px -14px 8px;padding:8px 14px;border-radius:12px 12px 0 0;background:var(--st-head);border-bottom:1px solid var(--st-line);align-items:center}
+.stage-head h2{font-size:1.2rem}
+.stage-head .zh{margin:0;font-size:.85rem}
+.chips{margin-top:4px;gap:4px}.chip{font-size:.72rem;padding:0 8px}
+.modebar{margin:8px 0 4px;gap:8px}
+.modehint{margin:0 0 6px;font-size:.84rem}
+.ctl{min-height:26px;margin-bottom:2px}
+.lines{gap:5px}
+.line{grid-template-columns:78px minmax(0,1fr) auto;gap:8px;padding:6px 10px;border-radius:10px;align-items:center}
+.line.s0{background:var(--sp0)}.line.s1{background:var(--sp1)}
+.line.active{background:var(--accent-soft)}
+.who{display:flex;align-items:center;gap:6px;padding:0;font-size:.82rem}
+.av{flex:none;width:24px;height:24px;border-radius:50%;display:inline-flex;align-items:center;justify-content:center;font-size:.75rem;font-weight:700;color:#fff}
+.av.a0{background:#D9547A}.av.a1{background:#2F74D0}.av.n{background:var(--muted)}
+.en{font-size:1.05rem;line-height:1.35}
+.zhl{margin:2px 0 0;font-size:.86rem}
+.fb{margin-top:3px;font-size:.88rem}
+.acts{gap:4px}
+.tabs{margin-top:12px}.tabs .seg{margin-bottom:6px}
+.panel{padding:8px 12px;font-size:.9rem}
+.banner{padding:6px 10px;margin-bottom:6px;font-size:.9rem}
+.notice{padding:6px 10px;margin:0 0 6px;font-size:.85rem}
+.log{margin-top:10px;padding:2px 12px 8px;border-radius:12px;background:var(--lg-bg);border:1px solid var(--lg-line);--accent:var(--lg-acc);--line:var(--lg-line)}
+.log summary{min-height:30px;font-size:.92rem;color:var(--lg-acc)}
+.log textarea{min-height:90px;font-size:.8rem}
+.log p{margin:4px 0}
+.foot{margin-top:10px;font-size:.76rem;text-align:center}
+@media (max-width:560px){.line{grid-template-columns:minmax(0,1fr)}.stage-head{flex-direction:column;align-items:flex-start}}
+.top .btn,.tools .seg button{color:var(--ink)}
+.tools .seg button[aria-pressed="true"]{color:var(--accent-ink)}
 </style>
 <div class="wrap">
   <header class="top">
+    <div class="deco" aria-hidden="true"><span class="bub b1">Hello!</span><span class="bub b2">你好</span><span class="bub b4">Nice to meet you</span></div>
     <div class="brand">
-      <h1>Speak Like a Native</h1>
+      <h1><svg class="logo" viewBox="0 0 32 32" aria-hidden="true"><rect x="11" y="3" width="10" height="17" rx="5" fill="#fff"/><path d="M7 15a9 9 0 0018 0M16 24v5M11 29h10" stroke="#fff" stroke-width="2.4" fill="none" stroke-linecap="round"/></svg>Speak Like a Native</h1>
       <p class="sub">Everyday English practice · 说地道英语</p>
     </div>
     <div class="tools" role="group" aria-label="Sound settings">
@@ -127,6 +231,7 @@ body.hide-text .line:not(.open) .en{filter:blur(7px);user-select:none}
       <label>Voice 2 (male)<select id="vB"></select></label>
       <div class="lab">Speed<div class="seg" id="pace" role="group" aria-label="Speed">
         <button data-r="0.75" aria-pressed="false">0.75</button><button data-r="1" aria-pressed="true">1</button><button data-r="1.25" aria-pressed="false">1.25</button></div></div>
+      <div class="lab">Voice engine<span id="nat" class="natchip">Browser voices</span></div>
       <div class="lab">Microphone<button class="btn sm" id="micTest" type="button">Test</button></div>
     </div>
     <p class="micout" id="micOut" aria-live="polite"></p>
@@ -354,7 +459,35 @@ function loadVoices(){
 const voiceFor=who=>voices.find(v=>v.name===(who===0?S.vA:S.vB));
 function saveVoices(){try{localStorage.setItem("sln-voices",JSON.stringify({vA:S.vA,vB:S.vB,rate:S.rate}))}catch(e){}}
 try{const sv=JSON.parse(localStorage.getItem("sln-voices")||"{}");if(sv.vA)S.vA=sv.vA;if(sv.vB)S.vB=sv.vB;if(sv.rate)S.rate=sv.rate}catch(e){}
-function speak(text,who){
+/* ---------- natural audio packs (pre-made by maker.html, played if present) ---------- */
+const packP={},packs={};let curAud=null;
+function loadPack(id){
+  if(!packP[id])packP[id]=fetch("audio/"+id+".json").then(r=>r.ok?r.json():null).catch(()=>null).then(j=>{packs[id]=j&&j.clips?j.clips:null;return packs[id]});
+  return packP[id];
+}
+function setNat(on){const e=$("#nat");if(!e)return;e.textContent=on?"Natural voices ✓":"Browser voices";e.className="natchip"+(on?" on":"");document.querySelectorAll(".tools select").forEach(x=>{x.style.opacity=on?".5":"";x.title=on?"Used only when natural audio is unavailable":""})}
+async function clipFor(who,text){
+  try{await Promise.all(curSub().items.map(it=>loadPack(it.id)))}catch(e){}
+  const k=who+"|"+text;
+  for(const id in packs){if(packs[id]&&packs[id][k])return packs[id][k]}
+  return null;
+}
+function playClip(b64){
+  return new Promise(res=>{
+    const a=new Audio("data:audio/mpeg;base64,"+b64);
+    a.playbackRate=S.rate;a.preservesPitch=true;a.mozPreservesPitch=true;a.webkitPreservesPitch=true;
+    let done=false;const fin=()=>{if(!done){done=true;if(curAud&&curAud.a===a)curAud=null;res()}};
+    curAud={a,fin};a.onended=fin;a.onerror=fin;
+    const pr=a.play();if(pr&&pr.catch)pr.catch(fin);
+    setTimeout(fin,40000);
+  });
+}
+async function speak(text,who){
+  const c=await clipFor(who,text);
+  if(c)return playClip(c);
+  return speakTTS(text,who);
+}
+function speakTTS(text,who){
   return new Promise(res=>{
     if(!("speechSynthesis" in window)){res();return}
     const u=new SpeechSynthesisUtterance(text.replace(/\.\.\./g,"").replace(/\s*\/\s*/g,". "));
@@ -459,6 +592,7 @@ let run=0,waiter=null;
 const waitUser=()=>new Promise(r=>{waiter=r});
 function stopAll(){
   run++;try{speechSynthesis.cancel()}catch(e){}
+  if(curAud){const c=curAud;try{c.a.pause()}catch(e){}c.fin()}
   abortRec();if(waiter){const w=waiter;waiter=null;w("next")}
   setCtl(false);mark(-1);
 }
@@ -570,6 +704,7 @@ const colCount=()=>{const g=$("#tgrid");return g?Math.max(1,getComputedStyle(g).
 function renderLevels(){
   $("#levels").innerHTML='<span class="lvl-label">Level</span>'+LEVELS.map(l=>'<button class="lvl'+(S.lvl===l.k?" on":"")+'" data-lvl="'+l.k+'"'+(l.open?"":" disabled")+' title="'+esc(l.zh+" · "+l.d)+'"><b>'+esc(l.en)+'</b>'+(l.open?"":'<span class="tag">Soon</span>')+'</button>').join("");
 }
+const ICON=['🤝','👥','🙏','😊','📞','🛒','🍽️','🏠','🚌','🩺'];
 function renderPicker(){
   const p=$("#picker");
   p.innerHTML='<h2>Choose a topic</h2><div class="tgrid" id="tgrid"></div>';
@@ -578,7 +713,7 @@ function renderPicker(){
   const caret=((S.topic%c)+0.5)/c*100;
   let h="";
   TOPICS.forEach((t,i)=>{
-    h+='<button class="tcard'+(S.topic===i?" on":"")+'" data-topic="'+i+'" aria-expanded="'+(S.topic===i)+'"><b>'+(i+1)+'. '+esc(t.en)+'</b><span>'+esc(t.zh)+'</span></button>';
+    h+='<button class="tcard'+(S.topic===i?" on":"")+'" data-topic="'+i+'" aria-expanded="'+(S.topic===i)+'"><b><em class="ic" aria-hidden="true">'+(ICON[i]||'')+'</em>'+(i+1)+'. '+esc(t.en)+'</b><span>'+esc(t.zh)+'</span></button>';
     if(i===after){
       const T=TOPICS[S.topic];
       h+='<div class="subpanel" style="--caret:'+caret+'%" role="group" aria-label="Subtopics of '+esc(T.en)+'"><div class="subhead">'+esc(T.en)+' <span>· choose a subtopic</span></div><div class="subs">'+
@@ -601,9 +736,10 @@ function renderStage(){
   const st=$("#stage");const L=lines();const phr=S.fmt==="phrases";
   if(phr&&S.mode==="role")S.mode="listen";
   const it=curItem();
+  Promise.all(curSub().items.map(x=>loadPack(x.id))).then(()=>setNat(curSub().items.some(x=>packs[x.id])));
   const head=phr?
    '<h2>Key Phrases</h2><p class="zh">'+esc(curSub().zh)+' · '+esc(curSub().en)+'</p>':
-   '<h2>'+esc(it.title)+'</h2><p class="zh">'+esc(it.zh)+'</p>';
+   '<h2><em class="ic" aria-hidden="true">'+(ICON[S.topic]||'')+'</em>'+esc(it.title)+'</h2><p class="zh">'+esc(it.zh)+'</p>';
   const chips='<div class="chips"><span class="chip">Level 1</span><span class="chip">'+esc(TOPICS[S.topic].en)+' › '+esc(curSub().en)+'</span><span class="chip">'+L.length+(phr?" phrases":" lines")+'</span><span class="chip ok" id="pchip" hidden></span></div>';
   const fmtSeg='<div class="fmtbox"><div class="seg" id="fmts" role="group" aria-label="Format"><button data-fmt="conv" aria-pressed="'+(!phr)+'">Conversations</button><button data-fmt="phrases" aria-pressed="'+phr+'">Key Phrases</button></div><span class="tag" title="Short Talks · Interviews · Discussions · Pro &amp; Con · Formal Speeches">More formats soon</span></div>';
   const items=curSub().items;
@@ -611,7 +747,7 @@ function renderStage(){
   const modes=[["listen","Listen"],["repeat","Repeat after me"]].concat(phr?[]:[["role","Role-play"]]);
   const names=it.names;
   const roleSel=(!phr&&S.mode==="role")?'<div class="seg" id="roleSel" role="group" aria-label="Your role">'+names.map((n,k)=>'<button data-role="'+k+'" aria-pressed="'+(S.role===k)+'">I am '+esc(n)+'</button>').join("")+'</div>':"";
-  const rows=L.map((l,i)=>'<li class="line" data-i="'+i+'"><div class="who">'+(phr?(i+1):esc(names[l.spk]))+'<i>'+(phr?"":(l.spk===0?"voice 1":"voice 2"))+'</i></div><div><p class="en">'+esc(l.en)+'</p><p class="zhl">'+esc(l.zh)+'</p><div class="fb"></div></div><div class="acts"><button class="btn sm" data-a="play" aria-label="Listen to line '+(i+1)+'">Listen</button><button class="btn sm" data-a="mic" aria-label="Say line '+(i+1)+'">Say it</button><button class="btn sm" data-a="zh" aria-label="Show Chinese for line '+(i+1)+'">中</button></div></li>').join("");
+  const rows=L.map((l,i)=>'<li class="line s'+l.spk+'" data-i="'+i+'"><div class="who">'+(phr?'<span class="av n">'+(i+1)+'</span>':'<span class="av a'+l.spk+'" aria-hidden="true">'+esc(names[l.spk].charAt(0))+'</span>'+esc(names[l.spk]))+'</div><div><p class="en">'+esc(l.en)+'</p><p class="zhl">'+esc(l.zh)+'</p><div class="fb"></div></div><div class="acts"><button class="btn sm" data-a="play" aria-label="Listen to line '+(i+1)+'">Listen</button><button class="btn sm" data-a="mic" aria-label="Say line '+(i+1)+'">Say it</button><button class="btn sm" data-a="zh" aria-label="Show Chinese for line '+(i+1)+'">中</button></div></li>').join("");
   let tabs="";
   if(!phr){
     tabs='<div class="tabs"><div class="seg" id="tabs" role="group" aria-label="Tutor">'+
