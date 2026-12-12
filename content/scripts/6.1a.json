@@ -1,0 +1,25 @@
+{
+  "id": "6.1a",
+  "level": 1,
+  "title": "Looking for a Jacket",
+  "zh": "找一件夹克",
+  "names": ["Mia","Ben"],
+  "about": "A shop assistant helps Mia find the right size.",
+  "tip": "Bring real clothes or pictures. Practice sizes: small, medium, large, a size bigger.",
+  "lines": [
+    [1,"Hi, can I help you find something?","你好，需要我帮您找点什么吗？"],
+    [0,"Yes, I'm looking for a jacket.","是的，我在找一件夹克。"],
+    [1,"What size do you wear?","您穿什么尺码？"],
+    [0,"Medium, I think. Can I try this one on?","中号，我想。我可以试穿这件吗？"],
+    [1,"Of course. The fitting room is over there.","当然。试衣间在那边。"],
+    [0,"It's a little tight. Do you have a larger size?","有点紧。有大一号的吗？"],
+    [1,"Let me check. Here's a large.","我看看。这是大号。"],
+    [0,"Perfect. I'll take it.","正好。我买了。"]
+  ],
+  "pts": [
+    ["I'm looking for a jacket.","我在找一件夹克。"],
+    ["Can I try this on?","我可以试穿这件吗？"],
+    ["Do you have a larger size?","有大一号的吗？"],
+    ["I'll take it.","我买了。"]
+  ]
+}

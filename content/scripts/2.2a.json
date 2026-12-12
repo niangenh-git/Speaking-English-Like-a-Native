@@ -1,0 +1,23 @@
+{
+  "id": "2.2a",
+  "level": 1,
+  "title": "Nice Sweater!",
+  "zh": "毛衣真好看！",
+  "names": ["Mia","Ben"],
+  "about": "Two friends compliment each other and respond with thanks.",
+  "tip": "Native speakers rarely deny a compliment. Drill 'Thank you!' plus one extra sentence.",
+  "lines": [
+    [1,"That's a nice sweater. Where did you get it?","这件毛衣真好看。你在哪儿买的？"],
+    [0,"Thank you! I got it at the mall. It was on sale.","谢谢！我在商场买的，打折了。"],
+    [1,"The color really suits you.","这个颜色真适合你。"],
+    [0,"That's so kind of you. I like your jacket too.","你真好。我也喜欢你的夹克。"],
+    [1,"Thanks. My sister gave it to me for my birthday.","谢谢。这是我姐姐送我的生日礼物。"],
+    [0,"She has great taste!","她品味真好！"]
+  ],
+  "pts": [
+    ["That's a nice sweater.","这件毛衣真好看。"],
+    ["It really suits you.","这很适合你。"],
+    ["That's so kind of you.","你真好。"],
+    ["She has great taste.","她品味真好。"]
+  ]
+}

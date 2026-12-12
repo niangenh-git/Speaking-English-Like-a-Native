@@ -1,0 +1,25 @@
+{
+  "id": "1.1a",
+  "level": 1,
+  "title": "Long Time No See",
+  "zh": "好久不见",
+  "names": ["Mia","Ben"],
+  "about": "Two old friends bump into each other on the street, ask how things are, and say goodbye.",
+  "tip": "Have learners swap partners after each round. Ask them to greet three real people this week using 'How's it going?'",
+  "lines": [
+    [0,"Ben! Long time no see.","本！好久不见。"],
+    [1,"Mia! Hi! How's it going?","米娅！嗨！最近怎么样？"],
+    [0,"Pretty good, thanks. How about you?","挺好的，谢谢。你呢？"],
+    [1,"Not bad. I'm just heading to work.","还不错。我正要去上班。"],
+    [0,"Oh, I won't keep you. Let's keep in touch.","哦，那我不耽误你了。保持联系吧。"],
+    [1,"Sure. Give me a call this weekend.","好的。这个周末给我打电话。"],
+    [0,"Will do. See you later!","一定。回头见！"],
+    [1,"Take care!","保重！"]
+  ],
+  "pts": [
+    ["Long time no see.","好久不见。"],
+    ["How's it going?","最近怎么样？"],
+    ["Keep in touch.","保持联系。"],
+    ["Take care!","保重！"]
+  ]
+}

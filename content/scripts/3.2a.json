@@ -1,0 +1,23 @@
+{
+  "id": "3.2a",
+  "level": 1,
+  "title": "May I Sit Here?",
+  "zh": "我可以坐这儿吗？",
+  "names": ["Mia","Ben"],
+  "about": "Mia asks permission to sit and put down her coat, and Ben offers her a drink.",
+  "tip": "Practice 'May I...?' and 'Would you like...?' with classroom objects.",
+  "lines": [
+    [0,"Is this seat taken?","这个座位有人吗？"],
+    [1,"No, go ahead.","没有，请坐。"],
+    [0,"Thanks. May I put my coat here?","谢谢。我可以把外套放这儿吗？"],
+    [1,"Be my guest. Would you like some water?","请便。你想喝点水吗？"],
+    [0,"Yes, please. That's very kind.","好的，谢谢。你真好。"],
+    [1,"Here you go. Let me know if you need anything else.","给你。还需要什么告诉我。"]
+  ],
+  "pts": [
+    ["Is this seat taken?","这个座位有人吗？"],
+    ["Be my guest.","请便；别客气。"],
+    ["Would you like some water?","你想喝点水吗？"],
+    ["Here you go.","给你。"]
+  ]
+}

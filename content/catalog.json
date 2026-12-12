@@ -1,0 +1,325 @@
+{
+ "version": "8.0.0",
+ "topics": [
+  {
+   "id": "1",
+   "en": "Greetings & Introductions",
+   "zh": "问候与介绍",
+   "icon": "🤝",
+   "subs": [
+    {
+     "id": "1.1",
+     "en": "Meeting & saying goodbye",
+     "zh": "见面·告别",
+     "scripts": [
+      {
+       "id": "1.1a",
+       "title": "Long Time No See",
+       "zh": "好久不见"
+      }
+     ]
+    },
+    {
+     "id": "1.2",
+     "en": "Introducing yourself",
+     "zh": "自我介绍",
+     "scripts": [
+      {
+       "id": "1.2a",
+       "title": "Nice to Meet You",
+       "zh": "很高兴认识你"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "2",
+   "en": "Social Life",
+   "zh": "社交生活",
+   "icon": "👥",
+   "subs": [
+    {
+     "id": "2.1",
+     "en": "Invitations & gifts",
+     "zh": "邀请·礼物",
+     "scripts": [
+      {
+       "id": "2.1a",
+       "title": "Come to My Party",
+       "zh": "来参加我的聚会"
+      }
+     ]
+    },
+    {
+     "id": "2.2",
+     "en": "Friends & compliments",
+     "zh": "朋友·赞美",
+     "scripts": [
+      {
+       "id": "2.2a",
+       "title": "Nice Sweater!",
+       "zh": "毛衣真好看！"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "3",
+   "en": "Polite Requests & Offers",
+   "zh": "礼貌请求与帮助",
+   "icon": "🙏",
+   "subs": [
+    {
+     "id": "3.1",
+     "en": "Asking for help",
+     "zh": "请求帮助",
+     "scripts": [
+      {
+       "id": "3.1a",
+       "title": "Could You Help Me?",
+       "zh": "你能帮我吗？"
+      }
+     ]
+    },
+    {
+     "id": "3.2",
+     "en": "Offers & permission",
+     "zh": "提供帮助·征求许可",
+     "scripts": [
+      {
+       "id": "3.2a",
+       "title": "May I Sit Here?",
+       "zh": "我可以坐这儿吗？"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "4",
+   "en": "Feelings & Comfort",
+   "zh": "情绪与安慰",
+   "icon": "😊",
+   "subs": [
+    {
+     "id": "4.1",
+     "en": "Comforting a friend",
+     "zh": "安慰朋友",
+     "scripts": [
+      {
+       "id": "4.1a",
+       "title": "I Had a Bad Day",
+       "zh": "我今天过得很糟"
+      }
+     ]
+    },
+    {
+     "id": "4.2",
+     "en": "Apologies & small complaints",
+     "zh": "道歉·小抱怨",
+     "scripts": [
+      {
+       "id": "4.2a",
+       "title": "I'm Sorry I'm Late",
+       "zh": "抱歉我迟到了"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "5",
+   "en": "Telephone",
+   "zh": "电话交流",
+   "icon": "📞",
+   "subs": [
+    {
+     "id": "5.1",
+     "en": "Making a call",
+     "zh": "打电话",
+     "scripts": [
+      {
+       "id": "5.1a",
+       "title": "Making a Phone Call",
+       "zh": "打一个电话"
+      }
+     ]
+    },
+    {
+     "id": "5.2",
+     "en": "Making an appointment",
+     "zh": "预约",
+     "scripts": [
+      {
+       "id": "5.2a",
+       "title": "Making an Appointment",
+       "zh": "预约看诊"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "6",
+   "en": "Shopping",
+   "zh": "购物",
+   "icon": "🛒",
+   "subs": [
+    {
+     "id": "6.1",
+     "en": "Trying on clothes",
+     "zh": "试穿衣服",
+     "scripts": [
+      {
+       "id": "6.1a",
+       "title": "Looking for a Jacket",
+       "zh": "找一件夹克"
+      }
+     ]
+    },
+    {
+     "id": "6.2",
+     "en": "Prices & paying",
+     "zh": "价格·付款",
+     "scripts": [
+      {
+       "id": "6.2a",
+       "title": "How Much Is It?",
+       "zh": "这个多少钱？"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "7",
+   "en": "Eating Out",
+   "zh": "餐饮",
+   "icon": "🍽️",
+   "subs": [
+    {
+     "id": "7.1",
+     "en": "Ordering a meal",
+     "zh": "点餐",
+     "scripts": [
+      {
+       "id": "7.1a",
+       "title": "Ordering Lunch",
+       "zh": "点午餐"
+      }
+     ]
+    },
+    {
+     "id": "7.2",
+     "en": "Paying the bill",
+     "zh": "结账",
+     "scripts": [
+      {
+       "id": "7.2a",
+       "title": "The Check, Please",
+       "zh": "请结账"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "8",
+   "en": "Housing & Neighbors",
+   "zh": "住房与邻里",
+   "icon": "🏠",
+   "subs": [
+    {
+     "id": "8.1",
+     "en": "Renting a place",
+     "zh": "租房",
+     "scripts": [
+      {
+       "id": "8.1a",
+       "title": "Viewing an Apartment",
+       "zh": "看房"
+      }
+     ]
+    },
+    {
+     "id": "8.2",
+     "en": "Meeting the neighbors",
+     "zh": "邻里相处",
+     "scripts": [
+      {
+       "id": "8.2a",
+       "title": "Meet the Neighbor",
+       "zh": "认识邻居"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "9",
+   "en": "Getting Around",
+   "zh": "出行",
+   "icon": "🚌",
+   "subs": [
+    {
+     "id": "9.1",
+     "en": "Asking for directions",
+     "zh": "问路",
+     "scripts": [
+      {
+       "id": "9.1a",
+       "title": "Asking for Directions",
+       "zh": "问路"
+      }
+     ]
+    },
+    {
+     "id": "9.2",
+     "en": "At the airport",
+     "zh": "在机场",
+     "scripts": [
+      {
+       "id": "9.2a",
+       "title": "Checking In at the Airport",
+       "zh": "机场办理登机"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "10",
+   "en": "Health",
+   "zh": "健康",
+   "icon": "🩺",
+   "subs": [
+    {
+     "id": "10.1",
+     "en": "At the doctor",
+     "zh": "看医生",
+     "scripts": [
+      {
+       "id": "10.1a",
+       "title": "At the Doctor",
+       "zh": "看医生"
+      }
+     ]
+    },
+    {
+     "id": "10.2",
+     "en": "At the pharmacy",
+     "zh": "在药店",
+     "scripts": [
+      {
+       "id": "10.2a",
+       "title": "At the Pharmacy",
+       "zh": "在药店"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

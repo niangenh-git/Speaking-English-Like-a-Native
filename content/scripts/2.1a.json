@@ -1,0 +1,24 @@
+{
+  "id": "2.1a",
+  "level": 1,
+  "title": "Come to My Party",
+  "zh": "来参加我的聚会",
+  "names": ["Mia","Ben"],
+  "about": "Ben invites Mia to a small party. She accepts and asks what to bring.",
+  "tip": "Teach three ways to accept (I'd love to / Sure / Sounds great) and two ways to decline politely.",
+  "lines": [
+    [1,"Are you free this Saturday?","这个周六你有空吗？"],
+    [0,"I think so. What's up?","应该有。有什么事？"],
+    [1,"I'm having a small party at my place. Can you come?","我在家办个小聚会。你能来吗？"],
+    [0,"I'd love to! What time?","我很乐意！几点？"],
+    [1,"Around six. Please bring a friend.","六点左右。欢迎带个朋友。"],
+    [0,"Great. Should I bring anything?","好的。我需要带点什么吗？"],
+    [1,"Just yourself. Make yourself at home when you get here.","人来就行。到了就别拘束。"]
+  ],
+  "pts": [
+    ["Are you free this Saturday?","这个周六你有空吗？"],
+    ["I'd love to!","我很乐意！"],
+    ["Should I bring anything?","我需要带点什么吗？"],
+    ["Make yourself at home.","别拘束，当成自己家。"]
+  ]
+}

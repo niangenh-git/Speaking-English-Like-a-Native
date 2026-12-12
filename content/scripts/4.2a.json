@@ -1,0 +1,24 @@
+{
+  "id": "4.2a",
+  "level": 1,
+  "title": "I'm Sorry I'm Late",
+  "zh": "抱歉我迟到了",
+  "names": ["Mia","Ben"],
+  "about": "Mia apologizes for being late, then politely mentions a noisy table.",
+  "tip": "Show the pattern: apology + reason + offer. Compare a polite complaint with a rude one.",
+  "lines": [
+    [0,"I'm so sorry I'm late.","真抱歉我迟到了。"],
+    [1,"It's okay. What happened?","没关系。怎么回事？"],
+    [0,"The traffic was awful. I should have left earlier.","路上堵得厉害。我应该早点出门。"],
+    [1,"Don't worry about it. We've only just started.","别放在心上。我们才刚开始。"],
+    [0,"Thanks. By the way, it's very noisy in here.","谢谢。顺便说一下，这里很吵。"],
+    [1,"I know. Shall we move to another table?","是啊。我们换张桌子好吗？"],
+    [0,"Good idea.","好主意。"]
+  ],
+  "pts": [
+    ["I'm so sorry I'm late.","真抱歉我迟到了。"],
+    ["Don't worry about it.","别放在心上。"],
+    ["It's very noisy in here.","这里很吵。"],
+    ["Shall we move to another table?","我们换张桌子好吗？"]
+  ]
+}

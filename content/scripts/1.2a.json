@@ -1,0 +1,25 @@
+{
+  "id": "1.2a",
+  "level": 1,
+  "title": "Nice to Meet You",
+  "zh": "很高兴认识你",
+  "names": ["Mia","Ben"],
+  "about": "Two people meet for the first time, share their names and where they are from, and offer a welcome.",
+  "tip": "Practice with real facts about each learner. Stress the falling tone on 'Where are you from?'",
+  "lines": [
+    [0,"Hi, I don't think we've met. I'm Mia.","嗨，我想我们没见过。我是米娅。"],
+    [1,"Nice to meet you, Mia. I'm Ben.","很高兴认识你，米娅。我是本。"],
+    [0,"Nice to meet you too. Where are you from?","我也很高兴认识你。你是哪里人？"],
+    [1,"I'm from Canada. And you?","我来自加拿大。你呢？"],
+    [0,"I'm from China, but I live here now.","我来自中国，不过现在住在这里。"],
+    [1,"How long have you been here?","你来这里多久了？"],
+    [0,"About two years.","大约两年了。"],
+    [1,"Welcome! Let me know if you need anything.","欢迎！需要什么尽管告诉我。"]
+  ],
+  "pts": [
+    ["Nice to meet you.","很高兴认识你。"],
+    ["Where are you from?","你是哪里人？"],
+    ["How long have you been here?","你来这里多久了？"],
+    ["Let me know if you need anything.","需要什么尽管告诉我。"]
+  ]
+}

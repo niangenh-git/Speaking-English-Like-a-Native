@@ -1,0 +1,25 @@
+{
+  "id": "9.1a",
+  "level": 1,
+  "title": "Asking for Directions",
+  "zh": "问路",
+  "names": ["Mia","Ben"],
+  "about": "Mia asks a passer-by how to reach the train station.",
+  "tip": "Use a simple street map on the board. Drill: straight, left, right, block, traffic light, crosswalk.",
+  "lines": [
+    [0,"Excuse me, how do I get to the train station?","打扰一下，去火车站怎么走？"],
+    [1,"Go straight for two blocks, then turn left.","直走两个街区，然后左转。"],
+    [0,"Is it far?","远吗？"],
+    [1,"No, it's about a five-minute walk.","不远，走路大约五分钟。"],
+    [0,"Do I need to cross the main road?","我需要过大马路吗？"],
+    [1,"Yes, use the crosswalk at the traffic light. You can't miss it.","是的，在红绿灯处走人行横道。你不会错过的。"],
+    [0,"Thank you so much!","非常感谢！"],
+    [1,"You're welcome.","不客气。"]
+  ],
+  "pts": [
+    ["How do I get to the train station?","去火车站怎么走？"],
+    ["Turn left. / Turn right.","左转。/ 右转。"],
+    ["Is it far?","远吗？"],
+    ["You can't miss it.","你一定能找到。"]
+  ]
+}

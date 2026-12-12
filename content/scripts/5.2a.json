@@ -1,0 +1,25 @@
+{
+  "id": "5.2a",
+  "level": 1,
+  "title": "Making an Appointment",
+  "zh": "预约看诊",
+  "names": ["Mia","Ben"],
+  "about": "Mia books a check-up, turns down one day, and agrees on another.",
+  "tip": "Give learners a weekly calendar and have them negotiate a time that works for both.",
+  "lines": [
+    [0,"Hi, I'd like to make an appointment for a check-up.","你好，我想预约一次体检。"],
+    [1,"Sure. Are you free on Tuesday morning?","好的。您周二上午有空吗？"],
+    [0,"Tuesday doesn't work for me. How about Thursday?","周二我不行。周四怎么样？"],
+    [1,"Thursday at ten o'clock is available.","周四十点可以。"],
+    [0,"That works. Thank you.","可以。谢谢。"],
+    [1,"Could I have your name and phone number?","请告诉我您的姓名和电话号码好吗？"],
+    [0,"It's Mia Chen, 555-0142.","陈米娅，555-0142。"],
+    [1,"You're all set. See you Thursday at ten.","都安排好了。周四十点见。"]
+  ],
+  "pts": [
+    ["I'd like to make an appointment.","我想预约。"],
+    ["Tuesday doesn't work for me.","周二我不行。"],
+    ["That works.","可以。"],
+    ["You're all set.","都安排好了。"]
+  ]
+}

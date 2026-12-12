@@ -1,0 +1,25 @@
+{
+  "id": "9.2a",
+  "level": 1,
+  "title": "Checking In at the Airport",
+  "zh": "机场办理登机",
+  "names": ["Mia","Ben"],
+  "about": "Mia checks in for her flight and asks where the bathroom is.",
+  "tip": "Prepare a mock boarding pass. Practice numbers: gate 12, nine thirty.",
+  "lines": [
+    [1,"Good morning. May I see your passport, please?","早上好。请出示您的护照。"],
+    [0,"Here you are.","给您。"],
+    [1,"Are you checking any bags?","您有行李要托运吗？"],
+    [0,"Just this one.","就这一个。"],
+    [1,"Your flight leaves from Gate 12. Boarding starts at nine thirty.","您的航班从12号登机口出发。九点半开始登机。"],
+    [0,"Where is the bathroom?","洗手间在哪里？"],
+    [1,"It's right over there, past the café.","就在那边，过了咖啡馆。"],
+    [0,"Thank you.","谢谢。"]
+  ],
+  "pts": [
+    ["May I see your passport, please?","请出示您的护照。"],
+    ["Here you are.","给您。"],
+    ["Where is the bathroom?","洗手间在哪里？"],
+    ["Boarding starts at nine thirty.","九点半开始登机。"]
+  ]
+}

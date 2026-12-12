@@ -1,0 +1,25 @@
+{
+  "id": "7.1a",
+  "level": 1,
+  "title": "Ordering Lunch",
+  "zh": "点午餐",
+  "names": ["Mia","Ben"],
+  "about": "Mia is seated by a waiter, asks for a recommendation and orders.",
+  "tip": "Role-play with a real menu. Learners practice 'I'll have...' and 'What do you recommend?'.",
+  "lines": [
+    [1,"Good afternoon. Table for one?","下午好。一位吗？"],
+    [0,"Yes, please.","是的，谢谢。"],
+    [1,"Here's the menu. Can I get you something to drink?","这是菜单。您想喝点什么？"],
+    [0,"Just water, please. What do you recommend?","就要水，谢谢。你有什么推荐的？"],
+    [1,"The grilled fish is very popular.","烤鱼很受欢迎。"],
+    [0,"Sounds good. I'll have that.","听起来不错。我点这个。"],
+    [1,"Anything else?","还要别的吗？"],
+    [0,"No, that's all. Thank you.","不用了，就这些。谢谢。"]
+  ],
+  "pts": [
+    ["Table for one?","一位吗？"],
+    ["What do you recommend?","你有什么推荐的？"],
+    ["I'll have the grilled fish.","我要烤鱼。"],
+    ["That's all, thank you.","就这些，谢谢。"]
+  ]
+}

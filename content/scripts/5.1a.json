@@ -1,0 +1,25 @@
+{
+  "id": "5.1a",
+  "level": 1,
+  "title": "Making a Phone Call",
+  "zh": "打一个电话",
+  "names": ["Mia","Ben"],
+  "about": "Mia calls a clinic, cannot reach the doctor, and leaves a message.",
+  "tip": "Seat learners back to back and practice with real numbers. Spell names letter by letter.",
+  "lines": [
+    [1,"Hello, Sunrise Dental. How can I help you?","你好，日出牙科。有什么可以帮您？"],
+    [0,"Hello. Could I speak to Dr. Lee, please?","你好。请问我能和李医生通话吗？"],
+    [1,"I'm sorry, she's with a patient. Can I take a message?","抱歉，她正在给病人看诊。需要我留言吗？"],
+    [0,"Yes, please. This is Mia Chen.","好的。我是陈米娅。"],
+    [1,"Could you spell your last name?","您能拼一下您的姓吗？"],
+    [0,"C-H-E-N.","C-H-E-N。"],
+    [1,"Got it. I'll ask her to call you back.","记下了。我会请她回电话给您。"],
+    [0,"Thank you. Goodbye.","谢谢。再见。"]
+  ],
+  "pts": [
+    ["Could I speak to Dr. Lee, please?","请问我能和李医生通话吗？"],
+    ["Can I take a message?","需要我留言吗？"],
+    ["Could you spell your last name?","您能拼一下您的姓吗？"],
+    ["I'll ask her to call you back.","我会请她回电话给您。"]
+  ]
+}

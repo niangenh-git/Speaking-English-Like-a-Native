@@ -1,0 +1,25 @@
+{
+  "id": "10.1a",
+  "level": 1,
+  "title": "At the Doctor",
+  "zh": "看医生",
+  "names": ["Mia","Ben"],
+  "about": "Mia describes her symptoms and the doctor gives simple advice.",
+  "tip": "Teach body parts and symptoms with pictures. Practice 'I have a ...' (sore throat, headache, fever).",
+  "lines": [
+    [1,"What seems to be the problem?","哪里不舒服？"],
+    [0,"I have a sore throat and a headache.","我喉咙痛，还头痛。"],
+    [1,"How long have you felt this way?","这种情况多久了？"],
+    [0,"For about three days.","大约三天了。"],
+    [1,"Do you have a fever?","你发烧吗？"],
+    [0,"A little.","有一点。"],
+    [1,"It's just a cold. Get plenty of rest and drink lots of water.","只是感冒。多休息，多喝水。"],
+    [0,"Thank you, doctor.","谢谢您，医生。"]
+  ],
+  "pts": [
+    ["What seems to be the problem?","哪里不舒服？"],
+    ["I have a sore throat.","我喉咙痛。"],
+    ["How long have you felt this way?","这种情况多久了？"],
+    ["Get plenty of rest.","多休息。"]
+  ]
+}

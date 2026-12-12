@@ -1,0 +1,25 @@
+{
+  "id": "8.2a",
+  "level": 1,
+  "title": "Meet the Neighbor",
+  "zh": "认识邻居",
+  "names": ["Mia","Ben"],
+  "about": "Ben welcomes his new neighbor and tells her where the nearest supermarket is.",
+  "tip": "Ask learners to introduce themselves to a neighbor and ask one question about the area.",
+  "lines": [
+    [1,"Hi, I'm Ben from next door.","嗨，我是隔壁的本。"],
+    [0,"Hi Ben! I'm Mia. I just moved in.","嗨，本！我是米娅。我刚搬进来。"],
+    [1,"Welcome to the neighborhood!","欢迎来到这个社区！"],
+    [0,"Thank you. Sorry about the noise from the boxes.","谢谢。搬箱子的声音太吵了，抱歉。"],
+    [1,"No problem at all. If you need anything, just knock.","一点也不要紧。需要什么就敲门。"],
+    [0,"That's so nice of you. Where's the nearest supermarket?","你真好。最近的超市在哪儿？"],
+    [1,"Just two blocks down, on Main Street.","往前两个街区，在主街上。"],
+    [0,"Great, thanks!","太好了，谢谢！"]
+  ],
+  "pts": [
+    ["Welcome to the neighborhood!","欢迎来到这个社区！"],
+    ["I just moved in.","我刚搬进来。"],
+    ["If you need anything, just knock.","需要什么就敲门。"],
+    ["Where's the nearest supermarket?","最近的超市在哪儿？"]
+  ]
+}

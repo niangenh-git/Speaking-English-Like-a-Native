@@ -1,0 +1,24 @@
+{
+  "id": "6.2a",
+  "level": 1,
+  "title": "How Much Is It?",
+  "zh": "这个多少钱？",
+  "names": ["Mia","Ben"],
+  "about": "Mia asks the price, finds it high, picks a cheaper scarf and pays by card.",
+  "tip": "Practice saying prices aloud: twelve dollars, twenty dollars and fifty cents.",
+  "lines": [
+    [0,"Excuse me, how much is this scarf?","打扰一下，这条围巾多少钱？"],
+    [1,"It's twenty dollars.","二十美元。"],
+    [0,"That's a bit expensive. Do you have anything cheaper?","有点贵。有便宜点的吗？"],
+    [1,"This one is twelve dollars.","这条十二美元。"],
+    [0,"I'll take it. Can I pay by card?","我买这条。可以刷卡吗？"],
+    [1,"Sure. You can return it with the receipt.","可以。凭收据可以退货。"],
+    [0,"Good to know. Thanks!","知道了。谢谢！"]
+  ],
+  "pts": [
+    ["How much is this?","这个多少钱？"],
+    ["That's a bit expensive.","有点贵。"],
+    ["Can I pay by card?","可以刷卡吗？"],
+    ["Keep the receipt.","请保留收据。"]
+  ]
+}

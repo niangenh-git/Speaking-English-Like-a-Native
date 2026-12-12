@@ -1,0 +1,25 @@
+{
+  "id": "7.2a",
+  "level": 1,
+  "title": "The Check, Please",
+  "zh": "请结账",
+  "names": ["Mia","Ben"],
+  "about": "Mia finishes her meal, asks about the tip and pays.",
+  "tip": "Explain the tipping habit (about 15–20 percent in the US) and compare it with learners' home countries.",
+  "lines": [
+    [0,"Could I have the check, please?","请结账好吗？"],
+    [1,"Sure. How was your meal?","好的。您用餐还满意吗？"],
+    [0,"Delicious, thank you.","很好吃，谢谢。"],
+    [1,"Here's your bill.","这是您的账单。"],
+    [0,"Is the tip included?","小费包含在内吗？"],
+    [1,"No, it isn't.","不包含。"],
+    [0,"All right. Keep the change.","好的。不用找零了。"],
+    [1,"Thank you! Have a nice day.","谢谢！祝您愉快。"]
+  ],
+  "pts": [
+    ["Could I have the check, please?","请结账好吗？"],
+    ["Is the tip included?","小费包含在内吗？"],
+    ["Keep the change.","不用找零了。"],
+    ["Have a nice day.","祝你愉快。"]
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "id": "10.2a",
+  "level": 1,
+  "title": "At the Pharmacy",
+  "zh": "在药店",
+  "names": ["Mia","Ben"],
+  "about": "Mia asks a pharmacist for cough medicine and checks how to take it.",
+  "tip": "Read a real medicine label together. Practice 'three times a day' and 'before/after meals'.",
+  "lines": [
+    [0,"Hi, I need something for a cough.","你好，我需要治咳嗽的药。"],
+    [1,"Do you have any allergies?","你有过敏吗？"],
+    [0,"No, I don't.","没有。"],
+    [1,"Try this syrup. Take two spoonfuls three times a day.","试试这个糖浆。每天三次，每次两勺。"],
+    [0,"Are there any side effects?","有什么副作用吗？"],
+    [1,"It may make you sleepy. Don't drive after taking it.","可能会让你犯困。服药后不要开车。"],
+    [0,"Good to know. How much is it?","知道了。多少钱？"],
+    [1,"Eight dollars.","八美元。"]
+  ],
+  "pts": [
+    ["I need something for a cough.","我需要治咳嗽的药。"],
+    ["Do you have any allergies?","你有过敏吗？"],
+    ["Three times a day.","一天三次。"],
+    ["Are there any side effects?","有什么副作用吗？"]
+  ]
+}

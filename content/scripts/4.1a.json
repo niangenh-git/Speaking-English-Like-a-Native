@@ -1,0 +1,24 @@
+{
+  "id": "4.1a",
+  "level": 1,
+  "title": "I Had a Bad Day",
+  "zh": "我今天过得很糟",
+  "names": ["Mia","Ben"],
+  "about": "Ben notices Mia is upset, listens, and cheers her up.",
+  "tip": "Ask learners to name a small problem from their own day and have a partner respond with comfort phrases.",
+  "lines": [
+    [1,"You look upset. What's wrong?","你看起来不开心。怎么了？"],
+    [0,"I had a terrible day. I missed my bus and was late for work.","我今天糟透了。我错过了公交车，上班迟到了。"],
+    [1,"Oh no. That's a pain in the neck.","哦不。真让人烦。"],
+    [0,"And my boss was not happy.","而且老板也不高兴。"],
+    [1,"Don't worry. Everyone has bad days.","别担心。谁都有糟糕的日子。"],
+    [0,"Thanks. I just needed to talk.","谢谢。我只是需要找人说说。"],
+    [1,"Cheer up! Let's get some coffee.","振作起来！我们去喝杯咖啡吧。"]
+  ],
+  "pts": [
+    ["What's wrong?","怎么了？"],
+    ["Don't worry.","别担心。"],
+    ["Cheer up!","振作起来！"],
+    ["It's a pain in the neck.","真让人烦。"]
+  ]
+}

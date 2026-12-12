@@ -1,0 +1,26 @@
+{
+  "id": "8.1a",
+  "level": 1,
+  "title": "Viewing an Apartment",
+  "zh": "看房",
+  "names": ["Mia","Ben"],
+  "about": "An agent shows Mia an apartment. She asks about rent and move-in date.",
+  "tip": "Practice questions about rent, utilities, deposit and lease length.",
+  "lines": [
+    [1,"Welcome. Let me show you around.","欢迎。我带您看看。"],
+    [0,"Thanks. How many bedrooms are there?","谢谢。有几间卧室？"],
+    [1,"Two bedrooms and a small kitchen.","两间卧室和一个小厨房。"],
+    [0,"How much is the rent?","租金是多少？"],
+    [1,"Twelve hundred dollars a month. Utilities are extra.","每月一千二百美元。水电费另算。"],
+    [0,"When can I move in?","我什么时候可以搬进来？"],
+    [1,"You can move in on the first.","一号就可以搬进来。"],
+    [0,"I'd like to think about it. Can I call you tomorrow?","我想考虑一下。明天打电话给您可以吗？"],
+    [1,"Of course. Take your time.","当然。慢慢考虑。"]
+  ],
+  "pts": [
+    ["How much is the rent?","租金是多少？"],
+    ["Utilities are extra.","水电费另算。"],
+    ["When can I move in?","我什么时候可以搬进来？"],
+    ["I'd like to think about it.","我想考虑一下。"]
+  ]
+}

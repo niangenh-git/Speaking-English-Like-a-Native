@@ -1,0 +1,24 @@
+{
+  "id": "3.1a",
+  "level": 1,
+  "title": "Could You Help Me?",
+  "zh": "你能帮我吗？",
+  "names": ["Mia","Ben"],
+  "about": "Mia politely asks a stranger for two small favors and thanks him.",
+  "tip": "Contrast 'Give me that bag' with 'Could you help me with this bag?' to show why softeners matter.",
+  "lines": [
+    [0,"Excuse me, could you help me with this bag?","打扰一下，你能帮我拿一下这个包吗？"],
+    [1,"Sure. Where do you want it?","当然。你想放哪儿？"],
+    [0,"Just by the door, please. Thank you so much.","请放在门边。非常感谢。"],
+    [1,"No problem. Anything else?","没问题。还有别的吗？"],
+    [0,"Could you also open the window? It's a bit hot.","你也能把窗户打开吗？有点热。"],
+    [1,"Of course. Is that better?","当然。这样好点吗？"],
+    [0,"Much better. I really appreciate it.","好多了。真的很感谢。"]
+  ],
+  "pts": [
+    ["Excuse me, could you help me?","打扰一下，你能帮我吗？"],
+    ["No problem.","没问题。"],
+    ["Is that better?","这样好点吗？"],
+    ["I really appreciate it.","我真的很感谢。"]
+  ]
+}
