@@ -1,0 +1,105 @@
+{
+ "id": "n101c",
+ "level": 1,
+ "topic": "T06",
+ "subtopic": "6.3",
+ "format": "conv",
+ "title": "Asking for Directions (3)",
+ "zh": "问路（3）",
+ "names": [
+  "A",
+  "B"
+ ],
+ "about": "There are five short dialogues for asking for and giving directions to a certain room.",
+ "tip": "Play once with English hidden. Then role-play in pairs and swap roles.",
+ "lines": [
+  [
+   0,
+   "Excuse me. Where is the bathroom? I mean, the men's room.",
+   "打扰一下。洗手间在哪里？我是说男洗手间。"
+  ],
+  [
+   1,
+   "Sure. Go up the stairs, then along the corridor. Take the first right, and it's the third door on the right.",
+   "好的。上楼梯，然后沿走廊走。第一个路口右拐，右边第三扇门。"
+  ],
+  [
+   0,
+   "Um, sorry, was that the first right or the second?",
+   "呃，抱歉，是第一个右转还是第二个？"
+  ],
+  [
+   1,
+   "The first one. It's just past the water fountain.",
+   "第一个。就在饮水机过去一点。"
+  ],
+  [
+   0,
+   "Great. Thanks a lot.",
+   "好的，多谢。"
+  ],
+  [
+   1,
+   "No problem. There's a sign on the door, so you can't go wrong.",
+   "没问题。门上有标牌，所以不会走错的。"
+  ]
+ ],
+ "pts": [
+  [
+   "just past",
+   "刚过……"
+  ],
+  [
+   "you can't go wrong",
+   "不会走错"
+  ],
+  [
+   "Go up the stairs",
+   "上楼梯"
+  ]
+ ],
+ "source": {
+  "no": 101,
+  "file": "direction.doc",
+  "author": "严诚忠、朱妙南 编",
+  "keywords": [
+   "speaking",
+   "asking for directions",
+   "dialogue"
+  ]
+ },
+ "zh_status": "approved",
+ "keys": [
+  [
+   "Go up the stairs",
+   "上楼梯"
+  ],
+  [
+   "along the corridor",
+   "沿着走廊"
+  ],
+  [
+   "Take the first right",
+   "第一个路口右转"
+  ],
+  [
+   "the third door on the right",
+   "右边第三扇门"
+  ],
+  [
+   "just past",
+   "刚过……"
+  ],
+  [
+   "you can't go wrong",
+   "不会走错"
+  ]
+ ],
+ "qa_flags": [
+  "rewritten",
+  "woven-528"
+ ],
+ "src528": [
+  4
+ ]
+}

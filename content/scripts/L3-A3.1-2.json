@@ -1,0 +1,165 @@
+{
+ "id": "L3-A3.1-2",
+ "level": 3,
+ "topic": "A03",
+ "subtopic": "A3.1",
+ "format": "discuss",
+ "title": "Defending the Thesis Proposal",
+ "zh": "答辩论文开题",
+ "names": [
+  "Dr. Okonkwo",
+  "Hyun-woo",
+  "Dr. Fischer",
+  "Maribel"
+ ],
+ "about": "Hyun-woo defends a doctoral proposal on peer feedback in Chinese-speaking English classrooms before his advisor Dr. Okonkwo, committee member Dr. Fischer and fellow student Maribel.",
+ "tip": "Listen for how Hyun-woo answers a challenge: acknowledge, qualify, then redirect. Practice 'That's a fair point, though...' with your own research.",
+ "lines": [
+  [
+   0,
+   "Hyun-woo, take us through your central question, and then we'll ask what we need to.",
+   "Hyun-woo，请讲讲你的核心问题，然后我们会问需要问的。"
+  ],
+  [
+   1,
+   "Thank you. My question is whether structured peer feedback improves writing more than teacher feedback alone for adult learners. I'm using a quasi-experimental design across four classrooms, drawing on sociocultural theory. As Newton said, if I have seen further it is by standing on the shoulders of giants, and mine is Vygotsky's zone of proximal development.",
+   "谢谢。我的问题是，对成人学习者而言，结构化同伴反馈是否比单靠教师反馈更能提高写作。我在四个班级采用准实验设计，理论基础是社会文化理论。正如牛顿所说：“我之所以看得更远，是因为站在巨人的肩膀上。”我的巨人就是维果茨基的最近发展区。"
+  ],
+  [
+   2,
+   "Let me start with methodology. You have only four classrooms. Doesn't that limit your ability to separate the effect of the method from the effect of the teacher?",
+   "我先谈方法。你只有四个班级。这会不会限制你区分方法效果和教师效果的能力？"
+  ],
+  [
+   1,
+   "That's a fair point, Dr. Fischer, and I've worried about it. In response, I'm rotating two teachers across conditions, so each teacher uses both methods. It doesn't solve the problem, but it should reduce it.",
+   "这个意见合理，Fischer博士，我也担心过。为此，我让两位教师在不同条件间轮换，每位教师都使用两种方法。这并不能解决问题，但应该能减轻。"
+  ],
+  [
+   3,
+   "I'm curious about the theory. Vygotsky assumes a more capable peer. But in an adult class, who counts as more capable? Could the framework be a poor fit?",
+   "我对理论感兴趣。维果茨基预设有更有能力的同伴。但在成人班里，谁算更有能力？这个框架会不会不太合适？"
+  ],
+  [
+   1,
+   "Maribel, you've put your finger on something. As they say, two heads are better than one, and I'd argue that capability is distributed: one learner may be stronger in grammar, another in organization. So I'm treating 'more capable' as task-specific rather than a fixed rank.",
+   "Maribel，你抓到了关键。俗话说，三个臭皮匠，胜过诸葛亮，我认为能力是分散的：有人语法强，有人结构强。所以我把『更有能力』看作针对具体任务，而非固定的排名。"
+  ],
+  [
+   0,
+   "That's an interesting move, but is it testable? How would you know that a learner was the more capable peer on a given task?",
+   "这是个有意思的做法，但可以检验吗？你怎么知道某个学习者在某项任务上是更有能力的同伴？"
+  ],
+  [
+   1,
+   "Good question. I'd use a pre-task diagnostic to assign provisional roles, then check against the transcripts. Admittedly, that's imperfect, but it makes the claim falsifiable.",
+   "好问题。我会用任务前诊断来分配暂定角色，再用转写文本核对。诚然并不完美，但它让这个主张可以证伪。"
+  ],
+  [
+   2,
+   "One more worry. Cultural norms. Some of your students may hesitate to criticize a classmate publicly. Does that threaten validity?",
+   "还有一个担忧。文化规范。有些学生可能不愿当众批评同学。这会威胁效度吗？"
+  ],
+  [
+   1,
+   "It could, and I'd rather address it than ignore it. The feedback will be written and anonymous in round one, and I'll compare quality with the face-to-face round. If anonymity matters, the data should show it.",
+   "可能会，我宁愿面对而不是回避。第一轮的反馈将是书面匿名的，我会与面对面轮次比较质量。如果匿名很重要，数据应该会显示出来。"
+  ],
+  [
+   3,
+   "That actually makes the cultural question a variable, not just a limitation. I like that.",
+   "这实际上把文化问题变成了一个变量，而不仅仅是局限。我喜欢这点。"
+  ],
+  [
+   2,
+   "On the timeline, I'm slightly concerned. Fieldwork in two semesters with four classes is ambitious. What's your fallback if a school withdraws?",
+   "关于时间表，我有点担心。两个学期、四个班级的田野工作很有野心。如果一所学校退出，你的后备方案是什么？"
+  ],
+  [
+   1,
+   "I've lined up a fifth class as a reserve, and I'd rather have a smaller, clean dataset than a larger, messy one.",
+   "我安排了第五个班级作为备选，而且我宁愿要较小而干净的数据集，而不是较大而杂乱的。"
+  ],
+  [
+   0,
+   "Agreed. Hyun-woo, we'll deliberate, but I think you'd do well to put the task-specific capability argument at the front of the proposal. Please step out for a few minutes.",
+   "同意。Hyun-woo，我们会评议，但我认为你最好把基于任务的能力论证放在开题报告的前面。请先出去几分钟。"
+  ]
+ ],
+ "pts": [
+  [
+   "you've put your finger on something",
+   "你点到了关键处",
+   ""
+  ],
+  [
+   "falsifiable",
+   "可证伪的",
+   ""
+  ],
+  [
+   "If I have seen further it is by standing on the shoulders of giants.",
+   "我之所以看得更远，是因为站在巨人的肩膀上。",
+   "Isaac Newton"
+  ],
+  [
+   "Two heads are better than one.",
+   "三个臭皮匠，胜过诸葛亮。",
+   ""
+  ]
+ ],
+ "source": {
+  "no": null,
+  "file": "Claude AI original",
+  "author": "Claude AI",
+  "keywords": [
+   "thesis defense",
+   "methodology",
+   "validity",
+   "peer review"
+  ]
+ },
+ "zh_status": "approved",
+ "keys": [
+  [
+   "take us through",
+   "带我们逐步讲解",
+   ""
+  ],
+  [
+   "you've put your finger on something",
+   "你点到了关键处",
+   ""
+  ],
+  [
+   "a poor fit",
+   "不太契合",
+   ""
+  ],
+  [
+   "falsifiable",
+   "可证伪的",
+   ""
+  ],
+  [
+   "What's your fallback?",
+   "你的备选方案是什么？",
+   ""
+  ],
+  [
+   "Please step out.",
+   "请先回避一下。",
+   ""
+  ],
+  [
+   "If I have seen further it is by standing on the shoulders of giants.",
+   "我之所以看得更远，是因为站在巨人的肩膀上。",
+   "Isaac Newton"
+  ],
+  [
+   "Two heads are better than one.",
+   "三个臭皮匠，胜过诸葛亮。",
+   ""
+  ]
+ ]
+}

@@ -1,0 +1,215 @@
+{
+ "id": "n246",
+ "level": 2,
+ "topic": "T14",
+ "subtopic": "14.2",
+ "format": "conv",
+ "title": "Would You Emigrate?",
+ "zh": "你会移民吗？",
+ "names": [
+  "Caroline",
+  "Paul",
+  "Dan",
+  "Bing"
+ ],
+ "about": "Caroline says she’ll never emigrate again. She used to emigrate from England to Canada and stayed there ten years. She didn’t like being an immigrant, as a second-class citizen in her words. She defines an ‘immigrant’ as someone going into a richer and more powerful country, so that the feeling is one has to adapt and feel grateful.",
+ "tip": "Play once with English hidden. Then role-play in pairs and swap roles.",
+ "lines": [
+  [
+   0,
+   "Never again! – unless I was a refugee and had to!",
+   "再也不会了！——除非我是难民，不得不去！"
+  ],
+  [
+   1,
+   "Where did you emigrate from originally?",
+   "你最初是从哪里移民的？"
+  ],
+  [
+   0,
+   "From England to Canada.",
+   "从英国到加拿大。"
+  ],
+  [
+   1,
+   "How long for?",
+   "待了多久？"
+  ],
+  [
+   0,
+   "Oh, I was there ten years.",
+   "哦，我在那儿待了十年。"
+  ],
+  [
+   2,
+   "Why then did you come back?",
+   "那你为什么又回来了？"
+  ],
+  [
+   0,
+   "Oh, there are lots of reasons, but basically I couldn't stand it! I just didn't like being an immigrant. And I didn't like the way of life, either. Um...",
+   "哦，原因很多，但简单说就是我受不了！我就是不喜欢做移民。而且我也不喜欢那种生活方式。嗯……"
+  ],
+  [
+   1,
+   "But you survived it for ten years, which was a long time.",
+   "但你坚持了十年，这是很长的时间。"
+  ],
+  [
+   0,
+   "Yes, but I was a masochist, you know. I should have got out after a year or two. Two years is plenty.",
+   "是啊，但我当时是自找罪受，你知道的。我本该一两年后就离开。两年就够了。"
+  ],
+  [
+   3,
+   "Why didn’t you like being an immigrant? I mean, was it the way you were treated as an immigrant?",
+   "你为什么不喜欢做移民？我是说，是因为你作为移民受到的待遇吗？"
+  ],
+  [
+   0,
+   "Because you're a second-class citizen!",
+   "因为你是二等公民！"
+  ],
+  [
+   3,
+   "Hmm.",
+   "嗯。"
+  ],
+  [
+   1,
+   "Is that something which is general, do you think, everywhere? Or do you think it’s something that’s general to the part of Canada you were in? Or…",
+   "你认为这是普遍现象吗，到处都是这样？还是只是你所在的那部分加拿大的普遍现象？或者……"
+  ],
+  [
+   3,
+   "Er, what part were you in?",
+   "呃，你在哪个地方？"
+  ],
+  [
+   0,
+   "Well, I just don't know what to say. I think it all depends on the country you come from and the country you’ve gone to, so that…",
+   "嗯，我真不知道该说什么。我觉得这完全取决于你来自哪个国家、去了哪个国家，所以……"
+  ],
+  [
+   3,
+   "What part were you in?",
+   "你在哪个地方？"
+  ],
+  [
+   0,
+   "I was in Montreal.",
+   "我在蒙特利尔。"
+  ],
+  [
+   3,
+   "Oh.",
+   "哦。"
+  ],
+  [
+   0,
+   "But you, as an American in England, you're not an immigrant, because you've come from a richer country to a poorer one. And when I was living in Belgium, I wasn't an immigrant either, because I...",
+   "可是你，一个在英国的美国人，你就不算移民，因为你是从较富裕的国家来到较贫穷的国家。还有我住在比利时的时候，也不算移民，因为我……"
+  ],
+  [
+   3,
+   "Well, what’s your definition of an immigrant then?",
+   "那么你对移民的定义是什么？"
+  ],
+  [
+   0,
+   "(thoughtfully) An immigrant is... it's something to do with (pause) trying to live somewhere that's richer, or more powerful, or in some way ahead of the country you've come from.",
+   "（若有所思地）移民嘛……和（停顿）想在一个比你原来的国家更富、更强大或者在某方面更先进的地方生活有关。"
+  ],
+  [
+   1,
+   "Because the locals think you're trying to get in on a good thing?",
+   "因为当地人觉得你是想来沾光？"
+  ],
+  [
+   0,
+   "I think so. The feeling is you ought to be grateful to be there, that you're inferior, that you've got to adjust, and some of the...",
+   "我想是的。那种感觉就是，你应该对能待在那里心存感激，你低人一等，你得去适应，还有一些……"
+  ],
+  [
+   3,
+   "Maybe it’s just a question of how much you’re willing to adapt to another person’s culture.",
+   "也许这只是你愿意在多大程度上适应别人的文化的问题。"
+  ],
+  [
+   1,
+   "Mm.",
+   "嗯。"
+  ],
+  [
+   0,
+   "Yes, but you can adapt to the point where you feel you've lost touch with your origins. And I don't think that's good for people. I think immigration is a traumatic thing. East, west, home is best, as they say.",
+   "是，但你可能会适应到觉得自己跟根脱了节的地步。我觉得这对人不好。我认为移民是一件很有创伤的事。常言道，金窝银窝，不如自己的狗窝。"
+  ]
+ ],
+ "pts": [
+  [
+   "I couldn’t stand it",
+   "我受不了"
+  ],
+  [
+   "second-class citizen",
+   "二等公民"
+  ],
+  [
+   "lost touch with",
+   "与……失去联系"
+  ]
+ ],
+ "source": {
+  "no": 246,
+  "file": "emigrate.doc",
+  "author": "L. G. Alexander et al.",
+  "keywords": [
+   "talk about past events",
+   "dialogue",
+   "emigrate",
+   "immigrant"
+  ]
+ },
+ "zh_status": "approved",
+ "keys": [
+  [
+   "I couldn’t stand it",
+   "我受不了"
+  ],
+  [
+   "I should have got out",
+   "我本该离开的"
+  ],
+  [
+   "second-class citizen",
+   "二等公民"
+  ],
+  [
+   "get in on a good thing",
+   "沾光、分一杯羹"
+  ],
+  [
+   "ought to be grateful",
+   "应该心存感激"
+  ],
+  [
+   "you’ve got to adjust",
+   "你得去适应"
+  ],
+  [
+   "lost touch with",
+   "与……失去联系"
+  ],
+  [
+   "East, west, home is best",
+   "金窝银窝，不如自己的狗窝"
+  ]
+ ],
+ "src528": [
+  220
+ ],
+ "qa_flags": [
+  "woven-528"
+ ]
+}

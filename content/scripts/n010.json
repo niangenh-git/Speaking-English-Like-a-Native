@@ -1,0 +1,193 @@
+{
+ "id": "n010",
+ "level": 2,
+ "topic": "T01",
+ "subtopic": "1.3",
+ "format": "conv",
+ "title": "A Dinner Party Invitation",
+ "zh": "晚宴邀请",
+ "names": [
+  "Li",
+  "Gao"
+ ],
+ "about": "Li has been invited to a party and he is asking Gao for his advice. Gao suggests he arrive a few minutes late.",
+ "tip": "Play once with English hidden. Then role-play in pairs and swap roles.",
+ "lines": [
+  [
+   0,
+   "I've been invited to a dinner party next week. What time should I arrive for that?",
+   "我被邀请参加下周的一个晚宴。我该几点到呢？"
+  ],
+  [
+   1,
+   "On time or even a few minutes late but not early.",
+   "准时，甚至晚几分钟，但不要早到。"
+  ],
+  [
+   0,
+   "Hmm. Why?",
+   "嗯，为什么？"
+  ],
+  [
+   1,
+   "Because the host and hostess are running around finishing last-minute chores, and they may even be in the shower.",
+   "因为男女主人正忙着做最后的家务，说不定还在洗澡。"
+  ],
+  [
+   0,
+   "I never thought of that. Good to know. But won't the dinner get cold if people come several minutes late?",
+   "这我从没想过。受教了。可是如果客人晚到几分钟，饭菜不会凉吗？"
+  ],
+  [
+   1,
+   "No. Well, generally it's planned so that when you arrive you get a drink and some hors d'oeuvres and then chat with people for a while. When all the guests have arrived and finished their drinks, then you sit down to dinner or go to the buffet table.",
+   "不会。嗯，一般都是这样安排的：你到了先喝点饮料、吃些开胃小点，然后和大家聊一会儿。等所有客人都到齐，喝完饮料，再入座吃饭，或者去自助餐桌那边取菜。"
+  ],
+  [
+   0,
+   "What if I get stuck in traffic, or the subway is delayed, or something else happens and I'm going to be really late?",
+   "要是我堵车了，或者地铁晚点，或者出了别的状况，我会很晚才到怎么办？"
+  ],
+  [
+   1,
+   "You can never tell with traffic, so text or call to say you're running late. And by the way, if you've accepted an invitation and then can't make it, let them know right away, preferably at least a week ahead.",
+   "谁也说不准路上会怎样，所以发消息或打电话说你会晚到。另外，如果你已经答应了邀请却去不了，要马上告诉对方，最好至少提前一周。"
+  ],
+  [
+   0,
+   "Ah, I see.",
+   "啊，我明白了。"
+  ],
+  [
+   1,
+   "By the way, a dinner invitation doesn't call for you to eat and run.",
+   "顺便说，受邀赴宴并不意味着吃完就走。"
+  ],
+  [
+   0,
+   "Uh, what do you mean?",
+   "呃，什么意思？"
+  ],
+  [
+   1,
+   "People do talk to each other during the meal, but afterward they also sit around and talk. If the conversation is good, it might go on until 11 or 12, or even later.",
+   "吃饭时大家会聊天，饭后也会坐着继续聊。如果聊得投机，可能会聊到十一二点甚至更晚。"
+  ],
+  [
+   0,
+   "What if we invite people to a Chinese dinner at our house?",
+   "如果我们在家请人吃中餐呢？"
+  ],
+  [
+   1,
+   "When in Rome, do as the Romans do. We shouldn't expect people to arrive right on the dot, and we shouldn't have dinner sitting on the table getting cold.",
+   "入乡随俗。我们不该指望客人准时到，也不该让饭菜摆在桌上等着变凉。"
+  ],
+  [
+   0,
+   "Oh, before I forget, I invited Professor Higgins over for dinner on Saturday night.",
+   "哦，趁我还没忘，我邀请了希金斯教授周六晚上来吃饭。"
+  ],
+  [
+   1,
+   "Good. Did you invite his wife?",
+   "好。你邀请他太太了吗？"
+  ],
+  [
+   0,
+   "No. Should I?",
+   "没有。应该请吗？"
+  ],
+  [
+   1,
+   "Yes. When you invite the husband or wife to a social occasion, you should invite the spouse as well.",
+   "应该。邀请丈夫或妻子参加社交活动时，也应该邀请他们的配偶。"
+  ],
+  [
+   0,
+   "And the kids?",
+   "那孩子们呢？"
+  ],
+  [
+   1,
+   "No. That's not necessary unless you choose to.",
+   "不用。除非你愿意，否则没必要。"
+  ],
+  [
+   0,
+   "Okay. I'll call him and invite his wife too.",
+   "好的。我给他打电话，把他太太也请上。"
+  ]
+ ],
+ "pts": [
+  [
+   "running late",
+   "要迟到了"
+  ],
+  [
+   "eat and run",
+   "吃完就走"
+  ],
+  [
+   "When in Rome, do as the Romans do.",
+   "入乡随俗。"
+  ],
+  [
+   "You can never tell.",
+   "谁也说不准。"
+  ]
+ ],
+ "source": {
+  "no": 10,
+  "file": "syz39.doc",
+  "author": "（未注明）",
+  "keywords": [
+   "oral English",
+   "dialogue",
+   "invitation",
+   "party"
+  ]
+ },
+ "zh_status": "approved",
+ "keys": [
+  [
+   "last-minute chores",
+   "临时杂事"
+  ],
+  [
+   "running late",
+   "要迟到了"
+  ],
+  [
+   "eat and run",
+   "吃完就走"
+  ],
+  [
+   "sit around and talk",
+   "坐着聊天"
+  ],
+  [
+   "on the dot",
+   "准时"
+  ],
+  [
+   "When in Rome, do as the Romans do.",
+   "入乡随俗。"
+  ],
+  [
+   "let them know",
+   "告诉他们一声"
+  ],
+  [
+   "You can never tell.",
+   "谁也说不准。"
+  ]
+ ],
+ "qa_flags": [
+  "dated-modernized",
+  "woven-528"
+ ],
+ "src528": [
+  120
+ ]
+}

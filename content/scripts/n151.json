@@ -1,0 +1,111 @@
+{
+ "id": "n151",
+ "level": 3,
+ "topic": "A10",
+ "subtopic": "A10.1",
+ "format": "discuss",
+ "title": "Should School Children Take Part-time Jobs?",
+ "zh": "在校学生该不该打零工？",
+ "names": [
+  "Editor",
+  "Headmaster",
+  "Mrs. Barnes",
+  "Mr. Barnes",
+  "Businessman"
+ ],
+ "about": "This is a discussion about whether children should take part-time jobs. Headmaster thinks it is not good for children to do part-time jobs. But some parents think that part-time jobs can’t harm children. They can learn things outside school.",
+ "tip": "Play once with English hidden. Then role-play in pairs and swap roles.",
+ "lines": [
+  [
+   0,
+   "This month our panel looks at part-time jobs. Are they good for school children or not?",
+   "本月我们的讨论小组谈谈零工。它们对在校学生有益还是无益？"
+  ],
+  [
+   1,
+   "Definitely not. The children have got two full-time jobs already: growing up and going to school. Part-time jobs make them so tired they fall asleep in class.",
+   "绝对不行。孩子们已经有两份全职工作了：长大和上学。兼职让他们累得在课堂上睡着。"
+  ],
+  [
+   2,
+   "I agree. All work and no play makes Jack a dull boy. I know school hours are short, but there’s homework as well, and children need a lot of sleep.",
+   "我同意。只工作不玩耍，聪明孩子也变傻。我知道上课时间不长，但还有家庭作业，而且孩子们需要大量睡眠。"
+  ],
+  [
+   3,
+   "Young children, perhaps, but some students stay at school until they're eighteen or nineteen. A part-time job can't harm them. In fact, it's good for them. They earn their own pocket money instead of asking their parents for it. And they see something of the world outside school.",
+   "年纪小的孩子也许不行，但有些学生要上学到十八九岁。兼职对他们没有害处，事实上还有好处。他们自己挣零花钱，而不是向父母要。他们还能见识一下学校以外的世界。"
+  ],
+  [
+   4,
+   "You're absolutely right. Students learn a lot from a part-time job. Experience is the best teacher, after all. And we mustn't forget that some families need the extra money. If the pupils didn't take part-time jobs, they couldn't stay at school.",
+   "你说得完全对。学生从兼职中学到很多。毕竟，经验是最好的老师。而且我们别忘了，有些家庭需要这笔额外的收入。如果学生不做兼职，他们就没法继续上学。"
+  ],
+  [
+   0,
+   "Well, we seem to be equally divided: two for, and two against. What do our readers think?",
+   "嗯，我们似乎正好意见两分：两人赞成，两人反对。我们的读者怎么看？"
+  ]
+ ],
+ "pts": [
+  [
+   "pocket money",
+   "零用钱",
+   ""
+  ],
+  [
+   "see something of the world",
+   "见见世面",
+   ""
+  ],
+  [
+   "All work and no play makes Jack a dull boy",
+   "只工作不玩耍,聪明孩子也变傻",
+   ""
+  ]
+ ],
+ "source": {
+  "no": 151,
+  "file": "oral-ltt-5.doc",
+  "author": "（未注明）",
+  "keywords": [
+   "oral English",
+   "discussion",
+   "children",
+   "part-time job"
+  ]
+ },
+ "zh_status": "approved",
+ "keys": [
+  [
+   "pocket money",
+   "零用钱",
+   ""
+  ],
+  [
+   "see something of the world",
+   "见见世面",
+   ""
+  ],
+  [
+   "equally divided",
+   "意见各占一半",
+   ""
+  ],
+  [
+   "two for, and two against",
+   "两票赞成,两票反对",
+   ""
+  ],
+  [
+   "All work and no play makes Jack a dull boy",
+   "只工作不玩耍,聪明孩子也变傻",
+   ""
+  ],
+  [
+   "Experience is the best teacher",
+   "经验是最好的老师",
+   ""
+  ]
+ ]
+}

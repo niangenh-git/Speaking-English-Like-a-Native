@@ -1,0 +1,147 @@
+{
+ "id": "L3-A18.5-2",
+ "level": 3,
+ "topic": "A18",
+ "subtopic": "A18.5",
+ "format": "discuss",
+ "title": "Who Is the Plaza For?",
+ "zh": "广场是为谁而建？",
+ "names": [
+  "Priya",
+  "Mr. Lindgren",
+  "Dr. Mbeki",
+  "Ms. Castellano",
+  "Tom"
+ ],
+ "about": "A landscape architecture studio reviews a student's redesign of a downtown plaza. Priya presents; two critics and a community liaison respond.",
+ "tip": "Priya answers critique by acknowledging, reframing, then proposing. Practice 'That's a fair point, and it makes me reconsider...'",
+ "lines": [
+  [
+   1,
+   "Priya, whenever you're ready. We have twenty minutes, including questions.",
+   "Priya，你准备好就开始。我们有二十分钟，包括提问。"
+  ],
+  [
+   0,
+   "Thank you. My site is Harmon Plaza, a granite expanse the size of two football fields that is empty on most days. My thesis is that emptiness is not neutrality. The current design says, quite loudly, that nobody should linger.",
+   "谢谢。我的场地是Harmon广场，一片有两个足球场大的花岗岩空地，大多数日子里空无一人。我的论点是：空旷并非中立。现有设计相当响亮地宣告，没人应该逗留。"
+  ],
+  [
+   0,
+   "So I've introduced three zones: a shaded grove of honey locusts, a shallow water feature children can enter, and a long communal table at the edge. The aim is to invite stay-time, not just movement through.",
+   "所以我设置了三个区域：皂荚树荫林、孩子们可以进入的浅水景观，以及边缘一张长长的公共餐桌。目的是鼓励停留，而不只是穿行。"
+  ],
+  [
+   2,
+   "I appreciate the thesis, particularly the point about emptiness. But let me ask about the evidence. What do you know about who uses the plaza now?",
+   "我欣赏这个论点，尤其是关于空旷的那一点。但让我问问证据。你对现在谁在使用广场了解多少？"
+  ],
+  [
+   0,
+   "I did two weeks of observation, mostly at lunchtime. Office workers cut across it, and a few skateboarders use the steps in the evening.",
+   "我做了两周观察，主要在午餐时间。上班族抄近路穿过，傍晚有几个滑板爱好者使用台阶。"
+  ],
+  [
+   2,
+   "Skateboarders. Your design removes the steps. Where do they go?",
+   "滑板爱好者。你的设计拆掉了台阶。他们去哪里？"
+  ],
+  [
+   0,
+   "That's a fair point, Dr. Mbeki, and it makes me reconsider. I treated them as a conflict with families rather than as existing users. I could retain a low ledge along the grove, designed deliberately for skating.",
+   "这个观点很公正，Mbeki博士，它让我重新考虑。我把他们当作与家庭冲突的一方，而不是现有使用者。我可以沿树林保留一道低矮的边沿，专为滑板设计。"
+  ],
+  [
+   4,
+   "If I can jump in from the community side. Last year the neighbors fought a plaza upgrade because it priced out the food carts. A grove and a table are lovely, but who maintains them, and who gets permission to sell here?",
+   "我从社区的角度插一句。去年邻居们反对广场升级，因为它让小吃车承受不起。树林和餐桌都很好，但谁来维护，谁有权在这里卖东西？"
+  ],
+  [
+   0,
+   "I hadn't addressed governance, and I should have. One option is a vendor pavilion with low-cost permits reserved for residents, with the revenue funding upkeep.",
+   "我没有涉及治理问题，应该涉及的。一个选择是建一座摊贩亭，为居民保留低价许可证，收入用于维护。"
+  ],
+  [
+   3,
+   "I want to challenge the aesthetic, too. The water feature is attractive, but it reads as generic. It could be any plaza in any city. What makes it this place?",
+   "我也想质疑美学方面。水景很好看，但显得千篇一律，可能是任何城市的任何广场。是什么让它成为这个地方？"
+  ],
+  [
+   0,
+   "I take the point. The granite is quarried nearby, and I intended to reuse it in the paving, but I didn't make that visible. I could inscribe the quarry dates into the table's surface.",
+   "我明白你的意思。花岗岩产自附近，我本打算在铺装中再利用，但没让这一点被看见。我可以把采石的日期刻在桌面上。"
+  ],
+  [
+   1,
+   "That's a nice instinct. Memory as material. But be careful of sentimentality; the best sites let people supply their own meaning.",
+   "这是个好直觉，把记忆当作材料。但要小心感伤；最好的场所让人们自己赋予意义。"
+  ],
+  [
+   0,
+   "Agreed. So I'd keep the inscription modest, and leave most surfaces unprogrammed.",
+   "同意。所以我会让铭刻保持克制，大部分表面不做预设用途。"
+  ],
+  [
+   1,
+   "Good. Thank you, Priya. We'll confer.",
+   "好。谢谢Priya。我们讨论一下。"
+  ]
+ ],
+ "pts": [
+  [
+   "priced out",
+   "因价格上涨而被挤出（无力负担）",
+   ""
+  ],
+  [
+   "If I can jump in",
+   "容我插一句",
+   ""
+  ],
+  [
+   "I take the point",
+   "我接受这个观点",
+   ""
+  ]
+ ],
+ "source": {
+  "no": null,
+  "file": "Claude AI original",
+  "author": "Claude AI",
+  "keywords": [
+   "landscape",
+   "public space",
+   "critique",
+   "community",
+   "aesthetics"
+  ]
+ },
+ "zh_status": "approved",
+ "keys": [
+  [
+   "priced out",
+   "因价格上涨而被挤出（无力负担）",
+   ""
+  ],
+  [
+   "If I can jump in",
+   "容我插一句",
+   ""
+  ],
+  [
+   "I take the point",
+   "我接受这个观点",
+   ""
+  ],
+  [
+   "It could be any plaza in any city.",
+   "这放在任何城市的任何广场都说得通（缺乏特色）。",
+   ""
+  ],
+  [
+   "a nice instinct",
+   "不错的直觉",
+   ""
+  ]
+ ]
+}

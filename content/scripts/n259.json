@@ -1,0 +1,141 @@
+{
+ "id": "n259",
+ "level": 2,
+ "topic": "T16",
+ "subtopic": "16.1",
+ "format": "conv",
+ "title": "Earth Day",
+ "zh": "地球日",
+ "names": [
+  "Yamada",
+  "Jones",
+  "Smith"
+ ],
+ "about": "Three people talk about Earth Day: why it started, what it accomplishes, and the trash it can leave behind. They discuss today’s environmental challenges, such as climate change, plastic waste and recycling.",
+ "tip": "Play once with English hidden. Then role-play in pairs and swap roles.",
+ "lines": [
+  [
+   0,
+   "So what’s the point of Earth Day, and how did it get started?",
+   "那么地球日的意义是什么？它是怎么开始的？"
+  ],
+  [
+   1,
+   "Earth Day started back in 1970. It was meant to raise environmental awareness among ordinary people, and it helped spark the creation of the Environmental Protection Agency.",
+   "地球日始于1970年。它是为了提高普通人的环保意识，并促成了环境保护局的设立。"
+  ],
+  [
+   0,
+   "Hmm. I see. Honestly, I’m a little skeptical. I remember reading that after one big Earth Day event, they left behind a huge pile of trash.",
+   "嗯。我明白了。说实话，我有点怀疑。我记得读到过，某次大型地球日活动结束后留下了一大堆垃圾。"
+  ],
+  [
+   2,
+   "Yeah, that’s the sad truth whenever a lot of people get together. I hate to think about how much paper and plastic gets used and thrown away at just one ball game.",
+   "是啊，只要很多人聚在一起，不幸的事实就是这样。我真不愿去想，仅仅一场球赛上就用掉并扔掉多少纸和塑料。"
+  ],
+  [
+   0,
+   "But what does Earth Day actually accomplish?",
+   "但地球日到底有什么成效？"
+  ],
+  [
+   2,
+   "Well, for one thing, it gives us a day to remind everybody to look after the planet. And it gives environmental groups a chance to get their members out into their communities and take action.",
+   "嗯，首先，它给了我们一个日子，提醒大家爱护地球。它也给环保团体一个机会，让成员走进社区、采取行动。"
+  ],
+  [
+   0,
+   "Uh-huh. That all sounds nice. But let’s face it: with climate change, plastic in the oceans, and about eight billion people on the planet, the more people there are, the more resources get used up and the more waste we make.",
+   "嗯哼。听起来都不错。但咱们得面对现实：有气候变化、海洋里的塑料，地球上还有大约八十亿人，人越多，消耗的资源越多，产生的废物也越多。"
+  ],
+  [
+   2,
+   "That’s true. I personally think recycling is part of the answer. Paper, metal, plastic, batteries – all of it has to be recycled on a much bigger scale. And we need clean energy, too. We should start right away. Solar and wind keep getting cheaper.",
+   "没错。我个人认为回收是解决办法的一部分。纸、金属、塑料、电池，所有这些都得大规模回收。我们也需要清洁能源，而且应该马上开始。太阳能和风能越来越便宜了。"
+  ],
+  [
+   0,
+   "What about food? Are we running out of land?",
+   "那粮食呢？我们的土地快用完了吗？"
+  ],
+  [
+   2,
+   "It’s a real concern, but farms are getting more efficient. Better technology helps us grow more food on the same land. The bigger problem is how much food we throw away.",
+   "这确实令人担忧，但农场的效率在提高。更好的技术帮助我们在同样的土地上种出更多粮食。更大的问题是我们浪费了多少食物。"
+  ],
+  [
+   0,
+   "So what are you doing for Earth Day this year?",
+   "那你今年地球日打算做什么？"
+  ],
+  [
+   2,
+   "I’ll probably go to the city’s annual Earth Day cleanup – and help pick up the mountain of trash people leave behind. Want to join me?",
+   "我大概会去参加城市一年一度的地球日清洁活动——然后帮忙捡起人们留下的一大堆垃圾。要一起来吗？"
+  ],
+  [
+   0,
+   "Sure, count me in! Whatever is worth doing is worth doing well.",
+   "当然，算我一个！值得做的事就值得做好。"
+  ]
+ ],
+ "pts": [
+  [
+   "a little skeptical",
+   "有点怀疑"
+  ],
+  [
+   "part of the answer",
+   "解决办法的一部分"
+  ],
+  [
+   "spark the creation of",
+   "促成……的成立"
+  ]
+ ],
+ "source": {
+  "no": 259,
+  "file": "earthday.doc",
+  "author": "肖恩·霍利、隋刚",
+  "keywords": [
+   "environment",
+   "dialogue",
+   "the earth"
+  ]
+ },
+ "zh_status": "approved",
+ "keys": [
+  [
+   "spark the creation of",
+   "促成……的成立"
+  ],
+  [
+   "raise environmental awareness",
+   "提高环保意识"
+  ],
+  [
+   "a little skeptical",
+   "有点怀疑"
+  ],
+  [
+   "I hate to think about",
+   "我真不愿去想"
+  ],
+  [
+   "part of the answer",
+   "解决办法的一部分"
+  ],
+  [
+   "on a much bigger scale",
+   "规模大得多"
+  ]
+ ],
+ "qa_flags": [
+  "dated-modernized",
+  "woven-528"
+ ],
+ "src528": [
+  406
+ ]
+}

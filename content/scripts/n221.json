@@ -1,0 +1,140 @@
+{
+ "id": "n221",
+ "level": 1,
+ "topic": "T13",
+ "subtopic": "13.1",
+ "format": "conv",
+ "title": "Opinions on Family Types (1)",
+ "zh": "对家庭类型的看法（1）",
+ "names": [
+  "Interviewer",
+  "A"
+ ],
+ "about": "A research fellow on sociology is interviewing a woman for her opinion on family types. The woman says she prefers an extended family. In her family they get helped by her parents-in-law and her parents-in-law also enjoy living with them.",
+ "tip": "Play once with English hidden. Then role-play in pairs and swap roles.",
+ "lines": [
+  [
+   0,
+   "Excuse me, um, do you have a minute? I'm doing research in sociology. Mind if I ask you a few questions, ma'am?",
+   "打扰一下，呃，您有空吗？我在做社会学研究。我能问您几个问题吗，女士？"
+  ],
+  [
+   1,
+   "Sure, be my guest.",
+   "当然，请便。"
+  ],
+  [
+   0,
+   "Is yours a nuclear family or an extended family?",
+   "您家是核心家庭还是大家庭？"
+  ],
+  [
+   1,
+   "What do you mean by \"nuclear family\" and \"extended family\"?",
+   "您说的“核心家庭”和“大家庭”是什么意思？"
+  ],
+  [
+   0,
+   "A nuclear family is just parents and their children, while an extended family has three or more generations living together.",
+   "核心家庭只有父母和孩子，而大家庭是三代或更多代人住在一起。"
+  ],
+  [
+   1,
+   "Oh, then mine is an extended family.",
+   "哦，那我家是大家庭。"
+  ],
+  [
+   0,
+   "Which do you think is better, an extended family or a nuclear family?",
+   "您认为哪种更好，大家庭还是核心家庭？"
+  ],
+  [
+   1,
+   "It's hard to say. Personally, I prefer an extended family. I live with my in-laws. My mother-in-law helps me out with the housework, like shopping, laundry and cooking. She looks after my son, too. My father-in-law is a retired English teacher, so he teaches my son English.",
+   "这很难说。我个人更喜欢大家庭。我和公婆住在一起。我婆婆帮我做家务，比如买东西、洗衣服、做饭，还帮我照看儿子。我公公是退休的英语老师，他教我儿子英语。"
+  ],
+  [
+   0,
+   "Mm. Sounds like your in-laws are a big help. Do you help them out, too?",
+   "嗯。听起来您的公婆帮了您不少忙。您也帮他们吗？"
+  ],
+  [
+   1,
+   "Of course. Sometimes I take them to the hospital when they're not feeling well.",
+   "当然。他们不舒服的时候，我有时会带他们去医院。"
+  ],
+  [
+   0,
+   "Do you think they enjoy living with you?",
+   "您觉得他们喜欢和你们一起生活吗？"
+  ],
+  [
+   1,
+   "Um, I think so. At least they don't feel lonely.",
+   "嗯，我想是的。至少他们不会觉得孤单。"
+  ],
+  [
+   0,
+   "Well, thanks so much. Please take this pen as a little thank-you gift. It's been nice talking to you, ma'am.",
+   "好的，非常感谢。请收下这支笔，一点小心意。和您聊天很愉快，女士。"
+  ]
+ ],
+ "pts": [
+  [
+   "Personally, I prefer",
+   "我个人更喜欢"
+  ],
+  [
+   "looks after my son",
+   "照看我儿子"
+  ],
+  [
+   "Mind if I ask you a few questions?",
+   "介意我问您几个问题吗？"
+  ]
+ ],
+ "source": {
+  "no": 221,
+  "file": "famitype1.doc",
+  "author": "严诚忠、朱妙南 编",
+  "keywords": [
+   "giving opinions",
+   "dialogue",
+   "family"
+  ]
+ },
+ "zh_status": "approved",
+ "keys": [
+  [
+   "Mind if I ask you a few questions?",
+   "介意我问您几个问题吗？"
+  ],
+  [
+   "What do you mean by",
+   "您说的……是什么意思"
+  ],
+  [
+   "Personally, I prefer",
+   "我个人更喜欢"
+  ],
+  [
+   "helps me out with the housework",
+   "帮我做家务"
+  ],
+  [
+   "looks after my son",
+   "照看我儿子"
+  ],
+  [
+   "a little thank-you gift",
+   "一点感谢的小礼物"
+  ]
+ ],
+ "src528": [
+  25,
+  104
+ ],
+ "qa_flags": [
+  "woven-528"
+ ]
+}

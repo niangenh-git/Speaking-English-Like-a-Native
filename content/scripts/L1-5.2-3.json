@@ -1,0 +1,126 @@
+{
+ "id": "L1-5.2-3",
+ "level": 1,
+ "topic": "T05",
+ "subtopic": "5.2",
+ "format": "conv",
+ "title": "A Leaking Sink",
+ "zh": "水槽漏水",
+ "names": [
+  "Mr. Green",
+  "Tina"
+ ],
+ "about": "A tenant calls her landlord about a leaking kitchen sink.",
+ "tip": "Describe a problem with short, clear sentences: what is broken, since when, and what you need. Use Can you come and fix it?",
+ "lines": [
+  [
+   0,
+   "Hello, Mr. Green? This is Tina in apartment four. I have a problem.",
+   "你好，格林先生吗？我是四号公寓的蒂娜。我有个问题。"
+  ],
+  [
+   1,
+   "Hi, Tina. What's wrong?",
+   "你好，蒂娜。怎么了？"
+  ],
+  [
+   0,
+   "Um, my kitchen sink is leaking. There is water under the sink.",
+   "嗯，我的厨房水槽漏水了。水槽下面有水。"
+  ],
+  [
+   1,
+   "Oh, no. Don't panic. How long has it been leaking?",
+   "哦，不。别慌。漏了多久了？"
+  ],
+  [
+   0,
+   "Since last night. I put a bucket under it, but it's almost full.",
+   "从昨晚开始。我在下面放了个桶，但快满了。"
+  ],
+  [
+   1,
+   "Okay. Please turn off the water under the sink. There's a small handle.",
+   "好。请关掉水槽下面的水。那里有个小把手。"
+  ],
+  [
+   0,
+   "I found it. Okay, the water is off now.",
+   "我找到了。好，水关上了。"
+  ],
+  [
+   1,
+   "Good. I'm working on it. I'll call a plumber today. We can't wait long on a leak. Can he come tomorrow morning?",
+   "好。我正在处理。我今天就叫水管工。漏水可拖不得。他明天早上能来吗？"
+  ],
+  [
+   0,
+   "Yes, I'll be home. Thank you for the quick help.",
+   "可以，我在家。谢谢你这么快帮忙。"
+  ],
+  [
+   1,
+   "You're welcome. Text me if it gets worse.",
+   "不客气。如果情况变严重，发短信给我。"
+  ]
+ ],
+ "pts": [
+  [
+   "turn off the water",
+   "关掉水"
+  ],
+  [
+   "Don't panic.",
+   "别慌。"
+  ],
+  [
+   "My kitchen sink is leaking.",
+   "我家厨房水槽漏水。"
+  ]
+ ],
+ "source": {
+  "no": null,
+  "file": "Claude AI original",
+  "author": "Claude AI",
+  "keywords": [
+   "repair",
+   "landlord",
+   "leak",
+   "sink"
+  ]
+ },
+ "zh_status": "approved",
+ "keys": [
+  [
+   "My kitchen sink is leaking.",
+   "我家厨房水槽漏水。"
+  ],
+  [
+   "under the sink",
+   "水槽下面"
+  ],
+  [
+   "I put a bucket under it",
+   "我在下面放了个桶"
+  ],
+  [
+   "turn off the water",
+   "关掉水"
+  ],
+  [
+   "Don't panic.",
+   "别慌。"
+  ],
+  [
+   "Text me if it gets worse.",
+   "情况更糟就给我发短信。"
+  ]
+ ],
+ "src528": [
+  311,
+  61
+ ],
+ "qa_flags": [
+  "woven-528"
+ ]
+}

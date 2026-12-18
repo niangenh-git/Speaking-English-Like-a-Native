@@ -1,0 +1,104 @@
+{
+ "id": "n134",
+ "level": 3,
+ "topic": "A18",
+ "subtopic": "A18.3",
+ "format": "speech",
+ "title": "A Talk About the Medical Profession",
+ "zh": "关于医疗行业的演讲",
+ "names": [
+  "Speaker"
+ ],
+ "about": "The speaker is telling a group of medical students about the university’s rural opportunities program. Himself/Herself a participant of the program, the speaker uses his/her own experience to encourage the students to participate in the program and go to the rural communities to get hands-on medical experience.",
+ "tip": "Read aloud once, then have learners repeat it sentence by sentence. Discuss the occasion and the audience.",
+ "lines": [
+  [
+   0,
+   "It seems like only yesterday that I was sitting where you are, just finishing my first year of medical school and wondering if I’d ever get a chance to use all my new knowledge on a real live patient! Well, I have good news for you! You don’t have to wait until your third or fourth year of medical school to get some hands-on experience! After all, as Hippocrates said, life is short, and art long.",
+   "我好像昨天才刚坐在你们现在的位置上，刚读完医学院一年级，想知道我是否还有机会把所有新学的知识用在一个真正的活病人身上！嗯，我有个好消息要告诉你们！你们不必等到医学院三四年级才能获得实际操作经验！毕竟，正如希波克拉底所说，人生短暂，医术长久。"
+  ],
+  [
+   0,
+   "The dean has invited me here to tell you about the university’s rural opportunities program. If you enroll in this program, you can have the opportunity this summer, after your first year of medical school, to spend from four to six weeks observing and assisting a real physician like me in a small rural community.",
+   "院长邀请我来这里，给你们介绍大学的乡村实践项目。如果你参加这个项目，今年夏天，也就是医学院一年级结束后，你就有机会在一个小型乡村社区，花四到六周时间观察并协助像我这样的真正的医生。"
+  ],
+  [
+   0,
+   "You won’t have to compete with other students for time and attention, and you can see what life as a country doctor is really like. The program was designed to encourage medical students like you to consider careers in rural communities that are still understaffed.",
+   "你不必与其他学生争夺时间和关注，而且你可以看到乡村医生的生活究竟是什么样的。这个项目的设计是为了鼓励像你们这样的医学生考虑到仍然缺乏人手的乡村社区工作。"
+  ],
+  [
+   0,
+   "It seems that medical students are afraid to go into rural family practice for two reasons. First, they don’t know much about it. And second, specialists in the cities usually make more money. Of course, the grass is always greener on the other side. But, on the other hand, in rural practice, doctors can really get to know their patients and be respected members of the community.",
+   "似乎医学生不敢从事乡村家庭医疗有两个原因。第一，他们对此了解不多。第二，城市里的专科医生通常赚得更多。当然，这山望着那山高。但另一方面，在乡村行医，医生能真正了解他们的病人，成为社区中受尊敬的成员。"
+  ],
+  [
+   0,
+   "I participated in the program when it first started and spent six weeks in a small rural town. Let me tell you, it was really great! I got to work with real patients. I watched the birth of a child, assisted an accident victim, and had lots of really practical hands-on experience – all in one summer.",
+   "这个项目刚开始时我参加了，在一个小小的乡村小镇待了六个星期。我告诉你们，真的太棒了！我得以与真正的病人一起工作。我目睹了一个孩子的出生，协助了一位事故受害者，还获得了大量真正实用的实际操作经验——这一切都在一个夏天完成。"
+  ],
+  [
+   0,
+   "And to my surprise, I found that country life has a lot to offer that city life doesn’t – no pollution or traffic jams, for instance! My experience made me want to work where I’m needed and appreciated. I don’t miss the city at all!",
+   "而且让我惊讶的是，我发现乡村生活有许多城市生活没有的好处——比如没有污染或交通堵塞！我的经历让我想在需要我、欣赏我的地方工作。我一点也不想念城市！"
+  ]
+ ],
+ "pts": [
+  [
+   "It seems like only yesterday",
+   "好像就在昨天",
+   ""
+  ],
+  [
+   "hands-on experience",
+   "亲身实践经验",
+   ""
+  ],
+  [
+   "Life is short, and art long",
+   "人生短暂,艺术(医术)长久",
+   "Hippocrates"
+  ]
+ ],
+ "source": {
+  "no": 134,
+  "file": "medical.doc",
+  "author": "严诚忠、朱妙南 编",
+  "keywords": [
+   "giving opinions",
+   "speech",
+   "medical profession"
+  ]
+ },
+ "zh_status": "approved",
+ "keys": [
+  [
+   "It seems like only yesterday",
+   "好像就在昨天",
+   ""
+  ],
+  [
+   "hands-on experience",
+   "亲身实践经验",
+   ""
+  ],
+  [
+   "has a lot to offer",
+   "有很多可取之处/吸引人之处",
+   ""
+  ],
+  [
+   "The grass is always greener on the other side",
+   "这山望着那山高",
+   ""
+  ],
+  [
+   "Life is short, and art long",
+   "人生短暂,艺术(医术)长久",
+   "Hippocrates"
+  ]
+ ],
+ "voice": "m",
+ "voice_note": "gender not stated (Himself/Herself); guess m",
+ "para": true
+}

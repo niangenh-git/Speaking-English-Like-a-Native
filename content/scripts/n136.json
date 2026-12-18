@@ -1,0 +1,120 @@
+{
+ "id": "n136",
+ "level": 3,
+ "topic": "A09",
+ "subtopic": "A9.1",
+ "format": "speech",
+ "title": "International Experience and Career Development",
+ "zh": "国际经历与职业发展",
+ "names": [
+  "Speaker"
+ ],
+ "about": "A student speech arguing that time spent studying or working abroad builds the adaptability, confidence and cultural awareness that employers value in a fast-changing job market.",
+ "tip": "Read aloud once, then have learners repeat it sentence by sentence. Discuss the occasion and the audience.",
+ "voice": "m",
+ "lines": [
+  [
+   0,
+   "Good morning, everyone. Today I want to talk about why international experience can make such a difference to your career. Let's be honest about the job market. Many industries are changing fast, and tools like artificial intelligence are already doing tasks that people used to do.",
+   "大家早上好。今天我想谈谈，为什么国际经历能对你的职业发展产生如此大的影响。我们得坦率地谈谈就业市场。许多行业变化很快，像人工智能这样的工具已经在完成过去由人来做的工作。"
+  ],
+  [
+   0,
+   "In that kind of world, employers do not only look for good grades. They look for people who can adapt, communicate and work with others from different backgrounds. That is exactly what time abroad can teach you. As the old Chinese saying goes, a journey of a thousand miles begins with a single step, and for many of us that first step is simply getting on a plane.",
+   "在这样的世界里，雇主看重的不只是好成绩。他们寻找的是能够适应变化、善于沟通、并能与不同背景的人合作的人。这正是在国外的时光能教给你的。正如中国的老话所说，千里之行，始于足下，而对我们许多人来说，第一步就是登上飞机。"
+  ],
+  [
+   0,
+   "Studying or working abroad forces you to step out of your comfort zone. You have to find a flat, open a bank account and make friends from scratch. It sounds stressful, and sometimes it is. But it also builds confidence and independence that no classroom can give you.",
+   "在国外学习或工作会迫使你走出舒适区。你得自己找房子、开银行账户，从零开始交朋友。这听起来压力很大，有时确实如此。但它也培养出任何课堂都给不了的自信和独立。"
+  ],
+  [
+   0,
+   "You also learn that when in Rome, do as the Romans do. Every workplace has its own unwritten rules, and people who can read them quickly are the ones who get ahead. Of course, experience abroad is not the only path. Remote work and online courses mean you can collaborate with colleagues in another time zone without leaving home.",
+   "你还会明白入乡随俗的道理。每个职场都有自己不成文的规矩，能很快读懂这些规矩的人才能脱颖而出。当然，出国经历并不是唯一的道路。远程办公和在线课程意味着，你不出家门也能与另一个时区的同事合作。"
+  ],
+  [
+   0,
+   "But I would argue that living in a different culture gives you something a video call cannot: a real feel for how other people think. When it is time to look for a job, this helps you stand out from the crowd. A short story about a problem you solved in a foreign country says more than a line on your résumé.",
+   "但我认为，生活在另一种文化中会给你视频通话给不了的东西：对别人如何思考的真切体会。到了找工作的时候，这会帮你在人群中脱颖而出。一段你在异国他乡解决问题的小故事，比简历上的一行字更有说服力。"
+  ],
+  [
+   0,
+   "And when you start work, you can hit the ground running, because you already know how to learn quickly in unfamiliar situations. I know that going abroad costs money, and not everyone can do it. But there are scholarships, exchange programs and short summer courses that are worth looking into.",
+   "而当你开始工作时，你也能迅速上手，因为你已经懂得如何在陌生的情境中快速学习。我知道出国要花钱，也不是每个人都做得到。但有奖学金、交换项目和短期暑期课程，都值得去了解一下。"
+  ],
+  [
+   0,
+   "Don't wait until you feel completely ready. Fortune favors the bold. And if you keep your mind open and your attitude positive, the world is your oyster. Thank you very much.",
+   "不要等到觉得万事俱备才行动。幸运眷顾勇敢的人。而且只要你保持开放的心态和积极的态度，整个世界就任你闯荡。非常感谢大家。"
+  ]
+ ],
+ "keys": [
+  [
+   "stand out from the crowd",
+   "脱颖而出",
+   ""
+  ],
+  [
+   "hit the ground running",
+   "一上手就干得很出色",
+   ""
+  ],
+  [
+   "the world is your oyster",
+   "整个世界任你闯荡",
+   "Shakespeare, The Merry Wives of Windsor"
+  ],
+  [
+   "worth looking into",
+   "值得去了解一下",
+   ""
+  ],
+  [
+   "a real feel for",
+   "真切的体会",
+   ""
+  ],
+  [
+   "unwritten rules",
+   "不成文的规矩",
+   ""
+  ]
+ ],
+ "source": {
+  "no": null,
+  "file": "Claude AI original",
+  "author": "Claude AI",
+  "keywords": [
+   "giving opinions",
+   "speech",
+   "education",
+   "career",
+   "study abroad"
+  ]
+ },
+ "zh_status": "approved",
+ "pts": [
+  [
+   "worth looking into",
+   "值得去了解一下",
+   ""
+  ],
+  [
+   "unwritten rules",
+   "不成文的规矩",
+   ""
+  ],
+  [
+   "hit the ground running",
+   "一上手就干得很出色",
+   ""
+  ],
+  [
+   "the world is your oyster",
+   "整个世界任你闯荡",
+   "Shakespeare, The Merry Wives of Windsor"
+  ]
+ ],
+ "para": true
+}

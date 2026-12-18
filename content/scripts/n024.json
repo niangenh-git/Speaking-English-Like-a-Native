@@ -1,0 +1,135 @@
+{
+ "id": "n024",
+ "level": 1,
+ "topic": "T01",
+ "subtopic": "1.6",
+ "format": "conv",
+ "title": "Complaining about Revealing the Secrets",
+ "zh": "抱怨泄露了秘密",
+ "names": [
+  "Paul",
+  "Jeffrey"
+ ],
+ "about": "Jeffrey and Paul are college roommates visiting their hometown during spring break. Jeffrey told a neighbor, Mrs. Wallace, about Paul's new job and his salary after graduation. Paul is upset, and Jeffrey apologizes for being careless.",
+ "tip": "Play once with English hidden. Then role-play in pairs and swap roles.",
+ "lines": [
+  [
+   0,
+   "Aw, Jeffrey! What did you have to go and do that for?",
+   "啊，杰弗里！你干吗非要去做那种事？"
+  ],
+  [
+   1,
+   "Do what?",
+   "做什么事？"
+  ],
+  [
+   0,
+   "You know what I'm talking about. Why did you go tell Mrs. Wallace how much money I'm going to make? Now she'll go and tell the whole world!",
+   "你知道我在说什么。你为什么要告诉华莱士太太我会挣多少钱？这下她会告诉全世界的！"
+  ],
+  [
+   1,
+   "Um, I'm very sorry.",
+   "呃，我非常抱歉。"
+  ],
+  [
+   0,
+   "Yeah, but you know how she talks to everybody and their brother!",
+   "是啊，可你知道她跟谁都爱说个没完！"
+  ],
+  [
+   1,
+   "Well, I apologize. I guess I wasn't thinking. I got all excited. I couldn't help it.",
+   "好吧，我道歉。我想我当时没多想。我太兴奋了。我实在忍不住。"
+  ],
+  [
+   0,
+   "Oh well, it's done now. It can't be helped. I guess it doesn't matter that much, anyway. They were bound to find out eventually. Everybody in this town's got a big nose!",
+   "哦，算了，事已至此，没办法了。反正也没那么要紧。他们迟早会知道的。这个镇上的人都爱打听别人的事！"
+  ],
+  [
+   1,
+   "You know, it is a lot of money for a first job. I'll make it up to you. Dinner's on me.",
+   "你知道吗，对第一份工作来说，这确实是一大笔钱。我会补偿你的，晚饭我请。"
+  ],
+  [
+   0,
+   "Hmm. You think I'll be able to buy a Porsche?",
+   "嗯，你觉得我能买得起保时捷吗？"
+  ],
+  [
+   1,
+   "Well, I think you'd better wait and see how much is left after Uncle Sam gets his share!",
+   "嗯，我觉得你最好先等等看，等山姆大叔分走他那一份之后，还剩下多少再说吧！"
+  ]
+ ],
+ "pts": [
+  [
+   "everybody and their brother",
+   "所有人，无人不知"
+  ],
+  [
+   "bound to find out",
+   "迟早会知道"
+  ],
+  [
+   "wait and see",
+   "等着瞧"
+  ],
+  [
+   "I couldn't help it.",
+   "我实在忍不住。"
+  ]
+ ],
+ "source": {
+  "no": 24,
+  "file": "syz01.doc",
+  "author": "（未注明）",
+  "keywords": [
+   "oral English",
+   "dialogue",
+   "personal relationship",
+   "secret",
+   "complaint",
+   "salary",
+   "apology"
+  ]
+ },
+ "zh_status": "approved",
+ "keys": [
+  [
+   "What did you have to go and do that for?",
+   "你干吗非要去做那种事？"
+  ],
+  [
+   "everybody and their brother",
+   "所有人，无人不知"
+  ],
+  [
+   "bound to find out",
+   "迟早会知道"
+  ],
+  [
+   "a lot of money for a first job",
+   "第一份工作来说是一大笔钱"
+  ],
+  [
+   "wait and see",
+   "等着瞧"
+  ],
+  [
+   "I couldn't help it.",
+   "我实在忍不住。"
+  ]
+ ],
+ "src528": [
+  29,
+  123,
+  138,
+  139
+ ],
+ "qa_flags": [
+  "woven-528"
+ ]
+}

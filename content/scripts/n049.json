@@ -1,0 +1,251 @@
+{
+ "id": "n049",
+ "level": 1,
+ "topic": "T03",
+ "subtopic": "3.2",
+ "format": "conv",
+ "title": "Asking for Information",
+ "zh": "询问信息",
+ "names": [
+  "A",
+  "B"
+ ],
+ "about": "Four short phone calls asking for information: a department store, a theater, a club lunch meeting, and a company front desk.",
+ "tip": "Play once with English hidden. Then role-play in pairs and swap roles.",
+ "lines": [
+  [
+   0,
+   "Sloman Department Store. Can I help you?",
+   "斯洛曼百货公司。需要帮忙吗？"
+  ],
+  [
+   1,
+   "Yes, how late are you open today?",
+   "你好，请问你们今天营业到多晚？"
+  ],
+  [
+   0,
+   "We close at 7:00.",
+   "我们七点关门。"
+  ],
+  [
+   1,
+   "I see. And when do you open?",
+   "明白了。那你们几点开门呢？"
+  ],
+  [
+   0,
+   "Ten o'clock on weekends.",
+   "周末十点钟。"
+  ],
+  [
+   1,
+   "Great. Thanks a lot.",
+   "太好了，多谢。"
+  ],
+  [
+   0,
+   "Glad to help.",
+   "很乐意帮忙。"
+  ],
+  [
+   0,
+   "Grand Theater. Can I help you?",
+   "大剧院。需要帮忙吗？"
+  ],
+  [
+   1,
+   "Yes, could you tell me what's showing today?",
+   "是的，请问今天放映什么电影？"
+  ],
+  [
+   0,
+   "We've got \"Moonlight Road,\" the new comedy.",
+   "我们放的是新上映的喜剧片《月光路》。"
+  ],
+  [
+   1,
+   "Oh, great. And what time does it start?",
+   "哦，太好了。几点开始？"
+  ],
+  [
+   0,
+   "At 4:45. The previews start at 4:30.",
+   "四点四十五分。预告片四点三十分开始。"
+  ],
+  [
+   1,
+   "OK. Thanks a lot. Oh, one more thing. When does the movie end?",
+   "好的，多谢。哦，还有一件事。电影什么时候结束？"
+  ],
+  [
+   0,
+   "At 6:30.",
+   "六点三十分。"
+  ],
+  [
+   1,
+   "Right. Can I buy tickets on your website?",
+   "好的。我能在你们网站上买票吗？"
+  ],
+  [
+   0,
+   "Sure. You'll get a QR code to scan at the door.",
+   "可以。您会收到一个二维码，在门口扫一下就行。"
+  ],
+  [
+   1,
+   "Perfect. Thank you!",
+   "太好了。谢谢！"
+  ],
+  [
+   0,
+   "Pan-American Club. Can I help you?",
+   "泛美俱乐部。需要帮忙吗？"
+  ],
+  [
+   1,
+   "Hi, I understand you have a lunch meeting this Wednesday morning. Could you give me some more information about that?",
+   "你好，我听说你们这个星期三上午有个午餐会。能再给我一些相关信息吗？"
+  ],
+  [
+   0,
+   "Sure. The guest speaker is Professor Hyman from Cambridge University, and he'll be talking about \"The Impact of AI on Latin America.\"",
+   "当然。特邀演讲人是剑桥大学的海曼教授，他将作题为《人工智能对拉丁美洲的影响》的讲座。"
+  ],
+  [
+   1,
+   "Mmm, that sounds really interesting. And when does it start?",
+   "嗯，听起来很有意思。几点开始？"
+  ],
+  [
+   0,
+   "Lunch is at 12:00, and Professor Hyman speaks at 12:45.",
+   "十二点供应午餐，海曼教授十二点四十五分开始演讲。"
+  ],
+  [
+   1,
+   "Is there an admission fee?",
+   "要收门票吗？"
+  ],
+  [
+   0,
+   "Yes. The lunch and lecture are £7.50 per person.",
+   "要的。午餐和讲座每人七镑五十便士。"
+  ],
+  [
+   1,
+   "And do you have any idea when it'll be over?",
+   "你知道大概什么时候结束吗？"
+  ],
+  [
+   0,
+   "Oh, I think around two o'clock.",
+   "哦，我想大约两点钟。"
+  ],
+  [
+   1,
+   "Great. I'll be there. Thanks a lot.",
+   "太好了。我会到场的。多谢。"
+  ],
+  [
+   0,
+   "You're very welcome.",
+   "不客气。"
+  ],
+  [
+   0,
+   "Good morning, front desk.",
+   "早上好，前台。"
+  ],
+  [
+   1,
+   "Morning. This is Jim Hall. Could you put me through to David Jones? I can't remember his extension.",
+   "早上好。我是吉姆·霍尔。能帮我转接大卫·琼斯吗？我记不得他的分机号了。"
+  ],
+  [
+   0,
+   "Sure, Mr. Hall. One second ... Sorry, there's no answer. Would you like me to ask him to call you back?",
+   "好的，霍尔先生。稍等……对不起，没人接。需要我请他给您回电话吗？"
+  ],
+  [
+   1,
+   "Actually, could you just tell him to text me? I'm free after nine this evening.",
+   "其实，你能让他直接给我发短信吗？我今晚九点以后有空。"
+  ],
+  [
+   0,
+   "Sure thing. Leave it to me. I'll let him know.",
+   "没问题。交给我吧，我会告诉他的。"
+  ],
+  [
+   1,
+   "Thanks very much.",
+   "非常感谢。"
+  ],
+  [
+   0,
+   "My pleasure.",
+   "不客气。"
+  ]
+ ],
+ "pts": [
+  [
+   "How late are you open?",
+   "你们营业到多晚？"
+  ],
+  [
+   "one more thing",
+   "还有一件事"
+  ],
+  [
+   "I can't remember his extension",
+   "我记不得他的分机号"
+  ]
+ ],
+ "source": {
+  "no": 49,
+  "file": "informa.doc",
+  "author": "严诚忠、朱妙南 编",
+  "keywords": [
+   "asking for information",
+   "dialogue",
+   "telephone conversation"
+  ]
+ },
+ "zh_status": "approved",
+ "keys": [
+  [
+   "How late are you open?",
+   "你们营业到多晚？"
+  ],
+  [
+   "one more thing",
+   "还有一件事"
+  ],
+  [
+   "give me some more information about",
+   "再给我讲讲……"
+  ],
+  [
+   "Is there an admission fee?",
+   "要门票吗？"
+  ],
+  [
+   "do you have any idea when",
+   "你知道大概什么时候"
+  ],
+  [
+   "I can't remember his extension",
+   "我记不得他的分机号"
+  ]
+ ],
+ "qa_flags": [
+  "dated-modernized",
+  "woven-528"
+ ],
+ "src528": [
+  215,
+  126
+ ]
+}

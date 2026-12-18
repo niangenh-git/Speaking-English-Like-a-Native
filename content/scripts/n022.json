@@ -1,0 +1,146 @@
+{
+ "id": "n022",
+ "level": 1,
+ "topic": "T01",
+ "subtopic": "1.6",
+ "format": "conv",
+ "title": "After a Driving Test",
+ "zh": "驾照考试之后",
+ "names": [
+  "Bob",
+  "Jane"
+ ],
+ "about": "Jane tells Bob that she has failed her driving test again. She says she was very nervous and the examiner was rude and sarcastic.",
+ "tip": "Play once with English hidden. Then role-play in pairs and swap roles.",
+ "lines": [
+  [
+   0,
+   "Well? Did you pass?",
+   "怎么样？过了吗？"
+  ],
+  [
+   1,
+   "Uh, no.",
+   "呃，没有。"
+  ],
+  [
+   0,
+   "Oh, no! That's the fourth time! What went wrong?",
+   "哦，不！这已经是第四次了！出什么问题了？"
+  ],
+  [
+   1,
+   "Everything. I didn't do a thing right. Not in the test, anyway. In the lesson before, I did it all perfectly – three-point turn, emergency stop, moving off on a hill, great. The instructor said if I drove like that in the test, I'd pass.",
+   "全都出问题了。我什么都没做对。至少在考试里没有。在考试前的那节课上，我做得完美无缺——三点掉头、紧急刹车、坡道起步，都很棒。教练说，如果我考试时也这样开，肯定能过。"
+  ],
+  [
+   0,
+   "Mm. So what happened?",
+   "嗯。那后来怎么了？"
+  ],
+  [
+   1,
+   "Oh, it was the usual thing. I get exam jitters. I just got so nervous. And the examiner was horrible. He really put me off, right from the start.",
+   "哦，还是老样子。我一考试就紧张。我就是太紧张了。而且考官太可怕了。从一开始他就让我心烦意乱。"
+  ],
+  [
+   0,
+   "How? What did he do?",
+   "怎么回事？他做了什么？"
+  ],
+  [
+   1,
+   "Well, he was so rude and sarcastic, so I was shaking like a leaf before we even started. If he'd been nicer and had tried to put me at ease a bit, I'm sure I'd have felt better.",
+   "嗯，他又粗鲁又讽刺人，所以还没开始我就抖得像片树叶。如果他友善一点，试着让我放松一些，我肯定会感觉好很多。"
+  ],
+  [
+   0,
+   "How was he sarcastic?",
+   "他怎么讽刺人了？"
+  ],
+  [
+   1,
+   "Just to show you how nervous I was, right, I forgot to take the hand brake off when we started.",
+   "就说明一下我有多紧张吧，对了，起步的时候我忘了松手刹。"
+  ],
+  [
+   0,
+   "…Oh, no…",
+   "……哦，天哪……"
+  ],
+  [
+   0,
+   "Oh, Jane. Don't be so hard on yourself. You gave it your best shot, anyway! Practice makes perfect. You'll get it next time.",
+   "哦，简，别太苛责自己。不管怎样，你已经尽力了！熟能生巧，下次你会过的。"
+  ],
+  [
+   1,
+   "I hope so. I've already booked another test for next month. Keep your fingers crossed!",
+   "希望吧。我已经订了下个月的补考。祝我好运！"
+  ]
+ ],
+ "pts": [
+  [
+   "put me off",
+   "让我分心、打乱我"
+  ],
+  [
+   "shaking like a leaf",
+   "抖得像片叶子"
+  ],
+  [
+   "Don't be so hard on yourself",
+   "别对自己太苛刻"
+  ],
+  [
+   "You gave it your best shot, anyway!",
+   "不管怎样，你已经尽力了！"
+  ]
+ ],
+ "source": {
+  "no": 22,
+  "file": "drivetest.doc",
+  "author": "齐伟钧 主编",
+  "keywords": [
+   "describing feelings",
+   "dialogue",
+   "driving test"
+  ]
+ },
+ "zh_status": "approved",
+ "keys": [
+  [
+   "put me off",
+   "让我分心、打乱我"
+  ],
+  [
+   "shaking like a leaf",
+   "抖得像片叶子"
+  ],
+  [
+   "Don't be so hard on yourself",
+   "别对自己太苛刻"
+  ],
+  [
+   "You'll get it next time",
+   "下次你会成功的"
+  ],
+  [
+   "You gave it your best shot, anyway!",
+   "不管怎样，你已经尽力了！"
+  ],
+  [
+   "Practice makes perfect.",
+   "熟能生巧。"
+  ]
+ ],
+ "src528": [
+  349,
+  377,
+  444,
+  262
+ ],
+ "qa_flags": [
+  "woven-528"
+ ]
+}

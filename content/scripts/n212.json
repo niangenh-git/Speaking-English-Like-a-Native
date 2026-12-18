@@ -1,0 +1,171 @@
+{
+ "id": "n212",
+ "level": 3,
+ "topic": "A04",
+ "subtopic": "A4.2",
+ "format": "discuss",
+ "title": "Telecommunications",
+ "zh": "电信",
+ "names": [
+  "A",
+  "B"
+ ],
+ "about": "Two people discuss how modern telecommunications work: how data travels through cell towers, undersea cables and satellites, what 5G changes, and why low-orbit satellites reduce lag.",
+ "tip": "Play once with English hidden. Then role-play in pairs and swap roles.",
+ "lines": [
+  [
+   0,
+   "How would you define \"telecommunications\"?",
+   "你怎么定义“电信”？"
+  ],
+  [
+   1,
+   "Basically, sending and receiving information over a distance by electronic means: calls, texts, video, data, you name it.",
+   "基本上就是通过电子手段远距离收发信息：通话、短信、视频、数据，等等。"
+  ],
+  [
+   0,
+   "Well, that sounds simple enough.",
+   "嗯，这听起来很简单。"
+  ],
+  [
+   1,
+   "Yeah, but that’s where simplicity ends. When you send a text or join a video call, your data gets chopped into tiny packets, sent through cell towers and fiber-optic cables, and put back together at the other end, all in a fraction of a second. As Arthur C. Clarke said, any sufficiently advanced technology is indistinguishable from magic.",
+   "是啊，但简单就到此为止了。当你发短信或加入视频通话时，数据被切成很小的数据包，经过基站和光缆传送，再在另一端重新拼好，这一切只需一眨眼的工夫。正如阿瑟·克拉克所说，任何足够先进的技术，都与魔法无异。"
+  ],
+  [
+   0,
+   "I guess the more we use our phones, the more demand there is on the network.",
+   "我想我们越用手机，网络的负担就越重。"
+  ],
+  [
+   1,
+   "Exactly. Everybody’s streaming and video calling at the same time, which is why carriers keep upgrading. That’s what 5G is all about.",
+   "没错。大家同时在看视频、打视频电话，所以运营商不断升级。5G就是为此而生的。"
+  ],
+  [
+   0,
+   "So what’s actually different about 5G?",
+   "那5G到底有什么不同？"
+  ],
+  [
+   1,
+   "It uses higher radio frequencies, which can carry way more data, much faster. The catch is that those signals don’t travel far and get blocked by walls and trees, so carriers need a lot more small towers.",
+   "它使用更高的无线电频率，能传输多得多的数据，速度快得多。问题是这些信号传不远，还会被墙和树挡住，所以运营商需要建很多很多小型基站。"
+  ],
+  [
+   0,
+   "That explains why my signal drops in the elevator.",
+   "难怪我的信号在电梯里就掉了。"
+  ],
+  [
+   1,
+   "Right. Meanwhile, undersea fiber-optic cables carry almost all the internet traffic between continents, thousands of miles of cable on the ocean floor.",
+   "对。同时，海底光缆承载着几乎所有洲际的互联网流量，海底铺着几千英里的光缆。"
+  ],
+  [
+   0,
+   "Wait, not satellites?",
+   "等等，不是卫星吗？"
+  ],
+  [
+   1,
+   "Satellites cover the rest, especially in remote areas, on ships and on planes. Do you know what a geostationary satellite is?",
+   "卫星负责其余部分，尤其是在偏远地区、船上和飞机上。你知道什么是地球同步卫星吗？"
+  ],
+  [
+   0,
+   "Yes, it orbits at the same speed the Earth rotates, so it stays over the same spot.",
+   "知道，它的轨道速度和地球自转速度一致，所以停留在同一个位置的上空。"
+  ],
+  [
+   1,
+   "Right, and it can \"see\" about a third of the planet. But because it’s so far up, you get a noticeable lag on calls.",
+   "对，它能“看到”地球大约三分之一的面积。但因为它太高了，通话会有明显的延迟。"
+  ],
+  [
+   0,
+   "Which is why companies like Starlink use thousands of low-orbit satellites instead.",
+   "所以像星链这样的公司改用几千颗低轨道卫星。"
+  ],
+  [
+   1,
+   "Exactly. Since they’re much closer, the lag is lower, so video calls and gaming work fine.",
+   "没错。因为离得近得多，延迟更低，视频通话和玩游戏都没问题。"
+  ],
+  [
+   0,
+   "So between towers, cables and satellites, pretty much everyone can get online.",
+   "这么说有了基站、光缆和卫星，几乎人人都能上网了。"
+  ],
+  [
+   1,
+   "More or less. Wi-Fi at home, 5G on the go, and satellites for everywhere else.",
+   "差不多吧。在家用Wi-Fi，在外用5G，其他地方靠卫星。"
+  ]
+ ],
+ "pts": [
+  [
+   "you name it",
+   "诸如此类，应有尽有",
+   ""
+  ],
+  [
+   "in a fraction of a second",
+   "一眨眼的工夫",
+   ""
+  ],
+  [
+   "on the go",
+   "在移动中、在外奔波时",
+   ""
+  ],
+  [
+   "Any sufficiently advanced technology is indistinguishable from magic.",
+   "任何足够先进的技术，都与魔法无异。",
+   "Arthur C. Clarke"
+  ]
+ ],
+ "source": {
+  "no": 212,
+  "file": "telecommu.doc",
+  "author": "严诚忠、戚元方 编著",
+  "keywords": [
+   "asking for and giving information",
+   "dialogue",
+   "telecommunication",
+   "satellite"
+  ]
+ },
+ "zh_status": "approved",
+ "keys": [
+  [
+   "you name it",
+   "诸如此类，应有尽有",
+   ""
+  ],
+  [
+   "in a fraction of a second",
+   "一眨眼的工夫",
+   ""
+  ],
+  [
+   "on the go",
+   "在移动中、在外奔波时",
+   ""
+  ],
+  [
+   "Any sufficiently advanced technology is indistinguishable from magic.",
+   "任何足够先进的技术，都与魔法无异。",
+   "Arthur C. Clarke"
+  ],
+  [
+   "Absence makes the heart grow fonder.",
+   "小别胜新婚；距离产生思念。",
+   ""
+  ]
+ ],
+ "qa_flags": [
+  "rewritten"
+ ]
+}

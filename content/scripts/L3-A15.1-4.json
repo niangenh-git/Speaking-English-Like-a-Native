@@ -1,0 +1,159 @@
+{
+ "id": "L3-A15.1-4",
+ "level": 3,
+ "topic": "A15",
+ "subtopic": "A15.1",
+ "format": "interview",
+ "title": "Interviews on First-Year Loneliness",
+ "zh": "关于大一孤独感的访谈研究",
+ "names": [
+  "Jordan Reyes",
+  "Dr. Whitfield",
+  "Dr. Osei"
+ ],
+ "about": "Jordan Reyes defends an honors thesis based on interviews with first-year students about loneliness and phone use. Two faculty members test whether a small qualitative study can support its claims.",
+ "tip": "This lesson shows how to defend qualitative work. Use 'transferability' instead of 'generalizability', and explain how you earned the reader's trust.",
+ "lines": [
+  [
+   0,
+   "Thank you both. Loneliness among first-year students is well documented, but most studies rely on rating scales. Few ask students to describe, in their own words, what lonely moments actually look like. As the saying goes, a problem shared is a problem halved, but you can only share what you can put into words. My thesis starts there.",
+   "谢谢两位。大一学生的孤独感已有大量记录，但大多数研究依靠量表。很少有人请学生用自己的话描述孤独的时刻究竟是什么样子。俗话说，一个问题有人分担，烦恼就减半，但你只能分担自己说得出口的东西。我的论文就从这里入手。"
+  ],
+  [
+   1,
+   "Thank you, Jordan. You interviewed only fourteen students. Why such a small number?",
+   "谢谢你，Jordan。你只访谈了十四名学生。为什么人数这么少？"
+  ],
+  [
+   0,
+   "Because my question was about depth, not frequency. I stopped recruiting when new interviews stopped producing new themes, a point called saturation. By the twelfth interview I was hearing the same patterns, and I added two more to be safe.",
+   "因为我的问题关注的是深度，而不是频率。当新的访谈不再产生新的主题时，我就停止招募，这个节点叫作饱和。到第十二次访谈时我听到的已经是相同的模式，我又多加了两次以求稳妥。"
+  ],
+  [
+   2,
+   "But how did you recruit them? Students who volunteer to discuss loneliness are probably not typical.",
+   "你是怎么招募他们的？自愿来谈孤独的学生大概并不典型。"
+  ],
+  [
+   0,
+   "That's true, and it's my most significant limitation. I used flyers in residence halls, so I likely reached people who were ready to talk. I can't speak for students who are lonely but unwilling to be seen that way.",
+   "确实如此，这也是我最重要的局限。我是在宿舍楼里贴海报招募的，所以很可能找到的是愿意倾诉的人。我无法代表那些孤独却不愿被这样看待的学生。"
+  ],
+  [
+   1,
+   "Then what is the value of the study, if it can't be generalized?",
+   "那么如果无法推广，这项研究的价值何在？"
+  ],
+  [
+   0,
+   "Qualitative research aims at transferability rather than generalizability. I describe my participants and setting in enough detail that readers can judge whether the findings apply to their own campus. The contribution is a vocabulary for patterns that scales can miss.",
+   "质性研究追求的是可迁移性，而不是可推广性。我对参与者和情境做了足够详细的描述，读者可以自行判断这些发现是否适用于自己的校园。它的贡献在于提供了一套描述模式的词汇，而量表可能会漏掉这些模式。"
+  ],
+  [
+   2,
+   "I'd like to hear how you handled your own interpretation. You were a first-year student not long ago yourself.",
+   "我想听听你是如何处理自己的解读的。你自己不久前也是大一学生。"
+  ],
+  [
+   0,
+   "That's a great question. I kept a reflexive journal, and I asked two participants to read my themes and tell me where I'd gotten them wrong. One of them did, which changed how I labeled a whole category.",
+   "这个问题问得好。我写了反思日志，并请两位参与者阅读我归纳的主题，告诉我哪里理解错了。其中一位指出了问题，这改变了我对整整一个类别的命名。"
+  ],
+  [
+   1,
+   "Could another reader of your transcripts reach a different conclusion?",
+   "另一位读者阅读你的访谈记录，会不会得出不同的结论？"
+  ],
+  [
+   0,
+   "Quite possibly. A second coder independently coded a third of the transcripts, and we agreed on roughly eighty percent of the categories. Where we disagreed, we discussed it until we reached a shared reading.",
+   "很有可能。一位第二编码员独立编码了三分之一的访谈记录，我们在大约百分之八十的类别上意见一致。出现分歧时，我们讨论到形成共同的解读为止。"
+  ],
+  [
+   2,
+   "And what comes next?",
+   "接下来呢？"
+  ],
+  [
+   0,
+   "A larger survey built from these themes, so that the patterns I found can be tested on students who never answered a flyer.",
+   "基于这些主题设计一份规模更大的问卷，这样就能在从未回应过海报的学生身上检验我发现的模式。"
+  ],
+  [
+   1,
+   "One final point. Some of your quotes are very personal. How did you protect your participants?",
+   "最后一点。你引用的有些话非常私人。你是如何保护参与者的？"
+  ],
+  [
+   0,
+   "Every participant chose a pseudonym, and I removed details such as majors or hometowns that could identify them. I also let each person review their own quotes before I submitted the thesis.",
+   "每位参与者都自己选了化名，我删去了专业、家乡等可能暴露身份的细节。我还让每个人在我提交论文之前审阅了自己的引文。"
+  ],
+  [
+   1,
+   "Thank you. That's a thoughtful answer to end on.",
+   "谢谢。这是一个很用心的结尾回答。"
+  ]
+ ],
+ "pts": [
+  [
+   "in their own words",
+   "用他们自己的话",
+   ""
+  ],
+  [
+   "I can't speak for",
+   "我无法代表……发言",
+   ""
+  ],
+  [
+   "A problem shared is a problem halved.",
+   "一个问题有人分担,烦恼就减半。",
+   ""
+  ]
+ ],
+ "source": {
+  "no": null,
+  "file": "Claude AI original",
+  "author": "Claude AI",
+  "keywords": [
+   "qualitative",
+   "saturation",
+   "transferability",
+   "honors thesis"
+  ]
+ },
+ "zh_status": "approved",
+ "keys": [
+  [
+   "in their own words",
+   "用他们自己的话",
+   ""
+  ],
+  [
+   "saturation",
+   "(质性研究中的)饱和:新访谈不再产生新主题",
+   ""
+  ],
+  [
+   "I can't speak for",
+   "我无法代表……发言",
+   ""
+  ],
+  [
+   "transferability rather than generalizability",
+   "可迁移性而非可推广性",
+   ""
+  ],
+  [
+   "reflexive journal",
+   "反思日志(记录研究者自身的立场与影响)",
+   ""
+  ],
+  [
+   "A problem shared is a problem halved.",
+   "一个问题有人分担,烦恼就减半。",
+   ""
+  ]
+ ]
+}

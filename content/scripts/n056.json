@@ -1,0 +1,170 @@
+{
+ "id": "n056",
+ "level": 2,
+ "topic": "T04",
+ "subtopic": "4.1",
+ "format": "conv",
+ "title": "Retail giants and convenience stores",
+ "zh": "零售巨头与便利店",
+ "names": [
+  "Qian",
+  "Beth",
+  "Chen",
+  "Bob"
+ ],
+ "about": "Beth, Qian, Chen and Bob talk about the difference between supermarkets, discount stores and warehouse clubs. Bob thinks stores that focus on one category do better. Walmart, Target and Costco come up in the conversation.",
+ "tip": "Play once with English hidden. Then role-play in pairs and swap roles.",
+ "lines": [
+  [
+   0,
+   "Beth, have you been to Walmart here in town?",
+   "贝丝，你去过本市的沃尔玛吗？"
+  ],
+  [
+   1,
+   "Yes, I've been a couple of times. I wouldn't call it a supermarket, though. It's more of a big discount store, like Target back in the States.",
+   "去过几次。不过我不会把它叫作超市。它更像一家大型折扣店，就像美国的塔吉特。"
+  ],
+  [
+   2,
+   "What's the difference between a supermarket and a discount store?",
+   "超市和折扣店有什么区别？"
+  ],
+  [
+   3,
+   "To me, a supermarket is a huge grocery store. A discounter like Target doesn't have that many food items, but it has a wider selection of stuff, like clothes, jewelry, hardware, electronics and even furniture.",
+   "在我看来，超市就是大型食品杂货店。像塔吉特这样的折扣店食品种类不太多，但其他商品选择更广，比如衣服、珠宝、五金、电子产品，甚至家具。"
+  ],
+  [
+   2,
+   "Mm, I see. But Walmart seems to have all kinds of food, like a supermarket, plus electronics, hardware, home furnishings and decorations.",
+   "嗯，我明白了。但沃尔玛似乎什么食品都有，像超市一样，另外还有电子产品、五金、家居用品和装饰品。"
+  ],
+  [
+   0,
+   "I guess they knew we need large discount stores here and wanted to make the store both a supermarket and a discount store. \"An arrow kills a pair of birds,\" as the Chinese saying goes.",
+   "我想他们知道这里需要大型折扣店，所以想让这家店既是超市又是折扣店。就像中国话说的，“一箭双雕”。"
+  ],
+  [
+   1,
+   "The English saying is, \"Kill two birds with one stone.\" That's a smart move.",
+   "英语里的说法是“Kill two birds with one stone”。这招很聪明。"
+  ],
+  [
+   3,
+   "Well, I'm not sure I agree with you on that. We used to think that the more goods a store carries, the more profit it makes. But then giant stores that sell just one category, like toys, office supplies or home improvement, really took off. Some people call them \"category killers,\" because they beat the little stores in their category. It seems to me that stores that focus on one category do better.",
+   "嗯，这一点我不太同意。我们过去认为商店商品越多，赚得越多。但后来只卖一个品类的大型商店，比如玩具、办公用品或家居建材，真的火了起来。有人称它们为“品类杀手”，因为它们在各自品类里打败了小商店。依我看，专注于一个品类的商店做得更好。"
+  ],
+  [
+   2,
+   "That's exactly how I see it. The more categories a store has, the poorer the quality of the goods. For example, I don't think Walmart has a great selection of clothes and shoes.",
+   "我也是这么看的。商店品类越多，商品质量越差。比如，我觉得沃尔玛的衣服和鞋子选择并不好。"
+  ],
+  [
+   1,
+   "But it's like comparing apples to oranges. For busy people who want one-stop shopping, a store that sells a bit of everything makes sense. And these days there's online shopping if you can't find something.",
+   "但这就像拿苹果和橘子比。对想一站式购物的忙碌人群来说，什么都卖一点的商店是有道理的。而且现在找不到东西还可以网购。"
+  ],
+  [
+   0,
+   "I feel the same way. Have you been to Costco? It's selling like hot cakes, and it sells just about everything.",
+   "我也有同感。你去过好市多吗？它卖得非常火爆，而且几乎什么都卖。"
+  ],
+  [
+   3,
+   "I hate to disagree with you, but Costco is different from Walmart. It's a members-only warehouse club. Lots of customers are business owners, buying in bulk for their restaurants and small shops.",
+   "恕我不能同意，但好市多和沃尔玛不一样。它是仅限会员的仓储式会员店。很多顾客是店主，为自己的餐馆和小店大批量采购。"
+  ],
+  [
+   2,
+   "Right, I stand corrected. They serve different purposes.",
+   "对，是我说错了。它们的用途不同。"
+  ],
+  [
+   0,
+   "Not always, though. I know some of my relatives and friends go to Costco, and they're not business owners.",
+   "不一定吧。我有些亲戚朋友也去好市多，可他们并不是店主。"
+  ],
+  [
+   1,
+   "I think the best way to find out whether Bob is right is to go to Costco and talk to some customers.",
+   "我觉得要弄清鲍勃说得对不对，最好的办法就是去好市多跟顾客聊聊。"
+  ],
+  [
+   0,
+   "Good idea. Let's find some time to go.",
+   "好主意。我们找个时间去吧。"
+  ]
+ ],
+ "pts": [
+  [
+   "Kill two birds with one stone",
+   "一石二鸟"
+  ],
+  [
+   "really took off",
+   "一下子火起来"
+  ],
+  [
+   "I wouldn't call it",
+   "我不会称它为"
+  ]
+ ],
+ "source": {
+  "no": 56,
+  "file": "oral-bsc-5.doc",
+  "author": "左焕琪",
+  "keywords": [
+   "oral English",
+   "conversation",
+   "shopping",
+   "supermarket",
+   "store",
+   "retail"
+  ]
+ },
+ "zh_status": "approved",
+ "keys": [
+  [
+   "I wouldn't call it",
+   "我不会称它为"
+  ],
+  [
+   "as the Chinese saying goes",
+   "正如中国俗话所说"
+  ],
+  [
+   "Kill two birds with one stone",
+   "一石二鸟"
+  ],
+  [
+   "a smart move",
+   "明智之举"
+  ],
+  [
+   "really took off",
+   "一下子火起来"
+  ],
+  [
+   "It seems to me that",
+   "在我看来"
+  ],
+  [
+   "one-stop shopping",
+   "一站式购物"
+  ],
+  [
+   "I hate to disagree with you",
+   "恕我不能苟同"
+  ]
+ ],
+ "qa_flags": [
+  "dated-modernized",
+  "rewritten",
+  "woven-528"
+ ],
+ "src528": [
+  360,
+  465
+ ]
+}

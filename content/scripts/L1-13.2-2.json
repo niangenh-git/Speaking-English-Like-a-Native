@@ -1,0 +1,142 @@
+{
+ "id": "L1-13.2-2",
+ "level": 1,
+ "topic": "T13",
+ "subtopic": "13.2",
+ "format": "conv",
+ "title": "Meeting the Parents",
+ "zh": "见家长",
+ "names": [
+  "Jun",
+  "Emily",
+  "Mr. Carter"
+ ],
+ "about": "Jun, a visitor from Shanghai, meets his girlfriend Emily's father for the first time at their home in Ohio.",
+ "tip": "Practice polite greetings and thank-yous. Notice the handshake and the friendly compliments.",
+ "lines": [
+  [
+   1,
+   "Dad, this is Jun. Jun, this is my dad.",
+   "爸,这是Jun。Jun,这是我爸爸。"
+  ],
+  [
+   2,
+   "Nice to meet you, Jun. At last! Come in, come in.",
+   "很高兴见到你，小俊。终于见面了！请进，请进。"
+  ],
+  [
+   0,
+   "Nice to meet you, Mr. Carter. Thank you for having me. I brought you a little something.",
+   "很高兴见到您，Carter先生。谢谢您邀请我。我带了点小礼物给您。"
+  ],
+  [
+   2,
+   "Tea! How about that! That's very kind. You didn't have to do that.",
+   "茶！真没想到！你太客气了。你不必这样的。"
+  ],
+  [
+   1,
+   "Dad, Jun is from Shanghai.",
+   "爸,Jun来自上海。"
+  ],
+  [
+   2,
+   "Shanghai! I'd love to visit someday.",
+   "上海!我真想有一天去看看。"
+  ],
+  [
+   0,
+   "It's from my hometown. I hope you like it.",
+   "这是我家乡的茶。希望您喜欢。"
+  ],
+  [
+   1,
+   "Dad loves tea. Mom's in the kitchen, and dinner is almost ready.",
+   "我爸爸爱喝茶。妈妈在厨房,晚饭快好了。"
+  ],
+  [
+   0,
+   "Mm, it smells wonderful. I'm getting hungry already.",
+   "嗯，闻起来真香。我已经饿了。"
+  ],
+  [
+   2,
+   "So, Jun, Emily tells me you work in software.",
+   "那么,Jun,Emily说你是做软件的。"
+  ],
+  [
+   0,
+   "Yes, I do. I'm just a small part of the team. And I like your daughter very much.",
+   "是的。我只是团队里的一小员。我也很喜欢您的女儿。"
+  ],
+  [
+   2,
+   "Ha! Don't be so modest, Jun. That's good to hear. Please, sit down. Make yourself at home.",
+   "哈！别谦虚了，小俊。很高兴听到这些。请坐。别拘束，当自己家。"
+  ],
+  [
+   1,
+   "See? I told you my dad is friendly.",
+   "你看?我跟你说过我爸爸很友善。"
+  ]
+ ],
+ "pts": [
+  [
+   "Thank you for having me.",
+   "谢谢您邀请我。"
+  ],
+  [
+   "You didn't have to do that.",
+   "你不必这样的。"
+  ],
+  [
+   "I'd love to visit someday.",
+   "我很想改天去看看。"
+  ]
+ ],
+ "source": {
+  "no": null,
+  "file": "Claude AI original",
+  "author": "Claude AI",
+  "keywords": [
+   "parents",
+   "first meeting",
+   "gift",
+   "polite"
+  ]
+ },
+ "zh_status": "approved",
+ "keys": [
+  [
+   "Thank you for having me.",
+   "谢谢您邀请我。"
+  ],
+  [
+   "You didn't have to do that.",
+   "你不必这样的。"
+  ],
+  [
+   "I'd love to visit someday.",
+   "我很想改天去看看。"
+  ],
+  [
+   "Emily tells me",
+   "艾米莉告诉我"
+  ],
+  [
+   "that's good to hear",
+   "很高兴听到这些"
+  ],
+  [
+   "dinner is almost ready",
+   "晚饭快好了"
+  ]
+ ],
+ "src528": [
+  299,
+  455
+ ],
+ "qa_flags": [
+  "woven-528"
+ ]
+}

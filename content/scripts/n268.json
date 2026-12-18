@@ -1,0 +1,146 @@
+{
+ "id": "n268",
+ "level": 1,
+ "topic": "T17",
+ "subtopic": "17.1",
+ "format": "conv",
+ "title": "An Unpleasant Experience",
+ "zh": "一次不愉快的经历",
+ "names": [
+  "A",
+  "B"
+ ],
+ "about": "B tells A about a power outage at home last night. B was streaming the Olympics on the TV and missed a lot of it.",
+ "tip": "Play once with English hidden. Then role-play in pairs and swap roles.",
+ "lines": [
+  [
+   0,
+   "You look wiped out this morning. Come on, what happened?",
+   "你今天早上看起来筋疲力尽的。快说，怎么了？"
+  ],
+  [
+   1,
+   "Ugh, I never thought this would happen to me. We had a power outage at home last night.",
+   "唉，我真没想到这种事会发生在我身上。我们家昨晚停电了。"
+  ],
+  [
+   0,
+   "Oh, how come? Did somebody mess something up?",
+   "哦，怎么会这样？谁闯祸了吗？"
+  ],
+  [
+   1,
+   "You guessed it. It was all my dad's fault.",
+   "被你猜中了。全怪我爸。"
+  ],
+  [
+   0,
+   "What did he do?",
+   "他干什么了？"
+  ],
+  [
+   1,
+   "I was watching the Olympics highlights on TV, and all of a sudden the lights went out.",
+   "我正在电视上看奥运会精彩集锦，突然灯就全灭了。"
+  ],
+  [
+   0,
+   "Why? What was going on?",
+   "为什么？怎么回事？"
+  ],
+  [
+   1,
+   "We'd just finished dinner. My mom was running the washing machine, and the AC was on in both rooms. I was in my room watching the game.",
+   "我们刚吃完晚饭。我妈在洗衣服，两个房间的空调都开着。我在自己房间看比赛。"
+  ],
+  [
+   0,
+   "And your dad?",
+   "那你爸呢？"
+  ],
+  [
+   1,
+   "He wanted to heat up his tea in the microwave. The second he plugged it in, the breaker tripped, and everything shut off.",
+   "他想用微波炉热一下茶。他一插上插头，跳闸了，一下子全断电了。"
+  ],
+  [
+   0,
+   "Oh, isn't your next-door neighbor an electrician?",
+   "哦，你家隔壁邻居不是电工吗？"
+  ],
+  [
+   1,
+   "Yeah, luckily he was home. He came over and got it working again, but that was half an hour later. I'd already missed a ton. It's very annoying.",
+   "是啊，幸好他在家。他过来把电修好了，但那已经是半小时以后了。我已经错过了一大堆。真烦人。"
+  ],
+  [
+   0,
+   "That sucks, especially for a sports fan like you. Just make sure it doesn't happen again tonight. You can't miss the basketball final!",
+   "这太倒霉了，尤其对你这样的体育迷。今晚可别再出事了。篮球决赛你可不能错过！"
+  ],
+  [
+   1,
+   "Don't worry, I'll take care of it. I'll do something about it. No more microwave and AC at the same time.",
+   "别担心，我来处理。我会设法处理的。再也不会让微波炉和空调同时开了。"
+  ]
+ ],
+ "pts": [
+  [
+   "You guessed it",
+   "被你猜中了"
+  ],
+  [
+   "all of a sudden",
+   "突然"
+  ],
+  [
+   "That sucks",
+   "真倒霉；太糟了"
+  ]
+ ],
+ "source": {
+  "no": 268,
+  "file": "unpleas.doc",
+  "author": "严诚忠、朱妙南 编",
+  "keywords": [
+   "talking about past events",
+   "dialogue",
+   "power failure"
+  ]
+ },
+ "zh_status": "approved",
+ "keys": [
+  [
+   "mess something up",
+   "把事情搞砸"
+  ],
+  [
+   "You guessed it",
+   "被你猜中了"
+  ],
+  [
+   "all of a sudden",
+   "突然"
+  ],
+  [
+   "the breaker tripped",
+   "跳闸了"
+  ],
+  [
+   "missed a ton",
+   "错过了好多"
+  ],
+  [
+   "That sucks",
+   "真倒霉；太糟了"
+  ]
+ ],
+ "qa_flags": [
+  "dated-modernized",
+  "woven-528"
+ ],
+ "src528": [
+  145,
+  113
+ ]
+}

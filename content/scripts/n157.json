@@ -1,0 +1,170 @@
+{
+ "id": "n157",
+ "level": 1,
+ "topic": "T09",
+ "subtopic": "9.2",
+ "format": "conv",
+ "title": "Saving the Rain Forest",
+ "zh": "拯救雨林",
+ "names": [
+  "Mom",
+  "Sam",
+  "Dad"
+ ],
+ "about": "Sam is making a poster to save the rain forests for a school project. His parents ask what he has learned, and he asks for a donation.",
+ "tip": "Play once with English hidden. Then role-play in pairs and swap roles.",
+ "lines": [
+  [
+   0,
+   "What are you up to?",
+   "你在忙什么呢？"
+  ],
+  [
+   1,
+   "I’m making a poster to save the rain forests.",
+   "我在做一张拯救雨林的海报。"
+  ],
+  [
+   0,
+   "Is this a school project?",
+   "这是学校的项目吗？"
+  ],
+  [
+   1,
+   "Yes. We're also collecting signatures for a petition, in person and online.",
+   "是的。我们还在征集请愿签名，当面的和网上的都有。"
+  ],
+  [
+   0,
+   "What have you learned about rain forests?",
+   "你了解到关于雨林的什么？"
+  ],
+  [
+   1,
+   "We learned that tropical rain forests cover just 7% of the Earth’s land. But today, most of the world’s rain forests are in danger of extinction by loggers, farmers, and developers.",
+   "我们了解到热带雨林只占地球陆地面积的7%。但如今，世界上大多数雨林都面临被伐木者、农民和开发商毁灭的危险。"
+  ],
+  [
+   2,
+   "That's a tragedy. I’m on your side, Sam. Most people don't realize that half of the world's plant and animal species live in rain forests. So what else have you learned?",
+   "这真是个悲剧。我支持你，山姆。大多数人不知道，世界上一半的动植物物种生活在雨林里。你还了解到什么？"
+  ],
+  [
+   1,
+   "That most rain forests are near the Earth’s equator where there is almost no change in temperature or growing season.",
+   "大多数雨林靠近地球赤道，那里气温和生长季节几乎没有变化。"
+  ],
+  [
+   0,
+   "Hmm. Do you know how much it rains, in a rain forest?",
+   "嗯。你知道雨林里下多少雨吗？"
+  ],
+  [
+   1,
+   "Um, they get about 53 to 105 inches per year.",
+   "呃，每年大约53到105英寸。"
+  ],
+  [
+   0,
+   "Hey, I'm impressed.",
+   "嘿，我真佩服你。"
+  ],
+  [
+   1,
+   "Honestly, we've got to find a way to save these beautiful rain forests. Would you like to make a donation?",
+   "说实话，我们必须想办法拯救这些美丽的雨林。你想捐点款吗？"
+  ],
+  [
+   0,
+   "Sure. Here's five bucks.",
+   "当然。给你五块钱。"
+  ],
+  [
+   1,
+   "Thanks.",
+   "谢谢。"
+  ],
+  [
+   0,
+   "What are you going to use it for?",
+   "你打算用它做什么？"
+  ],
+  [
+   1,
+   "To buy myself a snack while I work on this poster.",
+   "在我做海报的时候给自己买点零食。"
+  ],
+  [
+   0,
+   "Come back here, you little devil!",
+   "给我回来，你这个小淘气！"
+  ]
+ ],
+ "pts": [
+  [
+   "What are you up to?",
+   "你在忙什么？"
+  ],
+  [
+   "in danger of",
+   "面临……的危险"
+  ],
+  [
+   "I’m on your side",
+   "我支持你"
+  ],
+  [
+   "you little devil",
+   "你这个小淘气"
+  ]
+ ],
+ "source": {
+  "no": 157,
+  "file": "syz03.doc",
+  "author": "（未注明）",
+  "keywords": [
+   "oral English",
+   "giving information",
+   "dialogue",
+   "education",
+   "teacher",
+   "parents",
+   "homework"
+  ]
+ },
+ "zh_status": "approved",
+ "keys": [
+  [
+   "What are you up to?",
+   "你在忙什么？"
+  ],
+  [
+   "in danger of",
+   "面临……的危险"
+  ],
+  [
+   "collecting signatures",
+   "征集签名"
+  ],
+  [
+   "We've got to find a way to",
+   "我们得想办法"
+  ],
+  [
+   "I’m on your side",
+   "我支持你"
+  ],
+  [
+   "you little devil",
+   "你这个小淘气"
+  ]
+ ],
+ "qa_flags": [
+  "dated-modernized",
+  "woven-528"
+ ],
+ "src528": [
+  300,
+  290
+ ]
+}

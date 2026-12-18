@@ -1,0 +1,151 @@
+{
+ "id": "L3-A18.5-5",
+ "level": 3,
+ "topic": "A18",
+ "subtopic": "A18.5",
+ "format": "discuss",
+ "title": "Finding Your Way in the Hospital",
+ "zh": "医院导视系统设计评审",
+ "names": [
+  "Carmen",
+  "Ms. Okonkwo",
+  "Dr. Feldman",
+  "Mr. Yamada"
+ ],
+ "about": "A design jury reviews a student's wayfinding system for a large hospital. Carmen presents her concept; a graphic designer, a physician and a facilities manager respond.",
+ "tip": "Carmen defends design choices by pointing to users in stress. Practice 'For someone who is anxious, that vocabulary is...'",
+ "lines": [
+  [
+   1,
+   "Carmen, we've read your brief. Give us the headline in two minutes, then we'll dig in.",
+   "Carmen，我们读过你的简介。请用两分钟讲讲要点，然后我们深入讨论。"
+  ],
+  [
+   0,
+   "Thank you, Ms. Okonkwo. My premise is that people arrive at a hospital frightened and rushed, so the signage has to do the thinking for them. Most systems list departments by name: Cardiology, Radiology, Oncology. For someone who is anxious, that vocabulary is a second barrier.",
+   "谢谢Okonkwo女士。我的前提是：人们到医院时又害怕又匆忙，所以标识必须替他们思考。多数系统按名称列出科室：心脏科、放射科、肿瘤科。对焦虑的人来说，这套词汇是第二道障碍。"
+  ],
+  [
+   0,
+   "So I propose a color-and-landmark system. Each wing has one color, and each key decision point has a single landmark, such as a large tree mural, so visitors can say, turn left at the tree, instead of decoding abbreviations.",
+   "所以我提出颜色加地标系统。每个侧翼有一种颜色，每个关键决策点有一个地标，比如大型树木壁画，这样访客可以说“在树那里左转”，而不必破译缩写。"
+  ],
+  [
+   1,
+   "I like the human logic. My concern is typographic. Your palette includes pale teal on white for the secondary text. At a distance, with aging eyes, that contrast will fail. Have you checked it against accessibility guidelines?",
+   "我喜欢这种以人为本的逻辑。我的疑虑在排版上。你的配色在白底上用了浅青色作次要文字。在远处，对视力衰退的人来说，这种对比会失效。你对照无障碍指南检查过吗？"
+  ],
+  [
+   0,
+   "I measured the ratio at three-to-one, which is under the recommended minimum. I'd darken the teal and increase the weight, but I'd keep the hue so the color coding survives.",
+   "我测过对比度是三比一，低于推荐的最低值。我会加深青色并增加字重，但保留色相，让颜色编码依然有效。"
+  ],
+  [
+   2,
+   "Let me raise the clinical side. Color coding fails for roughly one in twelve men, and in a hospital, errors have consequences. What happens to a color-blind patient trying to reach the oncology wing?",
+   "我来谈谈临床方面。大约十二个男性中有一个无法辨别某些颜色，而在医院，出错是有后果的。一位色盲患者要去肿瘤科侧翼，会怎样？"
+  ],
+  [
+   0,
+   "That's the right question, Dr. Feldman. Color is never the only cue in my system. Every wing also has a shape and a number, so the signals are redundant by design.",
+   "这是个正确的问题，Feldman博士。我的系统里颜色从来不是唯一的提示。每个侧翼还有形状和编号，所以信号是有意冗余的。"
+  ],
+  [
+   2,
+   "Good. Another point: patients are often wheeled through corridors on a gurney, looking at the ceiling. Has anyone thought about overhead signs?",
+   "很好。另一点：患者经常躺在推床上被推过走廊，看着天花板。有人考虑过头顶标识吗？"
+  ],
+  [
+   0,
+   "Honestly, I hadn't, and it's a gap. I'd add ceiling-mounted arrows along the main emergency route, and perhaps floor lines for visitors who are walking.",
+   "老实说，我没想到，这是个缺口。我会沿主要急诊路线加天花板箭头，也许再给步行的访客加地面引导线。"
+  ],
+  [
+   3,
+   "Let me bring in the operational reality. I manage maintenance. Murals and painted lines get scuffed by carts every week. Who repaints them, and at what cost?",
+   "我来谈谈运营现实。我负责维护。壁画和地面油漆线每周都会被推车刮花。谁来重新涂刷，花费多少？"
+  ],
+  [
+   0,
+   "I'd specify durable inlay for the floor lines and a washable coating for the murals, and I'd budget a maintenance cycle. I'd also be cautious about claiming the cost is trivial, because it isn't.",
+   "我会为地面线指定耐用嵌条，壁画使用可清洗涂层，并编制维护周期预算。我也不会轻易说成本微不足道，因为并非如此。"
+  ],
+  [
+   1,
+   "I appreciate the candor. Finally, how will you know it works?",
+   "我欣赏你的坦诚。最后，你怎么知道它有效？"
+  ],
+  [
+   0,
+   "I'd run a test with first-time visitors, timing how long they take to reach a destination, and counting how many ask staff for directions. If the number drops, the system is doing its job.",
+   "我会找首次到访者做测试，记录他们到达目的地用多长时间，并统计有多少人向工作人员问路。如果数字下降，系统就在发挥作用。"
+  ],
+  [
+   3,
+   "If that number drops, my staff will thank you.",
+   "如果这个数字下降，我的员工会感谢你。"
+  ],
+  [
+   1,
+   "Thank you, Carmen. A thoughtful presentation. We'll deliberate.",
+   "谢谢Carmen。这是一次深思熟虑的汇报。我们要评议了。"
+  ]
+ ],
+ "pts": [
+  [
+   "do the thinking for them",
+   "替他们思考",
+   ""
+  ],
+  [
+   "give us the headline",
+   "说说要点（先给我们提纲挈领的结论）",
+   ""
+  ],
+  [
+   "it's a gap",
+   "这是个漏洞/疏漏",
+   ""
+  ]
+ ],
+ "source": {
+  "no": null,
+  "file": "Claude AI original",
+  "author": "Claude AI",
+  "keywords": [
+   "wayfinding",
+   "user experience",
+   "accessibility",
+   "design critique",
+   "hospital"
+  ]
+ },
+ "zh_status": "approved",
+ "keys": [
+  [
+   "give us the headline",
+   "说说要点（先给我们提纲挈领的结论）",
+   ""
+  ],
+  [
+   "do the thinking for them",
+   "替他们思考",
+   ""
+  ],
+  [
+   "it's a gap",
+   "这是个漏洞/疏漏",
+   ""
+  ],
+  [
+   "get scuffed",
+   "被磨损、蹭花",
+   ""
+  ],
+  [
+   "I appreciate the candor.",
+   "谢谢你的坦率。",
+   ""
+  ]
+ ]
+}

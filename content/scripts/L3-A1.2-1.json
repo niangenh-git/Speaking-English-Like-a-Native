@@ -1,0 +1,184 @@
+{
+ "id": "L3-A1.2-1",
+ "level": 3,
+ "topic": "A01",
+ "subtopic": "A1.2",
+ "format": "discuss",
+ "title": "When Marketing and Data Collide",
+ "zh": "当市场部与数据部发生冲突",
+ "names": [
+  "Ruth Alvarez",
+  "Tessa Brooks",
+  "Omar Haddad"
+ ],
+ "about": "Ruth, a director, brings together Tessa from marketing and Omar from the data team after a missed dashboard deadline caused tension between them.",
+ "tip": "Notice Ruth's technique: she paraphrases each person before moving on, and she speaks about the situation, not the person's character. Practice \"What I'm hearing is...\" and \"I felt... when...\" in a tense moment.",
+ "lines": [
+  [
+   0,
+   "Thanks for making time, both of you. I'd like this to be a working conversation, not a trial. Tessa, would you start by describing what happened from your side?",
+   "谢谢你们两位抽出时间。我希望这是一次工作沟通,而不是审判。Tessa,你先从你的角度说说发生了什么好吗?"
+  ],
+  [
+   1,
+   "Sure. We promised sponsors a campaign dashboard by the fifteenth. It arrived on the twenty-second, and half the numbers were wrong. I had to apologize in front of the client.",
+   "好的。我们答应赞助商在十五号前交付活动看板。结果二十二号才到,而且一半数据是错的。我不得不当着客户的面道歉。"
+  ],
+  [
+   0,
+   "Thank you. So what I'm hearing is that the delay was stressful, and the errors made it more painful. Is that right?",
+   "谢谢。我听到的是,延迟让你压力很大,错误让情况更难堪。对吗?"
+  ],
+  [
+   1,
+   "Exactly. And honestly, it feels like the data team doesn't take our deadlines seriously.",
+   "没错。而且说实话,感觉数据团队根本没把我们的截止日期当回事。"
+  ],
+  [
+   0,
+   "Let's pause on that last piece for a second. Omar, I'd like to hear your side, and we can come back to intent after.",
+   "我们先对最后那点暂停一下。Omar,我想听听你这边的情况,稍后我们再讨论意图。"
+  ],
+  [
+   2,
+   "I appreciate that. From my side, the request came on the third, with no spec. We had two analysts out, and the data feed from the vendor broke twice. Nobody told me the date was a client commitment.",
+   "谢谢。从我这边来说,需求是三号来的,没有说明文档。我们有两名分析师请假,供应商的数据源还出了两次问题。没人告诉我那个日期是对客户的承诺。"
+  ],
+  [
+   0,
+   "So you were working with a late brief, a short-staffed team, and a broken feed, and you didn't know the stakes. Did I get that right?",
+   "所以你拿到的是一份晚到的需求,团队人手不足,数据源又出了问题,而且你不知道这件事的重要性。我说得对吗?"
+  ],
+  [
+   2,
+   "Yes. I'm not saying the errors were fine. They weren't. I should have flagged the risk sooner.",
+   "对。我不是说那些错误没关系。有关系。我应该更早预警风险。"
+  ],
+  [
+   1,
+   "I'll own my part too. I should have told Omar about the client date. I assumed he knew.",
+   "我也承认我的部分。我应该告诉Omar客户的日期。我以为他知道。"
+  ],
+  [
+   0,
+   "I appreciate both of you saying that. As the old proverb goes, \"A soft answer turneth away wrath.\" Here's what I notice: the deadline slipped because information didn't travel, not because anyone didn't care. When I look at the timeline, I feel hopeful, because that's fixable.",
+   "我很感谢你们两位这样说。老话说得好:“温和的回答能平息怒气。”我注意到的是:截止日期延误是因为信息没有传递,而不是因为谁不在乎。看这个时间线,我感到有希望,因为这是可以解决的。"
+  ],
+  [
+   1,
+   "What would fixing it look like?",
+   "怎么解决呢?"
+  ],
+  [
+   0,
+   "I'd suggest a one-page request form with the real due date and who it's for, plus a quick check-in at the midpoint. Would that work for both teams?",
+   "我建议使用一页纸的需求表,写明真实截止日期和用途,再加上中期的快速确认。这对两个团队都可行吗?"
+  ],
+  [
+   2,
+   "Yes, and I'd add that errors get flagged forty-eight hours before delivery, not at delivery.",
+   "可行,我还想补充一点:错误要在交付前四十八小时预警,而不是交付时才发现。"
+  ],
+  [
+   1,
+   "I can agree to that.",
+   "我同意。"
+  ],
+  [
+   0,
+   "Great. I'll draft the form by Wednesday, and we'll meet again in two weeks to see how it's going.",
+   "太好了。我周三前起草表格,两周后我们再碰面看看进展。"
+  ],
+  [
+   1,
+   "Thanks, Ruth. For what it's worth, I'm glad we did this in a room instead of over email. It would have gotten worse otherwise.",
+   "谢谢,Ruth。就我而言,我很高兴我们是面对面谈的,而不是通过邮件。否则情况会更糟。"
+  ],
+  [
+   2,
+   "Same here. I'll send Tessa a sample request form so she can see what we need.",
+   "我也是。我会给Tessa发一份需求表样本,让她看到我们需要什么。"
+  ],
+  [
+   0,
+   "Wonderful. That's real progress.",
+   "太好了。这是真正的进展。"
+  ]
+ ],
+ "pts": [
+  [
+   "a working conversation, not a trial",
+   "是工作讨论,不是审判",
+   ""
+  ],
+  [
+   "what I'm hearing is",
+   "我听到的是……(复述对方观点)",
+   ""
+  ],
+  [
+   "own my part",
+   "承担我自己的那一部分责任",
+   ""
+  ],
+  [
+   "A soft answer turneth away wrath.",
+   "温和的回答能平息怒气。",
+   "The Bible (Proverbs 15:1)"
+  ]
+ ],
+ "source": {
+  "no": null,
+  "file": "Claude AI original",
+  "author": "Claude AI",
+  "keywords": [
+   "conflict resolution",
+   "paraphrasing",
+   "accountability",
+   "cross-team"
+  ]
+ },
+ "zh_status": "approved",
+ "keys": [
+  [
+   "a working conversation, not a trial",
+   "是工作讨论,不是审判",
+   ""
+  ],
+  [
+   "what I'm hearing is",
+   "我听到的是……(复述对方观点)",
+   ""
+  ],
+  [
+   "short-staffed",
+   "人手不足的",
+   ""
+  ],
+  [
+   "flagged the risk",
+   "提示了风险",
+   ""
+  ],
+  [
+   "own my part",
+   "承担我自己的那一部分责任",
+   ""
+  ],
+  [
+   "slipped",
+   "(期限)延误了",
+   ""
+  ],
+  [
+   "For what it's worth",
+   "不管有没有用;供你参考",
+   ""
+  ],
+  [
+   "A soft answer turneth away wrath.",
+   "温和的回答能平息怒气。",
+   "The Bible (Proverbs 15:1)"
+  ]
+ ]
+}

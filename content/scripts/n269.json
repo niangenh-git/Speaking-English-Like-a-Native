@@ -1,0 +1,125 @@
+{
+ "id": "n269",
+ "level": 1,
+ "topic": "T17",
+ "subtopic": "17.1",
+ "format": "conv",
+ "title": "Back from Vacation",
+ "zh": "度假归来",
+ "names": [
+  "A",
+  "B"
+ ],
+ "about": "A tells B about a terrible vacation. A was invited to go camping, but the friends forgot to pick A up, then their tent was stolen and their boat sank.",
+ "tip": "Play once with English hidden. Then role-play in pairs and swap roles.",
+ "lines": [
+  [
+   0,
+   "Hey, did you hear about my vacation from hell?",
+   "嘿，你听说我那次糟糕透顶的假期了吗？"
+  ],
+  [
+   1,
+   "No, what happened?",
+   "没有，怎么了？"
+  ],
+  [
+   0,
+   "Well, some friends invited me to go camping, but they totally forgot to pick me up, so I had to hitch a ride to the campsite.",
+   "是这样，几个朋友邀请我去露营，结果他们完全忘了来接我，我只好搭便车去营地。"
+  ],
+  [
+   1,
+   "Oh, no! Then what?",
+   "哦不！然后呢？"
+  ],
+  [
+   0,
+   "Um, then their tent got stolen, so we had to sleep outside in the rain.",
+   "嗯，然后他们的帐篷被偷了，我们只好在雨里睡在外面。"
+  ],
+  [
+   1,
+   "Ugh, that's awful.",
+   "唉，太惨了。"
+  ],
+  [
+   0,
+   "And that's not all. We were supposed to go fishing, but their boat sank during the night.",
+   "还不止这些。我们本来要去钓鱼，结果他们的船夜里沉了。"
+  ],
+  [
+   1,
+   "Oh my gosh! What else went wrong?",
+   "天哪！还有什么出岔子了？"
+  ],
+  [
+   0,
+   "I don't even know. It's a long story. I just headed back to campus the next day.",
+   "我都不知道了。说来话长。我第二天就直接回学校了。"
+  ],
+  [
+   1,
+   "Wow, what rotten luck. You'd been looking forward to that trip for so long! Well, there's nothing we can do about it. Let's plan a better trip next month. I'll pay for it this time.",
+   "哇，运气也太差了。你盼那次旅行盼了那么久！唉，也没什么办法了。下个月我们计划一次更好的旅行吧，这次我来付钱。"
+  ]
+ ],
+ "pts": [
+  [
+   "vacation from hell",
+   "糟透了的假期"
+  ],
+  [
+   "hitch a ride",
+   "搭便车"
+  ],
+  [
+   "that’s not all",
+   "还不止这些"
+  ]
+ ],
+ "source": {
+  "no": 269,
+  "file": "vacation.doc",
+  "author": "严诚忠、朱妙南 编",
+  "keywords": [
+   "talking about past events",
+   "dialogue",
+   "camping"
+  ]
+ },
+ "zh_status": "approved",
+ "keys": [
+  [
+   "vacation from hell",
+   "糟透了的假期"
+  ],
+  [
+   "hitch a ride",
+   "搭便车"
+  ],
+  [
+   "forgot to pick me up",
+   "忘了来接我"
+  ],
+  [
+   "that’s not all",
+   "还不止这些"
+  ],
+  [
+   "were supposed to",
+   "本该；原定要"
+  ],
+  [
+   "been looking forward to",
+   "一直期待"
+  ]
+ ],
+ "qa_flags": [
+  "dated-modernized",
+  "woven-528"
+ ],
+ "src528": [
+  101
+ ]
+}

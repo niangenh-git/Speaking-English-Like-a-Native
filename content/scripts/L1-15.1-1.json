@@ -1,0 +1,139 @@
+{
+ "id": "L1-15.1-1",
+ "level": 1,
+ "topic": "T15",
+ "subtopic": "15.1",
+ "format": "conv",
+ "title": "My Bike Is Gone",
+ "zh": "我的自行车不见了",
+ "names": [
+  "Officer Kim",
+  "Dan"
+ ],
+ "about": "Dan comes to the police station to report that his bike was stolen from outside the library.",
+ "tip": "Practice giving facts in short sentences: what, where, when. Say numbers and times slowly and clearly.",
+ "lines": [
+  [
+   0,
+   "Good morning. How can I help you?",
+   "早上好。有什么可以帮您？"
+  ],
+  [
+   1,
+   "Hello, officer. My bike was stolen. I don't seem to have any luck today.",
+   "您好，警官。我的自行车被偷了。我今天好像运气不佳。"
+  ],
+  [
+   0,
+   "I'm sorry to hear that. Where did it happen?",
+   "很遗憾。是在哪里发生的？"
+  ],
+  [
+   1,
+   "Um, at the library on Main Street. I locked it outside at nine o'clock.",
+   "呃，在主街的图书馆。我九点钟把它锁在外面。"
+  ],
+  [
+   0,
+   "And when did you notice it was gone?",
+   "您是什么时候发现它不见的？"
+  ],
+  [
+   1,
+   "Uh, at noon. The lock was cut and lying on the ground.",
+   "呃，中午。锁被剪断了，掉在地上。"
+  ],
+  [
+   0,
+   "Uh-huh. What does your bike look like?",
+   "嗯哼。您的自行车长什么样？"
+  ],
+  [
+   1,
+   "It's a blue mountain bike with a black seat.",
+   "是一辆蓝色山地车，黑色车座。"
+  ],
+  [
+   0,
+   "Do you have the serial number?",
+   "您有序列号吗？"
+  ],
+  [
+   1,
+   "Yes, it's on my phone. I took a picture last year.",
+   "有，在我手机里。我去年拍过照片。"
+  ],
+  [
+   0,
+   "That's very helpful. Please fill out this form.",
+   "这很有帮助。请填写这张表格。"
+  ],
+  [
+   1,
+   "Okay. Will you find it? I can't afford it if I have to buy a new one.",
+   "好的。你们能找到吗？如果得买辆新的，我负担不起。"
+  ],
+  [
+   0,
+   "Chances are slim, to be honest, but we will do our best. We'll text or call you if we hear anything.",
+   "说实话，机会渺茫，但我们会尽力。有消息我们会发短信或打电话给你。"
+  ]
+ ],
+ "pts": [
+  [
+   "My bike was stolen.",
+   "我的自行车被偷了。"
+  ],
+  [
+   "We will do our best.",
+   "我们会尽力。"
+  ],
+  [
+   "The lock was cut",
+   "锁被剪断了"
+  ]
+ ],
+ "source": {
+  "no": null,
+  "file": "Claude AI original",
+  "author": "Claude AI",
+  "keywords": [
+   "police",
+   "stolen bike",
+   "report",
+   "form"
+  ]
+ },
+ "zh_status": "approved",
+ "keys": [
+  [
+   "My bike was stolen.",
+   "我的自行车被偷了。"
+  ],
+  [
+   "The lock was cut",
+   "锁被剪断了"
+  ],
+  [
+   "serial number",
+   "序列号"
+  ],
+  [
+   "We will do our best.",
+   "我们会尽力。"
+  ],
+  [
+   "We'll text or call you",
+   "我们会发短信或打电话给你"
+  ]
+ ],
+ "qa_flags": [
+  "dated-modernized",
+  "woven-528"
+ ],
+ "src528": [
+  201,
+  181,
+  35
+ ]
+}

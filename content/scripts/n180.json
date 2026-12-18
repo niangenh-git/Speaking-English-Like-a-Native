@@ -1,0 +1,157 @@
+{
+ "id": "n180",
+ "level": 1,
+ "topic": "T11",
+ "subtopic": "11.1",
+ "format": "conv",
+ "title": "Sewing and Cooking",
+ "zh": "缝纫与烹饪",
+ "names": [
+  "Margaret",
+  "Helen"
+ ],
+ "about": "Helen is making herself a summer dress. She loves sewing, while her friend Margaret is a great cook.",
+ "tip": "Play once with English hidden. Then role-play in pairs and swap roles.",
+ "lines": [
+  [
+   0,
+   "What are you working on, Helen?",
+   "海伦，你在忙什么呢？"
+  ],
+  [
+   1,
+   "Oh, I'm just cutting out some fabric.",
+   "哦，我只是在裁一些布料。"
+  ],
+  [
+   0,
+   "What for?",
+   "做什么用的？"
+  ],
+  [
+   1,
+   "I'm making myself a new summer dress.",
+   "我在给自己做一条新的夏季连衣裙。"
+  ],
+  [
+   0,
+   "Wait, you make your own clothes? That's amazing!",
+   "等等，你自己做衣服？太了不起了！"
+  ],
+  [
+   1,
+   "Not all of them, but quite a few. I'd make more if I had the time. Sewing's really my thing.",
+   "不是全部，但挺多的。要是有时间我会做更多。缝纫真是我的最爱。"
+  ],
+  [
+   0,
+   "I wish you'd make one for me. You're so good at it!",
+   "真希望你也给我做一条。你太擅长了！"
+  ],
+  [
+   1,
+   "Sure, if you like. Tell me what you have in mind and I'll sketch it out first.",
+   "当然可以，你想要的话。告诉我你想要什么样的，我先画个草图。"
+  ],
+  [
+   0,
+   "Did you teach yourself, or did you take classes?",
+   "你是自学的，还是上过课？"
+  ],
+  [
+   1,
+   "Um, I took a short course once, but mostly I picked it up myself. I watch a lot of tutorials on YouTube and get ideas on Pinterest.",
+   "呃，我上过一次短期课程，但大部分是自学的。我看很多YouTube教程，在Pinterest上找灵感。"
+  ],
+  [
+   0,
+   "Well, I can't even sew on a button!",
+   "嗯，我连一颗纽扣都缝不好！"
+  ],
+  [
+   1,
+   "True, but you're an amazing cook. Nobody's good at everything, you know!",
+   "确实，但你做菜太棒了。没有人什么都擅长，你知道的！"
+  ],
+  [
+   0,
+   "I guess cooking is my thing. I've always loved it.",
+   "我想烹饪是我的强项吧。我一直很喜欢。"
+  ],
+  [
+   1,
+   "You've made some of the best food I've ever had.",
+   "你做的有些菜是我吃过的最好吃的。"
+  ],
+  [
+   0,
+   "Aw, you're too kind. Which reminds me, how about I whip up some lunch while you finish your dress? I'll handle it.",
+   "哎呀，你太客气了。这倒提醒了我，你做裙子的时候，我来做点午饭怎么样？我来搞定。"
+  ],
+  [
+   1,
+   "Yes, please! Perfect idea.",
+   "好啊，拜托了！这主意太棒了。"
+  ]
+ ],
+ "pts": [
+  [
+   "Sewing's really my thing",
+   "缝纫是我的拿手好戏"
+  ],
+  [
+   "picked it up",
+   "学会了"
+  ],
+  [
+   "whip up",
+   "快速做出"
+  ],
+  [
+   "Which reminds me",
+   "这让我想起"
+  ]
+ ],
+ "source": {
+  "no": 180,
+  "file": "oral-syt-23.doc",
+  "author": "J. F. de Freitas",
+  "keywords": [
+   "oral English",
+   "dialogue",
+   "hobby"
+  ]
+ },
+ "zh_status": "approved",
+ "keys": [
+  [
+   "Sewing's really my thing",
+   "缝纫是我的拿手好戏"
+  ],
+  [
+   "have in mind",
+   "心里想的"
+  ],
+  [
+   "picked it up",
+   "学会了"
+  ],
+  [
+   "whip up",
+   "快速做出"
+  ],
+  [
+   "Which reminds me",
+   "这让我想起"
+  ],
+  [
+   "teach yourself",
+   "自学"
+  ]
+ ],
+ "qa_flags": [
+  "rewritten",
+  "woven-528"
+ ],
+ "src528": []
+}

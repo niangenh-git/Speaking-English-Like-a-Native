@@ -1,0 +1,171 @@
+{
+ "id": "L3-A5.1-3",
+ "level": 3,
+ "topic": "A05",
+ "subtopic": "A5.1",
+ "format": "discuss",
+ "title": "The Gift on the Ward",
+ "zh": "病房里的那份礼物",
+ "names": [
+  "Dr. Okafor",
+  "Linda",
+  "Mr. Tran",
+  "Gloria"
+ ],
+ "about": "A hospital ethics committee meets to decide how staff should respond when grateful patients' families offer gifts, a custom that clashes with the hospital's conflict-of-interest policy.",
+ "tip": "Practice explaining a custom without defending or attacking it: 'In many families, giving a gift is how gratitude is expressed.' Then pivot to a solution with 'What if we...?'",
+ "lines": [
+  [
+   0,
+   "Thank you all for coming. Today's case: a family brought a nurse a large basket of fruit and an envelope of cash after their grandfather's surgery. The nurse declined, and the family was hurt. Linda, you manage that unit.",
+   "谢谢大家到场。今天的案例：一位老人手术后，家属给一位护士送来一大篮水果和一个装着现金的红包。护士拒绝了，家属很受伤。Linda，那个科室由你负责。"
+  ],
+  [
+   1,
+   "Right. Our policy says staff can't accept cash or gifts over twenty-five dollars. It protects patients, because no one should wonder whether better care goes to those who give more. But the nurse felt terrible refusing.",
+   "对。我们的政策规定员工不得接受现金或超过二十五美元的礼物。这是为了保护患者，因为不应有人怀疑给得多的人会得到更好的照顾。但那位护士拒绝时心里很难受。"
+  ],
+  [
+   2,
+   "May I add some context? I volunteer as a community liaison. For many families from my community, giving something after a doctor helps you isn't a bribe. It's how you say thank you. Refusing can feel like refusing the relationship.",
+   "我可以补充一些背景吗？我是社区联络员志愿者。对于我们社区的许多家庭来说，医生帮了你之后送点东西不是贿赂，而是说谢谢的方式。拒绝可能让人觉得是在拒绝这份情谊。"
+  ],
+  [
+   3,
+   "I hear that, but I have to say something from the patient side. I work in billing, and I've seen people feel pressured to give because they think they must. Not every family has the money. A gift culture can quietly become a tax on the poor.",
+   "我明白，但我得从患者这一边说句话。我在收费部门工作，见过有人因为觉得非给不可而感到压力。不是每个家庭都有钱。送礼文化可能悄悄变成对穷人的一种税。"
+  ],
+  [
+   2,
+   "That's a legitimate worry, Gloria, and I don't dismiss it. In my community, the same pressure exists. Some families feel ashamed if they can't give. So the custom has a shadow side too.",
+   "这是个正当的担忧，Gloria，我不会忽视它。在我们社区，同样的压力也存在。有些家庭没东西可送会觉得羞愧。所以这个习俗也有它的阴暗面。"
+  ],
+  [
+   0,
+   "So we have two values that are both good. Gratitude and relationship on one side, fairness and no hidden pressure on the other. Does anyone feel one should simply override the other?",
+   "所以我们有两种都很好的价值观。一边是感恩与情谊，另一边是公平和没有隐性压力。有没有人觉得其中一个应该直接压过另一个？"
+  ],
+  [
+   1,
+   "Not really. When I started, I thought the rule was the rule. But watching that nurse's face, I realized our refusal was being read as coldness, and we never explained why we have the rule.",
+   "不太觉得。我刚入行时，认为规定就是规定。但看着那位护士的脸，我意识到我们的拒绝被理解为冷淡，而我们从没解释过为什么有这条规定。"
+  ],
+  [
+   2,
+   "That's the heart of it. If the family understood the reason, it wouldn't feel personal. Maybe the problem isn't the no, but how the no is delivered.",
+   "这就是关键。如果家属明白原因，就不会觉得是针对个人。也许问题不在于拒绝，而在于拒绝的方式。"
+  ],
+  [
+   3,
+   "What if we gave families an alternative? A thank-you card board in the lobby, or a donation to the unit's patient fund, no strings attached and not tied to any one nurse.",
+   "如果我们给家属一个替代方式呢？比如大厅里的感谢卡留言墙，或者向科室患者基金捐款，没有附加条件，也不与任何一位护士挂钩。"
+  ],
+  [
+   2,
+   "I like the card board. In my culture, a public thank-you carries honor. And a shared fund could feel like a gift to the whole team, which many families would find even more meaningful.",
+   "我喜欢留言墙。在我们的文化里，公开的感谢本身就有荣誉感。而共同基金可以让人觉得是送给整个团队的礼物，许多家庭会觉得这更有意义。"
+  ],
+  [
+   1,
+   "We could also train staff with a script: 'Thank you, we're honored. We're not allowed to accept gifts, but a kind word would mean the world to us.' Warm, clear, no shame.",
+   "我们还可以给员工培训一套说法：“谢谢，我们很荣幸。我们不能收礼物，但一句暖心的话对我们意义重大。”温暖、清楚，不让人难堪。"
+  ],
+  [
+   0,
+   "Mr. Tran, would you be willing to help translate the policy and that script into a few community languages?",
+   "Tran先生，您愿意帮忙把政策和这套说法翻译成几种社区语言吗？"
+  ],
+  [
+   2,
+   "Gladly. And I'd suggest we explain the reason, not just the rule. People accept a boundary more easily when they see it protects them.",
+   "乐意。我建议我们解释原因，而不只是列出规定。人们看到界限是在保护自己时，更容易接受。"
+  ],
+  [
+   3,
+   "I can support that, as long as the policy itself stays firm. Flexibility in how we say no shouldn't become flexibility in whether we say it.",
+   "我可以支持，只要政策本身保持坚定。我们说“不”的方式可以灵活，但是否说“不”不应变得灵活。"
+  ],
+  [
+   0,
+   "Agreed. Let me record the decision: keep the policy, add alternatives, train staff on a warm script, and translate materials. We'll review in six months.",
+   "同意。我来记录决定：保留政策，增设替代方式，培训员工使用温暖的说法，并翻译材料。六个月后复查。"
+  ]
+ ],
+ "pts": [
+  [
+   "a shadow side",
+   "阴暗面，不为人注意的一面",
+   ""
+  ],
+  [
+   "mean the world to",
+   "对……意义重大",
+   ""
+  ],
+  [
+   "Don't look a gift horse in the mouth.",
+   "别对礼物挑三拣四",
+   ""
+  ],
+  [
+   "no strings attached",
+   "没有附加条件",
+   ""
+  ]
+ ],
+ "source": {
+  "no": null,
+  "file": "Claude AI original",
+  "author": "Claude AI",
+  "keywords": [
+   "gifts",
+   "ethics",
+   "hospital",
+   "custom",
+   "fairness"
+  ]
+ },
+ "zh_status": "approved",
+ "keys": [
+  [
+   "a shadow side",
+   "阴暗面，不为人注意的一面",
+   ""
+  ],
+  [
+   "That's the heart of it.",
+   "这就是问题的核心",
+   ""
+  ],
+  [
+   "mean the world to",
+   "对……意义重大",
+   ""
+  ],
+  [
+   "a tax on the poor",
+   "穷人的额外负担",
+   ""
+  ],
+  [
+   "I hear that, but...",
+   "我理解，不过……（委婉转折）",
+   ""
+  ],
+  [
+   "Don't look a gift horse in the mouth.",
+   "别对礼物挑三拣四",
+   ""
+  ],
+  [
+   "no strings attached",
+   "没有附加条件",
+   ""
+  ],
+  [
+   "It is more blessed to give than to receive.",
+   "施比受更为有福",
+   "Acts 20:35"
+  ]
+ ]
+}

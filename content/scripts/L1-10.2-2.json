@@ -1,0 +1,136 @@
+{
+ "id": "L1-10.2-2",
+ "level": 1,
+ "topic": "T10",
+ "subtopic": "10.2",
+ "format": "conv",
+ "title": "What's for Lunch?",
+ "zh": "午饭吃什么",
+ "names": [
+  "Amy",
+  "Carl"
+ ],
+ "about": "Two coworkers decide what to have for lunch. Amy is trying to eat healthier.",
+ "tip": "Practice food choices with \"I'd like...\" and \"Instead of ..., I'll have ...\". Say what you usually eat for lunch.",
+ "lines": [
+  [
+   0,
+   "Carl, what are you having for lunch today?",
+   "Carl，你今天午饭吃什么？"
+  ],
+  [
+   1,
+   "I'm thinking about pizza. There's a new place on Main Street. Want to come?",
+   "我想吃披萨，主街上新开了一家。要一起去吗？"
+  ],
+  [
+   0,
+   "Hmm. I'm trying to eat healthier this month. Too much pizza isn't good for me.",
+   "嗯，这个月我想吃得健康些。披萨吃太多对我不好。"
+  ],
+  [
+   1,
+   "Oh, right. You said you want to lose five pounds.",
+   "哦对，你说过想减五磅。"
+  ],
+  [
+   0,
+   "Yes. Eat to live, not live to eat! Instead of pizza, I'll have a salad with chicken.",
+   "对。为生存而吃，而不是为吃而活！我不吃披萨，我要一份鸡肉沙拉。"
+  ],
+  [
+   1,
+   "That sounds boring. But okay. How about the sandwich shop? They have salads and huge sandwiches.",
+   "听起来很无聊。不过行，三明治店怎么样？那儿有沙拉，也有超大的三明治。"
+  ],
+  [
+   0,
+   "Ha! Sandwiches are fine. I'm easy to please. I'll get a small one with turkey.",
+   "哈！三明治可以。我很随和。我要一个小的火鸡三明治。"
+  ],
+  [
+   1,
+   "I'll get the big one with cheese. I love cheese.",
+   "我要大的，加奶酪。我爱吃奶酪。"
+  ],
+  [
+   0,
+   "Do you want to drink water, or soda?",
+   "你喝水，还是汽水？"
+  ],
+  [
+   1,
+   "Soda, please. Just one. It's lunchtime!",
+   "汽水，就一杯。这可是午饭时间！"
+  ],
+  [
+   0,
+   "I'll have water. And maybe a little cookie for dessert. I can't say no to sweets. Everyone needs a treat.",
+   "我喝水。再来一块小饼干当甜点。我对甜食毫无抵抗力。人人都需要犒劳一下自己。"
+  ],
+  [
+   1,
+   "Now you're talking! Let's go.",
+   "这就对了！走吧。"
+  ]
+ ],
+ "pts": [
+  [
+   "I'm thinking about pizza.",
+   "我在考虑吃披萨。"
+  ],
+  [
+   "I'm easy to please.",
+   "我很随和。"
+  ],
+  [
+   "Now you're talking!",
+   "这才像话！"
+  ]
+ ],
+ "source": {
+  "no": null,
+  "file": "Claude AI original",
+  "author": "Claude AI",
+  "keywords": [
+   "diet",
+   "healthy eating",
+   "lunch",
+   "food choices"
+  ]
+ },
+ "zh_status": "approved",
+ "keys": [
+  [
+   "I'm thinking about pizza.",
+   "我在考虑吃披萨。"
+  ],
+  [
+   "trying to eat healthier",
+   "努力吃得更健康"
+  ],
+  [
+   "I'm easy to please.",
+   "我很随和。"
+  ],
+  [
+   "How about the sandwich shop?",
+   "去三明治店怎么样？"
+  ],
+  [
+   "Now you're talking!",
+   "这才像话！"
+  ],
+  [
+   "Everyone needs a treat.",
+   "人人都需要犒劳一下自己。"
+  ]
+ ],
+ "src528": [
+  445,
+  87
+ ],
+ "qa_flags": [
+  "woven-528"
+ ]
+}

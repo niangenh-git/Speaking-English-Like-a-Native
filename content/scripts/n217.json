@@ -1,0 +1,134 @@
+{
+ "id": "n217",
+ "level": 1,
+ "topic": "T12",
+ "subtopic": "12.3",
+ "format": "conv",
+ "title": "How to Use a Camera",
+ "zh": "如何使用照相机",
+ "names": [
+  "Julie",
+  "Bob"
+ ],
+ "about": "Julie has bought a new digital camera. She goes to Bob’s home to ask him to show her how it works. Bob explains it step by step, and Julie is glad she can use it at last.",
+ "tip": "Play once with English hidden. Then role-play in pairs and swap roles.",
+ "lines": [
+  [
+   0,
+   "Bob, you’re a good photographer. Can you take a look at my new camera and show me how it works?",
+   "鲍勃，你是个好摄影师。你能看看我的新相机，教我怎么用吗？"
+  ],
+  [
+   1,
+   "Sure, no problem. It’s not hard. But first, make sure the battery’s charged.",
+   "当然，没问题。不难。不过首先要确认电池充了电。"
+  ],
+  [
+   0,
+   "(a little annoyed) I know that already! It’s fully charged, and here’s the memory card.",
+   "（有点恼火）这我早知道！电池是满的，存储卡在这儿。"
+  ],
+  [
+   1,
+   "Great. Open the little door on the bottom and slide the card in. Then close the door.",
+   "很好。打开底部的小盖，把卡插进去，然后把盖子关上。"
+  ],
+  [
+   0,
+   "Like this?",
+   "这样吗？"
+  ],
+  [
+   1,
+   "Yep. Now press and hold the power button until the screen lights up.",
+   "对。现在按住电源键，直到屏幕亮起来。"
+  ],
+  [
+   0,
+   "It’s on! Now what?",
+   "开了！接下来呢？"
+  ],
+  [
+   1,
+   "Now all you have to do is this: look at the screen, press the shutter button halfway to focus, then press it all the way down.",
+   "接下来你只要这样做：看着屏幕，把快门按到一半对焦，然后一按到底。"
+  ],
+  [
+   0,
+   "Oh, that’s it? That’s so easy.",
+   "哦，就这样？太简单了。"
+  ],
+  [
+   1,
+   "You’ve got it. And you can check the photo right away on the screen. If you don’t like it, just delete it and try again. The more you shoot, the better you get.",
+   "你学会了。而且你可以马上在屏幕上查看照片。不喜欢的话，删掉重拍就行。拍得越多，就越好。"
+  ],
+  [
+   0,
+   "Thanks, Bob. Let me try. I’m going to take your picture, so say “cheese!”",
+   "谢谢，鲍勃。让我试试。我来给你拍张照，说“茄子”！"
+  ],
+  [
+   1,
+   "Go ahead! I’m ready.",
+   "请便！我准备好了。"
+  ]
+ ],
+ "pts": [
+  [
+   "take a look at",
+   "看一看"
+  ],
+  [
+   "show me how it works",
+   "教我怎么用"
+  ],
+  [
+   "make sure",
+   "确保"
+  ]
+ ],
+ "source": {
+  "no": 217,
+  "file": "oral-ltt-20.doc",
+  "author": "（未注明）",
+  "keywords": [
+   "oral English",
+   "dialogue",
+   "instruction",
+   "camera"
+  ]
+ },
+ "zh_status": "approved",
+ "keys": [
+  [
+   "take a look at",
+   "看一看"
+  ],
+  [
+   "show me how it works",
+   "教我怎么用"
+  ],
+  [
+   "make sure",
+   "确保"
+  ],
+  [
+   "slide the card in",
+   "把卡插进去"
+  ],
+  [
+   "press and hold",
+   "按住不放"
+  ],
+  [
+   "all you have to do is",
+   "你只需要……"
+  ]
+ ],
+ "qa_flags": [
+  "rewritten",
+  "woven-528"
+ ],
+ "src528": []
+}

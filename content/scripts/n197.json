@@ -1,0 +1,200 @@
+{
+ "id": "n197",
+ "level": 2,
+ "topic": "T11",
+ "subtopic": "11.2",
+ "format": "conv",
+ "title": "Classical Music and Popular Music",
+ "zh": "古典音乐与流行音乐",
+ "names": [
+  "Qian",
+  "Zhang",
+  "Bob",
+  "Beth"
+ ],
+ "about": "Bob, Beth, Zhang and Qian have just been back from a concert. They are expressing their opinions on classical music and pop music, such as rock’n roll and country music.",
+ "tip": "Play once with English hidden. Then role-play in pairs and swap roles.",
+ "lines": [
+  [
+   0,
+   "Hey, I need to ask Beth something. Would you mind switching seats with me?",
+   "嘿，我想问贝丝点事。你介意跟我换个座位吗？"
+  ],
+  [
+   1,
+   "Oh, sure. No problem.",
+   "哦，当然，没问题。"
+  ],
+  [
+   1,
+   "Bob, how'd you like the concert?",
+   "鲍勃，你觉得这场音乐会怎么样？"
+  ],
+  [
+   2,
+   "I loved every minute of it. I had no idea the Shanghai Symphony Orchestra played Western music so well. It's amazing!",
+   "我每一分钟都很喜欢。我真不知道上海交响乐团西方音乐演奏得这么好。太棒了！"
+  ],
+  [
+   1,
+   "They've got a big repertoire of Mozart and Beethoven symphonies. Their string section is really strong.",
+   "他们有大量莫扎特和贝多芬交响曲的曲目。弦乐声部特别强。"
+  ],
+  [
+   2,
+   "I can tell. Their Beethoven's Fifth was as good as the National Symphony Orchestra's in Washington.",
+   "看得出来。他们演奏的贝多芬第五交响曲不比华盛顿国家交响乐团差。"
+  ],
+  [
+   0,
+   "Can I butt in here?",
+   "我可以插一句吗？"
+  ],
+  [
+   2,
+   "Sure.",
+   "当然。"
+  ],
+  [
+   0,
+   "Um, Do you listen to classical music much? I figured most young Americans were into pop, like rock and country.",
+   "呃，你常听古典音乐吗？我还以为大多数美国年轻人喜欢流行音乐，比如摇滚和乡村音乐。"
+  ],
+  [
+   2,
+   "Hmm. I guess you're right. To be honest, I like rock 'n' roll better than Mozart and Beethoven.",
+   "嗯。我想你说得对。老实说，我喜欢摇滚乐胜过莫扎特和贝多芬。"
+  ],
+  [
+   3,
+   "I'm a country music girl. To me, some classical stuff, like Bach, sounds kind of boring.",
+   "我是乡村音乐迷。对我来说，有些古典音乐，比如巴赫的作品，听起来有点无聊。"
+  ],
+  [
+   1,
+   "Do you mind if I say something?",
+   "我说句话你介意吗？"
+  ],
+  [
+   3,
+   "Not at all. Go ahead.",
+   "一点也不介意，请说。"
+  ],
+  [
+   1,
+   "Well, Bach composed in the Baroque period. His music is full of joy and rhythm. To me, it's tuneful and graceful.",
+   "嗯，巴赫是巴洛克时期的作曲家。他的音乐充满欢乐和节奏。对我来说，它旋律优美、典雅。"
+  ],
+  [
+   2,
+   "However graceful it is, classical music doesn't change from one performance to the next, but rock does, because every performer is a composer in his own right.",
+   "不管多典雅，古典音乐每场演出都不变，而摇滚会变，因为每个表演者本身都是创作者。"
+  ],
+  [
+   3,
+   "I see what you mean. I think the best thing about popular music is the driving beat. It's so full of energy. And country music is unique because it tells stories about ordinary people. Every song is a story, and I love that personal touch.",
+   "我明白你的意思。我觉得流行音乐最棒的地方是强劲的节拍，充满了活力。乡村音乐的独特之处在于它讲述普通人的故事。每首歌都是一个故事，我喜欢这种个人色彩。"
+  ],
+  [
+   0,
+   "Mind if I add something? There is room for all kinds of music. Every kind of music has its appeal, and its limits. Early classical music was tied to royal courts and religious ceremonies. It was stiff and kind of dull. I'm with Beth on that. But after Mozart, it got better. With Beethoven, for example, you're never bored.",
+   "我也补充一下行吗？各种音乐都有一席之地。每种音乐都有它的魅力，也有它的局限。早期古典音乐与皇室和宗教仪式联系在一起，死板又有点沉闷，这点我同意贝丝。但莫扎特之后就好多了。比如听贝多芬，你从不会觉得无聊。"
+  ],
+  [
+   2,
+   "Exactly right. No doubt about it. When I say I like rock better, I'm not knocking Beethoven. Rock just speaks to me. Maybe it has something to do with my personality.",
+   "完全正确。毫无疑问。我说我更喜欢摇滚，并不是贬低贝多芬。摇滚就是能打动我。也许这和我的性格有关。"
+  ],
+  [
+   1,
+   "I feel the same way, Bob. I love Bach, but I like some pop songs, too.",
+   "我有同感，鲍勃。我喜欢巴赫，但也喜欢一些流行歌曲。"
+  ],
+  [
+   2,
+   "Like what?",
+   "比如什么？"
+  ],
+  [
+   1,
+   "Like Elvis Presley's songs.",
+   "比如猫王的歌。"
+  ],
+  [
+   2,
+   "Really? Elvis is my favorite, too, even though he was a superstar back in the fifties and sixties. I love his \"country rock\" style, a blend of rhythm and blues and country music.",
+   "真的吗？猫王也是我的最爱，尽管他是五六十年代的超级巨星。我喜欢他独特的“乡村摇滚”风格，节奏布鲁斯和乡村音乐的融合。"
+  ],
+  [
+   3,
+   "So you guys like country music, too!",
+   "原来你们也喜欢乡村音乐！"
+  ]
+ ],
+ "pts": [
+  [
+   "butt in",
+   "插嘴"
+  ],
+  [
+   "in his own right",
+   "凭自身实力"
+  ],
+  [
+   "I'm with Beth on that",
+   "这点我同意贝丝"
+  ]
+ ],
+ "source": {
+  "no": 197,
+  "file": "oral-bsc-8.doc",
+  "author": "左焕琪",
+  "keywords": [
+   "oral English",
+   "conversation",
+   "music",
+   "concert",
+   "orchestra"
+  ]
+ },
+ "zh_status": "approved",
+ "keys": [
+  [
+   "butt in",
+   "插嘴"
+  ],
+  [
+   "in his own right",
+   "凭自身实力"
+  ],
+  [
+   "I'm with Beth on that",
+   "这点我同意贝丝"
+  ],
+  [
+   "No doubt about it",
+   "毫无疑问"
+  ],
+  [
+   "speaks to me",
+   "触动我"
+  ],
+  [
+   "I loved every minute of it",
+   "我每一分钟都很喜欢"
+  ],
+  [
+   "Would you mind switching seats",
+   "你介意换个座位吗"
+  ],
+  [
+   "I had no idea",
+   "我完全没想到"
+  ]
+ ],
+ "qa_flags": [
+  "dated-modernized",
+  "woven-528"
+ ],
+ "src528": []
+}

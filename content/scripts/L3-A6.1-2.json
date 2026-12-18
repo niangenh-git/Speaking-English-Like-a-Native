@@ -1,0 +1,154 @@
+{
+ "id": "L3-A6.1-2",
+ "level": 3,
+ "topic": "A06",
+ "subtopic": "A6.1",
+ "format": "interview",
+ "title": "Why We Ordered the Evacuation",
+ "zh": "我们为何下令疏散",
+ "names": [
+  "Reporter Dana Cho",
+  "Commissioner Reyes"
+ ],
+ "about": "A television reporter questions a county emergency commissioner the day after a chemical plant fire forced a precautionary evacuation that turned out to be broader than necessary.",
+ "tip": "Notice how the commissioner defends a decision made under uncertainty without sounding defensive. Practice 'Given what we knew at the time...' and 'the cost of being wrong.'",
+ "lines": [
+  [
+   0,
+   "Commissioner Reyes, thank you for joining us. Twelve thousand people left their homes last night, and this morning we learned the smoke plume never reached the northern neighborhoods. Some residents are angry. Was the evacuation a mistake?",
+   "Reyes专员，谢谢您接受采访。昨晚有一万两千人离开家园，今天早上我们得知烟羽根本没有到达北部社区。一些居民很愤怒。这次疏散是个错误吗？"
+  ],
+  [
+   1,
+   "I understand the frustration. Being pulled from your home at eleven at night is disruptive and frightening. But I don't think it was a mistake. Given what we knew at the time, it was the right call.",
+   "我理解大家的沮丧。晚上十一点被迫离开家，既打乱生活又令人害怕。但我不认为这是个错误。根据当时掌握的信息，这是正确的决定。"
+  ],
+  [
+   0,
+   "What did you know at the time?",
+   "当时您掌握了什么信息？"
+  ],
+  [
+   1,
+   "At 10:40, the plant reported a fire in a storage area holding chlorinated compounds. Wind conditions were shifting, and our air monitors hadn't been deployed yet. We had perhaps twenty minutes to decide, with no reliable data on where the plume would go.",
+   "十点四十分，工厂报告储存氯化合物的区域起火。风向正在变化，而我们的空气监测设备还没部署到位。我们大概只有二十分钟做决定，却没有可靠的数据说明烟羽会飘向哪里。"
+  ],
+  [
+   0,
+   "But the evacuation zone was five miles wide. Wasn't that excessive?",
+   "但疏散范围有五英里宽。这难道不过度吗？"
+  ],
+  [
+   1,
+   "We chose to err on the side of caution, and I'll acknowledge it was broader than needed. In an emergency, you weigh two kinds of error. If we evacuate too many people, we cause inconvenience and some real hardship. If we evacuate too few, people could be hurt or worse. The cost of being wrong is not symmetrical.",
+   "我们宁可谨慎行事，我也承认它比实际需要的范围更宽。在紧急情况下，你要权衡两种错误。如果疏散的人太多，会造成不便和一些真实的困难。如果疏散的人太少，人们可能受伤甚至更糟。出错的代价是不对称的。"
+  ],
+  [
+   0,
+   "Residents say the alert system was confusing. Some people got three different messages.",
+   "居民说警报系统很混乱。有些人收到了三条不同的信息。"
+  ],
+  [
+   1,
+   "That's a legitimate criticism, and I'm not going to dodge the question. Our first message went out in a template that didn't show a map. We then sent a corrected one, and a third to clarify the boundaries. We'll review how we sequence and word those alerts.",
+   "这是个正当的批评，我不打算回避这个问题。我们的第一条信息用的是没有地图的模板。随后我们发了更正，又发了第三条来澄清边界。我们会检查警报的发送顺序和措辞。"
+  ],
+  [
+   0,
+   "Who pays for the hotels and lost wages? Some families are asking whether you can hold someone liable, starting with the company.",
+   "酒店和损失的工资谁来付？一些家庭问能否追究某人的责任，首先是公司。"
+  ],
+  [
+   1,
+   "There are two separate questions. First, immediate needs. The county has opened a fund for hotel costs and meals, and the company has agreed to contribute. Second, liability. That's a matter for investigators and, potentially, the courts. I don't want to prejudge the cause of the fire.",
+   "这里有两个不同的问题。第一是眼前的需求。县里已设立基金支付酒店和餐饮费用，公司也同意出资。第二是责任归属，这要由调查人员，以及可能由法院来判定。我不想预先判断火灾的起因。"
+  ],
+  [
+   0,
+   "Some residents say the plant shouldn't be located so close to neighborhoods in the first place.",
+   "一些居民说，这家工厂本来就不该建在离居民区这么近的地方。"
+  ],
+  [
+   1,
+   "The plant predates many of those neighborhoods. Zoning decisions made decades ago are part of the picture, and it's reasonable for the public to ask whether we should revisit them. That's a conversation I want to have, with residents in the room, not behind closed doors.",
+   "这家工厂比许多居民区建得更早。几十年前的分区决定是整个背景的一部分，公众问是否该重新审视这些决定是合理的。我希望进行这样的讨论，而且有居民在场，而不是闭门进行。"
+  ],
+  [
+   0,
+   "Would you make the same call tomorrow?",
+   "如果明天再来一次，您会做同样的决定吗？"
+  ],
+  [
+   1,
+   "With the same information, yes. With better information, I'd hope to make a more precise one. That's why I'm asking the county board for funding for pre-positioned air monitors, so next time we can narrow the zone with data instead of caution alone.",
+   "信息相同的话，会。信息更好的话，我希望能做出更精确的决定。这就是我向县委员会申请资金预先部署空气监测仪的原因，这样下次我们就能靠数据而不只是谨慎来缩小范围。"
+  ],
+  [
+   0,
+   "Commissioner, thank you for taking the hard questions.",
+   "专员，谢谢您回答这些尖锐的问题。"
+  ],
+  [
+   1,
+   "Thank you. And to everyone who left their homes last night, thank you for trusting us. We know that trust has to be earned again.",
+   "谢谢。也感谢昨晚离开家园的每一位，感谢你们的信任。我们知道这份信任需要重新赢得。"
+  ]
+ ],
+ "pts": [
+  [
+   "the right call",
+   "正确的决定",
+   ""
+  ],
+  [
+   "err on the side of caution",
+   "宁可谨慎行事",
+   ""
+  ],
+  [
+   "behind closed doors",
+   "闭门进行，不公开",
+   ""
+  ]
+ ],
+ "source": {
+  "no": null,
+  "file": "Claude AI original",
+  "author": "Claude AI",
+  "keywords": [
+   "evacuation",
+   "risk",
+   "liability",
+   "emergency",
+   "communication"
+  ]
+ },
+ "zh_status": "approved",
+ "keys": [
+  [
+   "the right call",
+   "正确的决定",
+   ""
+  ],
+  [
+   "err on the side of caution",
+   "宁可谨慎行事",
+   ""
+  ],
+  [
+   "dodge the question",
+   "回避问题",
+   ""
+  ],
+  [
+   "hold someone liable",
+   "追究某人的责任",
+   ""
+  ],
+  [
+   "behind closed doors",
+   "闭门进行，不公开",
+   ""
+  ]
+ ]
+}

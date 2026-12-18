@@ -1,0 +1,152 @@
+{
+ "id": "L2-3.2-1",
+ "level": 2,
+ "topic": "T03",
+ "subtopic": "3.2",
+ "format": "conv",
+ "title": "Calling About a Dentist Appointment",
+ "zh": "打电话约牙医",
+ "names": [
+  "Receptionist",
+  "Wei"
+ ],
+ "about": "A man calls a dental office to ask about a checkup for a new patient, insurance, and available times.",
+ "tip": "On the phone you cannot see faces, so repeat key details to confirm them: names, dates, times, and spelling. Say Let me make sure I have that right.",
+ "lines": [
+  [
+   0,
+   "Bright Smile Dental, this is Jenna. How can I help you?",
+   "明亮微笑牙科诊所，我是詹娜。有什么可以帮您？"
+  ],
+  [
+   1,
+   "Hi, Jenna. I tried calling this morning, but I couldn't get through. I'm calling to ask about getting a checkup. I'm a new patient. Are you accepting new patients right now?",
+   "你好，Jenna。我今早打过电话，但打不通。我想问问做检查的事。我是新患者。你们现在接收新患者吗？"
+  ],
+  [
+   0,
+   "We are. Do you have dental insurance?",
+   "接收。您有牙科保险吗？"
+  ],
+  [
+   1,
+   "I do. It's through my company, Delta Dental. Do you take that?",
+   "有。是通过我公司买的，Delta Dental。你们接受吗？"
+  ],
+  [
+   0,
+   "Yes, we're in network with them. A routine cleaning and exam should be fully covered, but I'd recommend calling your insurer to confirm.",
+   "接受，我们是他们的网络内诊所。常规洁牙和检查应该能全额报销，不过建议您打电话给保险公司确认一下。"
+  ],
+  [
+   1,
+   "Okay, I'll do that. What's your earliest opening?",
+   "好，我会的。你们最早什么时候有空档？"
+  ],
+  [
+   0,
+   "Hmm. Let me check. When is the most convenient time for you? We have a spot next Tuesday at eight thirty, or Thursday the fourteenth at two.",
+   "嗯。我看一下。你什么时候最方便？下周二八点半有个空档，或者十四号星期四两点。"
+  ],
+  [
+   1,
+   "I can't make it Tuesday morning, so Thursday at two works better for me. Could you put me down for that?",
+   "我周二早上去不了，所以星期四两点对我更合适。能帮我登记这个时间吗？"
+  ],
+  [
+   0,
+   "Of course. May I have your full name, please?",
+   "当然。请问您的全名是什么？"
+  ],
+  [
+   1,
+   "It's Wei Zhang. That's W-E-I, and Zhang is Z-H-A-N-G.",
+   "我叫 Wei Zhang。Wei 是 W-E-I，Zhang 是 Z-H-A-N-G。"
+  ],
+  [
+   0,
+   "Got it. And what number should we use to reach you if we need to reschedule?",
+   "好的。如果需要改期，我们打哪个号码联系您？"
+  ],
+  [
+   1,
+   "Uh, sure. It's 415-555-0142.",
+   "呃，好，是415-555-0142。"
+  ],
+  [
+   0,
+   "Let me make sure I have that right. 415-555-0142. Great. Please arrive fifteen minutes early to fill out forms, and bring your insurance card.",
+   "我确认一下。415-555-0142。好的。请提前十五分钟到，填写表格，并带上您的保险卡。"
+  ],
+  [
+   1,
+   "Will do. Thanks for your help, Jenna.",
+   "好的。谢谢你的帮助，詹娜。"
+  ],
+  [
+   0,
+   "My pleasure. We'll see you Thursday!",
+   "不客气。周四见！"
+  ]
+ ],
+ "pts": [
+  [
+   "put me down for that",
+   "帮我登记这个时间"
+  ],
+  [
+   "When is the most convenient time for you?",
+   "你什么时候最方便？"
+  ],
+  [
+   "accepting new patients",
+   "接收新患者"
+  ]
+ ],
+ "source": {
+  "no": null,
+  "file": "Claude AI original",
+  "author": "Claude AI",
+  "keywords": [
+   "phone enquiry",
+   "appointment",
+   "insurance",
+   "new patient"
+  ]
+ },
+ "zh_status": "approved",
+ "keys": [
+  [
+   "accepting new patients",
+   "接收新患者"
+  ],
+  [
+   "earliest opening",
+   "最早的空档"
+  ],
+  [
+   "put me down for that",
+   "帮我登记这个时间"
+  ],
+  [
+   "I'm calling to ask about",
+   "我打电话是想问问"
+  ],
+  [
+   "When is the most convenient time for you?",
+   "你什么时候最方便？"
+  ],
+  [
+   "bring your insurance card",
+   "带上您的保险卡"
+  ]
+ ],
+ "src528": [
+  12,
+  23,
+  119
+ ],
+ "qa_flags": [
+  "woven-528"
+ ]
+}

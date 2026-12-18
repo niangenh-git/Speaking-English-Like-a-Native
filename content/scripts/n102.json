@@ -1,0 +1,161 @@
+{
+ "id": "n102",
+ "level": 1,
+ "topic": "T06",
+ "subtopic": "6.3",
+ "format": "conv",
+ "title": "Finding the Way to the Gymnasium",
+ "zh": "找体育馆",
+ "names": [
+  "Ann",
+  "Rod",
+  "Carl",
+  "Brown"
+ ],
+ "about": "Two new students get lost in a large school building as they look for the gymnasium by a map. They asked a friend, then a teacher. They learned the way but may go tomorrow since it’s closed today.",
+ "tip": "Play once with English hidden. Then role-play in pairs and swap roles.",
+ "lines": [
+  [
+   0,
+   "Where are we? Are we lost?",
+   "我们在哪儿？我们迷路了吗？"
+  ],
+  [
+   1,
+   "Maybe. Stay calm. Here's a map on the wall… Okay, we're right here.",
+   "也许吧。冷静点。墙上有张地图……好，我们就在这儿。"
+  ],
+  [
+   0,
+   "That’s wonderful. But where’s the gymnasium?",
+   "太好了。但体育馆在哪儿？"
+  ],
+  [
+   1,
+   "The writing on this map is very small. It's hard to read. I'm all mixed up. Is that the gymnasium over there?",
+   "这张地图上的字太小了，很难看清。我被搞糊涂了。那边那个是体育馆吗？"
+  ],
+  [
+   0,
+   "Hmm. Let's see. No, that's not. That's the laboratory hall.",
+   "嗯。我看看。不，不是。那是实验楼。"
+  ],
+  [
+   1,
+   "Um, what's this large area over here?",
+   "呃，这边这块大区域是什么？"
+  ],
+  [
+   0,
+   "That’s the Student Lounge. We were there before lunch.",
+   "那是学生休息室。午饭前我们去过那儿。"
+  ],
+  [
+   1,
+   "This is ridiculous. Hey, there’s Carl. Carl, where’s the gymnasium on this map?",
+   "这太荒唐了。嘿，卡尔来了。卡尔，体育馆在这张地图上的哪儿？"
+  ],
+  [
+   2,
+   "It’s not here. It’s next to the library.",
+   "这上面没有。它在图书馆旁边。"
+  ],
+  [
+   0,
+   "Why not? Isn’t the gymnasium near this building?",
+   "为什么没有？体育馆不就在这栋楼附近吗？"
+  ],
+  [
+   2,
+   "Yes. Hey, why don't we go to the top for a bird's-eye view?",
+   "是的。嘿，我们为什么不上到顶楼，鸟瞰一下呢？"
+  ],
+  [
+   1,
+   "It’s a good idea! Is there an elevator near here?",
+   "好主意！这附近有电梯吗？"
+  ],
+  [
+   0,
+   "Um, I'm not sure. But there's Miss Brown, my counselor. Let's ask her. Excuse me, Miss Brown, where's the elevator?",
+   "呃，我不确定。不过布朗老师在那儿，她是我的辅导员。我们去问她。打扰一下，布朗老师，电梯在哪儿？"
+  ],
+  [
+   3,
+   "Right over there, Ann. But it’s out of order right now.",
+   "就在那边，安。不过现在坏了。"
+  ],
+  [
+   0,
+   "Oh, I see it. But there’s a sign in front of the stairs… It says, “Wet Paint.”",
+   "哦，我看见了。可是楼梯前面有块牌子……上面写着“油漆未干”。"
+  ],
+  [
+   1,
+   "Then we can't get to the top floor to find the gymnasium. Oh well, there's nothing we can do. Thank you, Miss Brown.",
+   "那我们就上不了顶层去找体育馆了。唉，也没办法。谢谢您，布朗老师。"
+  ],
+  [
+   3,
+   "That's okay. Maybe it's closed today. I can see you like indoor sports! The gymnasium is just at the back of this building. You can go tomorrow.",
+   "没关系。也许今天关门了。我看得出你们喜欢室内运动！体育馆就在这栋楼的后面。你们明天可以去。"
+  ]
+ ],
+ "pts": [
+  [
+   "I'm all mixed up.",
+   "我被搞糊涂了。"
+  ],
+  [
+   "bird's-eye view",
+   "鸟瞰"
+  ],
+  [
+   "out of order",
+   "出故障"
+  ]
+ ],
+ "source": {
+  "no": 102,
+  "file": "diecgymn.doc",
+  "author": "严诚忠、朱妙南 编",
+  "keywords": [
+   "asking for and giving information",
+   "dialogue",
+   "asking directions"
+  ]
+ },
+ "zh_status": "approved",
+ "keys": [
+  [
+   "Are we lost?",
+   "我们迷路了吗？"
+  ],
+  [
+   "I'm all mixed up.",
+   "我被搞糊涂了。"
+  ],
+  [
+   "This is ridiculous.",
+   "这太荒唐了。"
+  ],
+  [
+   "bird's-eye view",
+   "鸟瞰"
+  ],
+  [
+   "out of order",
+   "出故障"
+  ],
+  [
+   "at the back of",
+   "在……的后面"
+  ]
+ ],
+ "src528": [
+  90
+ ],
+ "qa_flags": [
+  "woven-528"
+ ]
+}

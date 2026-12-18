@@ -1,0 +1,153 @@
+{
+ "id": "n104-new",
+ "level": 3,
+ "topic": "A09",
+ "subtopic": "A9.1",
+ "title": "The Bicycle Is Back",
+ "zh": "自行车回来了",
+ "voice": "f",
+ "about": "A speaker explains why bikes, bike-share and e-bikes are returning to city streets, and what cities must do to make cycling safe and practical.",
+ "lines": [
+  [
+   0,
+   "Good morning, everyone. When I was a child, the bicycle was just a toy, and later it was the way my father got to work. For a while, many people treated it as old-fashioned.",
+   "大家早上好。我小时候，自行车只是玩具，后来是父亲上班的工具。有一段时间，很多人觉得它过时了。"
+  ],
+  [
+   0,
+   "Today, though, the bicycle is making a remarkable comeback, and I'd like to talk about why.",
+   "可如今，自行车正在强势回归，我想谈谈这是为什么。"
+  ],
+  [
+   0,
+   "The first reason is simple: in a big city, a bike is often the fastest way to get around. Cars crawl along in rush-hour traffic, and drivers burn time and patience hunting for a parking spot.",
+   "第一个原因很简单：在大城市里，骑车往往是最快的出行方式。早高峰时汽车慢吞吞地爬行，司机还要花时间和耐心去找车位。"
+  ],
+  [
+   0,
+   "On a bike, you can weave through side streets and park right at the door. Door to door, it often beats a car, and it costs next to nothing.",
+   "骑自行车可以穿过小街小巷，直接停在门口。从门到门，它往往比汽车更快，而且几乎不花钱。"
+  ],
+  [
+   0,
+   "The second reason is technology. Bike-share apps turned the humble bike into a service you can unlock with your phone. Nobody has to own one, store one, or worry about it being stolen.",
+   "第二个原因是技术。共享单车应用把朴素的自行车变成了用手机就能解锁的服务。没人需要买车、放车，也不用担心被偷。"
+  ],
+  [
+   0,
+   "Then came the e-bike. A gentle electric boost flattens hills and shortens long commutes, so you can arrive at the office without breaking a sweat.",
+   "然后电动助力车出现了。轻柔的电力辅助让坡道变平、长途通勤变短，你到公司时可以不出一身汗。"
+  ],
+  [
+   0,
+   "For parents, it means carrying kids or groceries without a struggle. For older riders, it means staying active far longer than they otherwise could.",
+   "对父母来说，它意味着可以轻松地带孩子或买菜。对年长的骑行者来说，它意味着能比以往更久地保持活力。"
+  ],
+  [
+   0,
+   "The third reason is health and the environment. Pedaling is exercise built into your daily routine, and it produces no exhaust. Cities with more cyclists tend to have cleaner air and quieter streets.",
+   "第三个原因是健康和环境。蹬车是融入日常的锻炼，而且不排放尾气。骑行者多的城市，空气往往更清新，街道也更安静。"
+  ],
+  [
+   0,
+   "Einstein is often quoted as saying, \"Life is like riding a bicycle. To keep your balance, you must keep moving.\" I think the same is true of cities.",
+   "人们常引用爱因斯坦的话：“生活就像骑自行车，想保持平衡，就得不断前进。”我觉得城市也是如此。"
+  ],
+  [
+   0,
+   "But let's be honest: the comeback isn't problem-free. Too many bikes get dumped on sidewalks, and e-bike batteries can be a fire risk if they are charged carelessly or are poorly made.",
+   "不过说实话，这场回归并非没有问题。太多自行车被乱丢在人行道上，电动车电池如果充电不当或质量差，还可能引发火灾。"
+  ],
+  [
+   0,
+   "Above all, riders still share the road with fast, heavy traffic. A bike lane that suddenly ends leaves a rider exposed at the worst possible moment.",
+   "最重要的是，骑行者仍要与又快又重的车流共用道路。一条突然中断的自行车道，会让骑行者在最危险的时刻暴露在车流中。"
+  ],
+  [
+   0,
+   "So cities need to get the basics right: protected lanes, safe parking, and clear rules for riders and drivers alike. That is where the rubber meets the road.",
+   "所以城市必须把基础做好：有隔离的车道、安全的停放处，以及对骑行者和司机都清晰的规则。这才是真正见分晓的地方。"
+  ],
+  [
+   0,
+   "We don't need to reinvent the wheel. We only need to make room for the one that already works so well.",
+   "我们不需要重新发明轮子，只需要给这个本来就很好用的轮子腾出空间。"
+  ],
+  [
+   0,
+   "So next time you're stuck in traffic, picture yourself gliding past on two wheels. Maybe it's time to hit the road. Thank you.",
+   "所以下次你堵在车流里时，不妨想象自己骑着车从旁边轻快驶过。也许，是时候上路了。谢谢大家。"
+  ]
+ ],
+ "keys": [
+  [
+   "making a remarkable comeback",
+   "强势回归",
+   "idiom: make a comeback"
+  ],
+  [
+   "without breaking a sweat",
+   "毫不费力",
+   "idiom"
+  ],
+  [
+   "Life is like riding a bicycle. To keep your balance, you must keep moving.",
+   "生活就像骑自行车，想保持平衡就得不断前进",
+   "Albert Einstein（常被引用）"
+  ],
+  [
+   "where the rubber meets the road",
+   "真正见分晓的地方",
+   "idiom"
+  ],
+  [
+   "reinvent the wheel",
+   "重新发明轮子；白费力气",
+   "idiom"
+  ],
+  [
+   "hit the road",
+   "出发；上路",
+   "idiom"
+  ]
+ ],
+ "pts": [
+  [
+   "without breaking a sweat",
+   "毫不费力",
+   "idiom"
+  ],
+  [
+   "Life is like riding a bicycle. To keep your balance, you must keep moving.",
+   "生活就像骑自行车，想保持平衡就得不断前进",
+   "Albert Einstein（常被引用）"
+  ],
+  [
+   "where the rubber meets the road",
+   "真正见分晓的地方",
+   "idiom"
+  ],
+  [
+   "reinvent the wheel",
+   "重新发明轮子；白费力气",
+   "idiom"
+  ]
+ ],
+ "names": [
+  "Speaker"
+ ],
+ "tip": "Read aloud once, then have learners repeat it sentence by sentence. Discuss the occasion and the audience.",
+ "zh_status": "approved",
+ "format": "speech",
+ "source": {
+  "no": null,
+  "file": "Claude AI original",
+  "author": "Claude AI",
+  "keywords": [
+   "describing a phenomenon",
+   "speech",
+   "transportation",
+   "bicycle"
+  ]
+ }
+}

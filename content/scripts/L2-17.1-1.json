@@ -1,0 +1,143 @@
+{
+ "id": "L2-17.1-1",
+ "level": 2,
+ "topic": "T17",
+ "subtopic": "17.1",
+ "format": "conv",
+ "title": "The Great Parking Garage Mix-Up",
+ "zh": "停车场大乌龙",
+ "names": [
+  "Carla",
+  "Dev"
+ ],
+ "about": "Carla tells her coworker Dev about a stressful evening when she could not find her car at the mall.",
+ "tip": "Practice telling a story in order with words like \"first\", \"then\", \"finally\" and \"turns out\". Use them to retell your own embarrassing moment.",
+ "lines": [
+  [
+   0,
+   "Dev, you will not believe my night. I almost called the police on Saturday.",
+   "Dev,你绝对想不到我周六晚上的事。我差点报警了。"
+  ],
+  [
+   1,
+   "What happened? Are you okay?",
+   "怎么了?你没事吧?"
+  ],
+  [
+   0,
+   "Well, I'm fine now. I went to the mall to return a jacket, and when I came out, my car was gone.",
+   "嗯，我现在没事了。我去商场退一件夹克,出来的时候,我的车不见了。"
+  ],
+  [
+   1,
+   "Gone? Like, stolen?",
+   "不见了?你是说被偷了?"
+  ],
+  [
+   0,
+   "Uh-huh. That's what I thought! My heart was pounding. I walked up and down the whole row, checking every space.",
+   "嗯哼。我就是那么想的!我心跳得很厉害。我沿着整排车位走来走去,一个一个地找。"
+  ],
+  [
+   1,
+   "Oh no. Did you call security?",
+   "天哪。你叫保安了吗?"
+  ],
+  [
+   0,
+   "I was just about to. Then a guard walked over and asked what level I was on. And I said, \"Level two.\"",
+   "我正要叫。这时一个保安走过来,问我在哪一层。我说:\"二层。\""
+  ],
+  [
+   1,
+   "And?",
+   "然后呢?"
+  ],
+  [
+   0,
+   "He looked at me kind of funny and said, \"Ma'am, this is level three.\"",
+   "他有点奇怪地看着我,说:\"女士,这里是三层。\""
+  ],
+  [
+   1,
+   "No way! You were on the wrong floor the whole time?",
+   "不会吧!你一直在错误的楼层?"
+  ],
+  [
+   0,
+   "Yep. My car was sitting on level two, right by the elevator, waiting for me. I was in such a rush that I never thought to check the level. I felt so silly.",
+   "是啊。我的车一直停在二层，就在电梯旁边等着我。我当时太匆忙，根本没想到要看楼层。我觉得自己好傻。"
+  ],
+  [
+   1,
+   "That sounds scary, but it happens to everyone. Funny enough, I once looked all over for my phone for twenty minutes, and I was holding it the whole time.",
+   "听起来吓人，不过谁都会这样。说来好笑，我有一次到处找手机找了二十分钟，结果一直拿在手里。"
+  ],
+  [
+   0,
+   "Okay, that's worse than mine. I feel better already!",
+   "好吧,那比我的还糟。我已经觉得好多了!"
+  ],
+  [
+   1,
+   "Oh, next time, take a photo of the parking spot.",
+   "哦，下次,把停车位拍张照。"
+  ]
+ ],
+ "pts": [
+  [
+   "No way!",
+   "不会吧！"
+  ],
+  [
+   "it happens to everyone",
+   "谁都会这样"
+  ],
+  [
+   "you will not believe my night",
+   "你绝对想不到我的晚上"
+  ]
+ ],
+ "source": {
+  "no": null,
+  "file": "Claude AI original",
+  "author": "Claude AI",
+  "keywords": [
+   "parking",
+   "mistake",
+   "story",
+   "embarrassing"
+  ]
+ },
+ "zh_status": "approved",
+ "keys": [
+  [
+   "you will not believe my night",
+   "你绝对想不到我的晚上"
+  ],
+  [
+   "My heart was pounding.",
+   "我心跳得很厉害。"
+  ],
+  [
+   "No way!",
+   "不会吧！"
+  ],
+  [
+   "it happens to everyone",
+   "谁都会这样"
+  ],
+  [
+   "looked at me kind of funny",
+   "有点奇怪地看着我"
+  ],
+  [
+   "walked up and down the whole row",
+   "沿整排车位走来走去"
+  ]
+ ],
+ "src528": [],
+ "qa_flags": [
+  "woven-528"
+ ]
+}

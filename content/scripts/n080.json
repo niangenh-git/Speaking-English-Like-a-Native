@@ -1,0 +1,212 @@
+{
+ "id": "n080",
+ "level": 1,
+ "topic": "T05",
+ "subtopic": "5.1",
+ "format": "conv",
+ "title": "Finding a room",
+ "zh": "找房子",
+ "names": [
+  "Man",
+  "Woman"
+ ],
+ "about": "A woman calls about a two-bedroom apartment listed online. She asks about the rent, the size of the bedrooms and so on. They agree that she will see the apartment on Friday afternoon.",
+ "tip": "Play once with English hidden. Then role-play in pairs and swap roles.",
+ "lines": [
+  [
+   0,
+   "Good morning. Tannenbaum and Minsk Realty, Ben Richards speaking.",
+   "早上好。坦嫩鲍姆与明斯克房产公司，我是本·理查兹。"
+  ],
+  [
+   1,
+   "Hello, I'm calling about the two-bedroom apartment you've got listed online. Is it still available?",
+   "你好，我打电话是问你们网上登的那套两居室。还在吗？"
+  ],
+  [
+   0,
+   "Uh. Yes, it is.",
+   "呃，能。"
+  ],
+  [
+   1,
+   "What’s the rent?",
+   "租金是多少？"
+  ],
+  [
+   0,
+   "$1,500 a month, including heat and hot water.",
+   "每月一千五百美元，包括暖气和热水。"
+  ],
+  [
+   1,
+   "And what floor is the apartment on?",
+   "公寓在几楼？"
+  ],
+  [
+   0,
+   "The sixth.",
+   "六楼。"
+  ],
+  [
+   1,
+   "The sixth. That’s good. Are the bedrooms a good size?",
+   "六楼。很好。卧室的大小合适吗？"
+  ],
+  [
+   0,
+   "One bedroom is very large. The other one is much smaller, good for a child, if you have one.",
+   "一间卧室很大。另一间小得多，如果您有孩子的话，倒很适合孩子住。"
+  ],
+  [
+   1,
+   "Oh no. The apartment is just for myself and my husband. Tell me, is the second bedroom large enough for an office?",
+   "哦，不。这公寓只是我和我丈夫两个人住。告诉我，第二间卧室够大，能当办公室吗？"
+  ],
+  [
+   0,
+   "Mm, yes, I think so.",
+   "嗯，是的，我想可以。"
+  ],
+  [
+   1,
+   "That works for me. And are there two bathrooms?",
+   "这个可以。那有两间浴室吗？"
+  ],
+  [
+   0,
+   "Um, I'm afraid not.",
+   "呃，恐怕没有。"
+  ],
+  [
+   1,
+   "Hmm. Only one bathroom. That’s a problem. Uh, well, I’d like to see it anyway. Can we see the apartment this week?",
+   "嗯。只有一个卫生间。这是个问题。呃，好吧，我还是想看看。我们这个星期能看房吗？"
+  ],
+  [
+   0,
+   "How about Friday afternoon?",
+   "星期五下午怎么样？"
+  ],
+  [
+   1,
+   "Friday afternoon? Uh…Friday afternoon? Yes, that’s fine.",
+   "星期五下午？呃……星期五下午？好的，可以。"
+  ],
+  [
+   0,
+   "When is the most convenient time for you?",
+   "你什么时候最方便？"
+  ],
+  [
+   1,
+   "As late as possible.",
+   "越晚越好。"
+  ],
+  [
+   0,
+   "Let me see how about 4:30?",
+   "我看看，四点半怎么样？"
+  ],
+  [
+   1,
+   "That’s fine.",
+   "可以。"
+  ],
+  [
+   0,
+   "All right then, I'll see you on Friday at 4:30. What's your name, please? And how can I get in touch with you?",
+   "好的，那我们星期五4点30分见。请问您贵姓？我怎样才能联系到您？"
+  ],
+  [
+   1,
+   "Sure, it's Jeannie Campbell, C-A-M-P-B-E-L-L. You can text or call this number.",
+   "好的，我是珍妮·坎贝尔，C-A-M-P-B-E-L-L。您可以给这个号码发短信或打电话。"
+  ],
+  [
+   0,
+   "Okay, Mrs. Campbell. I’ll expect you at 4:30 then.",
+   "好的，坎贝尔太太。那我四点半等您。"
+  ],
+  [
+   1,
+   "Oh, before you hang up, what's the address?",
+   "哦，挂电话之前，请问地址是什么？"
+  ],
+  [
+   0,
+   "Oh, you're right. I didn't give it to you, did I? It's 362 North Dover. That's D-O-V-E-R. It's a few blocks past the high school. You can't miss it. I'll text you a map pin, too.",
+   "哦，你说得对。我还没告诉你，是吧？是北多佛街362号。D-O-V-E-R。在高中过去几个街区。很好找。我再把地图定位发给你。"
+  ],
+  [
+   1,
+   "362 North Dover. Got it. Well, we’ll see you on Friday. Good-bye.",
+   "北多佛街362号。记下了。好，星期五见。再见。"
+  ],
+  [
+   0,
+   "Good-bye.",
+   "再见。"
+  ]
+ ],
+ "pts": [
+  [
+   "most convenient time for you",
+   "你最方便的时间"
+  ],
+  [
+   "before you hang up",
+   "挂电话之前"
+  ],
+  [
+   "You can't miss it.",
+   "你不会错过的。"
+  ]
+ ],
+ "source": {
+  "no": 80,
+  "file": "oral-pls-01.doc",
+  "author": "何福胜",
+  "keywords": [
+   "speaking",
+   "dialogue",
+   "apartment",
+   "rent"
+  ]
+ },
+ "zh_status": "approved",
+ "keys": [
+  [
+   "I'm calling about",
+   "我打电话是关于……"
+  ],
+  [
+   "Is it still available?",
+   "还有空房吗？"
+  ],
+  [
+   "most convenient time for you",
+   "你最方便的时间"
+  ],
+  [
+   "As late as possible.",
+   "越晚越好。"
+  ],
+  [
+   "before you hang up",
+   "挂电话之前"
+  ],
+  [
+   "You can't miss it.",
+   "你不会错过的。"
+  ]
+ ],
+ "qa_flags": [
+  "dated-modernized",
+  "woven-528"
+ ],
+ "src528": [
+  12,
+  3
+ ]
+}

@@ -1,0 +1,150 @@
+{
+ "id": "L1-16.1-2",
+ "level": 1,
+ "topic": "T16",
+ "subtopic": "16.1",
+ "format": "conv",
+ "title": "Save Water at Home",
+ "zh": "在家节约用水",
+ "names": [
+  "Linda",
+  "Mr. Chen"
+ ],
+ "about": "Linda is visiting her neighbor, Mr. Chen. His garden hose has been running for a long time.",
+ "tip": "Notice how Linda is polite when she gives advice. Practice \"Maybe you could...\" and \"It's a good idea to...\" with your own examples.",
+ "lines": [
+  [
+   0,
+   "Hi, Mr. Chen. Your hose is on again.",
+   "你好,陈先生。您的水管又开着呢。"
+  ],
+  [
+   1,
+   "Oh, yes. I'm watering my tomatoes.",
+   "哦,是的。我在给西红柿浇水。"
+  ],
+  [
+   0,
+   "It's been running for an hour.",
+   "已经开了一个小时了。"
+  ],
+  [
+   1,
+   "Really? Hmm, is that too much?",
+   "是吗？嗯，是不是太多了？"
+  ],
+  [
+   0,
+   "Maybe a little. Water is not cheap.",
+   "可能有一点。水费可不便宜。"
+  ],
+  [
+   1,
+   "You're right. How can I use less?",
+   "你说得对。我怎么才能少用点呢?"
+  ],
+  [
+   0,
+   "Water early in the morning. Less of it evaporates.",
+   "早上浇水。蒸发得少。"
+  ],
+  [
+   1,
+   "That makes sense. Anything else?",
+   "有道理。还有别的办法吗?"
+  ],
+  [
+   0,
+   "Use a bucket, not a hose. Or collect rainwater.",
+   "用水桶，别用水管。或者接雨水。"
+  ],
+  [
+   1,
+   "Good idea! The rain barrel is in my garage.",
+   "好主意!我车库里就有个雨水桶。"
+  ],
+  [
+   0,
+   "Perfect. Every drop counts, even in the garden.",
+   "太好了。每一滴水都很重要,花园里也一样。"
+  ],
+  [
+   1,
+   "Thanks, Linda. I'll turn it off right now.",
+   "谢谢你,Linda。我这就关上。"
+  ],
+  [
+   0,
+   "You're welcome. Right away would be great! Your tomatoes will be happy too.",
+   "不客气。马上关就太好了！你的番茄也会开心的。"
+  ],
+  [
+   1,
+   "I hope so! Would you like some tomatoes in the summer?",
+   "希望如此!夏天你想要些西红柿吗?"
+  ],
+  [
+   0,
+   "I'd love that. Thank you! Let's have dinner together, for old times' sake.",
+   "我很乐意。谢谢你！我们一起吃顿饭吧，看在旧日交情的份上。"
+  ]
+ ],
+ "pts": [
+  [
+   "collect rainwater",
+   "收集雨水"
+  ],
+  [
+   "Every drop counts",
+   "一滴水也很重要"
+  ],
+  [
+   "Your hose is on again.",
+   "你的水管又开着。"
+  ]
+ ],
+ "source": {
+  "no": null,
+  "file": "Claude AI original",
+  "author": "Claude AI",
+  "keywords": [
+   "water",
+   "garden",
+   "save",
+   "neighbor"
+  ]
+ },
+ "zh_status": "approved",
+ "keys": [
+  [
+   "Your hose is on again.",
+   "你的水管又开着。"
+  ],
+  [
+   "It's been running for an hour.",
+   "它已经开了一个小时。"
+  ],
+  [
+   "evaporates",
+   "蒸发"
+  ],
+  [
+   "collect rainwater",
+   "收集雨水"
+  ],
+  [
+   "rain barrel",
+   "雨水桶"
+  ],
+  [
+   "Every drop counts",
+   "一滴水也很重要"
+  ]
+ ],
+ "src528": [
+  304
+ ],
+ "qa_flags": [
+  "woven-528"
+ ]
+}

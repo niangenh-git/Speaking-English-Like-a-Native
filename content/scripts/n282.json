@@ -1,0 +1,93 @@
+{
+ "id": "n282",
+ "level": 3,
+ "topic": "A08",
+ "subtopic": "A8.1",
+ "format": "speech",
+ "title": "Speech of Response (to Welcome)",
+ "zh": "答谢词（回应欢迎）",
+ "names": [
+  "Speaker"
+ ],
+ "about": "This is a speech in response to a speech of welcome. The speaker, on behalf of the delegates, expresses gratitude and happiness.",
+ "tip": "Read aloud once, then have learners repeat it sentence by sentence. Discuss the occasion and the audience.",
+ "lines": [
+  [
+   0,
+   "Mr. Chairman and Members of the Association: It is with deep appreciation that I respond to your kind words of welcome. I am sure I speak for all the delegates of this conference when I say that you did roll out the red carpet and have already made us feel at home and glad that we are here.",
+   "主席先生和协会的各位成员：我怀着深深的感激来回应你们亲切的欢迎词。我相信，我可以代表本次会议的所有代表说，你们隆重欢迎了我们，已经让我们感到宾至如归，也为我们能来到这里而高兴。"
+  ],
+  [
+   0,
+   "Actions speak louder than words, and the beauty of your city and the hospitality of your homes speak volumes which words cannot express. We bring you greetings from the North, the South, the East, and the West. United here are we in heart and hand. We heartily accept your welcome. We rejoice to be with you.",
+   "行动胜于言辞，你们城市的美丽和你们的热情好客，胜过千言万语，是言语无法表达的。我们给你们带来了来自北方、南方、东方和西方的问候。我们在这里心手相连。我们衷心接受你们的欢迎。我们很高兴与你们在一起。"
+  ],
+  [
+   0,
+   "When we return home, we shall take back with us memories never to be forgotten and the story of happiness and helpfulness which you have given us. Thank you!",
+   "当我们回到家里，我们将带着永远不会忘记的记忆，以及你们给予我们的快乐和帮助的故事。谢谢！"
+  ]
+ ],
+ "pts": [
+  [
+   "speak volumes",
+   "说明大问题；不言而喻",
+   ""
+  ],
+  [
+   "make someone feel at home",
+   "使某人宾至如归",
+   ""
+  ],
+  [
+   "in heart and hand",
+   "齐心协力；同心同德",
+   ""
+  ]
+ ],
+ "source": {
+  "no": 282,
+  "file": "rewelcome.doc",
+  "author": "王守仁、肖锁章 主编",
+  "keywords": [
+   "speeches on special occasions",
+   "speech of response"
+  ]
+ },
+ "zh_status": "approved",
+ "keys": [
+  [
+   "speak volumes",
+   "说明大问题；不言而喻",
+   ""
+  ],
+  [
+   "speak for someone",
+   "代表某人发言",
+   ""
+  ],
+  [
+   "make someone feel at home",
+   "使某人宾至如归",
+   ""
+  ],
+  [
+   "in heart and hand",
+   "齐心协力；同心同德",
+   ""
+  ],
+  [
+   "roll out the red carpet",
+   "隆重欢迎；热情款待",
+   ""
+  ],
+  [
+   "Actions speak louder than words.",
+   "行动胜于言辞",
+   ""
+  ]
+ ],
+ "voice": "m",
+ "voice_note": "speaker gender not stated; guess m",
+ "para": true
+}

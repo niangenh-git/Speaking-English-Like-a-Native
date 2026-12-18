@@ -1,0 +1,115 @@
+{
+ "id": "n256",
+ "level": 3,
+ "topic": "A10",
+ "subtopic": "A10.1",
+ "format": "discuss",
+ "title": "Drinking and Driving",
+ "zh": "酒后驾车",
+ "names": [
+  "Mrs. Jones",
+  "Mr. Bucy"
+ ],
+ "about": "Two people are discussing drinking and driving. They weigh whether people should be allowed to drink at all before driving, and agree that it’s time to take drunk driving more seriously.",
+ "tip": "Play once with English hidden. Then role-play in pairs and swap roles.",
+ "lines": [
+  [
+   0,
+   "So what do you think about drinking and driving?",
+   "那你怎么看酒后驾车？"
+  ],
+  [
+   1,
+   "Well, personally, I think if you’re driving, you shouldn’t drink. Period.",
+   "嗯，我个人认为，只要开车就不该喝酒。没得商量。"
+  ],
+  [
+   0,
+   "Yeah, that’s how I see it.",
+   "对，我也是这么看的。"
+  ],
+  [
+   1,
+   "But then again, I’m not so sure sometimes. Maybe people should be allowed to have a drink or two.",
+   "不过话说回来，有时我又不那么确定。也许应该允许人们喝一两杯。"
+  ],
+  [
+   0,
+   "No, I don’t think so. Once people start drinking, they never know when to stop.",
+   "不，我不这么认为。人一旦开始喝，就永远不知道什么时候该停。"
+  ],
+  [
+   1,
+   "Mmm, maybe. But banning it altogether might be asking too much. And what about people who go out to bars? Half of them can’t get home without a car.",
+   "嗯，也许吧。但完全禁止可能要求太高了。还有出去泡酒吧的人怎么办？他们一半人没车就回不了家。"
+  ],
+  [
+   0,
+   "Well, they can call an Uber or a cab, or take turns being the designated driver. In my opinion, that’s the obvious answer.",
+   "嗯，他们可以叫网约车或出租车，或者轮流当指定司机。依我看，答案显而易见。"
+  ],
+  [
+   1,
+   "Okay, fair point. But not everybody lives somewhere with ride-share, you know. Out in the country, you’re stuck.",
+   "好吧，有道理。不过你知道，不是每个人都住在有网约车的地方。在乡下就麻烦了。"
+  ],
+  [
+   0,
+   "True, but that’s no excuse. Honestly, it’s about time we took drinking and driving a lot more seriously.",
+   "没错，但这不是借口。说实话，我们早就该更认真地对待酒后驾车了。"
+  ],
+  [
+   1,
+   "Yeah, I’m with you on that. One drink too many, and you could ruin somebody’s life.",
+   "是啊，我赞同你。多喝一杯，就可能毁掉别人的一生。"
+  ]
+ ],
+ "pts": [
+  [
+   "designated driver",
+   "指定的（不喝酒）司机",
+   ""
+  ],
+  [
+   "one drink too many",
+   "多喝了一杯",
+   ""
+  ],
+  [
+   "Period.",
+   "就这样，没得商量。",
+   ""
+  ]
+ ],
+ "source": {
+  "no": 256,
+  "file": "drinkdriv.doc",
+  "author": "齐伟钧 主编",
+  "keywords": [
+   "giving opinions",
+   "dialogue",
+   "agree and disagree"
+  ]
+ },
+ "zh_status": "approved",
+ "keys": [
+  [
+   "Period.",
+   "就这样，没得商量。",
+   ""
+  ],
+  [
+   "designated driver",
+   "指定的（不喝酒）司机",
+   ""
+  ],
+  [
+   "one drink too many",
+   "多喝了一杯",
+   ""
+  ]
+ ],
+ "qa_flags": [
+  "dated-modernized"
+ ]
+}

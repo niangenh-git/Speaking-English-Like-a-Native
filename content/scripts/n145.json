@@ -1,0 +1,114 @@
+{
+ "id": "n145",
+ "level": 2,
+ "topic": "T09",
+ "subtopic": "9.1",
+ "format": "conv",
+ "title": "Asking for Advice",
+ "zh": "征求建议",
+ "names": [
+  "Zhang Hua",
+  "Wang Hai",
+  "Li Hong"
+ ],
+ "about": "Zhang Hua is going to do a master's in the US and can't decide between taking a structured course and doing research on his own. Wang gives three advantages of a course, while Li argues that independent research offers more freedom.",
+ "tip": "Play once with English hidden. Then role-play in pairs and swap roles.",
+ "lines": [
+  [
+   0,
+   "Li Hong, Wang Hai, I've got some news: I'm going to do a master's in the US. But I can't decide whether to take a structured course or do research on my own. What do you guys think?",
+   "李红、王海，我有个消息：我要去美国读硕士了。但我拿不定主意，是选系统的课程学习，还是自己做研究。你们怎么看？"
+  ],
+  [
+   1,
+   "Honestly, I'd go for the structured course. I see three advantages. First, you'll get more chances to practise your English, especially listening and speaking. You're not a native speaker, so you could use the practice. Second, the teachers will take you through the material step by step, which helps you build a solid foundation in your field. And third, if I remember right, you said you wanted to make friends. On a course you'll meet loads of classmates from other countries.",
+   "说实话，我会选系统的课程。我看有三个好处。第一，你会有更多机会练英语，尤其是听和说。你不是英语母语者，多练练有好处。第二，老师会带着你一步一步学习教材内容，帮你在专业领域打好扎实的基础。第三，如果我没记错，你说过想交朋友。上课的话，你会认识很多来自其他国家的同学。"
+  ],
+  [
+   2,
+   "Well, I'm not so sure. I see it differently. Doing research on your own has more advantages. You have more freedom. You don't have to go to class regularly, and you can pick a topic that really interests you. As for your English, as long as you keep in touch with people, you'll get plenty of chances to speak and listen. You can visit friends, go to parties, even chat with people in the park. That way you might get even more practice.",
+   "嗯，我不太确定。我的看法不同。自己做研究有更多优势。你更自由，不必按时上课，还可以选一个你真正感兴趣的课题。至于英语，只要你和人保持联系，就会有很多说和听的机会。你可以拜访朋友、参加聚会，甚至在公园里和人聊天。这样你可能会得到更多的练习。"
+  ],
+  [
+   1,
+   "But I think the most important thing is support from your supervisor. On a course, your supervisor can watch your progress and help you out in time.",
+   "但我觉得最重要的是导师的支持。上课的话，导师能关注你的进展，及时帮你一把。"
+  ],
+  [
+   2,
+   "But even if you do research on your own, the department will assign a professor as your supervisor, so you'll still get regular help from him or her.",
+   "但即使你自己做研究，系里也会指派一位教授做你的导师，所以你还是能定期得到他或她的帮助。"
+  ],
+  [
+   0,
+   "Hmm. Both of you have made good arguments, Wang Hai and Li Hong. It sounds like both routes have their pluses. I'll sleep on it and decide tomorrow. Thanks, both of you.",
+   "嗯。王海、李红，你们说得都有道理。听起来两条路都有各自的优点。我先考虑一晚，明天再决定。谢谢你们俩。"
+  ],
+  [
+   2,
+   "Drop me a line when you decide.",
+   "你决定了就给我写几句话。"
+  ]
+ ],
+ "pts": [
+  [
+   "I'd go for",
+   "我会选"
+  ],
+  [
+   "step by step",
+   "一步一步地"
+  ],
+  [
+   "I see it differently",
+   "我的看法不同"
+  ],
+  [
+   "keep in touch with",
+   "与……保持联系"
+  ]
+ ],
+ "source": {
+  "no": 145,
+  "file": "advice.doc",
+  "author": "齐伟钧 主编",
+  "keywords": [
+   "giving opinions",
+   "dialogue",
+   "asking for advice"
+  ]
+ },
+ "zh_status": "approved",
+ "keys": [
+  [
+   "I'd go for",
+   "我会选"
+  ],
+  [
+   "step by step",
+   "一步一步地"
+  ],
+  [
+   "build a solid foundation",
+   "打下扎实基础"
+  ],
+  [
+   "I see it differently",
+   "我的看法不同"
+  ],
+  [
+   "keep in touch with",
+   "与……保持联系"
+  ],
+  [
+   "sleep on it",
+   "考虑一晚再决定"
+  ]
+ ],
+ "src528": [
+  63
+ ],
+ "qa_flags": [
+  "woven-528"
+ ]
+}

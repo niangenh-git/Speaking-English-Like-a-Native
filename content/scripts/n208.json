@@ -1,0 +1,173 @@
+{
+ "id": "n208",
+ "level": 2,
+ "topic": "T12",
+ "subtopic": "12.1",
+ "format": "talk",
+ "title": "TV Talk Show",
+ "zh": "电视访谈节目",
+ "names": [
+  "John",
+  "Yuka"
+ ],
+ "about": "John and Yuka, a visitor from Japan, chat about American TV. Yuka is struck by how obsessed the US is with reality shows, and John agrees, then admits he has his own guilty pleasures.",
+ "tip": "Play once with English hidden. Then role-play in pairs and swap roles.",
+ "lines": [
+  [
+   0,
+   "So, have you watched much TV since you got to the States?",
+   "你来美国以后看了很多电视吗？"
+  ],
+  [
+   1,
+   "Some. Mostly Netflix, to be honest, but I’ve been flipping through regular TV, too.",
+   "看了一些。说实话主要是Netflix，不过我也随手翻过普通电视。"
+  ],
+  [
+   0,
+   "What’s the most interesting thing you’ve noticed about American TV?",
+   "你注意到美国电视最有意思的是什么？"
+  ],
+  [
+   1,
+   "Hmm. Probably how obsessed everybody is with reality shows.",
+   "嗯。大概是大家对真人秀有多痴迷。"
+  ],
+  [
+   0,
+   "Don’t you have those in Japan?",
+   "日本没有吗？"
+  ],
+  [
+   1,
+   "Sure we do, but nowhere near as many as you have here.",
+   "当然有，但远没有你们这里多。"
+  ],
+  [
+   0,
+   "You’ve got a point. Which ones have you seen?",
+   "你说得有道理。你看过哪些？"
+  ],
+  [
+   1,
+   "Oh, I binged one the other night where total strangers get engaged without ever seeing each other. I couldn’t believe what they were doing on camera.",
+   "哦，前几天晚上我一口气刷完一档节目，里面完全陌生的人在没见过面的情况下就订婚。我简直不敢相信他们在镜头前做的事。"
+  ],
+  [
+   0,
+   "You’re kidding. How weird!",
+   "你不是开玩笑吧。太怪了！"
+  ],
+  [
+   1,
+   "What really gets me is that nobody seems embarrassed. Stuff that used to be private is now out there for the whole country to watch.",
+   "真正让我吃惊的是，似乎没人觉得尴尬。过去属于隐私的事，现在全国人都能看。"
+  ],
+  [
+   0,
+   "You can say that again. I don’t watch them myself. I think they’re a waste of time. People air their dirty laundry just to get clicks, and half of it is scripted anyway. You have to read between the lines.",
+   "你说得太对了。我自己就不看。我觉得浪费时间。人们为了流量把家丑摊开来，而且一半都是编好的剧本。你得读出弦外之音。"
+  ],
+  [
+   1,
+   "It’s crazy how much social media drives it. A clip goes viral, and suddenly everyone’s talking about it.",
+   "社交媒体的推动作用大得惊人。一段视频走红，突然人人都在谈论。"
+  ],
+  [
+   0,
+   "Exactly. And it’s not just TV. These days, if you’re caught up in some bizarre story, a streaming service will be calling you for the rights to a docuseries!",
+   "没错。而且不只是电视。如今，只要你卷入某个离奇的事件，流媒体平台就会打电话来买纪录片系列的版权！"
+  ],
+  [
+   1,
+   "Only in America! It’s a dog-eat-dog world on those shows. But I guess that’s why American shows are so popular abroad. Every day feels like a circus here.",
+   "只有在美国才有！那些节目里是弱肉强食的世界。不过我想这就是美国节目在国外这么受欢迎的原因。在这里每一天都像一场马戏。"
+  ],
+  [
+   0,
+   "Ha, true. I’ll admit I’ve lost whole weekends to true-crime podcasts.",
+   "哈，没错。我承认我有好几个周末都耗在犯罪纪实播客上了。"
+  ],
+  [
+   1,
+   "Wait, you just said that stuff’s a waste of time!",
+   "等等，你刚才不是说那些东西是浪费时间吗！"
+  ],
+  [
+   0,
+   "That’s different. Okay, busted. It’s my guilty pleasure.",
+   "那不一样。好吧，被你抓到了。这是我的罪恶快感。"
+  ],
+  [
+   1,
+   "Ha! So what do you want to do tonight? Want to catch a movie?",
+   "哈！那今晚你想干什么？去看场电影？"
+  ],
+  [
+   0,
+   "Sure, what do you have in mind?",
+   "好啊，你想看什么？"
+  ],
+  [
+   1,
+   "No idea. Anything but a reality show!",
+   "不知道。只要不是真人秀就行！"
+  ],
+  [
+   0,
+   "Deal.",
+   "一言为定。"
+  ]
+ ],
+ "pts": [
+  [
+   "nowhere near as many",
+   "远没有那么多"
+  ],
+  [
+   "What really gets me",
+   "真正让我受不了／吃惊的是"
+  ],
+  [
+   "air their dirty laundry",
+   "家丑外扬"
+  ]
+ ],
+ "source": {
+  "no": 208,
+  "file": "tvtalksh.doc",
+  "author": "肖恩·霍利、隋刚",
+  "keywords": [
+   "giving opinions",
+   "dialogue",
+   "talk show"
+  ]
+ },
+ "zh_status": "approved",
+ "keys": [
+  [
+   "nowhere near as many",
+   "远没有那么多"
+  ],
+  [
+   "What really gets me",
+   "真正让我受不了／吃惊的是"
+  ],
+  [
+   "air their dirty laundry",
+   "家丑外扬"
+  ],
+  [
+   "busted",
+   "被抓包了"
+  ]
+ ],
+ "qa_flags": [
+  "rewritten",
+  "woven-528"
+ ],
+ "src528": [
+  457,
+  419
+ ]
+}

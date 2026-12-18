@@ -1,0 +1,111 @@
+{
+ "id": "n101a",
+ "level": 1,
+ "topic": "T06",
+ "subtopic": "6.3",
+ "format": "conv",
+ "title": "Asking for Directions (1)",
+ "zh": "问路（1）",
+ "names": [
+  "A",
+  "B"
+ ],
+ "about": "There are five short dialogues for asking for and giving directions to a certain room.",
+ "tip": "Play once with English hidden. Then role-play in pairs and swap roles.",
+ "lines": [
+  [
+   0,
+   "Excuse me, do you have a moment? Could you tell me the way to Mr. Thompson's office, please?",
+   "打扰一下，您有空吗？请问去汤普森先生的办公室怎么走？"
+  ],
+  [
+   1,
+   "Mr. Thompson? Um, hang on, let me think. I think he's on the fifth floor. Yeah, room 664.",
+   "汤普森先生？嗯，等一下，让我想想。我想他在五楼。对，664室。"
+  ],
+  [
+   0,
+   "Sorry, how do I get up there? I'm pressed for time.",
+   "抱歉，我怎么上去？我时间很紧。"
+  ],
+  [
+   1,
+   "Take the elevator to the fifth floor and walk down the corridor to the end. Turn left, and it's the last door on the right.",
+   "乘电梯到五楼，沿走廊走到尽头。向左拐，右边最后一扇门就是。"
+  ],
+  [
+   0,
+   "Got it. So it's left at the end, last door on the right.",
+   "明白了。就是到尽头左拐，右边最后一扇门。"
+  ],
+  [
+   1,
+   "That's it. You can't miss it.",
+   "对。你一眼就能找到。"
+  ],
+  [
+   0,
+   "Thanks very much. You've been a big help.",
+   "非常感谢。你帮了大忙。"
+  ],
+  [
+   1,
+   "Anytime.",
+   "随时乐意帮忙。"
+  ]
+ ],
+ "pts": [
+  [
+   "Could you tell me the way to",
+   "请问去……怎么走"
+  ],
+  [
+   "Take the elevator to",
+   "乘电梯到"
+  ],
+  [
+   "walk down the corridor to the end",
+   "沿走廊走到尽头"
+  ]
+ ],
+ "source": {
+  "no": 101,
+  "file": "direction.doc",
+  "author": "严诚忠、朱妙南 编",
+  "keywords": [
+   "speaking",
+   "asking for directions",
+   "dialogue"
+  ]
+ },
+ "zh_status": "approved",
+ "keys": [
+  [
+   "Could you tell me the way to",
+   "请问去……怎么走"
+  ],
+  [
+   "Take the elevator to",
+   "乘电梯到"
+  ],
+  [
+   "walk down the corridor to the end",
+   "沿走廊走到尽头"
+  ],
+  [
+   "the last door on the right",
+   "右边最后一扇门"
+  ],
+  [
+   "You've been a big help.",
+   "你帮了大忙。"
+  ]
+ ],
+ "qa_flags": [
+  "rewritten",
+  "woven-528"
+ ],
+ "src528": [
+  93
+ ]
+}

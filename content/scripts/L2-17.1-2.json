@@ -1,0 +1,146 @@
+{
+ "id": "L2-17.1-2",
+ "level": 2,
+ "topic": "T17",
+ "subtopic": "17.1",
+ "format": "conv",
+ "title": "A Rainy Morning Commute",
+ "zh": "下雨天的上班路",
+ "names": [
+  "Hector",
+  "Janice"
+ ],
+ "about": "Two neighbors chat on the sidewalk about the commute to work on a day when everything went wrong.",
+ "tip": "Notice how each speaker reacts with short comments like \"Ugh\" and \"That's rough.\" Practice these reactions so your listening sounds natural.",
+ "lines": [
+  [
+   0,
+   "Janice! You look soaked. Did you walk to the station?",
+   "Janice!你全湿透了。你是走到车站的吗?"
+  ],
+  [
+   1,
+   "Don't even ask. My umbrella flipped inside out in the wind, and I just gave up and ran.",
+   "别提了。我的伞被风吹翻了,我干脆不管了,跑过来的。"
+  ],
+  [
+   0,
+   "Ugh, that's rough. I had a bad morning too. My alarm didn't go off.",
+   "唉,真够惨的。我今天早上也不顺。我的闹钟没响。"
+  ],
+  [
+   1,
+   "Seriously? So how did you get here on time?",
+   "真的吗?那你怎么准时到的?"
+  ],
+  [
+   0,
+   "Uh, I didn't. I skipped breakfast, threw on yesterday's shirt, and jumped in an Uber. Twenty-eight dollars, because of the surge pricing.",
+   "呃，我没准时。我没吃早饭,抓起昨天的衬衫穿上,就叫了辆优步。因为动态加价,花了二十八美元。"
+  ],
+  [
+   1,
+   "Twenty-eight? Wow. For that price you could've had a nice dinner.",
+   "二十八?哇。那个价钱你都能吃顿像样的晚餐了。"
+  ],
+  [
+   0,
+   "Tell me about it. And then the driver took the wrong exit, so we sat in traffic for forty minutes.",
+   "可不是嘛。然后司机还下错了出口,我们在路上堵了四十分钟。"
+  ],
+  [
+   1,
+   "That's the last straw! What did you do?",
+   "这真是让人忍无可忍!你怎么办的?"
+  ],
+  [
+   0,
+   "Well, what could I do? I just accepted it. I took a deep breath, put on some music, and told myself, \"It could be worse.\"",
+   "嗯，我能怎么办？我只能接受。我深吸一口气，放上音乐，告诉自己：“可能更糟。”"
+  ],
+  [
+   1,
+   "When it rains, it pours, huh? Still, that's a good attitude. Honestly, after my umbrella, I'm just glad my phone didn't get wet.",
+   "屋漏偏逢连夜雨，是吧？不过你这态度不错。说真的，我的伞坏了之后，我只庆幸手机没湿。"
+  ],
+  [
+   0,
+   "Come on, let's take a break and have some coffee. I'm buying.",
+   "走吧，我们休息一下，喝杯咖啡。我请客。"
+  ],
+  [
+   1,
+   "Oh, you don't have to do that. I've already complained enough this morning.",
+   "哦,你不用这样。我今早已经抱怨够多了。"
+  ],
+  [
+   0,
+   "Don't be silly. A hot drink is exactly what we both need right now.",
+   "别傻了。我们俩现在最需要的就是一杯热饮。"
+  ],
+  [
+   1,
+   "You're a lifesaver, Hector. I owe you one.",
+   "你真是救星,Hector。我欠你一次。"
+  ]
+ ],
+ "pts": [
+  [
+   "That's the last straw!",
+   "这真是让人忍无可忍！"
+  ],
+  [
+   "Don't even ask.",
+   "别提了。"
+  ],
+  [
+   "that's rough",
+   "真够惨的"
+  ]
+ ],
+ "source": {
+  "no": null,
+  "file": "Claude AI original",
+  "author": "Claude AI",
+  "keywords": [
+   "commute",
+   "bad day",
+   "rain",
+   "traffic"
+  ]
+ },
+ "zh_status": "approved",
+ "keys": [
+  [
+   "Don't even ask.",
+   "别提了。"
+  ],
+  [
+   "that's rough",
+   "真够惨的"
+  ],
+  [
+   "My alarm didn't go off.",
+   "我的闹钟没响。"
+  ],
+  [
+   "That's the last straw!",
+   "这真是让人忍无可忍！"
+  ],
+  [
+   "It could be worse.",
+   "可能更糟。"
+  ],
+  [
+   "Don't be silly.",
+   "别傻了。"
+  ]
+ ],
+ "src528": [
+  430,
+  499
+ ],
+ "qa_flags": [
+  "woven-528"
+ ]
+}

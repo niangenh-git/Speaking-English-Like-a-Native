@@ -1,0 +1,185 @@
+{
+ "id": "L3-A16.2-2",
+ "level": 3,
+ "topic": "A16",
+ "subtopic": "A16.2",
+ "format": "discuss",
+ "title": "The Four-Day Week Debate",
+ "zh": "四天工作制小组讨论",
+ "names": [
+  "Julian Pierce",
+  "Tasha Brooks",
+  "Wei Zhang",
+  "Dr. Roth"
+ ],
+ "about": "On a business podcast recorded in front of a live audience, host Julian Pierce moderates a debate about the four-day work week. Tasha Brooks runs a small agency, Wei Zhang manages a factory, and Dr. Roth studies work patterns.",
+ "tip": "Notice how each panelist claims the floor politely and gives a short answer with one number or example. Try 'Quick point on that...' to jump in without sounding rude.",
+ "lines": [
+  [
+   0,
+   "Welcome back. Our topic: the four-day work week. Tasha, you've run one for two years. Is it working?",
+   "欢迎回来。我们的话题：四天工作制。Tasha，你已经实行了两年。有效吗？"
+  ],
+  [
+   1,
+   "It is, Julian, and I was skeptical. Revenue is up eight percent, and we've cut resignations by more than half. People come back on Monday actually rested.",
+   "有效，Julian，而且我原本是怀疑的。收入增长了百分之八，辞职人数减少了一半多。人们周一回来时是真正休息好了的。"
+  ],
+  [
+   2,
+   "With respect, that works for an office of twenty. In my plant, the machines run five days, and someone has to be there. A four-day week for us means hiring more people.",
+   "恕我直言，这对二十人的办公室行得通。在我的工厂，机器要运转五天，必须有人在场。对我们来说，四天工作制意味着要多雇人。"
+  ],
+  [
+   0,
+   "Wei, how much more would that cost?",
+   "Wei，那会多花多少成本？"
+  ],
+  [
+   2,
+   "Our estimate is eleven percent in labor costs. That's real money.",
+   "我们的估算是人工成本增加百分之十一。这可是实实在在的钱。"
+  ],
+  [
+   3,
+   "Quick point on that. The research suggests the picture is more nuanced. In manufacturing trials, firms that rotated shifts rather than closing a day kept output stable, and absenteeism fell enough to offset part of the cost.",
+   "就此说一点。研究表明实际情况更复杂。在制造业试点中，采用轮班而不是整天停工的企业保持了产量稳定，而缺勤率下降足以抵消一部分成本。"
+  ],
+  [
+   2,
+   "Offset part of it. Not all.",
+   "只是抵消一部分，不是全部。"
+  ],
+  [
+   3,
+   "Agreed, not all. I'd call it a trade-off, not a free lunch.",
+   "同意，不是全部。我会称之为权衡，而不是免费午餐。"
+  ],
+  [
+   1,
+   "Building on Dr. Roth's point, the free-lunch idea is where this debate goes wrong. We didn't just remove a day. We removed about a third of our meetings, too. The gain came from redesigning work, not from the calendar alone.",
+   "顺着 Roth 博士的观点，免费午餐的想法正是这场争论的误区。我们不是简单地少了一天，我们还砍掉了大约三分之一的会议。收益来自重新设计工作，而不只是日历的改变。"
+  ],
+  [
+   0,
+   "That's a useful distinction. Wei, would you try a pilot?",
+   "这是个有用的区分。Wei，你愿意试点吗？"
+  ],
+  [
+   2,
+   "Possibly, in one department, for six months, with clear metrics. I won't bet the farm.",
+   "可能会，在一个部门试六个月，设定明确的指标。我不会孤注一掷，押上整个工厂。"
+  ],
+  [
+   0,
+   "Dr. Roth, what should those metrics be?",
+   "Roth 博士，这些指标应该是什么？"
+  ],
+  [
+   3,
+   "Output per hour, quality defects, and employee-reported burnout. Three measures, reviewed at three and six months.",
+   "每小时产出、质量缺陷和员工自报的倦怠程度。三项指标，在三个月和六个月时评估。"
+  ],
+  [
+   1,
+   "Let me add one more: customer satisfaction. Ours managed to stay flat, which told us clients weren't paying a price.",
+   "我再补充一项：客户满意度。我们的客户满意度保持持平，这说明客户并没有付出代价。"
+  ],
+  [
+   0,
+   "We're nearly out of time. Last round, one sentence each: who should try this first?",
+   "时间不多了。最后一轮，每人一句：谁应该先试？"
+  ],
+  [
+   3,
+   "Teams with measurable outputs.",
+   "产出可衡量的团队。"
+  ],
+  [
+   1,
+   "Any team willing to cut meetings.",
+   "任何愿意砍掉会议的团队。"
+  ],
+  [
+   2,
+   "Anyone who can afford to run a trial honestly.",
+   "任何有能力认真做试验的人。"
+  ],
+  [
+   1,
+   "If I may add a closing thought: whatever you choose, tell your staff why. People accept a trial far better than a surprise.",
+   "如果可以，我想补充一个结束语：无论你怎么选择，都要告诉员工原因。人们对试点的接受度远高于对突然变化的接受度。"
+  ],
+  [
+   0,
+   "A good note to end on. Dr. Roth, anything to add before we go?",
+   "这是个很好的收尾。Roth 博士，在我们结束之前还有补充吗？"
+  ],
+  [
+   3,
+   "Only that evidence beats opinion. Run the trial, publish the numbers, and let them argue for you.",
+   "只想说证据胜过意见。做试验，公布数字，让数字替你说话。"
+  ],
+  [
+   0,
+   "Thank you all. That's a wrap.",
+   "谢谢大家。到此为止。"
+  ]
+ ],
+ "pts": [
+  [
+   "bet the farm",
+   "孤注一掷;押上全部家当",
+   ""
+  ],
+  [
+   "That's a wrap.",
+   "到此结束;收工(口语)",
+   ""
+  ],
+  [
+   "offset (part of the cost)",
+   "抵消(部分成本)",
+   ""
+  ]
+ ],
+ "source": {
+  "no": null,
+  "file": "Claude AI original",
+  "author": "Claude AI",
+  "keywords": [
+   "panel",
+   "four-day week",
+   "turn-taking",
+   "debate"
+  ]
+ },
+ "zh_status": "approved",
+ "keys": [
+  [
+   "offset (part of the cost)",
+   "抵消(部分成本)",
+   ""
+  ],
+  [
+   "bet the farm",
+   "孤注一掷;押上全部家当",
+   ""
+  ],
+  [
+   "stay flat",
+   "保持不变;持平",
+   ""
+  ],
+  [
+   "more nuanced",
+   "更细致微妙;并非非黑即白",
+   ""
+  ],
+  [
+   "That's a wrap.",
+   "到此结束;收工(口语)",
+   ""
+  ]
+ ]
+}

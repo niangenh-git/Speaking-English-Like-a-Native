@@ -1,0 +1,110 @@
+{
+ "id": "L3-A7.1-1",
+ "level": 3,
+ "topic": "A07",
+ "subtopic": "A7.1",
+ "format": "speech",
+ "title": "Briefing on Sunlight Reflection",
+ "zh": "关于反射阳光技术的简报",
+ "names": [
+  "Dr. Rhea Castellano"
+ ],
+ "about": "A climate scientist briefs a state legislative committee on stratospheric aerosol injection, an unproven idea for cooling the planet.",
+ "tip": "Say the probability phrases slowly and with the number attached: 'likely, roughly two in three.' Practice marking confidence aloud: 'high confidence' versus 'low confidence'.",
+ "lines": [
+  [
+   0,
+   "Thank you, Chair. I'll keep this to ten minutes and separate three things throughout: what we know, what we think is likely, and what we simply don't know. Please stop me if the distinction gets blurry. The idea is called stratospheric aerosol injection. Aircraft would release fine reflective particles high in the atmosphere to bounce a small fraction of sunlight back to space. The cooling mechanism itself is well established. Large volcanic eruptions have done it naturally.",
+   "谢谢主席。我将把时间控制在十分钟内，并且始终区分三件事：我们知道什么，我们认为什么可能发生，以及我们完全不知道什么。如果这种区分变得模糊，请随时打断我。这个想法叫平流层气溶胶注入。飞机将在高空释放细小的反光颗粒，把一小部分阳光反射回太空。降温的机制本身是成熟的，大型火山喷发就曾自然地做到过。"
+  ],
+  [
+   0,
+   "What we know with high confidence is that it would lower global average temperature. It is very likely, meaning above ninety percent in our terminology, that it would do so within a few years of starting. What's more uncertain is the regional picture. It's likely, roughly two in three, that rainfall patterns would shift in some monsoon regions, but our models disagree on where and by how much. Here my confidence is low, and I'd be misleading you if I gave a single number.",
+   "我们有高度把握的是，它会降低全球平均气温。非常可能，也就是按我们的术语超过百分之九十，在启动后几年内就能做到。更不确定的是区域层面。降雨格局很可能，大约三分之二的概率，会在一些季风区发生变化，但我们的模型对于变化的地点和幅度并不一致。这方面我的把握很低，如果我只给出一个数字，就是在误导你们。"
+  ],
+  [
+   0,
+   "There's also the termination problem. If the program started and then stopped abruptly, temperatures could rebound quickly, perhaps within a decade. That is a serious risk, though it depends on assumptions about warming rates that carry a wide range. And it doesn't address ocean acidification. Carbon dioxide would keep building up in the water. So this is, at best, a way to buy time, not a substitute for cutting emissions.",
+   "还有终止问题。如果项目启动后又突然中断，气温可能迅速反弹，也许在十年之内。这是个严重的风险，不过它取决于对升温速度的假设，而这些假设的范围很宽。而且它不能解决海洋酸化。二氧化碳仍会在海水中积累。所以它充其量是争取时间的办法，而不能替代减排。"
+  ],
+  [
+   0,
+   "Now to the policy question, which is where reasonable people disagree. The precautionary view says: when an intervention could affect the whole planet in ways we can't reverse, the burden of proof belongs to those proposing it. In its strongest form, the worry is that the cure is worse than the disease. The opposing view deserves its strongest form. Climate impacts are already hurting people, and delay is not neutral. If research is blocked, we may face a crisis decision later with no data at all. On that view, careful study is itself the cautious option.",
+   "现在谈政策问题，这是理性的人会产生分歧的地方。预防原则的观点是：当一项干预可能以我们无法逆转的方式影响整个地球时，举证责任在提出者一方。最强的表述是担心治疗比疾病更糟。对立的观点值得以最强的形式来陈述。气候影响已经在伤害人们，拖延并非中立。如果研究被阻止，将来我们可能在危机中做决定，却一点数据都没有。按这种观点，审慎的研究本身才是谨慎的选择。"
+  ],
+  [
+   0,
+   "My own assessment, with moderate confidence, is that small outdoor experiments with strict monitoring are defensible, while deployment is not, at least not now. But I'm offering you a judgment, not a finding, and I want to be clear about the difference. There's also a governance question no model can answer. Who decides, if one country's actions change another's rainfall? The science is uncertain, but the politics are, if anything, less certain.",
+   "我自己的评估，把握程度中等，是带有严格监测的小规模户外实验有其合理性，而实际部署则没有，至少现在没有。但我提供给你们的是一个判断，而不是一项研究发现，我想把这种区别说清楚。还有一个任何模型都回答不了的治理问题。如果一个国家的行动改变了另一个国家的降雨，由谁来决定？科学是不确定的，但政治上的不确定性只多不少。"
+  ],
+  [
+   0,
+   "So, three recommendations. Fund transparent research with independent oversight. Establish a public registry of any outdoor experiments. And pair every dollar of this research with commitments to emission cuts, so it can't become an excuse. I'll close with Richard Feynman's warning: the first principle is that you must not fool yourself, and you are the easiest person to fool. I'm happy to take questions, and if I don't know the answer, I'll say so, and tell you how we might find out.",
+   "因此，我提三项建议。资助有独立监督的透明研究。对任何户外实验建立公开登记制度。并且每一笔这类研究经费都要与减排承诺挂钩，以免它变成借口。最后引用理查德·费曼的警告：第一原则是不能欺骗自己，而你恰恰是最容易被骗的人。我很乐意回答问题。如果我不知道答案，我会直说，并告诉你们如何去查明。"
+  ]
+ ],
+ "pts": [
+  [
+   "buy time",
+   "争取时间",
+   ""
+  ],
+  [
+   "the burden of proof",
+   "举证责任",
+   ""
+  ],
+  [
+   "The cure is worse than the disease.",
+   "治疗比疾病更糟（补救办法后果更坏）",
+   ""
+  ],
+  [
+   "The first principle is that you must not fool yourself, and you are the easiest person to fool.",
+   "第一原则是不能欺骗自己，而你恰恰是最容易被骗的人",
+   "Richard Feynman"
+  ]
+ ],
+ "source": {
+  "no": null,
+  "file": "Claude AI original",
+  "author": "Claude AI",
+  "keywords": [
+   "probability",
+   "climate",
+   "precaution",
+   "briefing",
+   "uncertainty"
+  ]
+ },
+ "zh_status": "approved",
+ "keys": [
+  [
+   "buy time",
+   "争取时间",
+   ""
+  ],
+  [
+   "the burden of proof",
+   "举证责任",
+   ""
+  ],
+  [
+   "at best",
+   "至多，充其量",
+   ""
+  ],
+  [
+   "The cure is worse than the disease.",
+   "治疗比疾病更糟（补救办法后果更坏）",
+   ""
+  ],
+  [
+   "The first principle is that you must not fool yourself, and you are the easiest person to fool.",
+   "第一原则是不能欺骗自己，而你恰恰是最容易被骗的人",
+   "Richard Feynman"
+  ]
+ ],
+ "voice": "f",
+ "para": true
+}

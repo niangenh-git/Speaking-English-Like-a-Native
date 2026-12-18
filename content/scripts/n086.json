@@ -1,0 +1,246 @@
+{
+ "id": "n086",
+ "level": 2,
+ "topic": "T05",
+ "subtopic": "5.2",
+ "format": "conv",
+ "title": "Moving into an apartment",
+ "zh": "搬进公寓",
+ "names": [
+  "Man",
+  "Woman"
+ ],
+ "about": "A young couple is moving into an apartment. They have to arrange each piece of their furniture in a proper position.",
+ "tip": "Play once with English hidden. Then role-play in pairs and swap roles.",
+ "lines": [
+  [
+   0,
+   "Gee, I don't remember it being this small. I thought the room was a lot bigger.",
+   "天哪，我不记得它这么小。我以为房间要大得多。"
+  ],
+  [
+   1,
+   "Me too. But it'll be okay once we get the furniture in. Look, how about we put the armchairs in front of the fireplace?",
+   "我也是。不过等我们把家具搬进来就好了。你看，我们把扶手椅放在壁炉前面怎么样？"
+  ],
+  [
+   0,
+   "Yeah. Maybe we should decide where the bed goes first. It is the largest piece of furniture after all.",
+   "好。也许我们应该先决定床放哪儿。毕竟它是最大的家具。"
+  ],
+  [
+   1,
+   "Right. How about we put the bed behind the door as you come in?",
+   "对。我们把床放在进门后门后面怎么样？"
+  ],
+  [
+   0,
+   "That’s a good idea. Uh, we can put the bed in the corner.",
+   "好主意。嗯，我们可以把床放在角落里。"
+  ],
+  [
+   1,
+   "Okay. Sounds good. Now what's next?",
+   "好的。听起来不错。接下来呢？"
+  ],
+  [
+   0,
+   "Well, how about the dresser?",
+   "嗯，梳妆台怎么样？"
+  ],
+  [
+   1,
+   "How about we put it across from the fireplace, in the corner next to the closet? I'll move it there now. Could you grab the other end?",
+   "我们把它放在壁炉对面、衣柜旁边的角落怎么样？我现在就搬过去。你能抓住另一头吗？"
+  ],
+  [
+   0,
+   "Why don't you move it? I'll just watch.",
+   "你自己搬不行吗？我看着就行。"
+  ],
+  [
+   1,
+   "Oh yeah, right. Come on! Lift! Don't scratch the floor.",
+   "哦，好吧。来吧！抬！别刮坏地板。"
+  ],
+  [
+   0,
+   "Okay, but it’s heavy.",
+   "好吧，可是它好重。"
+  ],
+  [
+   1,
+   "What's in it? I thought you were supposed to empty the drawers.",
+   "里面有什么？我以为你应该把抽屉清空的。"
+  ],
+  [
+   0,
+   "Sorry, it slipped my mind this morning.",
+   "抱歉，我今天早上忘了。"
+  ],
+  [
+   1,
+   "Oh, you didn't get around to it...",
+   "哦，你没来得及弄……"
+  ],
+  [
+   0,
+   "No, no…",
+   "不，不……"
+  ],
+  [
+   1,
+   "Let me see. How does that look?",
+   "让我看看。这样看起来怎么样？"
+  ],
+  [
+   0,
+   "It looks good.",
+   "看起来不错。"
+  ],
+  [
+   1,
+   "Hmm. Now where do you want your desk?",
+   "嗯。现在你想把书桌放哪儿？"
+  ],
+  [
+   0,
+   "Well, how about in the far corner between the two windows? I mean I need lots of light.",
+   "嗯，放在远处两扇窗之间的那个角落怎么样？我是说我需要很多光线。"
+  ],
+  [
+   1,
+   "Do you think it will fit there?",
+   "你觉得放得下吗？"
+  ],
+  [
+   0,
+   "Well, it will probably fit if ... we can put it diagonally",
+   "嗯，如果……我们斜着放的话，大概放得下。"
+  ],
+  [
+   1,
+   "Oh, good idea. And then the chair can have its back to the fireplace. Yeah, I can leave it there. All right. What about the bookcase?",
+   "哦，好主意。然后椅子背对着壁炉。是的，我可以把它留在那儿。好了。书柜呢？"
+  ],
+  [
+   0,
+   "Well, how about on the far wall between those two windows, I guess. So it will be right near the desk.",
+   "嗯，我想放在那面远墙上、那两扇窗之间怎么样。这样就在书桌旁边了。"
+  ],
+  [
+   1,
+   "Yeah, yeah. Good idea. Where do you think the TV should go?",
+   "是的，是的。好主意。你觉得电视该放哪儿？"
+  ],
+  [
+   0,
+   "How about in the corner to the left of the fireplace? That way we can watch it from the armchairs. And we can put the speaker next to the TV.",
+   "放在壁炉左边的角落怎么样？这样我们从扶手椅上就能看。还可以把音箱放在电视旁边。"
+  ],
+  [
+   1,
+   "Terrific! Now let me see what else is there?",
+   "太棒了！现在让我看看还有什么？"
+  ],
+  [
+   0,
+   "Well, there’s the table lamp.",
+   "嗯，还有台灯。"
+  ],
+  [
+   1,
+   "Well, the table lamp should go on top of the dresser. Hold on a minute. I'm trying to find an outlet. You know, that really looks nice.",
+   "嗯，台灯应该放在梳妆台上。等一下。我在找插座。你知道，这看起来真不错。"
+  ],
+  [
+   0,
+   "Hmm, looking at the desk though, I think I may need some more light to work. Well, I can buy a desk lamp.",
+   "嗯，不过看着书桌，我想我工作时可能需要更多光线。嗯，我可以买一盏台灯。"
+  ],
+  [
+   1,
+   "Good idea! You know, the place really looks good.",
+   "好主意！你知道，这地方看起来真不错。"
+  ],
+  [
+   0,
+   "Yeah.",
+   "是啊。"
+  ],
+  [
+   1,
+   "Do you want to put your books in the bookcase now?",
+   "你现在想把书放进书柜吗？"
+  ],
+  [
+   0,
+   "Let's wait on that. I'm starving, so let's grab lunch first.",
+   "先不急。我饿坏了，我们先去吃午饭吧。"
+  ]
+ ],
+ "pts": [
+  [
+   "after all",
+   "毕竟"
+  ],
+  [
+   "I don't remember it being this small",
+   "我不记得它这么小"
+  ],
+  [
+   "once we get the furniture in",
+   "一旦把家具搬进来"
+  ]
+ ],
+ "source": {
+  "no": 86,
+  "file": "oral-pls-26.doc",
+  "author": "何福胜",
+  "keywords": [
+   "speaking",
+   "dialogue",
+   "accommodation",
+   "furniture",
+   "apartment"
+  ]
+ },
+ "zh_status": "approved",
+ "keys": [
+  [
+   "I don't remember it being this small",
+   "我不记得它这么小"
+  ],
+  [
+   "once we get the furniture in",
+   "一旦把家具搬进来"
+  ],
+  [
+   "how about we put",
+   "我们把……放在……怎么样"
+  ],
+  [
+   "after all",
+   "毕竟"
+  ],
+  [
+   "across from",
+   "在……对面"
+  ],
+  [
+   "supposed to",
+   "应该"
+  ],
+  [
+   "Hold on a minute.",
+   "等一下。"
+  ]
+ ],
+ "qa_flags": [
+  "dated-modernized",
+  "woven-528"
+ ],
+ "src528": [
+  59
+ ]
+}

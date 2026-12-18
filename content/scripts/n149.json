@@ -1,0 +1,125 @@
+{
+ "id": "n149",
+ "level": 1,
+ "topic": "T09",
+ "subtopic": "9.1",
+ "format": "conv",
+ "title": "Preparing a Speech",
+ "zh": "准备演讲",
+ "names": [
+  "A",
+  "B"
+ ],
+ "about": "Two students talk about tomorrow's class discussion. One is nervous about speaking in public, while the other plans to speak from a short outline about his own experience learning English.",
+ "tip": "Play once with English hidden. Then role-play in pairs and swap roles.",
+ "lines": [
+  [
+   0,
+   "Um, I'm giving the main talk in tomorrow morning's class discussion. I'm a little nervous, to be honest.",
+   "嗯，我明天上午的课堂讨论要做主讲。说实话，我有点紧张。"
+  ],
+  [
+   1,
+   "Oh, I hate getting up in front of an audience. I always forget what to say, and I never know what to do with my hands. I'm not good at speaking off the cuff.",
+   "哦，我讨厌站在听众面前。我总是忘词，也不知道手该往哪放。我不擅长即兴发言。"
+  ],
+  [
+   0,
+   "Oh, it's not that bad. Just try to stay calm. You might freeze up for a second, but once you get started, you just carry on with what you've prepared, and it usually goes fine.",
+   "哦，没那么糟。尽量保持冷静就好。你可能会卡壳一秒钟，但一开始说，就接着讲你准备好的内容，通常都会很顺利。"
+  ],
+  [
+   1,
+   "Yeah. I could learn something from you, you know, your self-confidence. By the way, how have you prepared?",
+   "是啊。我真该向你学学，你知道的，你的自信。对了，你是怎么准备的？"
+  ],
+  [
+   0,
+   "Not very well, I'm afraid. I didn't write out the whole speech, just a rough outline of about eighty words.",
+   "恐怕准备得不太好。我没把整篇讲稿写出来，只写了一份大约八十个词的粗略提纲。"
+  ],
+  [
+   1,
+   "Are you sure you can pull it off with just a rough outline of the main ideas?",
+   "你确定只靠一份大纲就能讲好吗？"
+  ],
+  [
+   0,
+   "Pretty sure. It's about my own experience learning spoken English, so I know the topic inside out, and I'm talking to my classmates. I'm not worried about that. The real challenge is how to structure it so it flows.",
+   "差不多吧。讲的是我自己学英语口语的经历，这个话题我了如指掌，听众又是同学，我不担心这个。真正的难点是怎么组织结构，让它讲起来流畅。"
+  ],
+  [
+   1,
+   "You're amazing! Good luck tomorrow. I bet you'll knock 'em dead!",
+   "你真厉害！明天祝你好运。我敢说你会惊艳全场！"
+  ],
+  [
+   0,
+   "Thanks! Keep your fingers crossed.",
+   "谢谢！祝我好运吧。"
+  ]
+ ],
+ "pts": [
+  [
+   "freeze up",
+   "僵住；卡壳"
+  ],
+  [
+   "rough outline",
+   "大致提纲"
+  ],
+  [
+   "pull it off",
+   "成功办到"
+  ],
+  [
+   "inside out",
+   "熟知透彻"
+  ]
+ ],
+ "source": {
+  "no": 149,
+  "file": "speech.doc",
+  "author": "严诚忠、朱妙南 编",
+  "keywords": [
+   "giving opinions",
+   "dialogue",
+   "speech"
+  ]
+ },
+ "zh_status": "approved",
+ "keys": [
+  [
+   "getting up in front of an audience",
+   "当众上台讲话"
+  ],
+  [
+   "freeze up",
+   "僵住；卡壳"
+  ],
+  [
+   "rough outline",
+   "大致提纲"
+  ],
+  [
+   "pull it off",
+   "成功办到"
+  ],
+  [
+   "inside out",
+   "熟知透彻"
+  ],
+  [
+   "knock 'em dead",
+   "大获成功，让人叹服"
+  ]
+ ],
+ "qa_flags": [
+  "rewritten",
+  "woven-528"
+ ],
+ "src528": [
+  334,
+  262
+ ]
+}

@@ -1,0 +1,134 @@
+{
+ "id": "L1-14.3-2",
+ "level": 1,
+ "topic": "T14",
+ "subtopic": "14.3",
+ "format": "conv",
+ "title": "What Makes You Happy?",
+ "zh": "什么让你快乐",
+ "names": [
+  "Rita",
+  "Paul"
+ ],
+ "about": "Two coworkers are eating lunch on a break. They talk about what matters most in life.",
+ "tip": "Practice asking 'What matters most to you?' and answering with 'For me,...'. Use a warm, relaxed tone, like talking with a friend.",
+ "lines": [
+  [
+   0,
+   "Paul, you look happy today. What's going on?",
+   "保罗，你今天看起来很开心。怎么了？"
+  ],
+  [
+   1,
+   "Nothing special. I took a walk with my dog this morning. The sun was out.",
+   "没什么特别的。今天早上我带狗散了步。出了太阳。"
+  ],
+  [
+   0,
+   "That's nice. Small things can make a day good.",
+   "真好。小事就能让一天变好。"
+  ],
+  [
+   1,
+   "Yes. What matters most to you, Rita?",
+   "是啊。丽塔，对你来说什么最重要？"
+  ],
+  [
+   0,
+   "Um, for me, it's family. I FaceTime my mom every Sunday.",
+   "嗯，对我来说是家人。我每个星期天都和妈妈视频通话。"
+  ],
+  [
+   1,
+   "That's lovely. I think time with people is better than a big salary.",
+   "真好。我觉得和人相处的时间比高薪更好。"
+  ],
+  [
+   0,
+   "I agree, but we still need money to live.",
+   "我同意，不过我们还是要有钱才能生活。"
+  ],
+  [
+   1,
+   "Uh, true. Just enough is fine for me. I don't need a big house.",
+   "呃，没错。对我来说够用就行。我不需要大房子。"
+  ],
+  [
+   0,
+   "My grandmother says, \"Health is wealth.\"",
+   "我奶奶说：“健康就是财富。”"
+  ],
+  [
+   1,
+   "She is a wise woman. Let's go for a walk after lunch.",
+   "她是个有智慧的人。午饭后我们去散散步吧。"
+  ],
+  [
+   0,
+   "Good idea. We should slow down and enjoy little things more often. Park or river? You choose.",
+   "好主意。我们应该多放慢脚步，享受小事。公园还是河边？你来选。"
+  ],
+  [
+   1,
+   "River. And maybe an ice cream. Life is short!",
+   "去河边。也许再来个冰淇淋。人生苦短！"
+  ]
+ ],
+ "pts": [
+  [
+   "What's going on?",
+   "怎么了？"
+  ],
+  [
+   "Health is wealth.",
+   "健康就是财富。"
+  ],
+  [
+   "Life is short!",
+   "人生苦短！"
+  ]
+ ],
+ "source": {
+  "no": null,
+  "file": "Claude AI original",
+  "author": "Claude AI",
+  "keywords": [
+   "values",
+   "happiness",
+   "family",
+   "health"
+  ]
+ },
+ "zh_status": "approved",
+ "keys": [
+  [
+   "What's going on?",
+   "怎么了？"
+  ],
+  [
+   "Small things can make a day good.",
+   "小事也能让一天变好。"
+  ],
+  [
+   "Health is wealth.",
+   "健康就是财富。"
+  ],
+  [
+   "Life is short!",
+   "人生苦短！"
+  ],
+  [
+   "time with people is better than a big salary",
+   "与人相处的时光胜过高薪"
+  ],
+  [
+   "Just enough is fine for me.",
+   "够用就行。"
+  ]
+ ],
+ "qa_flags": [
+  "dated-modernized",
+  "woven-528"
+ ],
+ "src528": []
+}

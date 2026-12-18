@@ -1,0 +1,175 @@
+{
+ "id": "L3-A16.2-1",
+ "level": 3,
+ "topic": "A16",
+ "subtopic": "A16.2",
+ "format": "discuss",
+ "title": "Hiring in the Age of AI",
+ "zh": "人工智能时代的招聘小组讨论",
+ "names": [
+  "Rachel Kim",
+  "Elena Vasquez",
+  "Omar Haddad",
+  "Chris Doyle"
+ ],
+ "about": "At an industry conference, moderator Rachel Kim leads a panel on how automated tools are changing hiring. Chris Doyle, a recruiting director, joins the discussion with Elena Vasquez and Omar Haddad.",
+ "tip": "Watch how Chris enters with a short bridge, 'Building on Elena's point...', then gives one idea and stops. Practice making a point in under thirty seconds.",
+ "lines": [
+  [
+   0,
+   "Welcome, everyone. Today's question: are automated tools making hiring fairer, or just faster? Elena, let's start with you.",
+   "欢迎大家。今天的问题是：自动化工具让招聘更公平，还是只是更快？Elena，先从你开始。"
+  ],
+  [
+   1,
+   "Thanks, Rachel. Honestly, faster is the easy part. Our screening time dropped from nine days to two. Fairness is harder, because the tool learns from our past hires, and our past hiring wasn't perfect.",
+   "谢谢，Rachel。说实话，更快是容易的部分。我们的筛选时间从九天降到了两天。公平更难，因为工具是从我们过去的录用记录中学习的，而我们过去的招聘并不完美。"
+  ],
+  [
+   2,
+   "If I could jump in, that's exactly why I'd argue we need audits, not just good intentions. A tool can look neutral and still reproduce old patterns. As Martin Luther King Jr. said, injustice anywhere is a threat to justice everywhere.",
+   "如果我能插一句，这正是我主张需要审计、而不是只靠良好意愿的原因。工具看上去中立，仍然可能复制旧的模式。正如马丁·路德·金所说，任何地方的不公正，都是对所有地方公正的威胁。"
+  ],
+  [
+   0,
+   "Omar, how often should those audits happen?",
+   "Omar，这些审计应该多久做一次？"
+  ],
+  [
+   2,
+   "At least twice a year, and any time the model is updated. Think of it like a financial audit, not a one-time inspection.",
+   "至少每年两次，并且每次模型更新时都要做。把它想成财务审计，而不是一次性的检查。"
+  ],
+  [
+   0,
+   "Chris, you hire at scale. What's your view?",
+   "Chris，你大规模招聘。你怎么看？"
+  ],
+  [
+   3,
+   "Building on Elena's point about past hiring, I'd add that the fix starts before the software. We rewrote our job descriptions to focus on skills rather than degrees, and the applicant pool grew by a third.",
+   "顺着 Elena 关于过往招聘的观点，我想补充一点，解决办法要从软件之前开始。我们把职位描述改成侧重技能而不是学历，申请人数增加了三分之一。"
+  ],
+  [
+   1,
+   "That's a good example. And it shows the tool is only as fair as what we feed it.",
+   "这是个好例子。它说明工具的公平程度取决于我们给它输入什么。"
+  ],
+  [
+   0,
+   "Let me push on that. Candidates tell us it feels like trying to talk to a wall. Omar, should companies be required to explain automated rejections?",
+   "我再追问一下。求职者说感觉像是在对牛弹琴，无人理会。Omar，公司是否应该被要求解释自动拒绝的原因？"
+  ],
+  [
+   2,
+   "I think yes, at least in plain language: which criteria mattered, and what the person could do differently next time.",
+   "我认为应该，至少用通俗的语言说明：哪些标准起了作用，以及这个人下次可以怎样改进。"
+  ],
+  [
+   3,
+   "I'd go a step further, if I may. A short explanation actually helps the employer, because rejected candidates often become customers or refer others.",
+   "如果可以的话，我想再进一步。简短的解释其实对雇主也有帮助，因为被拒绝的候选人常常会成为客户，或者推荐别人。"
+  ],
+  [
+   1,
+   "Though I'd add a caution. Detailed explanations can invite legal challenges, so companies will hesitate.",
+   "不过我要提醒一句。详细的解释可能引来法律挑战，所以公司会犹豫。"
+  ],
+  [
+   0,
+   "So there's a real tension between transparency and risk. Chris, can you give us a quick example from your side?",
+   "所以透明度与风险之间存在真正的矛盾。Chris，你能从你那边举个简短的例子吗？"
+  ],
+  [
+   3,
+   "Sure, briefly. We now send every rejected applicant three skill areas to develop. Complaints dropped by half. It's a small step, but it works.",
+   "好的，简单说。我们现在给每位被拒绝的申请人发三个可以提升的技能领域。投诉减少了一半。这是一小步，但管用。"
+  ],
+  [
+   0,
+   "We're nearly out of time. In one sentence each: what's your single piece of advice for a hiring manager tomorrow? Omar?",
+   "时间快到了。每人一句话：对明天就要招聘的经理，你的唯一建议是什么？Omar？"
+  ],
+  [
+   2,
+   "Ask your vendor for the audit results before you sign.",
+   "在签约前，向供应商索要审计结果。"
+  ],
+  [
+   1,
+   "Keep a human reviewing the close calls.",
+   "让人来复核那些难以取舍的案例。"
+  ],
+  [
+   3,
+   "Write job descriptions for skills, and measure who applies.",
+   "按技能撰写职位描述，并统计谁来申请。"
+  ],
+  [
+   0,
+   "Thank you all. That's our panel.",
+   "谢谢各位。我们的讨论到此结束。"
+  ]
+ ],
+ "pts": [
+  [
+   "talk to a wall",
+   "对牛弹琴;无人理会",
+   ""
+  ],
+  [
+   "close calls",
+   "(难以判断的)险情;临界决定",
+   ""
+  ],
+  [
+   "Injustice anywhere is a threat to justice everywhere.",
+   "任何地方的不公正,都是对所有地方公正的威胁",
+   "Martin Luther King Jr."
+  ]
+ ],
+ "source": {
+  "no": null,
+  "file": "Claude AI original",
+  "author": "Claude AI",
+  "keywords": [
+   "panel",
+   "turn-taking",
+   "building on",
+   "moderation"
+  ]
+ },
+ "zh_status": "approved",
+ "keys": [
+  [
+   "talk to a wall",
+   "对牛弹琴;无人理会",
+   ""
+  ],
+  [
+   "push on (that)",
+   "就此追问;施压追问",
+   ""
+  ],
+  [
+   "go a step further",
+   "更进一步;说得更深",
+   ""
+  ],
+  [
+   "close calls",
+   "(难以判断的)险情;临界决定",
+   ""
+  ],
+  [
+   "a real tension between",
+   "……之间确实存在的张力",
+   ""
+  ],
+  [
+   "Injustice anywhere is a threat to justice everywhere.",
+   "任何地方的不公正,都是对所有地方公正的威胁",
+   "Martin Luther King Jr."
+  ]
+ ]
+}

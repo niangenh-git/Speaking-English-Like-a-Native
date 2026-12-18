@@ -1,0 +1,159 @@
+{
+ "id": "n079",
+ "level": 1,
+ "topic": "T05",
+ "subtopic": "5.1",
+ "format": "conv",
+ "title": "Arranging to Rent a Place",
+ "zh": "安排租房",
+ "names": [
+  "Ms. Zhao",
+  "Mr. McRae"
+ ],
+ "about": "Ms. Zhao goes to see the landlord about renting an apartment. Mr. McRae has two bedrooms, a nice living-dining area, a complete kitchen, and a full bath. The landlord pays water and garbage.",
+ "tip": "Play once with English hidden. Then role-play in pairs and swap roles.",
+ "lines": [
+  [
+   0,
+   "Hello. I hear you have an apartment for rent.",
+   "你好。我听说你们有一套公寓出租。"
+  ],
+  [
+   1,
+   "Yup. We have one coming up the first of June.",
+   "是的。我们有一套六月一日可以入住。"
+  ],
+  [
+   0,
+   "Is it two-bedroom?",
+   "是两居室吗？"
+  ],
+  [
+   1,
+   "Two bedrooms, a nice living-dining area, a complete kitchen, and a full bath.",
+   "两间卧室，一个漂亮的客厅兼餐厅，一个设备齐全的厨房，还有一个带浴缸的整套浴室。"
+  ],
+  [
+   0,
+   "How much is it?",
+   "租金多少？"
+  ],
+  [
+   1,
+   "Twelve-fifty.",
+   "一千二百五十美元。"
+  ],
+  [
+   0,
+   "Can I see it?",
+   "我能看看吗？"
+  ],
+  [
+   1,
+   "Sure. Hang on, I'll get the key. Look around as long as you like. Here's the living room. You see there are big closets. And the Wi-Fi's strong in here, too.",
+   "当然。稍等，我去拿钥匙。你想看多久都行。这是客厅。你看，壁橱很大。而且这里的无线网信号也很强。"
+  ],
+  [
+   0,
+   "Do you pay utilities?",
+   "水电费谁付？"
+  ],
+  [
+   1,
+   "I pay water and garbage. You pay gas, electricity and internet.",
+   "水费和垃圾费我付。煤气费、电费和网费你付。"
+  ],
+  [
+   0,
+   "Um, is there a washer and a dryer?",
+   "呃，有洗衣机和烘干机吗？"
+  ],
+  [
+   1,
+   "In the basement. You can use them anytime between 8 a.m. and 10 p.m. but we don’t allow it after that. People might be sleeping or studying, you know.",
+   "在地下室。早上八点到晚上十点之间您随时可以用，但是这之后不允许。您知道，人们可能在睡觉或学习。"
+  ],
+  [
+   0,
+   "That suits me fine! It's a good place. I'll have to think about it. Can I get back to you on Monday?",
+   "这对我很合适！这地方不错。我得考虑一下。我星期一再回复您可以吗？"
+  ],
+  [
+   1,
+   "Sure, if you want. But someone else may take it. This is a busy time. The sooner, the better.",
+   "可以，如果你想的话。不过可能会有别人租走。现在是旺季，越快越好。"
+  ],
+  [
+   0,
+   "Uh, I'll have to talk to my roommate. Thanks.",
+   "呃，我得跟我的室友商量一下。谢谢。"
+  ],
+  [
+   1,
+   "Sure thing.",
+   "没问题。"
+  ]
+ ],
+ "pts": [
+  [
+   "get back to you",
+   "再回复你"
+  ],
+  [
+   "Sure thing.",
+   "没问题。"
+  ],
+  [
+   "a complete kitchen",
+   "设备齐全的厨房"
+  ]
+ ],
+ "source": {
+  "no": 79,
+  "file": "oral-sda-2.doc",
+  "author": "高蔼群、南希·多拉海特 编",
+  "keywords": [
+   "oral English",
+   "dialogue",
+   "housing",
+   "rent",
+   "landlord",
+   "apartment"
+  ]
+ },
+ "zh_status": "approved",
+ "keys": [
+  [
+   "a complete kitchen",
+   "设备齐全的厨房"
+  ],
+  [
+   "Do you pay utilities?",
+   "水电费你付吗？"
+  ],
+  [
+   "I'll have to think about it.",
+   "我得考虑一下。"
+  ],
+  [
+   "get back to you",
+   "再回复你"
+  ],
+  [
+   "I'll have to talk to my roommate",
+   "我得跟室友商量"
+  ],
+  [
+   "Sure thing.",
+   "没问题。"
+  ]
+ ],
+ "qa_flags": [
+  "dated-modernized",
+  "woven-528"
+ ],
+ "src528": [
+  396,
+  11
+ ]
+}

@@ -1,0 +1,103 @@
+{
+ "id": "n281",
+ "level": 3,
+ "topic": "A08",
+ "subtopic": "A8.1",
+ "format": "speech",
+ "title": "A Wedding Toast",
+ "zh": "婚礼祝酒词",
+ "names": [
+  "Speaker"
+ ],
+ "about": "This is a wedding toast. It opens with an anecdote about the bride and groom and ends with best wishes for the couple.",
+ "tip": "Read aloud once, then have learners repeat it sentence by sentence. Discuss the occasion and the audience.",
+ "lines": [
+  [
+   0,
+   "Good friends, I’d like to propose a toast to Mike and Diana – the reason we’re all here today. I remember when Mike came over to our house after proposing to Diana, he said, “She didn’t say yes, and she didn’t say no,” and he asked me, “What should I do?”",
+   "各位好友，我要提议为迈克和黛安娜干杯——他们是我们今天大家聚在这里的原因。我记得迈克向黛安娜求婚后来我们家，他说：“她没说行，也没说不行。”他问我：“我该怎么办？”"
+  ],
+  [
+   0,
+   "Now I don’t usually give advice in these situations, but I said to Mike, “Why don’t you just wait and call her tomorrow?” Maybe Diana is testing you and she’ll give you an answer in a day or two. Well, the “test” lasted for about six weeks (you can see why I don’t give advice).",
+   "我通常不会在这种情况下给建议，但我对迈克说：“你为什么不等等，明天再给她打电话。”也许黛安娜在考验你，她一两天内会给你答复。嗯，这个“考验”持续了大约六个星期（你们可以明白我为什么不给建议了）。"
+  ],
+  [
+   0,
+   "But we’re all glad that you both could come to terms and decided to tie the knot. Will you all raise your glasses with me in wishing the best possible for Mike and Diana – happiness in life’s joys, mutual comfort in life’s sorrows, and most important, a lifelong respect and love for each other.",
+   "不过我们都很高兴你们俩最终达成共识，决定结婚，喜结连理。请大家和我一起举杯，祝愿迈克和黛安娜一切都好——生活的欢乐中有幸福，生活的悲伤中有彼此的安慰，最重要的是，终生彼此尊重和相爱。"
+  ],
+  [
+   0,
+   "Here’s to the bride and groom.",
+   "为新娘新郎干杯。"
+  ]
+ ],
+ "pts": [
+  [
+   "propose a toast",
+   "提议干杯；祝酒",
+   ""
+  ],
+  [
+   "come to terms",
+   "达成协议；接受现实",
+   ""
+  ],
+  [
+   "tie the knot",
+   "结婚；喜结连理",
+   ""
+  ],
+  [
+   "for better or for worse",
+   "无论顺境逆境；不论好坏",
+   ""
+  ]
+ ],
+ "source": {
+  "no": 281,
+  "file": "wedding.doc",
+  "author": "王守仁、肖锁章 主编",
+  "keywords": [
+   "speeches on special occasions",
+   "wedding"
+  ]
+ },
+ "zh_status": "approved",
+ "keys": [
+  [
+   "propose a toast",
+   "提议干杯；祝酒",
+   ""
+  ],
+  [
+   "come to terms",
+   "达成协议；接受现实",
+   ""
+  ],
+  [
+   "raise a glass to",
+   "举杯向……致敬",
+   ""
+  ],
+  [
+   "tie the knot",
+   "结婚；喜结连理",
+   ""
+  ],
+  [
+   "for better or for worse",
+   "无论顺境逆境；不论好坏",
+   ""
+  ],
+  [
+   "Marriages are made in heaven.",
+   "姻缘天定",
+   ""
+  ]
+ ],
+ "voice": "m",
+ "voice_note": "speaker gender not stated; guess m",
+ "para": true
+}

@@ -1,0 +1,125 @@
+{
+ "id": "n140",
+ "level": 1,
+ "topic": "T08",
+ "subtopic": "8.1",
+ "format": "conv",
+ "title": "A Foreign Trade Partner",
+ "zh": "外贸伙伴",
+ "names": [
+  "Mr. Pan",
+  "Mrs. King"
+ ],
+ "about": "Mr. Pan extends welcome to Mrs. King for her visit to China. The two have been trade partners. Mr. Pan wishes Mrs. King a good stay and invites her to a dinner party.",
+ "tip": "Play once with English hidden. Then role-play in pairs and swap roles.",
+ "lines": [
+  [
+   0,
+   "Welcome to China, Mrs. King. We've long admired your work. It's great to finally meet you in person.",
+   "欢迎来到中国，金夫人。我们早就很钦佩您的工作了。终于见到您本人，真是太好了。"
+  ],
+  [
+   1,
+   "Thank you. I've been looking forward to this trip. We appreciate your hospitality and kindness.",
+   "谢谢。我一直很期待这次行程。感谢您的款待和好意。"
+  ],
+  [
+   0,
+   "It's a real pleasure to meet someone who has done so much to boost trade between us.",
+   "能见到一位为促进我们两方贸易做了这么多的朋友，真是荣幸。"
+  ],
+  [
+   1,
+   "That's very kind of you to say so, but really, none of it would have happened without our teamwork.",
+   "您过奖了，不过说真的，没有我们的合作，这一切都不会发生。"
+  ],
+  [
+   0,
+   "That's true. I'm sure we'll do even better in the future. I hope you enjoy your stay.",
+   "没错。我相信我们将来会做得更好。希望您在这里过得愉快。"
+  ],
+  [
+   1,
+   "Thank you. I'm sure I will.",
+   "谢谢，我相信会的。"
+  ],
+  [
+   0,
+   "We're having a dinner for you tomorrow evening. We'd be delighted if you could join us.",
+   "明天晚上我们为您举办一场晚宴。如果您能来，我们会非常高兴。"
+  ],
+  [
+   1,
+   "Oh, that's very kind of you. I'd love to come.",
+   "哦，您真是太客气了。我很乐意去。"
+  ],
+  [
+   0,
+   "Wonderful. This is the schedule for tomorrow. See you in the evening.",
+   "太好了。这是明天的日程安排。晚上见。"
+  ]
+ ],
+ "pts": [
+  [
+   "finally meet you in person",
+   "终于见到您本人"
+  ],
+  [
+   "boost trade",
+   "促进贸易"
+  ],
+  [
+   "kind of you to say so",
+   "承蒙夸奖"
+  ],
+  [
+   "none of it would have happened without",
+   "没有……就没有这一切"
+  ]
+ ],
+ "source": {
+  "no": 140,
+  "file": "trade.doc",
+  "author": "齐伟钧 主编",
+  "keywords": [
+   "meeting people",
+   "dialogue",
+   "invite"
+  ]
+ },
+ "zh_status": "approved",
+ "keys": [
+  [
+   "finally meet you in person",
+   "终于见到您本人"
+  ],
+  [
+   "boost trade",
+   "促进贸易"
+  ],
+  [
+   "kind of you to say so",
+   "承蒙夸奖"
+  ],
+  [
+   "none of it would have happened without",
+   "没有……就没有这一切"
+  ],
+  [
+   "We'd be delighted if you could join us",
+   "如果您能来，我们将非常高兴"
+  ],
+  [
+   "We appreciate your hospitality and kindness.",
+   "感谢你的款待和好意。"
+  ]
+ ],
+ "qa_flags": [
+  "dated-modernized",
+  "woven-528"
+ ],
+ "src528": [
+  270,
+  214
+ ]
+}

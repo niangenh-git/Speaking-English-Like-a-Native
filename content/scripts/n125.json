@@ -1,0 +1,181 @@
+{
+ "id": "n125",
+ "level": 2,
+ "topic": "T07",
+ "subtopic": "7.1",
+ "format": "interview",
+ "title": "Talking about your job",
+ "zh": "谈谈你的工作",
+ "names": [
+  "A",
+  "B"
+ ],
+ "about": "Jean is describing the job she is doing to an interviewer. She likes her job as a tourist guide. She thinks it’s exciting to meet people from all over the world.",
+ "tip": "Play once with English hidden. Then role-play in pairs and swap roles.",
+ "lines": [
+  [
+   0,
+   "And when did you begin this sort of work?",
+   "你是什么时候开始做这类工作的？"
+  ],
+  [
+   1,
+   "Let’s see now ... um. Yes, six years ago this March.",
+   "让我想想……嗯。对，六年前的三月。"
+  ],
+  [
+   0,
+   "And you enjoy it?",
+   "你喜欢吗？"
+  ],
+  [
+   1,
+   "Oh yes, very much. It is very tiring with long hours on the job. In the summer I'm snowed under, sometimes… uh as much as 12 hours. Well uh, but it's exciting to meet people from all over the world. It really is.",
+   "哦，是的，非常喜欢。工作时间长，非常累。夏天我忙得不可开交，有时候……呃，一天多达12个小时。不过呢，能遇到来自世界各地的人，很令人兴奋。真的是这样。"
+  ],
+  [
+   0,
+   "What exactly do you do?",
+   "你具体做什么？"
+  ],
+  [
+   1,
+   "Well, I take tourists to the famous spots in the city, tell them the history, and explain why those places are famous. But, uh, there's the other side of it.",
+   "嗯，我带游客去城里的名胜景点，给他们讲历史，解释这些地方为什么出名。不过，呃，这份工作还有另一面。"
+  ],
+  [
+   0,
+   "What do you mean?",
+   "什么意思？"
+  ],
+  [
+   1,
+   "Well, you know, when foreigners come to this country, everything's very different. So, um, part of my job is to give them advice, help them out when they run into problems, and, well, make them feel at home.",
+   "嗯，你知道，外国人来到这个国家，一切都很不一样。所以，嗯，我的工作之一是给他们提建议，在他们遇到问题时帮忙，嗯，让他们有宾至如归的感觉。"
+  ],
+  [
+   0,
+   "And what special qualifications are necessary?",
+   "需要什么特别的资格？"
+  ],
+  [
+   1,
+   "Well, uh, you have to enjoy meeting new people. And you, well, you have to take special courses in the history of the city and things like that.",
+   "嗯，呃，你得喜欢结识新朋友。而且你，嗯，得修一些有关城市历史之类的专门课程。"
+  ],
+  [
+   0,
+   "And do you have to know foreign languages?",
+   "你需要懂外语吗？"
+  ],
+  [
+   1,
+   "Yes, yes, that's a must. Otherwise, a tour company can only use you for English-speaking groups. And most of our tourists come from South America.",
+   "是的，是的，这是必须的。否则，旅游公司只能派你带说英语的团。而我们大多数游客来自南美洲。"
+  ],
+  [
+   0,
+   "Mm, South America. I see. So they speak Spanish?",
+   "嗯，南美洲。我明白了。那么他们说西班牙语？"
+  ],
+  [
+   1,
+   "That’s right, Spanish. But my company will hire only people who speak at least two foreign languages.",
+   "没错，西班牙语。不过我们公司只雇用至少会两门外语的人。"
+  ],
+  [
+   0,
+   "And you? How many languages do you speak?",
+   "那你呢？你会说几门语言？"
+  ],
+  [
+   1,
+   "Me? I speak three. Spanish, French, and Italian.",
+   "我？我会说三门。西班牙语、法语和意大利语。"
+  ],
+  [
+   0,
+   "Three languages? That's impressive. No wonder your work seems so easy for you.",
+   "三种语言？真了不起。难怪你的工作看起来这么轻松。"
+  ],
+  [
+   1,
+   "Well, uh, I just love speaking foreign languages. Sure, the pay isn't fantastic and the hours aren't always convenient. But on the other hand, there's a big shortage of tour guides, so I know I'm not likely to lose my job. That's really important, I think. The other thing is, I enjoy helping people. That's what I find really satisfying.",
+   "嗯，呃，我就是喜欢说外语。当然，薪水不是特别高，工作时间也不总是方便。但另一方面，导游严重短缺，所以我知道自己不太可能丢掉工作。我觉得这真的很重要。另外就是，我喜欢帮助别人。这是我觉得真正有成就感的地方。"
+  ],
+  [
+   0,
+   "Thank you, Jean, this has been very helpful. Let's call it a day.",
+   "谢谢你，琼，这次谈话很有帮助。今天就到这里吧。"
+  ]
+ ],
+ "pts": [
+  [
+   "run into problems",
+   "遇到问题"
+  ],
+  [
+   "make them feel at home",
+   "让他们宾至如归"
+  ],
+  [
+   "that's a must",
+   "这是必须的"
+  ],
+  [
+   "on the other hand",
+   "另一方面"
+  ]
+ ],
+ "source": {
+  "no": 125,
+  "file": "oral-pls-16.doc",
+  "author": "何福胜",
+  "keywords": [
+   "speaking",
+   "dialogue",
+   "employment",
+   "likes and dislikes",
+   "interview",
+   "job"
+  ]
+ },
+ "zh_status": "approved",
+ "keys": [
+  [
+   "run into problems",
+   "遇到问题"
+  ],
+  [
+   "help them out",
+   "帮他们解决困难"
+  ],
+  [
+   "make them feel at home",
+   "让他们宾至如归"
+  ],
+  [
+   "that's a must",
+   "这是必须的"
+  ],
+  [
+   "on the other hand",
+   "另一方面"
+  ],
+  [
+   "a big shortage of",
+   "严重短缺"
+  ],
+  [
+   "long hours",
+   "工时很长"
+  ]
+ ],
+ "qa_flags": [
+  "dated-modernized",
+  "woven-528"
+ ],
+ "src528": [
+  28
+ ]
+}

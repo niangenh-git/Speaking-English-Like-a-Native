@@ -1,0 +1,138 @@
+{
+ "id": "n092",
+ "level": 1,
+ "topic": "T06",
+ "subtopic": "6.1",
+ "format": "conv",
+ "title": "Phoning the Travel Agency About a Trip",
+ "zh": "打电话给旅行社询问旅行",
+ "names": [
+  "T",
+  "F"
+ ],
+ "about": "A young lady is calling a travel agent to get some information on flights to London. The agent reports some flights but offers to check further and will email the details later today.",
+ "tip": "Play once with English hidden. Then role-play in pairs and swap roles.",
+ "lines": [
+  [
+   0,
+   "Atlantic Travel in Beijing. Can I help you?",
+   "北京大西洋旅行社。有什么可以帮您？"
+  ],
+  [
+   1,
+   "Good morning. This is Miss Freeman from the OS Corp. I’d like some information on flights to London.",
+   "早上好。我是OS公司的弗里曼小姐。我想了解飞往伦敦的航班信息。"
+  ],
+  [
+   0,
+   "London?",
+   "伦敦？"
+  ],
+  [
+   1,
+   "Yes. Could you give me details of the flight frequency, fares, and departure and arrival times?",
+   "是的。您能告诉我航班频率、票价以及起飞和到达时间吗？"
+  ],
+  [
+   0,
+   "Oh, well, I’m afraid there seems to be only one direct flight a week. That’s on Wednesday, leaving Beijing at 7:30, arriving Gatwick Airport at 17:30 local time the next day.",
+   "哦，恐怕每周只有一班直飞。是星期三，早上7:30从北京起飞，第二天当地时间17:30到达盖特威克机场。"
+  ],
+  [
+   1,
+   "Only one in a week … mmm. I wonder if you could check on flights through other European capitals – Paris, Brussels, for example.",
+   "一周只有一班……嗯。不知您能不能查一下经其他欧洲首都转机的航班，比如巴黎、布鲁塞尔。"
+  ],
+  [
+   0,
+   "Yes, if you can just hold on a moment, I'll check it for you. Ah… there's a flight from Paris on Thursdays and from Frankfurt every Saturday and Monday. Would you like me to work out all the connecting flights?",
+   "好的，请稍等，我给您查一下。啊……星期四有从巴黎起飞的航班，每周六和周一有从法兰克福起飞的航班。您要我把所有转机航班都算出来吗？"
+  ],
+  [
+   1,
+   "Yes, please. You can also check on flights from Hong Kong.",
+   "好的，请。您也可以查一下从香港出发的航班。"
+  ],
+  [
+   0,
+   "Um, actually, I'd better double-check this. Could you call back in, say, half an hour? We don't get many inquiries for London and I may have missed something… or I could email you the details if you like.",
+   "呃，其实我最好再核对一下。您半小时后再打来行吗？我们很少接到伦敦的咨询，我可能漏掉了什么……或者您愿意的话，我把详情发邮件给您。"
+  ],
+  [
+   1,
+   "Yes, I'd prefer that. Could you include details of fares, flying times and return flights too? If you could send it as soon as possible, I'd be grateful.",
+   "好，我更愿意那样。另外请把票价、飞行时间和返程航班的详情也附上。如果能尽快发给我们，我将不胜感激。"
+  ],
+  [
+   0,
+   "Thank you. I'll see to it myself. I'll send it over today.",
+   "谢谢。我会亲自处理。今天就发给您。"
+  ],
+  [
+   1,
+   "That's good. I'll watch for it. Thanks a lot.",
+   "很好。我会留意查收。多谢。"
+  ],
+  [
+   0,
+   "My pleasure. Goodbye.",
+   "不客气。再见。"
+  ]
+ ],
+ "pts": [
+  [
+   "I wonder if you could check on",
+   "不知您能否查一下"
+  ],
+  [
+   "double-check",
+   "再核对"
+  ],
+  [
+   "I'd like some information on",
+   "我想了解一下"
+  ]
+ ],
+ "source": {
+  "no": 92,
+  "file": "trip.doc",
+  "author": "严诚忠、朱妙南 编",
+  "keywords": [
+   "asking for information",
+   "dialogue",
+   "about flights"
+  ]
+ },
+ "zh_status": "approved",
+ "keys": [
+  [
+   "I'd like some information on",
+   "我想了解一下"
+  ],
+  [
+   "I wonder if you could check on",
+   "不知您能否查一下"
+  ],
+  [
+   "hold on a moment",
+   "稍等一下"
+  ],
+  [
+   "double-check",
+   "再核对"
+  ],
+  [
+   "as soon as possible",
+   "尽快"
+  ],
+  [
+   "I'd be grateful.",
+   "我会很感激。"
+  ]
+ ],
+ "qa_flags": [
+  "dated-modernized",
+  "woven-528"
+ ],
+ "src528": []
+}

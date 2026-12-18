@@ -1,0 +1,149 @@
+{
+ "id": "L2-2.2-3",
+ "level": 2,
+ "topic": "T02",
+ "subtopic": "2.2",
+ "format": "discuss",
+ "title": "Planning the Potluck",
+ "zh": "筹备聚餐",
+ "names": [
+  "Hannah",
+  "Omar",
+  "Sofia",
+  "Greg"
+ ],
+ "about": "Four members of a book club discuss who will bring what to the group's holiday potluck, asking and offering as they go.",
+ "tip": "In group planning, volunteer first with I can... or I'll..., then ask others with Would you mind...? to share the work politely.",
+ "lines": [
+  [
+   0,
+   "Okay, everybody, let's sort out the potluck. We've got twelve people coming on the twentieth. Who wants to bring what?",
+   "好，大家，来安排一下聚餐吧。二十号会有十二个人来。谁想带什么？"
+  ],
+  [
+   1,
+   "Well, I can make my lamb stew. It's always a hit, and it feeds a crowd.",
+   "嗯，我可以做我的炖羊肉。它总是很受欢迎，而且够很多人吃。"
+  ],
+  [
+   2,
+   "That sounds amazing, Omar. I can bring a big salad and some bread. Would anyone like me to make something gluten-free too?",
+   "听起来太棒了，奥马尔。我可以带一大份沙拉和一些面包。有人想让我也做点无麸质的吗？"
+  ],
+  [
+   3,
+   "Oh, actually, yes, my niece is coming and she can't have wheat. Thanks for thinking of that, Sofia.",
+   "哦，其实需要，我侄女要来，她不能吃小麦。谢谢你想到这点，索菲娅。"
+  ],
+  [
+   0,
+   "Greg, what about you? Could you possibly handle drinks?",
+   "格雷格，你呢？你能负责饮料吗？"
+  ],
+  [
+   3,
+   "Sure thing! I'll pick up sparkling cider and some juice. Do we need anything for the people who don't drink?",
+   "没问题！我去买气泡苹果汁和一些果汁。不喝酒的人需要准备什么吗？"
+  ],
+  [
+   1,
+   "Cider and juice cover it for me. I'm easy to please. I'd say we need dessert, though. Hannah, would you mind baking something?",
+   "有苹果汁和果汁就够了。我很随和，不挑剔。不过我觉得还需要甜点。Hannah，你介意烤点东西吗？"
+  ],
+  [
+   0,
+   "Not at all. I was thinking of an apple pie. Does anyone have a pie dish I could borrow? Mine cracked last week.",
+   "一点也不。我想做个苹果派。有人有派盘借我吗？我的上周裂了。"
+  ],
+  [
+   2,
+   "I've got two. I'll drop one off at your place on Thursday, no problem.",
+   "我有两个。周四我送一个到你家，没问题。"
+  ],
+  [
+   3,
+   "And I can set up the tables and chairs. Could you lend a hand with the folding ones, Omar?",
+   "桌椅我来摆。Omar，你能帮我搬一下折叠的吗？"
+  ],
+  [
+   1,
+   "Count me in. I'll come an hour early.",
+   "算我一个。我提前一小时到。"
+  ],
+  [
+   0,
+   "Perfect. So that's stew, salad, drinks, pie, and setup. Variety is the spice of life! Did I miss anything?",
+   "太好了。所以是炖肉、沙拉、饮料、派和布置。多样性是生活的调味品！我有漏掉什么吗？"
+  ],
+  [
+   2,
+   "Oh, plates and napkins! I'll handle those. I'll pick those up while I'm at the store.",
+   "哦，盘子和餐巾！这个我来办。我去商店时顺便买。"
+  ],
+  [
+   0,
+   "You're all stars. This is going to be great.",
+   "你们都太棒了。这次一定会很棒。"
+  ]
+ ],
+ "pts": [
+  [
+   "sort out the potluck",
+   "安排好聚餐"
+  ],
+  [
+   "It's always a hit",
+   "总是很受欢迎"
+  ],
+  [
+   "feeds a crowd",
+   "够一大群人吃"
+  ]
+ ],
+ "source": {
+  "no": null,
+  "file": "Claude AI original",
+  "author": "Claude AI",
+  "keywords": [
+   "potluck",
+   "volunteering",
+   "planning",
+   "book club"
+  ]
+ },
+ "zh_status": "approved",
+ "keys": [
+  [
+   "sort out the potluck",
+   "安排好聚餐"
+  ],
+  [
+   "It's always a hit",
+   "总是很受欢迎"
+  ],
+  [
+   "feeds a crowd",
+   "够一大群人吃"
+  ],
+  [
+   "Count me in.",
+   "算我一个。"
+  ],
+  [
+   "drop one off",
+   "送一个过去"
+  ],
+  [
+   "You're all stars.",
+   "你们都是大功臣。"
+  ]
+ ],
+ "src528": [
+  87,
+  288,
+  512
+ ],
+ "qa_flags": [
+  "woven-528"
+ ]
+}

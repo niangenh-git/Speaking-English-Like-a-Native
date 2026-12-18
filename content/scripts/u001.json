@@ -1,0 +1,124 @@
+{
+ "id": "u001",
+ "level": 3,
+ "topic": "A14",
+ "subtopic": "A14.1",
+ "format": "speech",
+ "title": "Address to the Nation on the Economy",
+ "zh": "关于经济的全国讲话",
+ "names": [
+  "Speaker"
+ ],
+ "about": "In this excerpt from a prime-time address, President Trump looks back on his first eleven months in office, blames the previous administration for inflation and an open border, and closes with a Christmas message. These are the speaker's own words and views.",
+ "tip": "Listen for how he repeats key words to build rhythm, and for the contrast between \"then\" and \"now\".",
+ "lines": [
+  [
+   0,
+   "Good evening, America. Eleven months ago, I inherited a mess, and I'm fixing it. When I took office, inflation was the worst in 48 years—and some would say in the history of our country—which caused prices to be higher than ever before, making life unaffordable for millions and millions of Americans. This happened during a Democrat administration, and it's when we first began hearing the word \"affordability.\"",
+   "晚上好，美国。十一个月前，我接手的是一个烂摊子，而我正在收拾它。我就职时，通货膨胀是48年来最严重的，有人说是我国历史上最严重的，它导致物价高到前所未有，让千千万万美国人的生活变得负担不起。这一切发生在民主党执政期间，也正是那时，我们才第一次开始听到“可负担性”这个词。"
+  ],
+  [
+   0,
+   "Our border was open, and because of this, our country was being invaded by an army of 25 million people, many who came from prisons and jails, mental institutions, and insane asylums. They were drug dealers, gang members, and even 11,888 murderers, more than 50 percent of whom killed more than one person. This is what the Biden administration allowed to happen to our country, and it can never be allowed to happen again.",
+   "我们的边境洞开，因此我们的国家遭到了一支2500万人的“大军”入侵，其中许多人来自监狱、看守所、精神病院和疯人院。他们是毒贩、帮派成员，甚至还有11,888名杀人犯，其中超过50%的人杀害过不止一个人。这就是拜登政府放任发生在我们国家的事情，这种事绝不能再发生。"
+  ],
+  [
+   0,
+   "We had men playing in women's sports, transgender for everybody, crime at record levels, with \"law enforcement\" and words such as that just absolutely forbidden. We had the worst trade deals ever made, and our country was laughed at from all over the world. But they're not laughing anymore.",
+   "我们曾经有男性参加女子体育项目，到处都是“人人都是跨性别”，犯罪率创下纪录，而“执法”之类的词语被彻底禁用。我们签下了有史以来最糟糕的贸易协议，我们的国家被全世界嘲笑。但他们现在不再笑了。"
+  ],
+  [
+   0,
+   "Over the past 11 months, we have brought more positive change to Washington than any administration in American history. There has never been anything like it, and I think most would agree.",
+   "过去11个月里，我们给华盛顿带来的积极变化，超过了美国历史上任何一届政府。这样的事前所未有，我想大多数人都会同意。"
+  ],
+  [
+   0,
+   "When the world looks at us next year, let them see a nation that is loyal to its citizens, faithful to its workers, confident to its identity, certain to its destiny, and the envy of the entire globe. We are respected again like we have never been respected before. To each and every one of you, have a merry Christmas and a happy new year. God bless you all.",
+   "当明年世界看向我们时，让他们看到这样一个国家：忠于它的公民，忠诚于它的工人，对自己的身份充满自信，对自己的命运满怀笃定，并且是全球所羡慕的对象。我们重新受到尊重，是前所未有的尊重。对你们每一位，祝你们圣诞快乐，新年快乐。愿上帝保佑你们所有人。"
+  ]
+ ],
+ "keys": [
+  [
+   "inherited a mess",
+   "接手了一个烂摊子",
+   "take over a problem from someone else"
+  ],
+  [
+   "took office",
+   "就职；上任",
+   ""
+  ],
+  [
+   "higher than ever before",
+   "高于以往任何时候",
+   "comparison pattern"
+  ],
+  [
+   "laughed at",
+   "被嘲笑",
+   "passive: be laughed at"
+  ],
+  [
+   "record levels",
+   "创纪录的水平",
+   "\"at record levels\""
+  ],
+  [
+   "most would agree",
+   "大多数人都会同意",
+   "softens a claim by appealing to agreement"
+  ],
+  [
+   "the envy of the entire globe",
+   "令全世界羡慕的对象",
+   "hyperbole; also \"the envy of the world\""
+  ]
+ ],
+ "pts": [
+  [
+   "inherited a mess",
+   "接手了一个烂摊子",
+   "take over a problem from someone else"
+  ],
+  [
+   "record levels",
+   "创纪录的水平",
+   "\"at record levels\""
+  ],
+  [
+   "most would agree",
+   "大多数人都会同意",
+   "softens a claim by appealing to agreement"
+  ],
+  [
+   "the envy of the entire globe",
+   "令全世界羡慕的对象",
+   "hyperbole; also \"the envy of the world\""
+  ]
+ ],
+ "source": {
+  "no": 0,
+  "file": "trump_economy_address_2025.txt",
+  "author": "Donald J. Trump",
+  "keywords": [
+   "economy",
+   "prices",
+   "jobs",
+   "taxes",
+   "address to the nation"
+  ]
+ },
+ "zh_status": "approved",
+ "credit": "Donald J. Trump · The White House · December 17, 2025 (excerpt)",
+ "voice": "m",
+ "para": true,
+ "audio": "Trump_Address_to_the_Nation_2025-Excerpts.mp3",
+ "times": [
+  0,
+  30.3,
+  62.6,
+  84.5,
+  98.9
+ ]
+}

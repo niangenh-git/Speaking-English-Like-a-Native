@@ -1,0 +1,170 @@
+{
+ "id": "L3-A16.2-4",
+ "level": 3,
+ "topic": "A16",
+ "subtopic": "A16.2",
+ "format": "discuss",
+ "title": "Mentoring New Hires",
+ "zh": "新员工导师制小组讨论",
+ "names": [
+  "Dennis Bauer",
+  "Fatima Noor",
+  "Jake Sullivan",
+  "Linda Zhou"
+ ],
+ "about": "At a leadership forum, moderator Dennis Bauer asks three managers how to support new hires when many people work from home. Fatima Noor leads a tech team, Jake Sullivan runs a sales group, and Linda Zhou heads human resources.",
+ "tip": "Practice a graceful floor-claim: 'May I come in here?' and a graceful close: 'I'll stop there so others can add.' Short turns make you a better panelist.",
+ "lines": [
+  [
+   0,
+   "Welcome, everyone. Today's challenge: helping new employees succeed when half the team is rarely in the office. Fatima, what's worked for you?",
+   "欢迎大家。今天的挑战：当团队有一半人很少来办公室时，如何帮助新员工成功。Fatima，你们有什么行之有效的办法？"
+  ],
+  [
+   1,
+   "Pairing. Every new hire gets a buddy, not their manager, whose only job is to show them the ropes and answer small questions. People hesitate to bother a boss, but they'll ask a buddy anything.",
+   "结对。每位新员工都有一位伙伴，不是他们的经理，唯一的任务就是带他们熟悉门道、回答小问题。人们不好意思打扰老板，但会问伙伴任何事。"
+  ],
+  [
+   2,
+   "May I come in here? I agree, but I'd go further. In sales, the buddy is only half of it. New reps need to listen to real calls, so we record and share them in the first two weeks.",
+   "我可以插一句吗？我同意，但我想更进一步。在销售中，伙伴只是一半。新销售需要听真实的通话，所以我们在前两周录下来并分享。"
+  ],
+  [
+   0,
+   "Does that overwhelm people?",
+   "这会不会让人不堪重负？"
+  ],
+  [
+   2,
+   "It can, which is why we limit it to three calls a day, with a short debrief. Quality over volume.",
+   "可能会，所以我们限制为每天三通电话，并附一个简短的复盘。重质量而不是数量。"
+  ],
+  [
+   3,
+   "Building on both of those points, from the HR side we see that the first ninety days decide a lot. New hires who had a clear plan for weeks one to four were forty percent more likely to still be here after a year.",
+   "顺着这两点，从人力资源角度看，最初九十天决定了很多。拥有清晰的第一到第四周计划的新员工，一年后仍然留下来的可能性高出百分之四十。"
+  ],
+  [
+   1,
+   "Forty percent is striking. What does the plan include?",
+   "百分之四十很惊人。计划包括什么？"
+  ],
+  [
+   3,
+   "Three things: who to meet, what to learn, and one small project they can finish and be proud of. As the old saying goes, give a man a fish and you feed him for a day; teach a man to fish and you feed him for a lifetime.",
+   "三件事：见谁、学什么，以及一个他们能完成并引以为荣的小项目。俗话说得好：授人以鱼不如授人以渔，给人一条鱼，只够他吃一天；教他钓鱼，他一辈子都有鱼吃。"
+  ],
+  [
+   0,
+   "Let's talk about the downside. Are we asking too much of the buddies?",
+   "我们谈谈不利的一面。我们是不是对伙伴要求太多了？"
+  ],
+  [
+   1,
+   "Yes, sometimes. We now count buddy time as work, about two hours a week, and we recognize it in performance reviews. Otherwise it quietly becomes unpaid labor.",
+   "是的，有时候。我们现在把伙伴时间算作工作，每周约两小时，并在绩效考核中给予认可。否则它会悄悄变成无偿劳动。"
+  ],
+  [
+   2,
+   "I'd push back slightly. Not every good mentor makes a good buddy. Some people are brilliant at their jobs and terrible at patience.",
+   "我要稍微反驳一下。并不是每位好导师都是好伙伴。有些人工作出色，却缺乏耐心。"
+  ],
+  [
+   3,
+   "Fair. We screen volunteers with a short conversation, and we let them step back without any penalty.",
+   "有道理。我们通过简短的交谈来筛选志愿者，并允许他们不受任何惩罚地退出。"
+  ],
+  [
+   0,
+   "Jake, you wanted to add something on feedback?",
+   "Jake，你想补充一点关于反馈的内容？"
+  ],
+  [
+   2,
+   "Briefly: give feedback weekly in the first month, not quarterly. Waiting three months to tell someone they're off track isn't kind, it's costly.",
+   "简单说：第一个月每周给反馈，而不是每季度。等三个月才告诉别人偏离了轨道，这不是善意，而是代价高昂。"
+  ],
+  [
+   0,
+   "We're coming up on time. One sentence each: the one thing a manager should do on day one. Fatima?",
+   "时间快到了。每人一句：经理在第一天应该做的一件事。Fatima？"
+  ],
+  [
+   1,
+   "Introduce them to their buddy.",
+   "把他们介绍给自己的伙伴。"
+  ],
+  [
+   2,
+   "Show them what great work looks like.",
+   "让他们看看什么是出色的工作。"
+  ],
+  [
+   3,
+   "Give them a plan and a first small win.",
+   "给他们一份计划和第一次小小的胜利。"
+  ],
+  [
+   0,
+   "Thank you all. That was a very practical conversation.",
+   "谢谢各位。这是一场非常实用的交谈。"
+  ]
+ ],
+ "pts": [
+  [
+   "show (someone) the ropes",
+   "带新人熟悉门道",
+   ""
+  ],
+  [
+   "off track",
+   "偏离轨道;跑偏",
+   ""
+  ],
+  [
+   "step back",
+   "退出;退一步",
+   ""
+  ]
+ ],
+ "source": {
+  "no": null,
+  "file": "Claude AI original",
+  "author": "Claude AI",
+  "keywords": [
+   "panel",
+   "mentoring",
+   "turn-taking",
+   "onboarding"
+  ]
+ },
+ "zh_status": "approved",
+ "keys": [
+  [
+   "show (someone) the ropes",
+   "带新人熟悉门道",
+   ""
+  ],
+  [
+   "step back",
+   "退出;退一步",
+   ""
+  ],
+  [
+   "off track",
+   "偏离轨道;跑偏",
+   ""
+  ],
+  [
+   "go further",
+   "说得更进一步",
+   ""
+  ],
+  [
+   "Give a man a fish and you feed him for a day; teach a man to fish and you feed him for a lifetime.",
+   "授人以鱼不如授人以渔",
+   ""
+  ]
+ ]
+}

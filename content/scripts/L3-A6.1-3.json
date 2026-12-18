@@ -1,0 +1,164 @@
+{
+ "id": "L3-A6.1-3",
+ "level": 3,
+ "topic": "A06",
+ "subtopic": "A6.1",
+ "format": "interview",
+ "title": "A Recall, Handled Honestly",
+ "zh": "如实处理的一次召回",
+ "names": [
+  "Interviewer Sam Patel",
+  "Ms. Greta Lindqvist"
+ ],
+ "about": "A business-podcast host talks with the general counsel of a baby-food company about a voluntary recall and the legal and ethical trade-offs behind it.",
+ "tip": "Practice separating three things in your answer: what the law requires, what the company decided, and what the public deserves to hear. Use 'Legally... but ethically...' carefully.",
+ "lines": [
+  [
+   0,
+   "Greta Lindqvist is general counsel at Little Sprout Foods, which pulled its apple-pear puree from shelves two weeks ago. Greta, you recalled the product before regulators required it. Why?",
+   "Greta Lindqvist是Little Sprout Foods的总法律顾问，该公司两周前把苹果梨泥产品从货架上撤下。Greta，你们在监管机构要求之前就召回了产品。为什么？"
+  ],
+  [
+   1,
+   "Because two of our lab tests showed trace levels of a heavy metal above our own internal limit, though still within what regulators currently allow. Legally, we had room to wait. But our own standard exists for a reason, and we're talking about infants.",
+   "因为我们的两次实验室检测显示，一种重金属含量略高于我们自己的内部上限，不过仍在监管机构目前允许的范围内。从法律上讲，我们有等待的余地。但我们自己的标准设立是有原因的，而且我们面对的是婴儿。"
+  ],
+  [
+   0,
+   "A lot of lawyers would say that's risky. Doesn't a voluntary recall amount to admitting fault?",
+   "很多律师会说这有风险。自愿召回不就等于承认过错吗？"
+  ],
+  [
+   1,
+   "That's the classic concern, and I've heard it in my own boardroom. A recall is not an admission of liability. But I'd argue the bigger legal risk is the opposite one, knowing about a problem and staying quiet. The cover-up is worse than the crime. That's what turns a manageable event into a catastrophe.",
+   "这是个经典的顾虑，我在自己的董事会上也听到过。召回并不是承认法律责任。但我认为更大的法律风险恰恰相反，就是明知有问题却保持沉默。掩盖比犯错本身更糟。那才会把一件可控的事变成灾难。"
+  ],
+  [
+   0,
+   "How did you decide what to tell parents?",
+   "你们是怎么决定向家长说什么的？"
+  ],
+  [
+   1,
+   "We drafted three versions. One was technically accurate and nearly unreadable. One was reassuring but vague. The third said plainly: here's the product, here are the lot numbers, here's what we found, here's what we don't know, and here's how to get a refund. We went with the third.",
+   "我们起草了三个版本。一个在技术上准确但几乎读不懂。一个令人安心但含糊。第三个直截了当地说：这是产品，这是批次号，这是我们的发现，这是我们还不知道的，这是申请退款的方式。我们选了第三个。"
+  ],
+  [
+   0,
+   "Did you worry about frightening people unnecessarily?",
+   "你们担心过无谓地吓到大家吗？"
+  ],
+  [
+   1,
+   "Constantly. There's a real tension. If you alarm people about a tiny risk, they may stop feeding their children healthy food altogether, which causes its own harm. So we gave context: the levels were low, no illnesses have been reported, and the recall is precautionary. Then we let parents decide.",
+   "一直都担心。这里确实存在张力。如果你为一个很小的风险让人惊慌，他们可能干脆不再给孩子吃健康食品，这本身也会造成伤害。所以我们提供了背景：含量很低，没有疾病报告，召回是预防性的。然后让家长自己决定。"
+  ],
+  [
+   0,
+   "What did this cost the company?",
+   "这给公司造成了多大损失？"
+  ],
+  [
+   1,
+   "About eleven million dollars in product, logistics and lost sales so far. Our shareholders weren't thrilled. But I'd put it this way: that's the price of keeping a promise. If we only keep promises when it's free, they aren't promises.",
+   "到目前为止，产品、物流和销售损失大约一千一百万美元。股东们并不高兴。但我是这样看的：这是信守承诺的代价。如果我们只在不花钱时才守承诺，那就不叫承诺。"
+  ],
+  [
+   0,
+   "Critics say the whole industry should have tougher limits instead of relying on companies to police themselves.",
+   "批评者说整个行业应该有更严格的限值，而不是靠企业自我监督。"
+  ],
+  [
+   1,
+   "I partly agree. Voluntary standards depend on goodwill, and goodwill varies. Clear, enforceable limits level the playing field, so responsible companies aren't undercut by those who cut corners. Where I'd push back is on speed. Rules need good science, and rushed rules can be unworkable.",
+   "我部分同意。自愿标准依赖善意，而善意因公司而异。清晰且可执行的限值能创造公平竞争环境，让负责任的公司不被偷工减料者压价。我会反对的是速度。规则需要可靠的科学依据，仓促的规则可能行不通。"
+  ],
+  [
+   0,
+   "Is there anything you'd do differently?",
+   "有什么你们会做得不一样的地方吗？"
+  ],
+  [
+   1,
+   "Yes. We tested finished products, but not every raw ingredient batch. We've changed that. And we should have set up the parent hotline before the announcement, not the day after.",
+   "有。我们检测了成品，但没有检测每一批原料。我们已经改了。而且我们应该在发布公告之前就设好家长热线，而不是第二天。"
+  ],
+  [
+   0,
+   "Final question. What would you tell a young lawyer facing the same dilemma?",
+   "最后一个问题。如果一位年轻律师面临同样的两难，你会对他说什么？"
+  ],
+  [
+   1,
+   "Ask two questions. Can we? And should we? Just because you can doesn't mean you should. The law answers the first. Your conscience, and your imagination about how a parent would feel reading your statement, answer the second.",
+   "问两个问题。我们可以吗？我们应该吗？能做不等于该做。法律回答第一个。你的良心，以及你设想一位家长读到你的声明时的感受，回答第二个。"
+  ]
+ ],
+ "pts": [
+  [
+   "level the playing field",
+   "创造公平竞争环境",
+   ""
+  ],
+  [
+   "cut corners",
+   "偷工减料，走捷径",
+   ""
+  ],
+  [
+   "Honesty is the first chapter in the book of wisdom.",
+   "诚实是智慧之书的第一章",
+   "Thomas Jefferson"
+  ]
+ ],
+ "source": {
+  "no": null,
+  "file": "Claude AI original",
+  "author": "Claude AI",
+  "keywords": [
+   "recall",
+   "liability",
+   "ethics",
+   "transparency",
+   "regulation"
+  ]
+ },
+ "zh_status": "approved",
+ "keys": [
+  [
+   "level the playing field",
+   "创造公平竞争环境",
+   ""
+  ],
+  [
+   "cut corners",
+   "偷工减料，走捷径",
+   ""
+  ],
+  [
+   "police themselves",
+   "自我监管",
+   ""
+  ],
+  [
+   "an admission of liability",
+   "承认责任",
+   ""
+  ],
+  [
+   "The cover-up is worse than the crime.",
+   "掩盖比犯错本身更糟",
+   ""
+  ],
+  [
+   "Just because you can doesn't mean you should.",
+   "能做不等于该做",
+   ""
+  ],
+  [
+   "Honesty is the first chapter in the book of wisdom.",
+   "诚实是智慧之书的第一章",
+   "Thomas Jefferson"
+  ]
+ ]
+}

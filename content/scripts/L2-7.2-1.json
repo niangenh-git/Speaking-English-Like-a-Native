@@ -1,0 +1,158 @@
+{
+ "id": "L2-7.2-1",
+ "level": 2,
+ "topic": "T07",
+ "subtopic": "7.2",
+ "format": "conv",
+ "title": "Can You Cover Friday?",
+ "zh": "周五能顶班吗",
+ "names": [
+  "Dana",
+  "Omar"
+ ],
+ "about": "Dana, a team member, asks coworker Omar for help because a client deadline has moved up.",
+ "tip": "Notice how requests and refusals stay polite and indirect in an American office: \"I'd love to, but...\", \"Could you possibly...?\" Practice offering an alternative when you can't say yes.",
+ "lines": [
+  [
+   0,
+   "Omar, do you have a second? I'm really in a bind.",
+   "Omar，你有空吗？我真是左右为难。"
+  ],
+  [
+   1,
+   "Sure, Dana. What's going on?",
+   "当然，Dana。怎么了？"
+  ],
+  [
+   0,
+   "The client just moved the deadline up to Thursday. The report was due Monday, so I'm buried in work.",
+   "客户刚把截止日期提前到周四。报告原本周一交，所以我忙得焦头烂额。"
+  ],
+  [
+   1,
+   "Yikes. That's tight. How far along are you?",
+   "哎呀，真紧。你做到哪一步了？"
+  ],
+  [
+   0,
+   "The data is done, but I still have to build the charts and write the summary. I can't handle this alone. Could you possibly take over the weekly sales update on Friday?",
+   "数据已经做完了，但我还得做图表、写摘要。我一个人处理不了这件事。你能不能接手星期五的每周销售汇报？"
+  ],
+  [
+   1,
+   "Oh, I'd love to, but I'm presenting to the leadership team that morning. I can't take on anything else.",
+   "哦，我很想帮忙，但那天早上我要向领导层做汇报，没法再接别的了。"
+  ],
+  [
+   0,
+   "Oh, right. I forgot about that. No worries.",
+   "哦对，我忘了。没关系。"
+  ],
+  [
+   1,
+   "Hang on. What if I look over your charts instead? I'm pretty good with spreadsheets, and a second pair of eyes might save you time.",
+   "等等。要不我帮你看看图表？我挺擅长表格的，多一双眼睛也许能帮你省时间。"
+  ],
+  [
+   0,
+   "Seriously? That would be huge. I could send you a draft tomorrow afternoon.",
+   "真的吗？那帮大忙了。我明天下午可以把初稿发给你。"
+  ],
+  [
+   1,
+   "Happy to. Fresh eyes catch things fast, especially when you've been staring at the same numbers all day.",
+   "乐意。新的眼光很快就能发现问题，尤其是你盯着同样的数字看了一整天之后。"
+  ],
+  [
+   0,
+   "Mm. That's exactly my problem. I can't tell what's wrong anymore.",
+   "嗯。我正是这个问题，我已经看不出哪里有错了。"
+  ],
+  [
+   1,
+   "Sounds good. And have you asked Priscilla about Friday? She's gung-ho about getting more client work.",
+   "听起来不错。那你问过普莉希拉周五的事吗？她对多接客户的工作干劲十足。"
+  ],
+  [
+   0,
+   "I haven't. That's a great idea. I'm on it. I'll ping her right now.",
+   "我还没有。这主意太好了。我这就去办。我马上给她发消息。"
+  ],
+  [
+   1,
+   "Tell her I said it's a quick job. Just the usual template.",
+   "告诉她是我说的，这活很快，就用平常的模板。"
+  ],
+  [
+   0,
+   "Will do. Thanks, Omar. I really appreciate it.",
+   "好的。谢谢你，Omar，真的很感激。"
+  ],
+  [
+   1,
+   "Anytime. Drop me a line if you need anything else before Thursday.",
+   "随时。星期四之前还需要什么，给我写几句话。"
+  ]
+ ],
+ "pts": [
+  [
+   "I'm really in a bind.",
+   "我真是左右为难。"
+  ],
+  [
+   "I can't handle this alone.",
+   "我一个人处理不了这件事。"
+  ],
+  [
+   "How far along are you?",
+   "你进展到哪儿了？"
+  ]
+ ],
+ "source": {
+  "no": null,
+  "file": "Claude AI original",
+  "author": "Claude AI",
+  "keywords": [
+   "office",
+   "deadline",
+   "request",
+   "teamwork"
+  ]
+ },
+ "zh_status": "approved",
+ "keys": [
+  [
+   "I'm really in a bind.",
+   "我真是左右为难。"
+  ],
+  [
+   "I can't handle this alone.",
+   "我一个人处理不了这件事。"
+  ],
+  [
+   "How far along are you?",
+   "你进展到哪儿了？"
+  ],
+  [
+   "a second pair of eyes",
+   "多一双眼睛"
+  ],
+  [
+   "That would be huge.",
+   "那帮了大忙了。"
+  ],
+  [
+   "gung-ho about",
+   "干劲十足"
+  ]
+ ],
+ "src528": [
+  359,
+  149,
+  63,
+  232
+ ],
+ "qa_flags": [
+  "woven-528"
+ ]
+}

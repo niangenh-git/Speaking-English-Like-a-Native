@@ -1,0 +1,147 @@
+{
+ "id": "n088",
+ "level": 1,
+ "topic": "T05",
+ "subtopic": "5.3",
+ "format": "conv",
+ "title": "Making a Complaint",
+ "zh": "投诉",
+ "names": [
+  "Ms. Zhao",
+  "Ms. Jones"
+ ],
+ "about": "Ms. Zhao phones Ms. Jones to tell her that she is having a broken pipe. The pipe might be frozen and no water comes out. Ms. Jones promises to send someone to repair it as soon as possible.",
+ "tip": "Play once with English hidden. Then role-play in pairs and swap roles.",
+ "lines": [
+  [
+   0,
+   "Hello, is this the manager?",
+   "喂，是经理吗？"
+  ],
+  [
+   1,
+   "This is Ms. Jones.",
+   "我是琼斯女士。"
+  ],
+  [
+   0,
+   "We're renting apartment number six at North East 405 Campus Street, and we've got a problem with a broken pipe.",
+   "我们租了校园街东北405号的六号公寓，水管坏了。"
+  ],
+  [
+   1,
+   "What’s the matter?",
+   "怎么回事？"
+  ],
+  [
+   0,
+   "Um, we can't get any water. We think the pipe is frozen.",
+   "呃，我们一点水都没有。我们觉得水管冻住了。"
+  ],
+  [
+   1,
+   "Did you try turning the faucet on?",
+   "你们试着打开水龙头了吗？"
+  ],
+  [
+   0,
+   "Yes, but no water comes out.",
+   "试了，但是一点水也出不来。"
+  ],
+  [
+   1,
+   "Well, I'm very busy right now. I can't come till tomorrow, but I'll see to it.",
+   "嗯，我现在很忙。明天才能过去，不过我会负责处理的。"
+  ],
+  [
+   0,
+   "I'm sorry to trouble you, but we really need the water working right away. It's a pain in the neck without it.",
+   "打扰您了，但我们真的需要立刻恢复供水。没有水真让人头疼。"
+  ],
+  [
+   1,
+   "I can’t possibly do a thing for you today.",
+   "我今天实在帮不了你们。"
+  ],
+  [
+   0,
+   "Could you send someone else, or should we call a plumber ourselves?",
+   "您能派别人来吗，还是我们自己叫水管工？"
+  ],
+  [
+   1,
+   "No, don't call anyone. They'll be too expensive. I appreciate your problem. I'll do something about it, and I'll send someone as soon as I can.",
+   "不，别叫任何人。他们会收费太贵。我理解你的问题。我会设法处理，并尽快派人过去。"
+  ],
+  [
+   0,
+   "Thanks a lot. Bye.",
+   "多谢。再见。"
+  ],
+  [
+   1,
+   "Bye-bye.",
+   "再见。"
+  ]
+ ],
+ "pts": [
+  [
+   "I'm sorry to trouble you",
+   "打扰了"
+  ],
+  [
+   "right away",
+   "立刻"
+  ],
+  [
+   "I'll do something about it.",
+   "我会设法处理的。"
+  ]
+ ],
+ "source": {
+  "no": 88,
+  "file": "oral-sda-3.doc",
+  "author": "高蔼群、南希·多拉海特 编",
+  "keywords": [
+   "oral English",
+   "dialogue",
+   "complaint",
+   "repair"
+  ]
+ },
+ "zh_status": "approved",
+ "keys": [
+  [
+   "got a problem with",
+   "有……的问题"
+  ],
+  [
+   "no water comes out",
+   "没水出来"
+  ],
+  [
+   "I'm sorry to trouble you",
+   "打扰了"
+  ],
+  [
+   "right away",
+   "立刻"
+  ],
+  [
+   "I'll do something about it.",
+   "我会设法处理的。"
+  ],
+  [
+   "I appreciate your problem",
+   "我理解你的问题"
+  ]
+ ],
+ "src528": [
+  38,
+  368,
+  113
+ ],
+ "qa_flags": [
+  "woven-528"
+ ]
+}

@@ -1,0 +1,163 @@
+{
+ "id": "n017",
+ "level": 2,
+ "topic": "T01",
+ "subtopic": "1.4",
+ "format": "conv",
+ "title": "Offering to help",
+ "zh": "主动帮忙",
+ "names": [
+  "Bill",
+  "Sally"
+ ],
+ "about": "Bill offered to help Sally with a couple of things, including checking today’s correspondence, calling a taxi for her for the airport, checking hotel booking, etc. Sally accepts some and declines the rest.",
+ "tip": "Play once with English hidden. Then role-play in pairs and swap roles.",
+ "lines": [
+  [
+   0,
+   "Morning, Sally, will you be in this afternoon?",
+   "早上好，萨莉，你今天下午在吗？"
+  ],
+  [
+   1,
+   "Oh, hello, Bill. No, I've got to catch the three o'clock flight instead of the evening one, so I'm in a real rush.",
+   "哦，你好，比尔。不在，我得赶下午三点的航班，而不是晚上那班，所以我特别赶。"
+  ],
+  [
+   0,
+   "Oh, goodness. Um… well, would you like a hand with anything you've got to do?",
+   "哎呀。嗯……你有什么要做的事需要我帮忙吗？"
+  ],
+  [
+   1,
+   "Oh, that would be great, if you're sure it's no trouble.",
+   "哦，那太好了，如果你确定不麻烦的话。"
+  ],
+  [
+   0,
+   "No, no trouble at all. Um… would you like me to go through today's emails for you?",
+   "一点也不麻烦。嗯……要我帮你把今天的邮件过一遍吗？"
+  ],
+  [
+   1,
+   "Oh, yes. That's very kind of you. Look, if you do that, could you approve the replies for me as well, please?",
+   "哦，好啊。你真好。如果你做这件事，能顺便帮我把回复确认一下吗？"
+  ],
+  [
+   0,
+   "Happy to. I'll approve the replies too. And then shall I book you an Uber to the airport?",
+   "乐意效劳。回复我也一并批了。然后要不要我帮你订一辆去机场的优步？"
+  ],
+  [
+   1,
+   "Yes. Now, let me think. I'll need to leave straight after lunch, so… um… oh well, no, better make it 1:30. That'd be safe.",
+   "好的。我想想，我午饭一吃完就得走，所以……嗯……不，还是定在一点半吧，这样比较保险。"
+  ],
+  [
+   0,
+   "Okay, 1:30. And… um… would you like me to do anything about your hotel booking?",
+   "好，一点半。还有……嗯……酒店预订要我处理一下吗？"
+  ],
+  [
+   1,
+   "Oh, heavens, yes. I'm glad you reminded me. I'm sure it's all right, but would you mind calling them just to confirm the booking?",
+   "哦，天哪，要。幸好你提醒我。我肯定没问题，不过你能打个电话跟他们确认一下预订吗？"
+  ],
+  [
+   0,
+   "Of course. I'll take care of it. Um… and shall I deal with the weekly report?",
+   "当然。我来办。嗯……周报要不要我来处理？"
+  ],
+  [
+   1,
+   "No. Thanks. I've already started it. It's nearly ready.",
+   "不用，谢谢。我已经开始写了，快好了。"
+  ],
+  [
+   0,
+   "Sure?",
+   "确定吗？"
+  ],
+  [
+   1,
+   "Mm.",
+   "嗯。"
+  ],
+  [
+   0,
+   "Um… oh, I know. Would you like me to set up a video call with Amsterdam for you?",
+   "嗯……哦，我想到了。要我帮你安排一场和阿姆斯特丹的视频会议吗？"
+  ],
+  [
+   1,
+   "Oh, that's very kind of you. Er… no. Let me think. No, I think I'd prefer to do that myself, because there are some people I really need to talk to.",
+   "哦，你真好。嗯……不用。我想想，不，我更想自己来，因为有几个人我必须亲自谈。"
+  ],
+  [
+   0,
+   "Oh, okay, I understand. Well, um… if you need any more help, just let me know, okay?",
+   "哦，好的，我明白。嗯……如果还需要帮忙，告诉我一声就行，好吗？"
+  ],
+  [
+   1,
+   "Oh, terrific. Thanks, I will.",
+   "哦，太好了。谢谢，我会的。"
+  ]
+ ],
+ "pts": [
+  [
+   "would you like a hand with",
+   "要我帮你……吗"
+  ],
+  [
+   "I'm glad you reminded me",
+   "幸亏你提醒我"
+  ],
+  [
+   "it's no trouble",
+   "不麻烦"
+  ]
+ ],
+ "source": {
+  "no": 17,
+  "file": "syz04.doc",
+  "author": "（未注明）",
+  "keywords": [
+   "oral English",
+   "dialogue",
+   "offering to help"
+  ]
+ },
+ "zh_status": "approved",
+ "keys": [
+  [
+   "would you like a hand with",
+   "要我帮你……吗"
+  ],
+  [
+   "it's no trouble",
+   "不麻烦"
+  ],
+  [
+   "I'm glad you reminded me",
+   "幸亏你提醒我"
+  ],
+  [
+   "would you mind calling",
+   "你能打个电话吗"
+  ],
+  [
+   "set up a video call",
+   "安排一个视频通话"
+  ],
+  [
+   "just let me know",
+   "告诉我一声就行"
+  ]
+ ],
+ "qa_flags": [
+  "dated-modernized",
+  "woven-528"
+ ],
+ "src528": []
+}

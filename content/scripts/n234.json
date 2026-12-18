@@ -1,0 +1,104 @@
+{
+ "id": "n234",
+ "level": 3,
+ "topic": "A05",
+ "subtopic": "A5.1",
+ "format": "speech",
+ "title": "Women in Modern Society",
+ "zh": "现代社会中的女性",
+ "names": [
+  "Speaker"
+ ],
+ "about": "Women’s role in the society has become more important, and as a result their social status rises. Women’s condition in families has been improved by a large measure as well. Yet still women have a long way to go to fight for their complete liberation.",
+ "tip": "Read aloud once, then have learners repeat it sentence by sentence. Discuss the occasion and the audience.",
+ "lines": [
+  [
+   0,
+   "As everyone knows, women are playing an increasingly important role in modern society. The days when women were confined to the kitchen and stayed home to look after the children are gone. People used to say that the hand that rocks the cradle rules the world, but today women do far more than rock cradles. Instead, they have stepped out of their homes and taken up many jobs that used to be dominated by men, such as drivers, doctors, scientists and even top managers.",
+   "众所周知，女性在现代社会中扮演着越来越重要的角色。女性只被困在厨房、待在家里带孩子的日子已经一去不复返了。过去人们常说“摇动摇篮的手统治世界”，但如今女性做的远不止摇摇篮。相反，她们走出家门，从事了许多过去由男性主导的工作，如司机、医生、科学家，甚至高层管理者。"
+  ],
+  [
+   0,
+   "Women hold up half the sky, and now we can say for sure that whatever men can do, women can do just as well. As women's social role has changed, their position in many families has improved as well. Today, husbands and wives are equal at home. They share the housework, make family decisions together and work jointly to deal with family problems. In other words, they share the good times and the bad.",
+   "妇女能顶半边天，现在我们可以肯定地说，男人能做的，女人同样能做好。随着女性社会角色的变化，她们在许多家庭中的地位也提高了。如今，丈夫和妻子在家里是平等的。他们分担家务，共同做出家庭决定，一起努力解决家庭问题。换句话说，他们同甘共苦。"
+  ],
+  [
+   0,
+   "In spite of these changes, women's liberation has not been fully achieved. In some areas, especially in the countryside, women are still treated as second-class citizens. It's still a common scene for a husband to sit back on the sofa, waiting to be served by his wife.",
+   "尽管有这些变化，妇女解放还没有完全实现。在一些地区，尤其是农村，女性仍然被当作二等公民。丈夫往沙发上一靠，等着妻子来伺候，这样的场景仍然很常见。"
+  ],
+  [
+   0,
+   "Besides, women often don't get equal pay even when they do the same jobs as men. All of this is unfair. So women still have a long way to go in the fight for their rights.",
+   "此外，即使做着与男性同样的工作，女性也常常拿不到同等的报酬。这一切都是不公平的。所以，女性为争取自己的权利而斗争，还有很长的路要走。"
+  ]
+ ],
+ "pts": [
+  [
+   "second-class citizens",
+   "二等公民",
+   ""
+  ],
+  [
+   "have a long way to go",
+   "还有很长的路要走",
+   ""
+  ],
+  [
+   "be dominated by men",
+   "由男性主导",
+   ""
+  ],
+  [
+   "Women hold up half the sky.",
+   "妇女能顶半边天。",
+   "Mao Zedong"
+  ]
+ ],
+ "source": {
+  "no": 234,
+  "file": "womensoc.doc",
+  "author": "严诚忠、戚元方 编著",
+  "keywords": [
+   "men and women",
+   "speech",
+   "women’s role"
+  ]
+ },
+ "zh_status": "approved",
+ "keys": [
+  [
+   "second-class citizens",
+   "二等公民",
+   ""
+  ],
+  [
+   "have a long way to go",
+   "还有很长的路要走",
+   ""
+  ],
+  [
+   "be confined to the kitchen",
+   "被困在厨房里",
+   ""
+  ],
+  [
+   "be dominated by men",
+   "由男性主导",
+   ""
+  ],
+  [
+   "Women hold up half the sky.",
+   "妇女能顶半边天。",
+   "Mao Zedong"
+  ],
+  [
+   "The hand that rocks the cradle rules the world.",
+   "摇动摇篮的手统治世界（母亲影响深远）。",
+   "William Ross Wallace"
+  ]
+ ],
+ "voice": "f",
+ "voice_note": "uncertain: speaker unnamed; guessed female from topic",
+ "para": true
+}

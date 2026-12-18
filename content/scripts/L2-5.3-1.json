@@ -1,0 +1,144 @@
+{
+ "id": "L2-5.3-1",
+ "level": 2,
+ "topic": "T05",
+ "subtopic": "5.3",
+ "format": "conv",
+ "title": "The Barking Problem",
+ "zh": "狗叫的烦恼",
+ "names": [
+  "Priya",
+  "Tom"
+ ],
+ "about": "Priya knocks on her neighbor Tom's door to talk about his dog barking late at night.",
+ "tip": "Notice how Priya softens a complaint with \"I don't want to make a big deal out of this, but...\" Practice the polite tone, then swap roles.",
+ "lines": [
+  [
+   0,
+   "Hey, Tom. Do you have a minute?",
+   "嘿，汤姆。你有空吗？"
+  ],
+  [
+   1,
+   "Sure, Priya. Come on in. What's on your mind?",
+   "当然，普里娅。进来吧。有什么事吗？"
+  ],
+  [
+   0,
+   "I'm fine out here, thanks. I really do love Cooper. I don't want to make a big deal out of this, but he has been barking a lot after ten at night.",
+   "我在这儿就行，谢谢。我真的很喜欢库珀。我不想小题大做，但他晚上十点以后一直在叫。"
+  ],
+  [
+   1,
+   "Oh no. Really? I had no idea. I usually go to bed early, and I sleep like a log.",
+   "哎呀，真的吗？我完全不知道。我通常睡得早，而且睡得很沉。"
+  ],
+  [
+   0,
+   "Yeah, it's mostly around eleven. I have an early shift, so I've been losing a lot of sleep lately.",
+   "是啊，大多是十一点左右。我上早班，所以最近一直睡不够。"
+  ],
+  [
+   1,
+   "I'm so sorry. That's not fair to you. I think he gets anxious when I'm not home. I've been working late on Thursdays.",
+   "真对不起，这对你不公平。我想我不在家的时候他会焦虑。我周四一直加班。"
+  ],
+  [
+   0,
+   "Ah, that explains it. Poor guy. He's probably lonely.",
+   "啊，原来如此。可怜的家伙。他可能很孤单。"
+  ],
+  [
+   1,
+   "I'll sort this out. Maybe I can hire a dog walker for those evenings, or leave some music playing for him.",
+   "这事我来解决。也许那几个晚上我可以请个遛狗的，或者给他放点音乐。"
+  ],
+  [
+   0,
+   "Hmm. A little music might actually help. My old dog used to calm down with soft jazz.",
+   "嗯。放点音乐说不定真有用。我以前养的狗听轻柔的爵士乐就会安静下来。"
+  ],
+  [
+   1,
+   "Good idea. And if he ever keeps you up again, just text me. I'll come home and deal with it right away.",
+   "好主意。要是他再吵到你，直接给我发短信，我马上回家处理。"
+  ],
+  [
+   0,
+   "Oh, that'd be great. Thanks for being so understanding. Some people would get defensive.",
+   "哦，那太好了。谢谢你这么通情达理，有些人会很抵触的。"
+  ],
+  [
+   1,
+   "Not at all. I'd rather hear it from you than have you stew about it. Want to come by on Saturday and meet him properly? He loves treats.",
+   "完全不会。我宁可听你直说，也不想让你憋在心里生闷气。周六要不要过来好好认识他？他最爱零食了。"
+  ],
+  [
+   0,
+   "I'd like that. I might even bring him a bone.",
+   "我愿意。说不定我还会带根骨头给他。"
+  ],
+  [
+   1,
+   "Now you've made a friend for life. See you Saturday!",
+   "这下你交到一辈子的朋友了。周六见！"
+  ]
+ ],
+ "pts": [
+  [
+   "sleep like a log",
+   "睡得很沉"
+  ],
+  [
+   "make a big deal out of this",
+   "小题大做"
+  ],
+  [
+   "losing a lot of sleep",
+   "严重睡眠不足"
+  ]
+ ],
+ "source": {
+  "no": null,
+  "file": "Claude AI original",
+  "author": "Claude AI",
+  "keywords": [
+   "neighbors",
+   "complaint",
+   "noise",
+   "compromise"
+  ]
+ },
+ "zh_status": "approved",
+ "keys": [
+  [
+   "make a big deal out of this",
+   "小题大做"
+  ],
+  [
+   "sleep like a log",
+   "睡得很沉"
+  ],
+  [
+   "losing a lot of sleep",
+   "严重睡眠不足"
+  ],
+  [
+   "deal with it right away",
+   "马上处理"
+  ],
+  [
+   "stew about it",
+   "闷在心里生气"
+  ],
+  [
+   "friend for life",
+   "一辈子的朋友"
+  ]
+ ],
+ "qa_flags": [
+  "dated-modernized",
+  "woven-528"
+ ],
+ "src528": []
+}

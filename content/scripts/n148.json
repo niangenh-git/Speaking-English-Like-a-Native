@@ -1,0 +1,123 @@
+{
+ "id": "n148",
+ "level": 1,
+ "topic": "T09",
+ "subtopic": "9.1",
+ "format": "conv",
+ "title": "Physical Exercises",
+ "zh": "体育锻炼",
+ "names": [
+  "Mr. Li",
+  "Mr. Jim"
+ ],
+ "about": "Li has just finished an exam and meets his American friend Jim on campus. Li has overworked himself and is coming down with something, so Jim advises him to rest and take up a healthier lifestyle.",
+ "tip": "Play once with English hidden. Then role-play in pairs and swap roles.",
+ "lines": [
+  [
+   1,
+   "Hey, Li. Hmm, you look a bit run-down. What have you been up to?",
+   "嘿，李。嗯，你看起来有点疲惫。你最近都在忙什么？"
+  ],
+  [
+   0,
+   "Well, I've been overdoing it, what with all my exams and other work. I just finished my history exam and I made a terrible mistake. There was a fill-in-the-blank question and I tried so hard to think of the title of a history book, but I kept drawing a blank. And I'm way behind on sleep, and I think I'm coming down with something. I'm feeling under the weather.",
+   "嗯，我一直太拼了，又是考试又是别的工作。我刚考完历史，犯了个大错。有一道填空题，我拼命想一本历史书的书名，可脑子一片空白。我还严重缺觉，而且我觉得我快要生病了。我身体不太舒服。"
+  ],
+  [
+   1,
+   "What you need now is some rest. Why don't you catch up on your sleep this weekend?",
+   "你现在需要的是休息。这个周末为什么不补补觉呢？"
+  ],
+  [
+   0,
+   "Good idea. I'm actually running a temperature, I've got a sore throat, and I ache all over. I'll take your advice and rest up this weekend. What about you, Jim? How are you feeling? You look like you're in great shape.",
+   "好主意。我其实在发烧，喉咙也痛，而且浑身酸痛。我会听你的建议，这个周末好好休息。你呢，吉姆？感觉怎么样？你看起来状态很好。"
+  ],
+  [
+   1,
+   "I feel great. I don't take as many courses as you do, I'm on the football team, I eat well, and I get enough sleep. To tell you the truth, I feel on top of the world.",
+   "我感觉很棒。我选的课没你多，我在足球队，饮食健康，睡眠也充足。跟你说实话，我觉得好极了。"
+  ],
+  [
+   0,
+   "Well, as soon as I get better, I'm going to start exercising every day. I'm sure exercise does wonders for your health and sense of well-being.",
+   "嗯，我一好起来就开始每天锻炼。我相信运动对健康和幸福感有奇效。"
+  ],
+  [
+   1,
+   "I hope you will get well soon. I'll take you to the gym on campus once you're better. It's a great place for us to work out. It has bars, mats and rings.",
+   "希望你早日康复。等你好了，我带你去校园里的健身房。那是我们锻炼的好地方，有杠、垫子和吊环。"
+  ],
+  [
+   0,
+   "Sounds great, thanks, Jim. I'll text you next week.",
+   "太好了，谢谢你，吉姆。我下周给你发消息。"
+  ]
+ ],
+ "pts": [
+  [
+   "overdoing it",
+   "做得过头"
+  ],
+  [
+   "drawing a blank",
+   "脑子一片空白"
+  ],
+  [
+   "coming down with something",
+   "快要生病了"
+  ],
+  [
+   "catch up on your sleep",
+   "补觉"
+  ]
+ ],
+ "source": {
+  "no": 148,
+  "file": "syz49.doc",
+  "author": "（未注明）",
+  "keywords": [
+   "oral English",
+   "dialogue",
+   "advice",
+   "health",
+   "overwork",
+   "exam"
+  ]
+ },
+ "zh_status": "approved",
+ "keys": [
+  [
+   "overdoing it",
+   "做得过头"
+  ],
+  [
+   "drawing a blank",
+   "脑子一片空白"
+  ],
+  [
+   "coming down with something",
+   "快要生病了"
+  ],
+  [
+   "catch up on your sleep",
+   "补觉"
+  ],
+  [
+   "rest up",
+   "好好休息"
+  ],
+  [
+   "on top of the world",
+   "兴高采烈"
+  ]
+ ],
+ "src528": [
+  69,
+  42,
+  210
+ ],
+ "qa_flags": [
+  "woven-528"
+ ]
+}

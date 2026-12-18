@@ -1,0 +1,140 @@
+{
+ "id": "L2-1.5-1",
+ "level": 2,
+ "topic": "T01",
+ "subtopic": "1.5",
+ "format": "conv",
+ "title": "Nice Haircut!",
+ "zh": "发型真不错！",
+ "names": [
+  "Tasha",
+  "Brian"
+ ],
+ "about": "Tasha notices her friend Brian's new look at a Saturday lunch and the two trade compliments.",
+ "tip": "Practice accepting compliments by saying thanks and adding a detail, not by denying them. Notice how both friends compliment specific things, not just 'you look good.'",
+ "lines": [
+  [
+   0,
+   "Brian! Is that a new haircut? It looks fantastic on you.",
+   "布莱恩！这是新发型吗？你剪这个太好看了。"
+  ],
+  [
+   1,
+   "Thanks, Tasha! I finally got tired of the shaggy look. My barber talked me into going shorter on the sides.",
+   "谢谢，塔莎！我终于受够那种乱蓬蓬的样子了。理发师说服我把两侧剪短一点。"
+  ],
+  [
+   0,
+   "Well, he knew what he was doing. It makes you look sharp, and a little younger, too.",
+   "嗯，他很懂行。这样让你显得很精神，还年轻了点。"
+  ],
+  [
+   1,
+   "Okay, now you're laying it on thick. But I'll take it. Hey, I love your jacket. Is that new?",
+   "好吧，你说得太夸张了。不过我收下了。嘿，我喜欢你的夹克。是新的吗？"
+  ],
+  [
+   0,
+   "Um, kind of. I found it at a thrift store downtown for fifteen bucks.",
+   "呃，算是吧。我在市中心一家旧货店花十五块钱淘到的。"
+  ],
+  [
+   1,
+   "No way! It looks like it came straight out of a fancy boutique. You have a real eye for style.",
+   "不会吧！看起来像是直接从高级精品店里出来的。你真有眼光。"
+  ],
+  [
+   0,
+   "That's so sweet. Honestly, I just dig around until something jumps out at me.",
+   "你真贴心。说实话，我就是到处翻，直到有什么东西吸引我。"
+  ],
+  [
+   1,
+   "Hmm, well, it works. You always look put together without trying too hard.",
+   "嗯，反正管用。你总是看起来很得体，又不显得刻意。"
+  ],
+  [
+   0,
+   "Stop, you're making me blush! By the way, congratulations on your promotion. I heard the news from Marcy.",
+   "别说了，你让我脸红了！对了，恭喜你升职了。我从玛西那里听说的。"
+  ],
+  [
+   1,
+   "Oh, thanks. It was a long time coming, honestly. I couldn't have done it without that study group you organized.",
+   "哦，谢谢。说实话，这是迟早的事。要不是你组织的那个学习小组，我可做不到。"
+  ],
+  [
+   0,
+   "Aw, I was glad to. You were the one who put in all the hours.",
+   "哦，我很乐意。花了所有时间的人是你。"
+  ],
+  [
+   1,
+   "You're too modest. You kept us all motivated. Let's celebrate. Lunch is on me.",
+   "你太谦虚了。是你让我们大家保持干劲。咱们庆祝一下，午饭我请。"
+  ],
+  [
+   0,
+   "Well, if you insist. I won't say no to that!",
+   "好吧，既然你坚持。这个我可不会拒绝！"
+  ]
+ ],
+ "pts": [
+  [
+   "laying it on thick",
+   "说得太夸张"
+  ],
+  [
+   "thrift store",
+   "旧货店"
+  ],
+  [
+   "a real eye for style",
+   "对时尚有眼光"
+  ]
+ ],
+ "source": {
+  "no": null,
+  "file": "Claude AI original",
+  "author": "Claude AI",
+  "keywords": [
+   "compliments",
+   "friends",
+   "style",
+   "celebrating"
+  ]
+ },
+ "zh_status": "approved",
+ "keys": [
+  [
+   "the shaggy look",
+   "邋遢的发型"
+  ],
+  [
+   "laying it on thick",
+   "说得太夸张"
+  ],
+  [
+   "thrift store",
+   "旧货店"
+  ],
+  [
+   "a real eye for style",
+   "对时尚有眼光"
+  ],
+  [
+   "making me blush",
+   "让我脸红"
+  ],
+  [
+   "a long time coming",
+   "等了很久"
+  ]
+ ],
+ "src528": [
+  361
+ ],
+ "qa_flags": [
+  "woven-528"
+ ]
+}

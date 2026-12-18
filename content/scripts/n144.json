@@ -1,0 +1,194 @@
+{
+ "id": "n144",
+ "level": 3,
+ "topic": "A13",
+ "subtopic": "A13.1",
+ "format": "interview",
+ "title": "Radio Interview about the Sportswear Industry",
+ "zh": "关于运动服装行业的电台访谈",
+ "names": [
+  "Sue",
+  "Martin Dunkley"
+ ],
+ "about": "Sue interviews Martin Dunkley, a sportswear manufacturer, about the rise of athleisure: why people now wear sports clothes everywhere, who is buying them, how competition and sustainability are changing the industry, and whether the trend will last.",
+ "tip": "Read aloud once, then have learners repeat it sentence by sentence. Discuss the occasion and the audience.",
+ "lines": [
+  [
+   0,
+   "Welcome back to the programme. Fifteen years ago you wore sportswear to the gym. Today people wear it to the office, the supermarket and even the school run. With me to talk about it is Martin Dunkley of K and G Limited, one of the country's leading sportswear manufacturers. Martin, you're wearing a suit today.",
+   "欢迎回到节目。十五年前，人们只在健身房里穿运动服。今天，人们穿着它去办公室、去超市，甚至接送孩子上学。今天和我一起聊这个话题的是K and G有限公司的马丁·邓克利，该公司是国内领先的运动服装制造商之一。马丁，你今天穿的是西装。"
+  ],
+  [
+   1,
+   "I am, Sue. But I promise there are trainers under the desk.",
+   "是的，休。不过我保证，桌子底下放着一双运动鞋。"
+  ],
+  [
+   0,
+   "Can we start by looking at the money? How big is this market now?",
+   "我们能不能先看看钱的方面？这个市场现在有多大？"
+  ],
+  [
+   1,
+   "It's worth billions a year, and the biggest growth hasn't been in sport itself. It's in what people call athleisure, clothes that look good enough for the street but feel like they belong in a gym.",
+   "每年价值数十亿，而且增长最快的并不在运动本身，而是在所谓的运动休闲风，也就是看上去适合上街、穿起来却像在健身房一样舒服的衣服。"
+  ],
+  [
+   0,
+   "Why has that taken off so quickly?",
+   "为什么它发展得这么快？"
+  ],
+  [
+   1,
+   "My impression is that it's down to a few things coming together. Offices became more relaxed, and then so many of us started working from home that comfort became the priority.",
+   "我的印象是，这是几个因素凑到了一起。办公室变得更随意了，之后又有很多人开始在家办公，舒适就成了第一要务。"
+  ],
+  [
+   0,
+   "So the lines have blurred between sportswear and everyday clothing?",
+   "运动服和日常服装现在看起来很像了。所以界线已经模糊了？"
+  ],
+  [
+   1,
+   "Completely. Ten years ago it would have been hard, if not impossible, to find a pair of running leggings that you could wear to a meeting. Now there are dozens.",
+   "完全如此。十年前，想找到一条能穿去开会的跑步紧身裤即使不是不可能，也很难。现在有几十种。"
+  ],
+  [
+   0,
+   "Who is buying all this?",
+   "谁在买这些东西？"
+  ],
+  [
+   1,
+   "Everyone. Younger customers in particular are driving it, but a recent survey from our own team showed that people in their fifties and sixties are spending more on activewear than they did five years ago. They vote with their wallets, and they want something comfortable and practical.",
+   "所有人。年轻顾客尤其是推动力，不过我们自己团队最近的一项调查显示，五六十岁的人在运动服饰上的花费比五年前多了。他们用钱包投票，想要的是舒适又实用的东西。"
+  ],
+  [
+   0,
+   "Presumably every big name wants to jump on the bandwagon?",
+   "想必每个大牌都想来凑这个热闹吧？"
+  ],
+  [
+   1,
+   "They do, which makes it very competitive. Fashion brands, supermarkets and online start-ups are all in the game. Gaining market share is much harder than it used to be, and the companies that stay ahead of the curve are the ones that listen to their customers.",
+   "是的，所以竞争非常激烈。时装品牌、超市和网络初创公司都参与进来了。想争取市场份额比过去难得多，而那些走在潮流前面的公司，都是肯听顾客意见的公司。"
+  ],
+  [
+   0,
+   "What are customers asking for now?",
+   "现在顾客想要什么？"
+  ],
+  [
+   1,
+   "Sustainability, mostly. People want recycled fabrics and clothes that last. They also want to know where and how things are made, and they're not shy about asking.",
+   "主要是可持续性。人们想要再生面料和耐穿的衣服。他们还想知道东西是在哪里、怎么生产的，而且毫不羞于开口询问。"
+  ],
+  [
+   0,
+   "Is that realistic? Surely greener clothes cost more.",
+   "这现实吗？环保的衣服肯定更贵吧。"
+  ],
+  [
+   1,
+   "Often they do, at the moment. But as the technology improves and volumes grow, I'd expect that to bring prices down. As they say, the proof of the pudding is in the eating, and customers will tell us if the product is worth it.",
+   "目前往往确实更贵。但随着技术进步、产量增加，我预计价格会降下来。俗话说，布丁好不好，吃了才知道，产品值不值，顾客自会告诉我们。"
+  ],
+  [
+   0,
+   "Last question. Is athleisure just a flash in the pan?",
+   "最后一个问题。运动休闲风会不会只是昙花一现？"
+  ],
+  [
+   1,
+   "I don't think so. Styles will certainly change, as Yves Saint Laurent famously said, fashions fade, style is eternal. But comfort isn't going out of fashion. I think it's here to stay.",
+   "我不这么认为。风格当然会变，就像伊夫·圣罗兰的名言所说：时尚易逝，风格永存。但舒适不会过时。我认为它会一直存在。"
+  ],
+  [
+   0,
+   "Martin Dunkley, thank you very much.",
+   "马丁·邓克利，非常感谢你。"
+  ],
+  [
+   1,
+   "Thank you, Sue.",
+   "谢谢你，休。"
+  ]
+ ],
+ "keys": [
+  [
+   "the lines have blurred",
+   "界线已经模糊",
+   ""
+  ],
+  [
+   "vote with their wallets",
+   "用钱包投票；用消费表达态度",
+   ""
+  ],
+  [
+   "jump on the bandwagon",
+   "随大流；赶时髦",
+   ""
+  ],
+  [
+   "stay ahead of the curve",
+   "走在潮流前面",
+   ""
+  ],
+  [
+   "the proof of the pudding is in the eating",
+   "布丁好不好，吃了才知道；事实胜于雄辩",
+   "Proverb"
+  ],
+  [
+   "a flash in the pan",
+   "昙花一现",
+   ""
+  ],
+  [
+   "fashions fade, style is eternal",
+   "时尚易逝，风格永存",
+   "Yves Saint Laurent"
+  ],
+  [
+   "here to stay",
+   "会一直存在",
+   ""
+  ]
+ ],
+ "source": {
+  "no": null,
+  "file": "Claude AI original",
+  "author": "Claude AI",
+  "keywords": [
+   "oral English",
+   "interview",
+   "radio",
+   "sportswear",
+   "industry"
+  ]
+ },
+ "zh_status": "approved",
+ "pts": [
+  [
+   "vote with their wallets",
+   "用钱包投票；用消费表达态度",
+   ""
+  ],
+  [
+   "jump on the bandwagon",
+   "随大流；赶时髦",
+   ""
+  ],
+  [
+   "the proof of the pudding is in the eating",
+   "布丁好不好，吃了才知道；事实胜于雄辩",
+   "Proverb"
+  ],
+  [
+   "fashions fade, style is eternal",
+   "时尚易逝，风格永存",
+   "Yves Saint Laurent"
+  ]
+ ]
+}

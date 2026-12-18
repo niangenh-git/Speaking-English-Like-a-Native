@@ -1,0 +1,144 @@
+{
+ "id": "L2-3.2-2",
+ "level": 2,
+ "topic": "T03",
+ "subtopic": "3.2",
+ "format": "conv",
+ "title": "Is the Apartment Still Available?",
+ "zh": "房子还在吗",
+ "names": [
+  "Nora",
+  "Mr. Patel"
+ ],
+ "about": "A young woman phones a landlord about a one-bedroom apartment she saw in an online listing and asks about rent, pets, and a viewing.",
+ "tip": "When calling about a listing, start with the reason for your call, ask your most important question early, and write down numbers as you hear them.",
+ "lines": [
+  [
+   0,
+   "Hello, is this Mr. Patel? I tried the number on the website earlier, but nobody picked up. I'm calling about the one-bedroom you listed on Maple Street. Is it still available?",
+   "你好，请问是帕特尔先生吗？我早些时候打了网站上的号码，但没人接。我打电话是想问你在枫树街挂出的那套一居室。还在吗？"
+  ],
+  [
+   1,
+   "Yes, speaking. It sure is. It just went up on the website yesterday.",
+   "是的，我是。还在。昨天刚在网站上挂出来。"
+  ],
+  [
+   0,
+   "Great. Could you tell me how much the rent is, and whether utilities are included?",
+   "太好了。能告诉我租金多少，水电费包含在内吗？"
+  ],
+  [
+   1,
+   "Um, it's fourteen hundred a month. Water and trash are included, but you'd pay your own electric and internet.",
+   "呃，一个月一千四百美元。水费和垃圾费包含在内，电费和网络费你自己付。"
+  ],
+  [
+   0,
+   "Okay. And what about a deposit? Is it one month's rent?",
+   "好。那押金呢？是一个月租金吗？"
+  ],
+  [
+   1,
+   "That's right, plus a small application fee of fifty dollars.",
+   "对，另外还有五十美元的申请费。"
+  ],
+  [
+   0,
+   "Understood. I have a cat. Would that be a problem?",
+   "明白。我有一只猫。会有问题吗？"
+  ],
+  [
+   1,
+   "Cats are fine, but there's an extra pet deposit of two hundred dollars. It's refundable.",
+   "猫可以，但要多交两百美元的宠物押金，可以退还。"
+  ],
+  [
+   0,
+   "That sounds fair to me. Is there parking, by any chance?",
+   "我觉得挺公道的。请问有停车位吗？"
+  ],
+  [
+   1,
+   "Well, one spot in the back lot comes with the unit. Street parking is free too, but it fills up in the evening.",
+   "嗯，单元附带后面停车场的一个车位。路边停车也免费，但晚上会停满。"
+  ],
+  [
+   0,
+   "Perfect. Would it be possible to see it this weekend?",
+   "太好了。这个周末能看房吗？"
+  ],
+  [
+   1,
+   "Sure. When is the most convenient time for you? I'm free Saturday morning, say ten o'clock?",
+   "当然。你什么时候最方便？我星期六上午有空，十点怎么样？"
+  ],
+  [
+   0,
+   "Ten o'clock it is! Should I bring anything?",
+   "那就十点！我需要带什么吗？"
+  ],
+  [
+   1,
+   "Just a photo ID and, if you have it, a recent pay stub. I'll text you the exact address.",
+   "带身份证件，如果有的话，再带一份近期的工资单。我会把准确地址发给你。"
+  ],
+  [
+   0,
+   "Wonderful. Drop me a line if anything changes. Thanks so much, Mr. Patel. See you Saturday.",
+   "太好了。如果有变动，给我写几句话。非常感谢，Patel先生。星期六见。"
+  ]
+ ],
+ "pts": [
+  [
+   "utilities are included",
+   "包含水电杂费"
+  ],
+  [
+   "application fee",
+   "申请费"
+  ],
+  [
+   "refundable",
+   "可退还的"
+  ]
+ ],
+ "source": {
+  "no": null,
+  "file": "Claude AI original",
+  "author": "Claude AI",
+  "keywords": [
+   "phone enquiry",
+   "apartment",
+   "rent",
+   "viewing",
+   "listing"
+  ]
+ },
+ "zh_status": "approved",
+ "keys": [
+  [
+   "utilities are included",
+   "包含水电杂费"
+  ],
+  [
+   "application fee",
+   "申请费"
+  ],
+  [
+   "refundable",
+   "可退还的"
+  ],
+  [
+   "pay stub",
+   "工资单"
+  ]
+ ],
+ "src528": [
+  12,
+  63
+ ],
+ "qa_flags": [
+  "woven-528"
+ ]
+}

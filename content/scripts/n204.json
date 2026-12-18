@@ -1,0 +1,134 @@
+{
+ "id": "n204",
+ "level": 2,
+ "topic": "T12",
+ "subtopic": "12.1",
+ "format": "conv",
+ "title": "Magazines",
+ "zh": "杂志",
+ "names": [
+  "Maya",
+  "Dan"
+ ],
+ "about": "Maya and Dan compare how they get their news and reading today: news apps, podcasts, newsletters and the odd print magazine.",
+ "tip": "Play once with English hidden. Then role-play in pairs and swap roles.",
+ "lines": [
+  [
+   0,
+   "Hey Dan, you look wiped out. Were you up late again?",
+   "嘿，丹，你看起来累坏了。是不是又熬夜了？"
+  ],
+  [
+   1,
+   "Yeah, I fell down a rabbit hole last night. I started reading one news alert and ended up scrolling for an hour.",
+   "是啊，我昨晚刷上瘾了。本来只是看一条新闻推送，结果一刷就是一个小时。"
+  ],
+  [
+   0,
+   "I know that feeling. That's why I turned off most of my notifications. Now I only get the headlines once a day. Garbage in, garbage out, you know?",
+   "我懂那种感觉。所以我关掉了大部分通知，现在每天只收一次头条摘要。输入垃圾，输出垃圾嘛。"
+  ],
+  [
+   1,
+   "Good thinking. Smart move. Do you still read actual magazines, though?",
+   "想得好，聪明。不过你还看真正的杂志吗？"
+  ],
+  [
+   0,
+   "Now and then. I pick one up at the airport or the bookstore if the cover story looks good. Most of the time I read the app version, though. It's easier to carry around.",
+   "偶尔会。如果封面故事看起来不错，我会在机场或书店买一本。不过大多数时候我看应用版，更方便携带。"
+  ],
+  [
+   1,
+   "Hmm. What about podcasts? I listen to them on my commute, but I can never decide what to follow.",
+   "嗯。那播客呢？我通勤时听，但总是拿不定主意订阅哪个。"
+  ],
+  [
+   0,
+   "Start with a short daily one. Ten minutes is plenty if you just want to keep up with the news. Then add a longer show on a topic you care about.",
+   "先从每天一期的短节目开始。如果只是想了解时事，十分钟就够了。然后再加一个你关心的主题的长节目。"
+  ],
+  [
+   1,
+   "Good tip. Do you pay for any of this?",
+   "好建议。这些你有付费吗？"
+  ],
+  [
+   0,
+   "Um, just one subscription. I figure if I'm going to read something every day, I should support the people who make it. Plus there are no pop-up ads.",
+   "呃，只订了一个。我觉得既然每天都要读，就该支持做内容的人。而且没有弹窗广告。"
+  ],
+  [
+   1,
+   "Fair enough. I'm still on the free trial of three different apps, and I keep forgetting to cancel.",
+   "有道理。我还在用三个不同应用的免费试用，老是忘记取消。"
+  ],
+  [
+   0,
+   "Set a reminder on your phone for the day before the trial ends. Otherwise they'll charge you before you know it.",
+   "在手机上设个提醒，试用到期前一天提醒你。不然他们会在你不知不觉间扣费。"
+  ],
+  [
+   1,
+   "Ha, you're right. Can you send me the name of that daily podcast?",
+   "哈，你说得对。你能把那个每日播客的名字发给我吗？"
+  ],
+  [
+   0,
+   "Sure, I'll text you the link. You owe me one. Give it a try this week and let me know what you think.",
+   "没问题，我把链接发你。你欠我一个人情。这周试试，再告诉我你的看法。"
+  ]
+ ],
+ "keys": [
+  [
+   "carry around",
+   "随身携带"
+  ],
+  [
+   "on my commute",
+   "在通勤路上"
+  ],
+  [
+   "keep up with the news",
+   "了解时事"
+  ],
+  [
+   "I figure",
+   "我觉得/我认为"
+  ]
+ ],
+ "pts": [
+  [
+   "carry around",
+   "随身携带"
+  ],
+  [
+   "on my commute",
+   "在通勤路上"
+  ],
+  [
+   "keep up with the news",
+   "了解时事"
+  ]
+ ],
+ "source": {
+  "no": null,
+  "file": "Claude AI original",
+  "author": "Claude AI",
+  "keywords": [
+   "oral English",
+   "dialogue",
+   "media",
+   "news apps",
+   "podcasts"
+  ]
+ },
+ "zh_status": "approved",
+ "src528": [
+  412,
+  402
+ ],
+ "qa_flags": [
+  "woven-528"
+ ]
+}

@@ -1,0 +1,175 @@
+{
+ "id": "L3-A2.2-3",
+ "level": 3,
+ "topic": "A02",
+ "subtopic": "A2.2",
+ "format": "discuss",
+ "title": "Why We Should Pay More",
+ "zh": "为什么我们该多花钱",
+ "names": [
+  "Carlos",
+  "Beth",
+  "Anil",
+  "Julia"
+ ],
+ "about": "Carlos, head of IT, asks the management committee to approve a cybersecurity upgrade that costs far more than the cheaper option.",
+ "tip": "Listen for how Carlos converts a cost into a risk comparison. Practice phrases such as 'Compare that with...' and 'The real question is not X but Y.'",
+ "lines": [
+  [
+   0,
+   "Good morning. I'm asking for six hundred thousand dollars for a new security system. I know that sounds like a lot, so let me begin with the alternative: doing nothing costs us, on average, one point four million per breach.",
+   "早上好。我要申请六十万美元用于新的安全系统。我知道听起来很多，所以先说另一个选项：什么都不做，每次被入侵平均损失一百四十万美元。"
+  ],
+  [
+   1,
+   "Carlos, that's a worst-case number, isn't it? We haven't had a breach in five years.",
+   "Carlos，那是最坏情况的数字吧？我们五年没被入侵了。"
+  ],
+  [
+   0,
+   "Technically, we haven't detected one. That's the uncomfortable part. Last quarter, our auditors found three suspicious logins from overseas that we missed for eleven days. Nothing was stolen, but we got lucky, and an ounce of prevention is worth a pound of cure.",
+   "严格说是我们没发现过。这才是令人不安的地方。上个季度审计发现三次来自海外的可疑登录，我们十一天都没察觉。没丢东西，但我们走运了，而预防胜于治疗。"
+  ],
+  [
+   2,
+   "There's a cheaper package from another vendor at two hundred thousand. Why not take that?",
+   "另一家供应商有个便宜的方案，二十万美元。为什么不选它？"
+  ],
+  [
+   0,
+   "I looked at it seriously, Anil. It covers laptops, but not our cloud servers, and that's where our customer data lives. The real question is not which option is cheaper, but which one protects what we can't afford to lose.",
+   "我认真看过，Anil。它覆盖笔记本电脑，但不覆盖云服务器，而客户数据就在那里。真正的问题不是哪个便宜，而是哪个能保护我们输不起的东西。"
+  ],
+  [
+   3,
+   "Fine, but from a budget perspective, six hundred thousand is a significant hit in a year where we're cutting travel.",
+   "行，但从预算角度，六十万在我们削减差旅的一年里是一大笔支出。"
+  ],
+  [
+   0,
+   "Understood, Julia. So I'd suggest spreading it over three years, two hundred thousand each. Compare that with one lost major client: our top account is worth nine hundred thousand a year, and they've asked for proof of our security in their renewal.",
+   "明白，Julia。所以我建议分三年付，每年二十万。再比比失去一个大客户：我们最大的客户一年值九十万，而且他们在续约时要求我们出示安全证明。"
+  ],
+  [
+   1,
+   "That's the first I've heard of a client asking.",
+   "我第一次听说有客户要求这个。"
+  ],
+  [
+   0,
+   "It came in last week, and I should have been quicker to flag it. The renewal is in September, so the decision realistically has to be made now.",
+   "上周才收到，我本该早点通报。续约在九月，所以决定实际上必须现在做。"
+  ],
+  [
+   2,
+   "What's the downside if we approve and it doesn't deliver?",
+   "如果批准了但没效果，坏处是什么？"
+  ],
+  [
+   0,
+   "Fair challenge. The vendor offers a ninety-day performance guarantee, and I'd build in a review at six months. If the detection time doesn't fall from eleven days to under one, we renegotiate.",
+   "提得好。供应商提供九十天的效果保证，我会安排六个月时检视。如果发现时间没从十一天降到一天以内，我们就重新谈判。"
+  ],
+  [
+   3,
+   "A staged payment with a performance trigger would help me defend this to the board.",
+   "分期付款加效果触发条件，会帮助我向董事会解释这件事。"
+  ],
+  [
+   1,
+   "All right. Carlos, put the staged plan and the client letter in writing, and we'll vote Monday.",
+   "好吧。Carlos，把分期方案和客户信写成书面材料，我们周一表决。"
+  ],
+  [
+   2,
+   "And what if the new system produces false alarms? My teams shouldn't have to chase ghosts all day.",
+   "如果新系统产生很多误报呢？我的团队不能整天追着幻影跑。"
+  ],
+  [
+   3,
+   "That's a legitimate worry. I'd ask Carlos to report the false-alarm rate monthly, so that we see the real operational cost, not just the license fee.",
+   "这个担忧合理。我建议Carlos每月报告误报率，让我们看到真实的运营成本，而不只是授权费。"
+  ],
+  [
+   0,
+   "I'll have both by Friday. Thank you for taking the time to hear me out.",
+   "我周五前给你们两份。谢谢你们花时间听我讲完。"
+  ]
+ ],
+ "pts": [
+  [
+   "the uncomfortable part",
+   "令人不安的部分",
+   ""
+  ],
+  [
+   "defend this to the board",
+   "向董事会为此辩护",
+   ""
+  ],
+  [
+   "An ounce of prevention is worth a pound of cure.",
+   "预防胜于治疗。",
+   "Benjamin Franklin"
+  ],
+  [
+   "Don't shut the stable door after the horse has bolted.",
+   "亡羊补牢（为时已晚）。",
+   ""
+  ]
+ ],
+ "source": {
+  "no": null,
+  "file": "Claude AI original",
+  "author": "Claude AI",
+  "keywords": [
+   "cybersecurity",
+   "budget",
+   "risk",
+   "reframe"
+  ]
+ },
+ "zh_status": "approved",
+ "keys": [
+  [
+   "a significant hit",
+   "一大笔开销、重大冲击",
+   ""
+  ],
+  [
+   "the uncomfortable part",
+   "令人不安的部分",
+   ""
+  ],
+  [
+   "flag it",
+   "提出、标注出来引起注意",
+   ""
+  ],
+  [
+   "defend this to the board",
+   "向董事会为此辩护",
+   ""
+  ],
+  [
+   "chase ghosts",
+   "白忙一场、追逐虚幻",
+   ""
+  ],
+  [
+   "hear me out",
+   "听我把话说完",
+   ""
+  ],
+  [
+   "An ounce of prevention is worth a pound of cure.",
+   "预防胜于治疗。",
+   "Benjamin Franklin"
+  ],
+  [
+   "Don't shut the stable door after the horse has bolted.",
+   "亡羊补牢（为时已晚）。",
+   ""
+  ]
+ ]
+}

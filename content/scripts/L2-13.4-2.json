@@ -1,0 +1,139 @@
+{
+ "id": "L2-13.4-2",
+ "level": 2,
+ "topic": "T13",
+ "subtopic": "13.4",
+ "format": "conv",
+ "title": "Who Does the Dishes?",
+ "zh": "谁来洗碗?",
+ "names": [
+  "Nina",
+  "Paul"
+ ],
+ "about": "Nina and Paul, a married couple in Boston who both work full time, talk about sharing housework fairly.",
+ "tip": "Practice raising a sensitive topic calmly using 'I feel...' statements instead of blaming. Then practice compromising.",
+ "lines": [
+  [
+   0,
+   "Paul, can we talk about something? I don't want to start a fight.",
+   "Paul,我们能谈一件事吗?我不想吵架。"
+  ],
+  [
+   1,
+   "Sure. You sound serious. What's up?",
+   "当然。你听起来很严肃。怎么了?"
+  ],
+  [
+   0,
+   "It's about the housework, and it's been on my mind for weeks.",
+   "是关于家务的事,这件事我已经想了好几周了。"
+  ],
+  [
+   1,
+   "Mm. Okay. I'm listening.",
+   "嗯。好,我听着呢。"
+  ],
+  [
+   0,
+   "I feel like I'm doing most of the housework. We both work full time, but I cook, clean, and do the laundry. It's getting old.",
+   "我觉得大部分家务都是我在做。我们都全职工作，但我做饭、打扫、洗衣服。我都烦了。"
+  ],
+  [
+   1,
+   "Really? I thought I was helping. I take out the trash and sometimes I do the dishes.",
+   "是吗?我以为我在帮忙。我倒垃圾,有时候也洗碗。"
+  ],
+  [
+   0,
+   "'Helping' is the problem, Paul. It's our home, so it's not just my job with you helping out.",
+   "'帮忙'正是问题所在,Paul。这是我们的家,所以家务不只是我的活,你来帮一下。"
+  ],
+  [
+   1,
+   "Hmm. I never thought about it like that. Honestly, my mom did everything when I was growing up.",
+   "嗯。我从没这么想过。说真的，我小时候家里什么都是我妈做的。"
+  ],
+  [
+   0,
+   "I know. And I'm not blaming you. Really. But times have changed, and I'm exhausted.",
+   "我知道。我不是在怪你。真的。但时代变了，我累坏了。"
+  ],
+  [
+   1,
+   "You're right. I'm sorry. How about we make a list and split everything evenly? Let's do it this week.",
+   "你说得对。对不起。我们列张清单把所有事平均分担怎么样？这周就做吧。"
+  ],
+  [
+   0,
+   "Oh, that would be great. You can take the cooking on weekdays, and I'll handle the laundry.",
+   "哦，那太好了。工作日你负责做饭,我负责洗衣服。"
+  ],
+  [
+   1,
+   "Deal. But I warn you, my cooking isn't great. Expect a lot of pasta.",
+   "一言为定。不过我先说,我做饭不怎么样。准备吃很多意大利面吧。"
+  ],
+  [
+   0,
+   "I'll take pasta over doing everything myself any day.",
+   "比起什么都自己做,我宁可天天吃意大利面。"
+  ],
+  [
+   1,
+   "Okay. And thanks for telling me. I'd rather hear it now than have you stay upset.",
+   "好。谢谢你告诉我。我宁愿现在听到,也不想让你一直不开心。"
+  ]
+ ],
+ "pts": [
+  [
+   "split everything evenly",
+   "平均分担"
+  ],
+  [
+   "start a fight",
+   "吵架"
+  ],
+  [
+   "'Helping' is the problem",
+   "“帮忙”正是问题所在"
+  ]
+ ],
+ "source": {
+  "no": null,
+  "file": "Claude AI original",
+  "author": "Claude AI",
+  "keywords": [
+   "housework",
+   "fairness",
+   "couples",
+   "compromise"
+  ]
+ },
+ "zh_status": "approved",
+ "keys": [
+  [
+   "start a fight",
+   "吵架"
+  ],
+  [
+   "'Helping' is the problem",
+   "“帮忙”正是问题所在"
+  ],
+  [
+   "split everything evenly",
+   "平均分担"
+  ],
+  [
+   "times have changed",
+   "时代变了"
+  ],
+  [
+   "Deal.",
+   "一言为定。"
+  ]
+ ],
+ "src528": [],
+ "qa_flags": [
+  "woven-528"
+ ]
+}

@@ -1,0 +1,151 @@
+{
+ "id": "L3-A10.2-1",
+ "level": 3,
+ "topic": "A10",
+ "subtopic": "A10.2",
+ "format": "discuss",
+ "title": "Why Are Subscribers Leaving?",
+ "zh": "用户为什么流失?",
+ "names": [
+  "Priya",
+  "Marcus",
+  "Elena",
+  "Tom"
+ ],
+ "about": "A growth lead, a data analyst, a product manager and a support lead meet to diagnose why a meal-kit app lost 18 percent of its subscribers in one quarter.",
+ "tip": "Practice building the issue tree out loud: say the branches first, then rank them. Notice how Priya states each hypothesis as something you can test.",
+ "lines": [
+  [
+   0,
+   "Thanks for coming, everyone. Here's the problem: monthly cancellations jumped from six percent to nearly nine since July. Before we pitch fixes, let's structure this so we don't chase the wrong thing.",
+   "谢谢大家到场。问题是这样的:自7月以来,每月取消率从6%升到了将近9%。在提方案之前,我们先把问题理清楚,免得追错方向。"
+  ],
+  [
+   1,
+   "Agreed. I'd split it into three branches: who is leaving, when they leave, and why they say they're leaving. Right now we only have partial data on the third one.",
+   "同意。我会分成三个分支:谁在流失、何时流失、他们自称为什么流失。目前第三项我们只有部分数据。"
+  ],
+  [
+   0,
+   "Good. Let's put a hypothesis under each branch. Marcus, what does the data say about the first one?",
+   "好。每个分支下面我们各放一个假设。Marcus,第一个分支的数据怎么说?"
+  ],
+  [
+   1,
+   "So, the spike is concentrated in customers who joined on the thirty-day promo. Their cancellation rate is roughly double that of full-price subscribers.",
+   "嗯,流失集中在通过30天优惠加入的客户身上。他们的取消率大约是全价订阅用户的两倍。"
+  ],
+  [
+   2,
+   "That could just be promo-chasers, though. They always churn at a higher rate. What I'd want to know is whether something changed in the product itself in July.",
+   "但这可能只是为了优惠而来的人,他们本来就流失得多。我更想知道7月产品本身有没有变化。"
+  ],
+  [
+   0,
+   "Fair point. So hypothesis one is acquisition quality, and hypothesis two is a product change. Elena, was there a change?",
+   "有道理。所以假设一是获客质量,假设二是产品改动。Elena,有改动吗?"
+  ],
+  [
+   2,
+   "We redesigned the skip-a-week feature in July. It's now buried two taps deeper. If people can't pause easily, cancelling might be their only way out.",
+   "7月我们改版了“跳过一周”功能,现在藏得深了两层。如果用户没法轻松暂停,取消可能就成了唯一出路。"
+  ],
+  [
+   3,
+   "That matches what I'm seeing. Tickets saying 'I just wanted a break' are up about forty percent. Honestly, that's the most common phrase this month.",
+   "这和我看到的一致。写着“我只是想休息一下”的工单增加了约四成。说实话,这是本月最常见的一句话。"
+  ],
+  [
+   1,
+   "Let me push back slightly. Tickets are a self-selected sample. Most people who cancel never write in, so I wouldn't weight that too heavily.",
+   "我稍微反驳一下。工单是自愿选择的样本。大多数取消的人根本不会来留言,所以我不会把它看得太重。"
+  ],
+  [
+   0,
+   "Understood. So which variable do we prioritize? I'd rank by impact and ease of testing. The skip feature is quick to check; the promo mix takes a full cohort analysis.",
+   "明白。那我们先抓哪个变量?我会按影响大小和验证难易来排序。“跳过”功能很快就能验证,而优惠人群结构需要完整的分群分析。"
+  ],
+  [
+   2,
+   "There's a trade-off, though. If we restore the old skip button, we lose the new layout's gains in order completion. I'd rather not undo everything.",
+   "不过这里有取舍。如果恢复旧的跳过按钮,新版布局在下单完成率上的提升就没了。我不想全部推倒重来。"
+  ],
+  [
+   3,
+   "What if we keep the layout but add a pause prompt in the cancellation flow? Support could even offer it manually this week.",
+   "如果保留新版布局,只在取消流程里加一个暂停提示呢?本周客服甚至可以手动提供这个选项。"
+  ],
+  [
+   0,
+   "I like that as phase one: low cost, reversible, and it tests the pause hypothesis directly. Phase two is Marcus's cohort analysis. Phase three, depending on results, is the promo redesign.",
+   "我喜欢把它作为第一阶段:成本低、可逆,还能直接验证“暂停”假设。第二阶段是Marcus的分群分析。第三阶段视结果而定,是优惠方案的重新设计。"
+  ],
+  [
+   1,
+   "I can have the cohort cut by Friday. One caveat: if the pause prompt works, we won't know whether the promo mix mattered. We should hold back a control group.",
+   "我周五前可以做出分群结果。有个提醒:如果暂停提示有效,我们就无从知道优惠结构有没有影响。应该保留一个对照组。"
+  ],
+  [
+   0,
+   "Good catch. Ten percent control. Let's reconvene Monday with the first read, and we'll decide then whether to escalate to phase three.",
+   "抓得好。留10%做对照组。周一带着初步结果再碰头,到时决定是否进入第三阶段。"
+  ]
+ ],
+ "pts": [
+  [
+   "pitch fixes",
+   "提出解决方案",
+   ""
+  ],
+  [
+   "only way out",
+   "唯一的出路",
+   ""
+  ],
+  [
+   "weight that too heavily",
+   "把那个看得过重",
+   ""
+  ]
+ ],
+ "source": {
+  "no": null,
+  "file": "Claude AI original",
+  "author": "Claude AI",
+  "keywords": [
+   "churn",
+   "issue tree",
+   "hypothesis",
+   "trade-off",
+   "phased"
+  ]
+ },
+ "zh_status": "approved",
+ "keys": [
+  [
+   "pitch fixes",
+   "提出解决方案",
+   ""
+  ],
+  [
+   "buried",
+   "(功能)被埋得很深,难找到",
+   ""
+  ],
+  [
+   "only way out",
+   "唯一的出路",
+   ""
+  ],
+  [
+   "weight that too heavily",
+   "把那个看得过重",
+   ""
+  ],
+  [
+   "hold back a control",
+   "留出一个对照组",
+   ""
+  ]
+ ]
+}

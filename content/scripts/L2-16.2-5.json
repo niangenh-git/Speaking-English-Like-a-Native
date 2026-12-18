@@ -1,0 +1,139 @@
+{
+ "id": "L2-16.2-5",
+ "level": 2,
+ "topic": "T16",
+ "subtopic": "16.2",
+ "format": "discuss",
+ "title": "Should We Bring Back Extinct Animals?",
+ "zh": "该让灭绝的动物复活吗?",
+ "names": [
+  "Dr. Moreno",
+  "Ethan",
+  "Hannah",
+  "Lucas"
+ ],
+ "about": "A radio host and three guests discuss whether scientists should try to bring extinct animals back to life.",
+ "tip": "Practice using \"on the one hand... on the other hand...\" to show two sides of an issue. Then add your own conclusion.",
+ "lines": [
+  [
+   0,
+   "Welcome back to Science Talk. Today: should we bring extinct animals back? Ethan, you work in conservation. What do you think?",
+   "欢迎回到《科学谈》。今天的话题:我们该不该让灭绝的动物复活?Ethan,你从事保护工作,你怎么看?"
+  ],
+  [
+   1,
+   "Honestly, I'm skeptical. On the one hand, it's exciting science. On the other hand, we're losing living species every day, and that money could save them.",
+   "说实话,我持怀疑态度。一方面,这是令人兴奋的科学。另一方面,我们每天都在失去现存的物种,这笔钱本可以拯救它们。"
+  ],
+  [
+   2,
+   "Um, I'd push back a little. Some of this research helps endangered animals too. The same tools can add healthy genes to a tiny population.",
+   "呃，我想稍微反驳一下。这类研究也能帮助濒危动物。同样的技术可以给数量很少的种群补充健康的基因。"
+  ],
+  [
+   1,
+   "Fair enough, Hannah. But where would the animals live? Their habitat might be gone.",
+   "有道理，汉娜。但这些动物住在哪儿？它们的栖息地可能已经没了。"
+  ],
+  [
+   2,
+   "True. A woolly mammoth wouldn't last long in a parking lot. But some places, like the Arctic, could be restored.",
+   "没错。长毛象在停车场里可活不长。不过有些地方,比如北极,是可以恢复的。"
+  ],
+  [
+   0,
+   "Lucas, you're a farmer's son with strong opinions. Jump in.",
+   "Lucas,你是农民的儿子,又很有主见。说说吧。"
+  ],
+  [
+   3,
+   "Well, I just think we should fix our own mess first. Don't bury your head in the sand. We caused most of these extinctions, and now we want to play hero?",
+   "嗯，我只是觉得我们该先收拾自己的烂摊子。不要逃避现实。大多数灭绝都是我们造成的，现在却想当英雄？"
+  ],
+  [
+   2,
+   "I get that, but fixing the past and protecting the future aren't opposites.",
+   "我理解,但弥补过去和保护未来并不矛盾。"
+  ],
+  [
+   1,
+   "Well, they are when the budget is limited. Every dollar has to count.",
+   "嗯，预算有限的时候就矛盾了。每一块钱都得花在刀刃上。"
+  ],
+  [
+   0,
+   "So the real question may be about priorities, not science. With a limited budget, you can't please everyone.",
+   "所以真正的问题可能在于优先顺序，而不是科学。预算有限，你不可能讨好每一个人。"
+  ],
+  [
+   3,
+   "That's it exactly. Let's save what we have, and then dream big.",
+   "正是如此。先保住我们现有的，再去放开想象。"
+  ],
+  [
+   0,
+   "That's a great place to pause. Only the future will show who's right. Thanks, everybody. Let's give them a big hand. We'll be right back.",
+   "这是个暂停的好时机。谁对谁错，将来自有分晓。谢谢大家。让我们为他们热烈鼓掌。我们马上回来。"
+  ]
+ ],
+ "pts": [
+  [
+   "Don't bury your head in the sand.",
+   "不要逃避现实。"
+  ],
+  [
+   "you can't please everyone",
+   "你不可能讨好每一个人"
+  ],
+  [
+   "On the one hand",
+   "一方面"
+  ]
+ ],
+ "source": {
+  "no": null,
+  "file": "Claude AI original",
+  "author": "Claude AI",
+  "keywords": [
+   "extinction",
+   "conservation",
+   "genetics",
+   "priorities"
+  ]
+ },
+ "zh_status": "approved",
+ "keys": [
+  [
+   "On the one hand",
+   "一方面"
+  ],
+  [
+   "I'd push back a little.",
+   "我想稍微反驳一下。"
+  ],
+  [
+   "fix our own mess",
+   "收拾自己的烂摊子"
+  ],
+  [
+   "Every dollar has to count.",
+   "每一块钱都得花在刀刃上。"
+  ],
+  [
+   "Don't bury your head in the sand.",
+   "不要逃避现实。"
+  ],
+  [
+   "you can't please everyone",
+   "你不可能讨好每一个人"
+  ]
+ ],
+ "src528": [
+  169,
+  60,
+  88
+ ],
+ "qa_flags": [
+  "woven-528"
+ ]
+}

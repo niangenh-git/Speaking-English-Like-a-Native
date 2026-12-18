@@ -1,0 +1,275 @@
+{
+ "id": "n048",
+ "level": 2,
+ "topic": "T03",
+ "subtopic": "3.1",
+ "format": "conv",
+ "title": "When Shall We Meet?",
+ "zh": "我们什么时候见面？",
+ "names": [
+  "Receptionist",
+  "Sylvia",
+  "Peter Anderson",
+  "Colleague",
+  "Dr. Henderson"
+ ],
+ "about": "Sylvia Perez calls a lab to set up a meeting with Dr. Henderson about her company's equipment. She gets the wrong extension first, then finally reaches him and fixes a time.",
+ "tip": "Play once with English hidden. Then role-play in pairs and swap roles.",
+ "lines": [
+  [
+   0,
+   "Good afternoon, Delta Labs. How can I help you?",
+   "下午好，德尔塔实验室。有什么可以帮您的？"
+  ],
+  [
+   1,
+   "Hi, could I speak to Dr. Henderson, please?",
+   "你好，我想找亨德森博士。"
+  ],
+  [
+   0,
+   "Mr. Anderson? Sure, one moment, I'll put you through.",
+   "安德森先生？好的，请稍等，我给您转过去。"
+  ],
+  [
+   2,
+   "Hello, Peter Anderson, accounts.",
+   "你好，我是彼得·安德森，会计部。"
+  ],
+  [
+   1,
+   "Oh, um, hi ... is this Dr. Bill Henderson?",
+   "哦，嗯，你好……是比尔·亨德森博士吗？"
+  ],
+  [
+   2,
+   "What? No, no, this is Peter Anderson. I think you've got the wrong extension. You probably want Dr. Henderson in R&D. That's extension 657.",
+   "什么？不，不，我是彼得·安德森。我想您打错分机了。您大概要找研发部的亨德森博士，分机是657。"
+  ],
+  [
+   1,
+   "Oh, sorry about that. Could you transfer me over, or should I call back?",
+   "哦，不好意思。您能帮我转过去吗，还是我重新打？"
+  ],
+  [
+   2,
+   "I can't transfer you from here. Just call the main number again and ask for 657.",
+   "我这边转不过去。您再打一次总机，请他们转657就行。"
+  ],
+  [
+   0,
+   "Delta Labs, how can I help?",
+   "德尔塔实验室，有什么可以帮您？"
+  ],
+  [
+   1,
+   "Hi, it's me again. I'm trying to get hold of Dr. Bill Henderson in R&D, extension 657.",
+   "你好，又是我。我想联系研发部的比尔·亨德森博士，分机657。"
+  ],
+  [
+   0,
+   "Sure, putting you through.",
+   "好的，给您转过去。"
+  ],
+  [
+   3,
+   "R&D, hello?",
+   "研发部，你好？"
+  ],
+  [
+   1,
+   "Hello. Um, is this Dr. Henderson?",
+   "你好。嗯，是亨德森博士吗？"
+  ],
+  [
+   3,
+   "Er, no, it's not.",
+   "呃，不是。"
+  ],
+  [
+   1,
+   "Oh, I'm trying to get hold of Dr. Bill Henderson.",
+   "哦，我想找比尔·亨德森博士。"
+  ],
+  [
+   3,
+   "Oh, you want Bill. Let me see if I can track him down. Just a moment.",
+   "哦，您找比尔。我看看能不能找到他。稍等一下。"
+  ],
+  [
+   1,
+   "Thank you.",
+   "谢谢。"
+  ],
+  [
+   4,
+   "Henderson.",
+   "我是亨德森。"
+  ],
+  [
+   1,
+   "Oh, good. Hi, good afternoon. This is Sylvia Perez. I'm calling from France.",
+   "哦，太好了。你好，下午好。我是西尔维娅·佩雷斯。我从法国打来的。"
+  ],
+  [
+   4,
+   "Sylvia who?",
+   "西尔维娅什么？"
+  ],
+  [
+   1,
+   "Perez, P-E-R-E-Z. We met last month in Berlin at the trade fair. You were interested in our laboratory measuring equipment.",
+   "佩雷斯，P-E-R-E-Z。我们上个月在柏林的贸易展上见过。您对我们的实验室测量设备很感兴趣。"
+  ],
+  [
+   4,
+   "Oh, yes?",
+   "哦，是吗？"
+  ],
+  [
+   1,
+   "Well, the thing is, I'm going to be in your area next month, and I thought I'd stop by and see you. I'll keep it short. Let's talk over coffee about how you might use our equipment.",
+   "是这样，我下个月会去你们那一带，我想顺道拜访一下。我会长话短说。咱们边喝咖啡边聊聊你们怎么用我们的设备。"
+  ],
+  [
+   4,
+   "Ah, I see. Sorry, what is this regarding?",
+   "啊，我明白了。抱歉，这是关于什么的？"
+  ],
+  [
+   1,
+   "Your inquiry about our lab measuring equipment. Didn't you get the brochure I emailed you?",
+   "您对我们实验室测量设备的咨询。您没收到我用邮件发给您的宣传册吗？"
+  ],
+  [
+   4,
+   "Yes, yes. That was very interesting. Um ...",
+   "收到了，收到了。那很有意思。嗯……"
+  ],
+  [
+   1,
+   "So, would it be okay if I came to see you during my visit next month?",
+   "那么，我下个月来访期间去看您可以吗？"
+  ],
+  [
+   4,
+   "I see. Yeah, all right.",
+   "我明白了。好的，可以。"
+  ],
+  [
+   1,
+   "How about the morning of Tuesday the 10th of April? Say around 11?",
+   "4月10日星期二上午怎么样？比如11点左右？"
+  ],
+  [
+   4,
+   "Let me pull up my calendar ... Hmm, I've got a meeting that morning. The next day might be better. Just after lunch, if possible.",
+   "我查一下日历……嗯，那天上午我有个会。第二天可能更好。最好是午饭后。"
+  ],
+  [
+   1,
+   "Right, so that's Wednesday. In fact, that suits me fine. Shall we say 2:15?",
+   "好的，那就是星期三。事实上，那对我正合适。我们定在2点15分怎么样？"
+  ],
+  [
+   4,
+   "Sure, 2:15 is fine.",
+   "好的，2点15分可以。"
+  ],
+  [
+   1,
+   "Oh, and by the way, I'll be bringing our agent, Don Reece, if that's okay with you.",
+   "哦，顺便说一下，我会带上我们的代理商唐·里斯，如果您方便的话。"
+  ],
+  [
+   4,
+   "Oh, of course. Sorry, what was your name again?",
+   "哦，当然。不好意思，您叫什么来着？"
+  ],
+  [
+   1,
+   "Sylvia Perez, P-E-R-E-Z.",
+   "西尔维娅·佩雷斯，P-E-R-E-Z。"
+  ],
+  [
+   4,
+   "Great. I'll send you a calendar invite and text you the address of the lab. See you in April, then. Goodbye, Miss Perez.",
+   "好的。我会给您发个日历邀请，再把实验室的地址发短信给您。那么四月见。再见，佩雷斯小姐。"
+  ],
+  [
+   1,
+   "Goodbye, Dr. Henderson. See you then. And, um, it's actually Mrs. Oh, and I'll email you to put everything in black and white, just so we're on the same page.",
+   "再见，亨德森博士。到时见。还有，嗯，其实是太太。哦，我会给你发邮件把一切白纸黑字写下来，这样我们就保持一致了。"
+  ]
+ ],
+ "pts": [
+  [
+   "trying to get hold of",
+   "想联系上"
+  ],
+  [
+   "on the same page",
+   "意见一致，没有误会"
+  ],
+  [
+   "transfer me over",
+   "把我转过去"
+  ]
+ ],
+ "source": {
+  "no": 48,
+  "file": "syz02.doc",
+  "author": "（未注明）",
+  "keywords": [
+   "oral English",
+   "telephone conversation",
+   "making an appointment",
+   "business"
+  ]
+ },
+ "zh_status": "approved",
+ "keys": [
+  [
+   "transfer me over",
+   "把我转过去"
+  ],
+  [
+   "the wrong extension",
+   "打错分机"
+  ],
+  [
+   "trying to get hold of",
+   "想联系上"
+  ],
+  [
+   "track him down",
+   "找到他"
+  ],
+  [
+   "the thing is",
+   "问题是，是这样的"
+  ],
+  [
+   "stop by",
+   "顺道拜访"
+  ],
+  [
+   "on the same page",
+   "意见一致，没有误会"
+  ],
+  [
+   "put everything in black and white",
+   "白纸黑字地写下来"
+  ]
+ ],
+ "qa_flags": [
+  "rewritten",
+  "dated-modernized",
+  "woven-528"
+ ],
+ "src528": [
+  85,
+  75,
+  386
+ ]
+}

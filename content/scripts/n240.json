@@ -1,0 +1,180 @@
+{
+ "id": "n240",
+ "level": 2,
+ "topic": "T14",
+ "subtopic": "14.1",
+ "format": "conv",
+ "title": "Customs in Australia, France and China",
+ "zh": "澳大利亚、法国和中国的习俗",
+ "names": [
+  "A",
+  "B"
+ ],
+ "about": "One person is describing to his friend the customs he observed while traveling in Australia, France and China.",
+ "tip": "Play once with English hidden. Then role-play in pairs and swap roles.",
+ "lines": [
+  [
+   0,
+   "So, did you enjoy your trip to Australia?",
+   "那么，你的澳大利亚之行愉快吗？"
+  ],
+  [
+   1,
+   "Yeah, I did.",
+   "是啊，挺愉快的。"
+  ],
+  [
+   0,
+   "Is it very different from here?",
+   "那里和这里差别很大吗？"
+  ],
+  [
+   1,
+   "Not at all, but a few things are a little different. Barbecues are really popular there, but people usually bring their own meat to the barbecue.",
+   "完全不是，不过有几样东西有点不同。那边很流行烧烤聚会，但人们通常自己带肉去参加。"
+  ],
+  [
+   0,
+   "Seriously? Every time?",
+   "真的吗？每次都这样？"
+  ],
+  [
+   1,
+   "Yeah, and I think it's a nice idea. It's very friendly, and it makes things much easier for the host.",
+   "对，我觉得这主意不错。挺友好的，主人也轻松多了。"
+  ],
+  [
+   0,
+   "Ah, so I should bring my own meat when I go to an Australian barbecue!",
+   "啊，这么说我去澳大利亚人的烧烤聚会，得自己带肉！"
+  ],
+  [
+   1,
+   "Yep.",
+   "没错。"
+  ],
+  [
+   0,
+   "Tell me about France. Did you enjoy your stay there?",
+   "说说法国吧。你在那儿待得开心吗？"
+  ],
+  [
+   1,
+   "Oh, yes, it was really interesting.",
+   "哦，开心，真的很有意思。"
+  ],
+  [
+   0,
+   "Did it take long to get used to the French way of life?",
+   "你花了很久才适应法国的生活方式吗？"
+  ],
+  [
+   1,
+   "Well, not really. The only thing I found hard to get used to was the way people greet each other. It's polite to greet friends by touching cheeks and kissing the air.",
+   "嗯，没有很久。我唯一觉得难适应的是人们打招呼的方式。跟朋友打招呼，礼貌的做法是脸颊轻碰、对着空气亲一下。"
+  ],
+  [
+   0,
+   "Touching cheeks and kissing the air. That's cute.",
+   "脸颊轻碰、对着空气亲一下。真可爱。"
+  ],
+  [
+   1,
+   "Yeah, but I did find it a bit strange at first. Everybody does it, though.",
+   "是啊，不过一开始我确实觉得有点怪。不过人人都这样。"
+  ],
+  [
+   0,
+   "So how was your stay in China?",
+   "那你在中国待得怎么样？"
+  ],
+  [
+   1,
+   "I found it fascinating.",
+   "我觉得特别迷人。"
+  ],
+  [
+   0,
+   "Did you make a lot of friends?",
+   "你交了很多朋友吗？"
+  ],
+  [
+   1,
+   "Yeah, I did. And they were always dropping by to see me.",
+   "交了。而且他们总是顺道过来看我。"
+  ],
+  [
+   0,
+   "That's nice.",
+   "挺好的。"
+  ],
+  [
+   1,
+   "It is, but the thing is, they never text to say they're coming. They just show up. You could be in the middle of dinner or in the shower or something. Sometimes it got a bit awkward, you know?",
+   "是挺好，但问题是，他们从来不先发消息说要来，直接就出现了。你可能正在吃饭，或者正在洗澡什么的。有时候真有点尴尬，你懂吧？"
+  ],
+  [
+   0,
+   "Yeah, I can imagine. I guess you've got to expect guests at any time there.",
+   "是啊，我能想象。我想在那儿得随时有客人上门的准备。"
+  ],
+  [
+   1,
+   "Exactly.",
+   "没错。"
+  ]
+ ],
+ "pts": [
+  [
+   "dropping by",
+   "顺道来访"
+  ],
+  [
+   "a bit strange",
+   "有点怪"
+  ],
+  [
+   "in the middle of dinner",
+   "正吃着饭"
+  ]
+ ],
+ "source": {
+  "no": 240,
+  "file": "oral-pls-19.doc",
+  "author": "何福胜",
+  "keywords": [
+   "speaking",
+   "dialogue",
+   "traveling",
+   "custom"
+  ]
+ },
+ "zh_status": "approved",
+ "keys": [
+  [
+   "a bit strange",
+   "有点怪"
+  ],
+  [
+   "dropping by",
+   "顺道来访"
+  ],
+  [
+   "in the middle of dinner",
+   "正吃着饭"
+  ],
+  [
+   "a bit awkward",
+   "有点尴尬"
+  ],
+  [
+   "you’ve got to expect",
+   "你得预料到"
+  ]
+ ],
+ "qa_flags": [
+  "dated-modernized",
+  "woven-528"
+ ],
+ "src528": []
+}

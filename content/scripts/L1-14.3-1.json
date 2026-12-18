@@ -1,0 +1,135 @@
+{
+ "id": "L1-14.3-1",
+ "level": 1,
+ "topic": "T14",
+ "subtopic": "14.3",
+ "format": "conv",
+ "title": "The Lost Wallet",
+ "zh": "丢失的钱包",
+ "names": [
+  "Ana",
+  "Mr. Lee"
+ ],
+ "about": "Ana found a wallet on the sidewalk. She asks her neighbor, Mr. Lee, what she should do.",
+ "tip": "Practice short opinion phrases such as 'I think...' and 'It's the right thing to do.' Say them with a clear, sure voice.",
+ "lines": [
+  [
+   0,
+   "Mr. Lee, look. I found this wallet on the street.",
+   "李先生，你看。我在街上捡到这个钱包。"
+  ],
+  [
+   1,
+   "Oh, is there anything inside?",
+   "哦，里面有东西吗？"
+  ],
+  [
+   0,
+   "Yes. There is a lot of money, about three hundred dollars. And an ID card.",
+   "有。有很多钱，大概三百美元。还有一张身份证。"
+  ],
+  [
+   1,
+   "Wow. That's a lot. What are you going to do?",
+   "哇。真不少。你打算怎么办？"
+  ],
+  [
+   0,
+   "Uh, I don't know. School books are so expensive, and I can't afford it. But this is not my money.",
+   "呃，我不知道。教科书太贵了，我负担不起。但这不是我的钱。"
+  ],
+  [
+   1,
+   "Honestly, I think you know the answer. It's the right thing to do.",
+   "说实话，我想你知道答案。这是正确的事。"
+  ],
+  [
+   0,
+   "You're right. Someone is probably very worried now.",
+   "你说得对。现在有人可能很着急。"
+  ],
+  [
+   1,
+   "Yes. Honesty is more important than money.",
+   "是的。诚实比钱重要。"
+  ],
+  [
+   0,
+   "The ID says he lives near here. Can you go with me to his house?",
+   "身份证上说他就住在附近。你能陪我去他家吗？"
+  ],
+  [
+   1,
+   "Of course. We shouldn't wait. Let's go now.",
+   "当然。我们不该拖延。现在就走吧。"
+  ],
+  [
+   0,
+   "I feel better already.",
+   "我已经觉得好多了。"
+  ],
+  [
+   1,
+   "Good. You will sleep well tonight.",
+   "很好。你今晚会睡得香。"
+  ]
+ ],
+ "pts": [
+  [
+   "I think you know the answer.",
+   "我想你心里有答案。"
+  ],
+  [
+   "It's the right thing to do.",
+   "这是该做的事。"
+  ],
+  [
+   "I found this wallet",
+   "我捡到了这个钱包"
+  ]
+ ],
+ "source": {
+  "no": null,
+  "file": "Claude AI original",
+  "author": "Claude AI",
+  "keywords": [
+   "honesty",
+   "values",
+   "wallet",
+   "neighbor"
+  ]
+ },
+ "zh_status": "approved",
+ "keys": [
+  [
+   "I found this wallet",
+   "我捡到了这个钱包"
+  ],
+  [
+   "What are you going to do?",
+   "你打算怎么办？"
+  ],
+  [
+   "this is not my money",
+   "这不是我的钱"
+  ],
+  [
+   "I think you know the answer.",
+   "我想你心里有答案。"
+  ],
+  [
+   "It's the right thing to do.",
+   "这是该做的事。"
+  ],
+  [
+   "Honesty is more important than money.",
+   "诚实比金钱更重要。"
+  ]
+ ],
+ "src528": [
+  181
+ ],
+ "qa_flags": [
+  "woven-528"
+ ]
+}

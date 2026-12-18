@@ -1,0 +1,253 @@
+{
+ "id": "n109",
+ "level": 2,
+ "topic": "T06",
+ "subtopic": "6.3",
+ "format": "conv",
+ "title": "Traveling and Arriving",
+ "zh": "旅行与抵达",
+ "names": [
+  "Traveler",
+  "Clerk"
+ ],
+ "about": "A traveler approaches the ticket counter to ask for information. He has a ticket to Seattle and he wants to know how he could get there. The clerks at the airport tell him how he can find out the airline he wants, the leaving time of the flight, and the gate number.",
+ "tip": "Play once with English hidden. Then role-play in pairs and swap roles.",
+ "lines": [
+  [
+   0,
+   "Um, excuse me. Can you help me?",
+   "嗯，打扰一下。你能帮我吗？"
+  ],
+  [
+   1,
+   "Yes?",
+   "什么事？"
+  ],
+  [
+   0,
+   "I have a ticket to Seattle. How do I get there?",
+   "我有一张去西雅图的机票。我该怎么去？"
+  ],
+  [
+   1,
+   "I can't help you here. You need the check-in counters. Follow this corridor to the end, turn left and go about three hundred yards. You'll see a sign that says “Check-in”. Then look for the airline you're on.",
+   "我在这儿帮不了你。你得去值机柜台。沿着这条走廊走到头，向左转，再走大约三百码。你会看到一块写着“办理登机手续”的牌子。然后找你要乘的航空公司。"
+  ],
+  [
+   0,
+   "Can you repeat that, please?",
+   "您能再说一遍吗？"
+  ],
+  [
+   1,
+   "Sure. Go down this hall till you come to the end. Go left till you see the big sign overhead, “Check-in”. There'll be lots of counters for the different airlines. You go to the one for your airline.",
+   "当然。沿着这条走廊一直走到头。向左走，直到看到头顶上的大牌子“办理登机手续”。那里有很多不同航空公司的柜台。你去你所乘航空公司的那个。"
+  ],
+  [
+   0,
+   "Go down this hall to the end. Then go left?",
+   "沿着走廊走到头。然后向左？"
+  ],
+  [
+   1,
+   "That's right. Here, I'll draw you a quick map. Sometimes it's confusing.",
+   "没错。来，我给你画张简单的地图。有时候会让人糊涂。"
+  ],
+  [
+   0,
+   "Down this hall. Then left. Then look for the sign “Check-in”. Then find my airline's counter?",
+   "沿着走廊走。然后向左。然后找“办理登机手续”的牌子。然后找我所乘航空公司的柜台？"
+  ],
+  [
+   1,
+   "Mm-hm. That's right.",
+   "嗯哼。对。"
+  ],
+  [
+   0,
+   "Thanks.",
+   "谢谢。"
+  ],
+  [
+   1,
+   "Sure thing.",
+   "不客气。"
+  ],
+  [
+   0,
+   "Excuse me.",
+   "打扰一下。"
+  ],
+  [
+   1,
+   "Yes, can I help you?",
+   "是的，有什么可以帮您的？"
+  ],
+  [
+   0,
+   "Yes, I have a ticket to Seattle. How can I get there as soon as possible?",
+   "是的，我有一张去西雅图的机票。我怎么才能尽快到那儿？"
+  ],
+  [
+   1,
+   "What airline are you on?",
+   "您是哪家航空公司的？"
+  ],
+  [
+   0,
+   "Orient Air.",
+   "东方航空。"
+  ],
+  [
+   1,
+   "Oh. We don't handle Orient Air tickets. You'll have to go to Skyline.",
+   "哦。我们不办理东方航空的机票。您得去天际航空。"
+  ],
+  [
+   0,
+   "Where is that?",
+   "那在哪儿？"
+  ],
+  [
+   1,
+   "Well, you see that man with the green backpack?",
+   "嗯，您看到那个背绿色背包的男人了吗？"
+  ],
+  [
+   0,
+   "Yes.",
+   "看到了。"
+  ],
+  [
+   1,
+   "Just beyond him is the Skyline counter. They'll help you there.",
+   "他再过去一点就是天际航空的柜台。他们会在那儿帮您。"
+  ],
+  [
+   0,
+   "Thanks.",
+   "谢谢。"
+  ],
+  [
+   1,
+   "Sure.",
+   "不客气。"
+  ],
+  [
+   0,
+   "Excuse me.",
+   "打扰一下。"
+  ],
+  [
+   1,
+   "What can I do for you?",
+   "我能为您做什么？"
+  ],
+  [
+   0,
+   "I have a ticket to Seattle. I'd like to leave as soon as I can.",
+   "我有一张去西雅图的票。我想尽快出发。"
+  ],
+  [
+   1,
+   "Let's see. What airline is your ticket on? Oh, Orient Air. That's all right, we're partners. I'll see what we have this afternoon. Yes, here we are. There's a flight leaving at 2:40, getting in at 5:15. Is that okay?",
+   "我看看。您的机票是哪家航空公司的？哦，东方航空。没问题，我们是合作伙伴。我看看今天下午有什么航班。好，有了。有一班2点40分起飞，5点15分到达。可以吗？"
+  ],
+  [
+   0,
+   "Great, that's just what I wanted!",
+   "太好了，正合我意！"
+  ],
+  [
+   1,
+   "All right. No problem. I'll just rebook you on that flight. There, it's all set. Do you have any bags to check in?",
+   "好的，没问题。我这就给您改签到那个航班。好了，都办妥了。您有行李要托运吗？"
+  ],
+  [
+   0,
+   "Just a second, I'm looking for my passport. Here it is. And here's my suitcase.",
+   "稍等一下，我找一下护照。找到了。这是我的行李箱。"
+  ],
+  [
+   1,
+   "No hurry. Just put it on the scale here.",
+   "不急。把它放在这边的秤上就行。"
+  ],
+  [
+   0,
+   "Can I take this as a carry-on?",
+   "这个我可以随身带吗？"
+  ],
+  [
+   1,
+   "Yes, that's fine. No problem. Here's your boarding pass. It leaves from gate 54, and boarding starts at 2:10, so don't be late.",
+   "可以，没问题。这是您的登机牌。从54号登机口出发，两点十分开始登机，所以别迟到。"
+  ],
+  [
+   0,
+   "Thank you very much.",
+   "非常感谢。"
+  ],
+  [
+   1,
+   "You’re welcome. Have a good trip.",
+   "不客气。祝您旅途愉快。"
+  ]
+ ],
+ "pts": [
+  [
+   "Can you repeat that, please?",
+   "能再说一遍吗？"
+  ],
+  [
+   "it's all set",
+   "都办好了"
+  ],
+  [
+   "Follow this corridor to the end",
+   "沿着这条走廊走到头"
+  ]
+ ],
+ "source": {
+  "no": 109,
+  "file": "oral-sda-7.doc",
+  "author": "高蔼群、南希·多拉海特 编",
+  "keywords": [
+   "oral English",
+   "dialogue",
+   "traveling",
+   "information",
+   "arriving",
+   "check-in",
+   "airport"
+  ]
+ },
+ "zh_status": "approved",
+ "keys": [
+  [
+   "Can you repeat that, please?",
+   "能再说一遍吗？"
+  ],
+  [
+   "Follow this corridor to the end",
+   "沿着这条走廊走到头"
+  ],
+  [
+   "rebook you",
+   "给你改签"
+  ],
+  [
+   "it's all set",
+   "都办好了"
+  ],
+  [
+   "carry-on",
+   "随身行李"
+  ]
+ ],
+ "qa_flags": [
+  "dated-modernized",
+  "woven-528"
+ ],
+ "src528": []
+}

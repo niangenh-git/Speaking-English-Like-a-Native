@@ -1,0 +1,204 @@
+{
+ "id": "n041",
+ "level": 2,
+ "topic": "T02",
+ "subtopic": "2.5",
+ "format": "conv",
+ "title": "Complaining, Apologizing and Forgiving",
+ "zh": "抱怨、道歉与原谅",
+ "names": [
+  "Mary",
+  "Ken",
+  "Bob"
+ ],
+ "about": "Mary apologized to Ken for her dog’s running through his yard. Bob, Mary’s husband complained politely about the loud music coming from Ken’s new stereo system late at night. Everything was straightened out at last.",
+ "tip": "Play once with English hidden. Then role-play in pairs and swap roles.",
+ "lines": [
+  [
+   0,
+   "Ken! Ken!",
+   "肯！肯！"
+  ],
+  [
+   1,
+   "Hi, Mary. How's it going?",
+   "嗨，玛丽。最近怎么样？"
+  ],
+  [
+   0,
+   "Hi, I'm good. How are you?",
+   "嗨，我很好。你呢？"
+  ],
+  [
+   1,
+   "Good.",
+   "很好。"
+  ],
+  [
+   0,
+   "Listen, I'm not exactly sure how to put this, but, um, has my dog been digging up your backyard again?",
+   "听着，我不太确定该怎么开口，不过，嗯，我的狗是不是又把你家后院刨坏了？"
+  ],
+  [
+   1,
+   "Hmm, I don't think so. I haven't noticed.",
+   "嗯，我想没有。我没注意到。"
+  ],
+  [
+   0,
+   "Well, I sure hope he hasn't. I saw him running through your yard yesterday, and...",
+   "嗯，我真希望没有。我昨天看见它从你家院子里跑过去……"
+  ],
+  [
+   1,
+   "Oh, that's all right. I don't worry about it. I don't mind your dog running through. Honestly, it's a shame there's nowhere around here for dogs to run.",
+   "哦，没关系。我不在乎。我不介意你的狗从院子里跑过。说实话，这附近没有地方让狗跑，确实挺可惜的。"
+  ],
+  [
+   0,
+   "Oh, it's true, but that's still no excuse. I'll try and keep him on a leash so he doesn't bother you.",
+   "哦，这倒是真的，不过这仍然不能当借口。我会试着把它拴起来，免得它打扰你。"
+  ],
+  [
+   2,
+   "Ken, could I talk to you for a minute?",
+   "肯，我能和你谈一会儿吗？"
+  ],
+  [
+   0,
+   "Oh, hi, honey!",
+   "哦，嗨，亲爱的！"
+  ],
+  [
+   1,
+   "Hi, Bob.",
+   "嗨，鲍勃。"
+  ],
+  [
+   2,
+   "Hi, Mary... Uh, Ken, excuse me for butting in, and I hate to bring this up, but... that new sound system you got.",
+   "嗨，玛丽……呃，肯，不好意思插一句，我不太想提这事，不过……你新买的那套音响。"
+  ],
+  [
+   1,
+   "Yeah?",
+   "怎么了？"
+  ],
+  [
+   2,
+   "You were playing it really late last night.",
+   "你昨晚放得太晚了。"
+  ],
+  [
+   1,
+   "Really?",
+   "是吗？"
+  ],
+  [
+   2,
+   "It kept me awake...",
+   "吵得我睡不着……"
+  ],
+  [
+   1,
+   "Oh, I'm sorry.",
+   "哦，对不起。"
+  ],
+  [
+   2,
+   "...for a couple of hours.",
+   "……有两个小时。"
+  ],
+  [
+   1,
+   "I'm so sorry. I didn't realize it was that loud.",
+   "真的很抱歉。我没想到声音那么大。"
+  ],
+  [
+   2,
+   "Well, it was that loud, and it was pretty late, and... check with Mary if you don't believe me.",
+   "嗯，声音就是那么大，而且时间也很晚了，还有……你要是不信，可以问问玛丽。"
+  ],
+  [
+   0,
+   "Huh, it's true, it was a bit loud, but it wasn't really bad.",
+   "哼，确实有点大声，不过倒也不算太糟。"
+  ],
+  [
+   1,
+   "I'm very sorry. I owe you one, and I promise I'll keep it down from now on.",
+   "非常抱歉。我欠你一个人情，而且我保证从现在起会小声点。"
+  ],
+  [
+   2,
+   "Oh, no hard feelings. It's OK. I hope I didn't offend you by coming over. You know, it only happened once.",
+   "哦，没有芥蒂，没事的。希望我过来说这事没有冒犯你。你知道，也就这一次。"
+  ],
+  [
+   0,
+   "Let's forgive and forget. I sure am glad we've straightened everything out.",
+   "让我们摒弃前嫌吧。真高兴我们把一切都理顺了。"
+  ]
+ ],
+ "pts": [
+  [
+   "that's still no excuse",
+   "那也不能当借口"
+  ],
+  [
+   "I hope I didn't offend you.",
+   "希望没有冒犯你。"
+  ],
+  [
+   "Let's forgive and forget.",
+   "让我们摒弃前嫌。"
+  ]
+ ],
+ "source": {
+  "no": 41,
+  "file": "oral-foe-11.doc",
+  "author": "Leo Jones, C. von Baeyer",
+  "keywords": [
+   "oral English",
+   "dialogue",
+   "complain",
+   "apologize",
+   "forgive"
+  ]
+ },
+ "zh_status": "approved",
+ "keys": [
+  [
+   "I'm not exactly sure how to put this",
+   "我不太知道该怎么说"
+  ],
+  [
+   "that's still no excuse",
+   "那也不能当借口"
+  ],
+  [
+   "keep him on a leash",
+   "用绳子拴住他"
+  ],
+  [
+   "I hate to bring this up",
+   "我真不想提这件事"
+  ],
+  [
+   "I hope I didn't offend you.",
+   "希望没有冒犯你。"
+  ],
+  [
+   "Let's forgive and forget.",
+   "让我们摒弃前嫌。"
+  ]
+ ],
+ "qa_flags": [
+  "dated-modernized",
+  "woven-528"
+ ],
+ "src528": [
+  97,
+  141
+ ]
+}

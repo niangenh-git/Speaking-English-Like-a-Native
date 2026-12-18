@@ -1,0 +1,139 @@
+{
+ "id": "L3-A15.2-5",
+ "level": 3,
+ "topic": "A15",
+ "subtopic": "A15.2",
+ "format": "discuss",
+ "title": "Competing Theories of Inflation",
+ "zh": "通货膨胀成因的三种理论",
+ "names": [
+  "Yuki Tanaka",
+  "Prof. Weiss"
+ ],
+ "about": "In an economics seminar, Yuki Tanaka briefs her classmates on three competing explanations for a recent burst of inflation. Prof. Weiss introduces the task and the time limit.",
+ "tip": "Practice explaining a complex debate without equations. Notice how Yuki uses everyday comparisons, such as a crowded elevator, to anchor abstract ideas.",
+ "lines": [
+  [
+   1,
+   "Yuki, you have four minutes. Three competing explanations of the recent inflation. Make them sing.",
+   "Yuki，你有四分钟。讲讲最近通货膨胀的三种相互竞争的解释。把它们讲生动。"
+  ],
+  [
+   0,
+   "Thank you. I'd group the explanations into demand-side, supply-side, and expectations-based accounts. They differ on what went wrong first.",
+   "谢谢。我把这些解释分为需求侧、供给侧和预期型三类。它们的区别在于，最先出问题的是什么。"
+  ],
+  [
+   0,
+   "The demand-side account says there was too much money chasing too few goods. Think of a crowded elevator: government stimulus and savings pushed more people in at once. Its evidence is macro data on spending and money supply, and its method is aggregate statistical modeling.",
+   "需求侧解释认为，太多的钱追逐太少的商品。想想一部拥挤的电梯：政府刺激和储蓄让更多人一下子涌了进来。它的证据是支出与货币供应的宏观数据，方法是总量统计建模。"
+  ],
+  [
+   0,
+   "The supply-side account says the elevator itself shrank. Factory shutdowns, shipping delays and energy shocks made goods scarce. Its evidence is more granular, drawing on industry data and price changes sector by sector, and it explains why some prices jumped while others barely moved.",
+   "供给侧解释认为是电梯本身变小了。工厂停工、航运延误和能源冲击使商品变得稀缺。它的证据更细致，利用行业数据和逐个部门的价格变动，并且能解释为什么有些价格暴涨而另一些几乎没动。"
+  ],
+  [
+   0,
+   "The expectations account is subtler. It says that once people expect prices to rise, they demand higher wages and firms raise prices in advance, so inflation can feed on itself. Researchers test this with surveys of household expectations, which are noisy, so the evidence is the weakest of the three.",
+   "预期型解释更微妙。它认为，一旦人们预期物价上涨，就会要求更高的工资，企业会提前涨价，于是通货膨胀会自我强化。研究者用家庭预期调查来检验，这类数据噪声较大，所以在三者中证据最弱。"
+  ],
+  [
+   0,
+   "Now, the sharpest disagreement is about policy. If it's demand, raising interest rates helps. If it's supply, rate hikes may do little except slow the economy. So the debate isn't academic. It decides who has to bear the costs.",
+   "现在，最尖锐的分歧在于政策。如果是需求问题，加息有帮助。如果是供给问题，加息除了拖慢经济可能作用不大。所以这场争论并非纯学术，它决定了谁必须承担代价。"
+  ],
+  [
+   0,
+   "I find the supply-side evidence strongest for the early months, and the demand and expectations accounts more useful later, once the initial shocks had passed. That suggests the explanations are sequential rather than rival.",
+   "我发现供给侧的证据在最初几个月最有说服力，而需求与预期的解释在后期、最初的冲击过去之后更有用。这表明这些解释是先后关系，而不是对立关系。"
+  ],
+  [
+   0,
+   "My lens is historical. I read each account as describing a different phase of the same episode, and I'd test that by lining up the timelines of each explanation's key indicators.",
+   "我的视角是历史性的。我把每种解释都看作对同一事件不同阶段的描述，并且我会把每种解释关键指标的时间线排列对照来检验。"
+  ],
+  [
+   0,
+   "In short: no single story fits every month. The useful question is which mechanism dominated when, and how quickly policymakers could tell.",
+   "简言之：没有一个单一的说法能适用于每个月。有用的问题是，哪种机制在何时占主导，以及政策制定者能多快判断出来。"
+  ],
+  [
+   0,
+   "One more complication is that the three accounts use different data. Demand theories use national totals, supply theories use sector detail, and expectations theories use surveys. Sometimes they disagree because the numbers aren't measuring the same thing.",
+   "还有一个复杂之处在于，这三种解释使用的数据不同。需求理论用全国总量，供给理论用部门细节，预期理论用问卷。有时它们的分歧只是因为数字衡量的并不是同一件事。"
+  ],
+  [
+   0,
+   "And inflation isn't felt evenly. A household that spends most of its income on food and rent experiences a different inflation than a household that saves. Averages hide that, and that's a gap in all three literatures.",
+   "而且通货膨胀的感受并不均等。把大部分收入花在食品和房租上的家庭，所经历的通胀与有储蓄的家庭不同。平均数掩盖了这一点，这是三派文献共同的空白。"
+  ],
+  [
+   1,
+   "Thank you, Yuki. Clear, fair, and finished with seconds to spare.",
+   "谢谢你，Yuki。清楚、公允，而且还剩几秒。"
+  ]
+ ],
+ "pts": [
+  [
+   "too much money chasing too few goods",
+   "过多货币追逐过少商品(需求拉动型通胀的经典说法)",
+   ""
+  ],
+  [
+   "feed on itself",
+   "自我强化,越演越烈",
+   ""
+  ],
+  [
+   "tighten one's belt",
+   "勒紧裤腰带,节衣缩食",
+   ""
+  ]
+ ],
+ "source": {
+  "no": null,
+  "file": "Claude AI original",
+  "author": "Claude AI",
+  "keywords": [
+   "synthesis",
+   "inflation",
+   "competing theories",
+   "seminar"
+  ]
+ },
+ "zh_status": "approved",
+ "keys": [
+  [
+   "too much money chasing too few goods",
+   "过多货币追逐过少商品(需求拉动型通胀的经典说法)",
+   ""
+  ],
+  [
+   "feed on itself",
+   "自我强化,越演越烈",
+   ""
+  ],
+  [
+   "bear the costs",
+   "承担代价",
+   ""
+  ],
+  [
+   "with seconds to spare",
+   "还剩几秒,绰绰有余",
+   ""
+  ],
+  [
+   "feel the pinch",
+   "感到手头吃紧",
+   ""
+  ],
+  [
+   "tighten one's belt",
+   "勒紧裤腰带,节衣缩食",
+   ""
+  ]
+ ],
+ "voice": "f"
+}

@@ -1,0 +1,156 @@
+{
+ "id": "L3-A10.2-4",
+ "level": 3,
+ "topic": "A10",
+ "subtopic": "A10.2",
+ "format": "discuss",
+ "title": "The Empty Bus Mystery",
+ "zh": "公交客流之谜",
+ "names": [
+  "Ms. Alvarez",
+  "Kofi",
+  "Lena",
+  "Raj"
+ ],
+ "about": "A city transit director and her team try to explain why bus ridership has fallen 15 percent even though the city's population is growing.",
+ "tip": "Practice the move 'Before we go further, let's define the problem.' Then try ranking causes with 'The biggest lever is...'",
+ "lines": [
+  [
+   0,
+   "Let's start by defining the problem precisely. Ridership is down fifteen percent over two years, yet the population grew four percent. So this isn't just fewer people. Something changed in how people travel.",
+   "我们先把问题界定清楚。两年来客流下降了15%,而人口却增长了4%。所以这不只是人变少了,而是人们的出行方式变了。"
+  ],
+  [
+   1,
+   "I'd propose three branches: riders who stopped riding, riders who ride less often, and new residents who never started. Each points to a different cause.",
+   "我建议分三个分支:不再乘车的乘客、乘车频率降低的乘客,以及从未开始乘车的新居民。每一类指向不同的原因。"
+  ],
+  [
+   2,
+   "From the fare-card data, it's mostly the second group. Frequent riders are still there, but occasional riders, the people who take it two or three times a week, have dropped sharply.",
+   "从刷卡数据看,主要是第二类。常客还在,但偶尔乘车的人,也就是每周坐两三次的那些,大幅减少了。"
+  ],
+  [
+   0,
+   "That narrows it down nicely. What would make an occasional rider give up? Reliability, cost, or convenience?",
+   "这样范围就缩小了很多。什么会让偶尔乘车的人放弃?是可靠性、价格,还是便利性?"
+  ],
+  [
+   3,
+   "Speaking for the drivers, reliability is the pain point. We've been short-staffed since spring, so runs get cancelled with no notice. A commuter burned twice stops trusting the schedule.",
+   "从司机的角度说,可靠性是痛点。我们从春天起就人手不足,班次常常无预警取消。被坑过两次的通勤者就不再相信时刻表了。"
+  ],
+  [
+   1,
+   "Then there's a confounder. The city also opened the new bike lanes in the same quarter, and rideshare prices dropped. We can't pin everything on cancellations.",
+   "还有一个干扰因素。同一个季度城市开通了新的自行车道,网约车价格也降了。我们不能把一切都归咎于取消班次。"
+  ],
+  [
+   2,
+   "True, but I can test that. If bike lanes were the cause, the losses should cluster on routes that run parallel to them. They don't. The steepest drops are on the east side, where cancellations are worst.",
+   "没错,但我可以验证。如果原因是自行车道,流失应该集中在与车道平行的线路上,但并非如此。降幅最大的是东区,那里取消班次最严重。"
+  ],
+  [
+   0,
+   "That's compelling. So our working hypothesis is that unreliable service is the primary driver, with competing modes amplifying it. Raj, what can we realistically do on staffing?",
+   "这很有说服力。所以我们的工作假设是:服务不可靠是主因,而其他出行方式放大了影响。Raj,人手方面我们现实中能做什么?"
+  ],
+  [
+   3,
+   "Hiring takes four months from posting to first shift. In the short run, we could pay overtime, but that burns people out. It's a trade-off between this quarter and next year.",
+   "从发布招聘到上岗要四个月。短期内可以付加班费,但那会让人累垮。这是本季度和明年之间的取舍。"
+  ],
+  [
+   1,
+   "What if we cut the lowest-performing routes by ten percent and redeploy those drivers to the east side? Fewer runs, but they'd actually show up.",
+   "如果把表现最差的线路班次削减一成,把这些司机调到东区呢?班次少一些,但能确保准时出现。"
+  ],
+  [
+   0,
+   "Interesting, but riders on those routes will feel abandoned. I'd phase it. First, publish a reliable reduced schedule on the east side within thirty days. Second, launch recruitment. Third, restore frequency as we hire.",
+   "有意思,但那些线路上的乘客会觉得被抛弃。我会分阶段推进。第一,三十天内在东区公布一份可靠的精简时刻表。第二,启动招聘。第三,随着人手到位再恢复班次。"
+  ],
+  [
+   3,
+   "One more thing: the east-side drivers have asked for a stable schedule, so they would likely welcome it.",
+   "还有一点:东区的司机一直要求稳定的班表,所以他们多半会欢迎这个做法。"
+  ],
+  [
+   2,
+   "I'll track on-time performance and cancellations weekly, so we'll know quickly whether trust is coming back.",
+   "我会每周追踪准点率和取消率,这样我们很快就能知道信任是否在恢复。"
+  ],
+  [
+   0,
+   "Good. Let's report back to the board with that sequence and with honest uncertainty about the bike-lane effect.",
+   "好。我们就按这个顺序向董事会汇报,并如实说明自行车道影响方面的不确定性。"
+  ]
+ ],
+ "pts": [
+  [
+   "pain point",
+   "痛点",
+   ""
+  ],
+  [
+   "a confounder",
+   "混淆变量;干扰因素",
+   ""
+  ],
+  [
+   "pin everything on",
+   "把一切都归咎于",
+   ""
+  ]
+ ],
+ "source": {
+  "no": null,
+  "file": "Claude AI original",
+  "author": "Claude AI",
+  "keywords": [
+   "ridership",
+   "confounder",
+   "hypothesis",
+   "trade-off",
+   "phased"
+  ]
+ },
+ "zh_status": "approved",
+ "keys": [
+  [
+   "pain point",
+   "痛点",
+   ""
+  ],
+  [
+   "a confounder",
+   "混淆变量;干扰因素",
+   ""
+  ],
+  [
+   "pin everything on",
+   "把一切都归咎于",
+   ""
+  ],
+  [
+   "working hypothesis",
+   "工作假设",
+   ""
+  ],
+  [
+   "burns people out",
+   "让人精疲力竭",
+   ""
+  ],
+  [
+   "redeploy",
+   "重新调配",
+   ""
+  ],
+  [
+   "narrows it down",
+   "缩小了范围",
+   ""
+  ]
+ ]
+}

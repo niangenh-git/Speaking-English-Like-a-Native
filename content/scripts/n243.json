@@ -1,0 +1,166 @@
+{
+ "id": "n243",
+ "level": 2,
+ "topic": "T14",
+ "subtopic": "14.2",
+ "format": "interview",
+ "title": "A Street Interview",
+ "zh": "街头采访",
+ "names": [
+  "I",
+  "M"
+ ],
+ "about": "A man is stopped on the street and asked for his opinions on five current questions in a quick public opinion poll. He agrees, disagrees or hedges on each one.",
+ "tip": "Play once with English hidden. Then role-play in pairs and swap roles.",
+ "lines": [
+  [
+   0,
+   "Excuse me, pardon the interruption. Would you mind answering a few questions?",
+   "打扰一下，不好意思打断您。您介意回答几个问题吗？"
+  ],
+  [
+   1,
+   "Um, I'm kind of in a hurry, actually.",
+   "呃，其实我有点赶时间。"
+  ],
+  [
+   0,
+   "I'll be quick. It'll only take a minute. We're doing a public opinion poll on a few current issues. The results will be published in a national newspaper and on our website.",
+   "我会很快的，只要一分钟。我们在做一项关于几个时事问题的民意调查，结果会刊登在一家全国性报纸和我们的网站上。"
+  ],
+  [
+   1,
+   "Oh, all right, then.",
+   "哦，那好吧。"
+  ],
+  [
+   0,
+   "Thanks! I'll read out some statements, and you tell me whether you strongly agree, agree, disagree, strongly disagree, or just don't know. Okay?",
+   "谢谢！我念几条陈述，您告诉我是非常同意、同意、不同意、非常不同意，还是不确定。可以吗？"
+  ],
+  [
+   1,
+   "Yep.",
+   "可以。"
+  ],
+  [
+   0,
+   "First one: \"Cars should be banned from city centers.\" What do you think?",
+   "第一条：“应该禁止汽车进入市中心。”您怎么看？"
+  ],
+  [
+   1,
+   "I strongly agree. Cities are so much nicer when you can actually walk around, and public transport is good enough now.",
+   "我非常同意。城市里能随便走走，感觉好太多了，现在公共交通也够方便了。"
+  ],
+  [
+   0,
+   "Great. Next: \"Police officers should always carry guns.\" Do you agree?",
+   "好。下一条：“警察应该随时带枪。”您同意吗？"
+  ],
+  [
+   1,
+   "Well, no, not always. Not on a normal patrol. But if they're after someone they know is armed, then they should have a gun too.",
+   "嗯，不，不用随时带。日常巡逻时不用。但如果他们要抓一个明知持枪的人，那他们也应该配枪。"
+  ],
+  [
+   0,
+   "Here's another one: \"Social media should be banned for kids under sixteen.\" Is that reasonable, in your opinion?",
+   "再来一条：“十六岁以下的孩子应该禁用社交媒体。”您觉得合理吗？"
+  ],
+  [
+   1,
+   "Hmm, I just don't know what to say. It depends on how you'd enforce it. Kids would find a way around it in about five minutes.",
+   "嗯，我真不知道该说什么。要看怎么执行。孩子们五分钟就能想出办法绕过去。"
+  ],
+  [
+   0,
+   "Okay. \"Britain should switch to driving on the right-hand side of the road.\"",
+   "好的。“英国应该改成靠右行驶。”"
+  ],
+  [
+   1,
+   "What a ridiculous idea! It's out of the question! Why doesn't everybody else just switch to the left?",
+   "这想法太荒唐了！绝对不可能！为什么不是别人都改成靠左呢？"
+  ],
+  [
+   0,
+   "Last one: \"Companies should switch to a four-day work week.\"",
+   "最后一条：“公司应该改成每周四天工作制。”"
+  ],
+  [
+   1,
+   "Now that's a tricky one. Honestly, I'd love it, but I think it'd be hard for some jobs, like hospitals or shops. They'd have to organize it properly.",
+   "这个就难说了。说实话我很想要，但我觉得有些行业会很难，比如医院或商店，得好好安排才行。"
+  ],
+  [
+   0,
+   "Alright, that's everything. Thanks so much for your time!",
+   "好了，就这些。非常感谢您抽出时间！"
+  ]
+ ],
+ "pts": [
+  [
+   "find a way around it",
+   "想办法绕过去"
+  ],
+  [
+   "It depends on how",
+   "这要看……怎么样"
+  ],
+  [
+   "a tricky one",
+   "棘手的问题"
+  ],
+  [
+   "It's out of the question.",
+   "绝对不可能。"
+  ]
+ ],
+ "source": {
+  "no": 243,
+  "file": "streetint.doc",
+  "author": "严诚忠、朱妙南 编",
+  "keywords": [
+   "giving opinions",
+   "interview",
+   "public opinion poll"
+  ]
+ },
+ "zh_status": "approved",
+ "keys": [
+  [
+   "find a way around it",
+   "想办法绕过去"
+  ],
+  [
+   "It depends on how",
+   "这要看……怎么样"
+  ],
+  [
+   "a tricky one",
+   "棘手的问题"
+  ],
+  [
+   "What a ridiculous idea",
+   "多荒唐的主意"
+  ],
+  [
+   "It's out of the question.",
+   "绝对不可能。"
+  ],
+  [
+   "I just don't know what to say",
+   "我真不知道该说什么。"
+  ]
+ ],
+ "qa_flags": [
+  "rewritten",
+  "dated-modernized",
+  "woven-528"
+ ],
+ "src528": [
+  44,
+  220
+ ]
+}

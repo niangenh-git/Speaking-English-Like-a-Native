@@ -1,0 +1,83 @@
+{
+ "id": "n276",
+ "level": 3,
+ "topic": "A08",
+ "subtopic": "A8.1",
+ "format": "speech",
+ "title": "An Acceptance Speech",
+ "zh": "获奖感言",
+ "names": [
+  "Speaker"
+ ],
+ "about": "This is a speech delivered on receiving an award. The speaker expresses thanks to both the institution that gives the award and to his family.",
+ "tip": "Read aloud once, then have learners repeat it sentence by sentence. Discuss the occasion and the audience.",
+ "lines": [
+  [
+   0,
+   "I’d like to take this opportunity first of all to say that I’m tremendously honored. I don’t feel, particularly after listening to the accomplishments of the other nominees, that I should be the one to receive this award. I’d also like to say how much I appreciate, as the representative of the business and professionals, the fact that Hollywood is recognizing that, in the Black community, achievements in intellectual fields are important.",
+   "首先我想借此机会说，我感到无比荣幸。尤其是在听了其他提名者的成就之后，我觉得自己并不应该是获得这个奖的人。我也想说，作为商业界和专业人士的代表，我非常感激好莱坞认识到，在黑人社区，智力领域的成就是重要的。"
+  ],
+  [
+   0,
+   "I’d like to give credit where credit is due. I’d like to thank my wife; and I’d like to thank my mother who, when I was in last place in my fifth-grade class, turned off the television set (believe it or not), said I had to read two books a week, and that was going to make all the difference in my life once I learned to appreciate learning; and lastly to my Father, who is the Owner of the universe, and anyone who knows my story, knows that I’m talking about my Father above.",
+   "我要把功劳归于应得者。我要感谢我的妻子；我要感谢我的母亲，当我在五年级班里排名最后时，她关掉了电视机（信不信由你），说我每周必须读两本书，这将对我的人生起决定性的作用，因为我学会了欣赏学习；最后感谢我的父亲，他是宇宙的主宰，任何知道我故事的人，都知道我说的是天上的父。"
+  ],
+  [
+   0,
+   "Thank you very much.",
+   "非常感谢大家。"
+  ]
+ ],
+ "pts": [
+  [
+   "make all the difference",
+   "起决定性的作用；大不一样",
+   ""
+  ],
+  [
+   "Reading is to the mind what exercise is to the body.",
+   "读书之于头脑，犹如运动之于身体",
+   "Joseph Addison"
+  ],
+  [
+   "Behind every great man there is a great woman.",
+   "每个伟人背后都有一位伟大的女性",
+   ""
+  ]
+ ],
+ "source": {
+  "no": 276,
+  "file": "accept.doc",
+  "author": "王守仁、肖锁章 主编",
+  "keywords": [
+   "speeches on special occasions",
+   "speech",
+   "acceptance speech"
+  ]
+ },
+ "zh_status": "approved",
+ "keys": [
+  [
+   "make all the difference",
+   "起决定性的作用；大不一样",
+   ""
+  ],
+  [
+   "Reading is to the mind what exercise is to the body.",
+   "读书之于头脑，犹如运动之于身体",
+   "Joseph Addison"
+  ],
+  [
+   "Behind every great man there is a great woman.",
+   "每个伟人背后都有一位伟大的女性",
+   ""
+  ],
+  [
+   "Give credit where credit is due.",
+   "该表扬的就要表扬；功劳归于应得者",
+   ""
+  ]
+ ],
+ "voice": "m",
+ "para": true
+}

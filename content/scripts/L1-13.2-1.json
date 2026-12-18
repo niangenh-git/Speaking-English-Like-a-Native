@@ -1,0 +1,133 @@
+{
+ "id": "L1-13.2-1",
+ "level": 1,
+ "topic": "T13",
+ "subtopic": "13.2",
+ "format": "conv",
+ "title": "A Second Date",
+ "zh": "第二次约会",
+ "names": [
+  "Lena",
+  "Chris"
+ ],
+ "about": "Lena and Chris meet at a small Italian restaurant in Seattle for their second date.",
+ "tip": "Practice friendly small talk and questions. Smile and keep your voice warm.",
+ "lines": [
+  [
+   0,
+   "Hi, Chris! Sorry I'm a little late.",
+   "嗨，Chris！抱歉我来晚了一点。"
+  ],
+  [
+   1,
+   "No problem. I just got here myself. You look great.",
+   "没关系。我自己也刚到。你看起来很棒。"
+  ],
+  [
+   0,
+   "Thank you, that's sweet! This place is cute. Have you been here before?",
+   "谢谢，你真会说话！这地方真可爱。你以前来过吗？"
+  ],
+  [
+   1,
+   "Um, once, with my sister. The pasta is really good. Do you like Italian food?",
+   "嗯，来过一次，和我姐姐。意面真的很好吃。你喜欢意大利菜吗？"
+  ],
+  [
+   0,
+   "Mm, I love it. Pizza's my favorite, but I'll eat any pasta. So, how was your week?",
+   "嗯，我很喜欢。披萨是我的最爱，但任何意面我都吃。那么，你这周过得怎么样？"
+  ],
+  [
+   1,
+   "Busy, but fine. I thought about our first date a lot.",
+   "很忙，但还不错。我常常想起我们第一次约会。"
+  ],
+  [
+   0,
+   "Oh, really? That's nice to hear. I had a really nice time, too.",
+   "哦，真的吗？听到这话真好。我也玩得很开心。"
+  ],
+  [
+   1,
+   "Good. Maybe we can go hiking this weekend?",
+   "太好了。也许这个周末我们可以去爬山？"
+  ],
+  [
+   0,
+   "Where would we go?",
+   "我们去哪里？"
+  ],
+  [
+   1,
+   "There's a nice trail near the lake. It's easy and very pretty. If the weather turns bad, we'll figure something else out.",
+   "湖边有一条不错的小径。很好走，也很美。如果天气变坏，我们再想别的办法。"
+  ],
+  [
+   0,
+   "I'd love that! I can't wait. I'll bring snacks.",
+   "我很愿意！我等不及了。我带点心。"
+  ],
+  [
+   1,
+   "Perfect. Let's order. Dinner's on me tonight.",
+   "太好了。我们点餐吧。今晚我请客。"
+  ]
+ ],
+ "pts": [
+  [
+   "I just got here myself.",
+   "我自己也刚到。"
+  ],
+  [
+   "You look great.",
+   "你看起来很棒。"
+  ],
+  [
+   "Have you been here before?",
+   "你以前来过吗？"
+  ]
+ ],
+ "source": {
+  "no": null,
+  "file": "Claude AI original",
+  "author": "Claude AI",
+  "keywords": [
+   "date",
+   "restaurant",
+   "small talk",
+   "invitation"
+  ]
+ },
+ "zh_status": "approved",
+ "keys": [
+  [
+   "I just got here myself.",
+   "我自己也刚到。"
+  ],
+  [
+   "You look great.",
+   "你看起来很棒。"
+  ],
+  [
+   "Have you been here before?",
+   "你以前来过吗？"
+  ],
+  [
+   "I had a really nice time, too.",
+   "我也过得很愉快。"
+  ],
+  [
+   "Maybe we can go hiking this weekend?",
+   "也许这个周末我们可以去徒步？"
+  ],
+  [
+   "I'll bring snacks.",
+   "我带点心。"
+  ]
+ ],
+ "src528": [],
+ "qa_flags": [
+  "woven-528"
+ ]
+}

@@ -1,0 +1,151 @@
+{
+ "id": "L3-A18.5-1",
+ "level": 3,
+ "topic": "A18",
+ "subtopic": "A18.5",
+ "format": "discuss",
+ "title": "Reading Room by the River",
+ "zh": "河边的阅览室：建筑评图",
+ "names": [
+  "Jun",
+  "Prof. Calloway",
+  "Ms. Ferreira",
+  "Dr. Osei"
+ ],
+ "about": "At a final architecture jury, a graduate student presents a branch library design for a flood-prone riverfront. Three critics respond.",
+ "tip": "Jun states a concept, then defends it under pressure. Practice the move 'The idea behind this is... which is why I...'",
+ "lines": [
+  [
+   1,
+   "Thank you, Jun. Please begin, and remember that the critics will interrupt. That is the nature of a jury.",
+   "谢谢你，Jun。请开始，记住评委会打断你。评图就是这样的。"
+  ],
+  [
+   0,
+   "Thank you, Professor Calloway. My project is a branch library on the east bank, a neighborhood that floods almost every spring. The idea behind this design is that the building shouldn't resist the river; it should negotiate with it.",
+   "谢谢Calloway教授。我的项目是东岸的一座分馆，这个社区几乎每年春天都会遭水淹。这个设计背后的想法是：建筑不应该抵抗河流，而应该与河流协商。"
+  ],
+  [
+   0,
+   "So the ground floor is a raised plinth, and the reading rooms float above it on timber columns. When the water rises, it passes beneath. That is why I lined the public stair along the east façade: it becomes a threshold between the street and the collection.",
+   "所以底层是一个抬高的基座，阅览室通过木柱悬在上方。水位上升时，水从下面流过。这就是我把公共楼梯沿东立面布置的原因：它成为街道与藏书之间的门槛。"
+  ],
+  [
+   2,
+   "I'd like to push on the stair. It's a beautiful gesture, but it's also eleven feet of climbing. Who is that threshold for? An older reader with a walker, a parent with a stroller?",
+   "我想就楼梯多问几句。这个姿态很美，但是也要爬十一英尺。这道门槛是为谁准备的？是用助行器的老人，还是推婴儿车的家长？"
+  ],
+  [
+   0,
+   "That's a fair challenge, Ms. Ferreira. I did provide a ramp, but I'll admit it's tucked behind the stair, which makes it feel secondary. I'd revisit that.",
+   "这是个公正的质疑，Ferreira女士。我确实设计了坡道，但承认它藏在楼梯后面，感觉像是次要的。我会重新考虑。"
+  ],
+  [
+   3,
+   "I'd go further. They say God is in the details, and a ramp that feels secondary says something about whose library this is. Could the ramp become the main route, the primary experience, rather than an accommodation?",
+   "我想更进一步。人们说细节之中见神明，一条显得次要的坡道，说明了这座图书馆属于谁。坡道能否成为主要路线、主要体验，而不只是一种迁就？"
+  ],
+  [
+   0,
+   "That's an intriguing reframing, Dr. Osei. If the ramp wrapped around the building, it could serve as a slow reading promenade, with benches at each turn. It would lengthen the approach, though, and add cost.",
+   "这是个有趣的重新构想，Osei博士。如果坡道环绕建筑，它可以成为一条缓慢的阅读长廊，每个转折处都有长椅。不过这会拉长路径，也增加造价。"
+  ],
+  [
+   1,
+   "Let's talk about the interior. Your section drawing shows a double-height reading hall with a clerestory. Light is clearly central. What's the evidence that it works for the people reading?",
+   "我们谈谈室内。你的剖面图显示了带高侧窗的双层阅览大厅。光线显然是核心。有什么证据表明这对读者行得通？"
+  ],
+  [
+   0,
+   "I modeled daylight for the winter solstice, and the north clerestory gives indirect light across most desks. Where I'm less certain is glare in the afternoon on the west side.",
+   "我对冬至日做了日照模拟，北侧高窗为大多数桌面提供间接光。我不太确定的是西侧下午的眩光。"
+  ],
+  [
+   2,
+   "Then let me put it bluntly. As Louis Sullivan said, form ever follows function. The scheme is strong conceptually, but I see a gap between the poetry and the program. Where do the children go? Where does the noisy story hour happen?",
+   "那我直说吧。正如路易斯·沙利文所说，形式永远追随功能。方案在概念上很强，但我觉得诗意和功能之间有差距。孩子们在哪里？吵闹的故事时间在哪里举行？"
+  ],
+  [
+   0,
+   "The children's area is at the back, on the ground plinth, so it's the part that floods. I considered that a design decision, but I see now it may read as an oversight.",
+   "儿童区在后面的基座层，所以那部分会被水淹。我曾把这当作一个设计决定，但现在看来它可能被理解为疏忽。"
+  ],
+  [
+   3,
+   "I'd call it an honest tension rather than a flaw. But you'll want to articulate it, because a jury, and a community board, will ask the same question.",
+   "我愿意称它为一种诚实的张力，而不是缺陷。但你需要把它说清楚，因为评委会，以及社区委员会，都会问同样的问题。"
+  ],
+  [
+   0,
+   "Understood. I'd frame it this way: the lowest floor is deliberately sacrificial, designed to flood, with washable surfaces and movable shelving. The community gets a space that tells the truth about its landscape.",
+   "明白了。我会这样表述：最低一层是有意设计的牺牲层，被设计成可以被淹，采用可冲洗的表面和可移动书架。社区得到的是一个如实反映其地貌的空间。"
+  ],
+  [
+   1,
+   "That's a stronger sentence than anything on your boards. Use it. Thank you, Jun; we'll deliberate now.",
+   "这句话比你展板上的任何内容都更有力。就用它。谢谢你，Jun；我们现在开始评议。"
+  ]
+ ],
+ "pts": [
+  [
+   "put it bluntly",
+   "说得直白一点",
+   ""
+  ],
+  [
+   "Form ever follows function.",
+   "形式永远追随功能。",
+   "Louis Sullivan"
+  ],
+  [
+   "I'd go further",
+   "我还要进一步说",
+   ""
+  ]
+ ],
+ "source": {
+  "no": null,
+  "file": "Claude AI original",
+  "author": "Claude AI",
+  "keywords": [
+   "design jury",
+   "concept",
+   "critique",
+   "accessibility",
+   "threshold"
+  ]
+ },
+ "zh_status": "approved",
+ "keys": [
+  [
+   "put it bluntly",
+   "说得直白一点",
+   ""
+  ],
+  [
+   "I'd go further",
+   "我还要进一步说",
+   ""
+  ],
+  [
+   "a gap between the poetry and the program",
+   "诗意构想与功能需求之间的落差",
+   ""
+  ],
+  [
+   "That's a fair challenge",
+   "这个质疑很公允",
+   ""
+  ],
+  [
+   "Form ever follows function.",
+   "形式永远追随功能。",
+   "Louis Sullivan"
+  ],
+  [
+   "God is in the details.",
+   "细节之中见神明（细节决定成败）。",
+   "Ludwig Mies van der Rohe (attributed)"
+  ]
+ ]
+}

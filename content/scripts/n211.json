@@ -1,0 +1,173 @@
+{
+ "id": "n211",
+ "level": 2,
+ "topic": "T12",
+ "subtopic": "12.2",
+ "format": "conv",
+ "title": "Meeting Online",
+ "zh": "网上结识",
+ "names": [
+  "Dave",
+  "Phil"
+ ],
+ "about": "Dave asks Phil how he met his girlfriend Linda. Phil met her in an online hiking group, and he tries to talk Dave into chatting with strangers online, with some teasing along the way.",
+ "tip": "Play once with English hidden. Then role-play in pairs and swap roles.",
+ "lines": [
+  [
+   0,
+   "So how did you meet Linda?",
+   "你是怎么认识琳达的？"
+  ],
+  [
+   1,
+   "I met her through a hiking group on Discord.",
+   "我是通过Discord上的一个徒步小组认识她的。"
+  ],
+  [
+   0,
+   "Oh, really? Which group?",
+   "哦，真的吗？哪个小组？"
+  ],
+  [
+   1,
+   "It’s a local one I found on Reddit. It’s been around for a couple of years.",
+   "是我在Reddit上找到的本地小组。已经有好几年了。"
+  ],
+  [
+   0,
+   "Uh, I’ve heard of it, but I’ve never joined anything like that.",
+   "呃，我听说过，不过从没加入过这类东西。"
+  ],
+  [
+   1,
+   "You should. It’s free, and the group chat links you with people all over the city, at home on their laptops or out on the trails.",
+   "你该加入。免费的，群聊能把全城的人连起来，有人在家用电脑，有人在山道上。"
+  ],
+  [
+   0,
+   "I have no desire to chat with a bunch of strangers online.",
+   "我可不想在网上跟一群陌生人聊天。"
+  ],
+  [
+   1,
+   "That’s the whole point. You loosen up because you’re typing behind a screen. It lets you talk to people you’d never normally talk to.",
+   "这正是关键。你躲在屏幕后面打字，就放得开了。它让你能和平时不会交谈的人交谈。"
+  ],
+  [
+   0,
+   "I just want a private conversation with one person.",
+   "我只想和一个人私下聊聊。"
+  ],
+  [
+   1,
+   "You can do that. Just slide into their DMs. You can talk about pretty much anything without being judged, because nobody can see you.",
+   "可以啊。直接私信就行。你几乎可以聊任何话题，不用担心被评头论足，因为没人看得见你。"
+  ],
+  [
+   0,
+   "Well, maybe I’ll tag along and watch how you do it.",
+   "嗯，也许我跟着去看看你是怎么聊的。"
+  ],
+  [
+   1,
+   "That’s fine with me. But sign up early, because the Saturday hike always fills up fast.",
+   "我没问题。不过你得早点报名，因为周六的徒步总是很快报满。"
+  ],
+  [
+   0,
+   "It’s that popular?",
+   "这么受欢迎吗？"
+  ],
+  [
+   1,
+   "Welcome to the 2020s!",
+   "欢迎来到现代社会！"
+  ],
+  [
+   0,
+   "Okay, okay, you’ve convinced me. I’ll sign up tonight. So what does it cost?",
+   "好吧，好吧，你说服我了。我今晚就报名。那要多少钱？"
+  ],
+  [
+   1,
+   "Nothing. The group’s free. You just chip in for gas if someone drives.",
+   "不要钱。小组免费，如果有人开车，你只要分摊点油钱。"
+  ],
+  [
+   0,
+   "Hmm. I don’t know. I’ll feel weird chatting with people through a screen.",
+   "嗯。我不知道。隔着屏幕聊天我会觉得怪怪的。"
+  ],
+  [
+   1,
+   "Don’t chicken out. Remember, that’s how I met Linda. I guarantee you can chat with people who’d swipe left on you if they saw your profile pic.",
+   "别临阵退缩。记住，我就是这样认识琳达的。我保证你能和一些人聊天，她们要是看到你的头像，肯定会直接左滑。"
+  ],
+  [
+   0,
+   "Knock it off! What’s that supposed to mean?",
+   "少来这一套！你这是什么意思？"
+  ],
+  [
+   1,
+   "Look in the mirror, man.",
+   "照照镜子吧，老兄。"
+  ]
+ ],
+ "pts": [
+  [
+   "It’s been around",
+   "已经存在了（一段时间）"
+  ],
+  [
+   "a bunch of strangers",
+   "一群陌生人"
+  ],
+  [
+   "That’s the whole point",
+   "这正是关键"
+  ]
+ ],
+ "source": {
+  "no": 211,
+  "file": "techchat.doc",
+  "author": "肖恩·霍利、隋刚",
+  "keywords": [
+   "talking about a phenomenon",
+   "dialogue",
+   "chat",
+   "computer"
+  ]
+ },
+ "zh_status": "approved",
+ "keys": [
+  [
+   "It’s been around",
+   "已经存在了（一段时间）"
+  ],
+  [
+   "a bunch of strangers",
+   "一群陌生人"
+  ],
+  [
+   "That’s the whole point",
+   "这正是关键"
+  ],
+  [
+   "slide into their DMs",
+   "私信搭话"
+  ],
+  [
+   "chip in for gas",
+   "分摊油钱"
+  ]
+ ],
+ "qa_flags": [
+  "rewritten",
+  "woven-528"
+ ],
+ "src528": [
+  315,
+  305
+ ]
+}

@@ -1,0 +1,142 @@
+{
+ "id": "n065",
+ "level": 1,
+ "topic": "T04",
+ "subtopic": "4.3",
+ "format": "conv",
+ "title": "English Cooking",
+ "zh": "英国烹饪",
+ "names": [
+  "Anne",
+  "Renata"
+ ],
+ "about": "Renata is from Italy. She is talking to Ann about English food. She misses her home cooking very much and thinks Italian food is much more spicy than English food.",
+ "tip": "Play once with English hidden. Then role-play in pairs and swap roles.",
+ "lines": [
+  [
+   0,
+   "Do you miss your home cooking a lot or are you getting used to our English food, Renata?",
+   "你很想念家乡菜吗？还是已经习惯我们的英国食物了，蕾娜塔？"
+  ],
+  [
+   1,
+   "Oh, there are quite a lot of dishes I miss very much indeed. You see, our food is much more spicy than yours. But I must say English food is much better than I thought it was going to be.",
+   "哦，有相当多的菜我非常想念。你知道，我们的菜比你们的辛辣得多。不过我得说，英国菜比我原先想的好得多。"
+  ],
+  [
+   0,
+   "Really? What are your favorite English dishes?",
+   "真的吗？你最喜欢哪些英国菜？"
+  ],
+  [
+   1,
+   "Well, first of all I think the quality of your food is excellent. Your dairy products are so fresh and your meat is usually so tender. And there’s so much to choose from in the shops.",
+   "嗯，首先，我觉得你们的食材质量非常好。你们的乳制品那么新鲜，肉也通常那么嫩。而且商店里可选择的东西很多。"
+  ],
+  [
+   0,
+   "Yes, but what English dishes do you particularly like? Or don’t you like any of them?",
+   "是的，不过你特别喜欢哪些英国菜呢？还是你一道也不喜欢？"
+  ],
+  [
+   1,
+   "Well, I’m a little tired of your fish and chips. That’s not my cup of tea, really. And roast beef and Yorkshire pudding is only good when properly cooked at home. I don’t like the way you cook your vegetables either, and…",
+   "嗯，你们的炸鱼薯条我有点吃腻了，那真不是我喜欢的类型。烤牛肉配约克郡布丁，也只有在家里烹制得当才好吃。你们煮蔬菜的方式我也不喜欢，而且……"
+  ],
+  [
+   0,
+   "Hmm. So you don’t really like any of our food, do you?",
+   "嗯。这么说你并不真的喜欢我们的任何食物，是吗？"
+  ],
+  [
+   1,
+   "Oh no, don't get me wrong. I didn’t say that.",
+   "哦不，别误会我。我没那么说。"
+  ],
+  [
+   0,
+   "Well?",
+   "那么呢？"
+  ],
+  [
+   1,
+   "I’m very fond of the steak and kidney pudding you make, and I like your apple pies… and…",
+   "我非常喜欢你们做的牛排腰子布丁，我也喜欢你们的苹果派……还有……"
+  ],
+  [
+   0,
+   "I'm flattered! It’s very nice of you to say so!",
+   "过奖了！你这么说真是太好了！"
+  ],
+  [
+   1,
+   "And I think your cooked breakfasts are simply marvelous. Nothing like them where I come from.",
+   "我觉得你们的英式早餐简直棒极了。我老家可没有能和它相比的。"
+  ]
+ ],
+ "pts": [
+  [
+   "a little tired of",
+   "有点吃腻了"
+  ],
+  [
+   "Don't get me wrong.",
+   "不要误解我。"
+  ],
+  [
+   "I'm very fond of",
+   "我非常喜欢"
+  ],
+  [
+   "simply marvelous",
+   "简直太棒了"
+  ]
+ ],
+ "source": {
+  "no": 65,
+  "file": "oral-syt-4.doc",
+  "author": "J. F. de Freitas",
+  "keywords": [
+   "oral English",
+   "dialogue",
+   "food",
+   "English dishes",
+   "comparison"
+  ]
+ },
+ "zh_status": "approved",
+ "keys": [
+  [
+   "I miss ... very much indeed",
+   "我非常想念……"
+  ],
+  [
+   "so much to choose from",
+   "可选的太多了"
+  ],
+  [
+   "a little tired of",
+   "有点吃腻了"
+  ],
+  [
+   "Don't get me wrong.",
+   "不要误解我。"
+  ],
+  [
+   "I'm very fond of",
+   "我非常喜欢"
+  ],
+  [
+   "simply marvelous",
+   "简直太棒了"
+  ]
+ ],
+ "src528": [
+  238,
+  70,
+  116
+ ],
+ "qa_flags": [
+  "woven-528"
+ ]
+}

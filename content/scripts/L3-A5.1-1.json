@@ -1,0 +1,160 @@
+{
+ "id": "L3-A5.1-1",
+ "level": 3,
+ "topic": "A05",
+ "subtopic": "A5.1",
+ "format": "discuss",
+ "title": "When Yes Doesn't Mean Yes",
+ "zh": "“是”不一定表示同意",
+ "names": [
+  "Priya",
+  "Dana",
+  "Jun"
+ ],
+ "about": "Priya, a facilitator, meets Dana, a Chicago team lead, and Jun, an engineer in Shanghai, on a video call to untangle a missed deadline.",
+ "tip": "Practice Priya's moves: name the hidden norm, restate each side fairly, then propose a shared next step. Say 'what I'm hearing is...' aloud until it sounds natural.",
+ "lines": [
+  [
+   0,
+   "Thanks for making time, both of you. I'd like to start by saying neither of you did anything wrong. I think two reasonable habits collided, and I'd like to figure out where.",
+   "谢谢你们两位抽出时间。我想先说，你们谁都没有做错什么。我觉得是两种合理的习惯碰撞了，我想弄清楚碰撞发生在哪里。"
+  ],
+  [
+   1,
+   "Okay, here's my side. In the planning meeting, I asked Jun if the release date was realistic, and he said yes. Two weeks later we found out it wasn't. I felt blindsided.",
+   "好的，说说我这边。在计划会上，我问Jun发布日期现实不现实，他说是的。两周后我们才发现根本不行。我觉得被打了个措手不及。"
+  ],
+  [
+   2,
+   "May I explain? When Dana asked in front of everyone, I said yes, meaning, I understand the goal and we will try. I did not think I was promising a date.",
+   "我可以解释一下吗？Dana当着大家的面问我时，我说“是”，意思是我明白目标，我们会尽力。我没想到自己是在承诺一个日期。"
+  ],
+  [
+   0,
+   "That's helpful, Jun. So in your experience, a public yes can signal commitment to effort, and a no in front of the group might feel like challenging your manager.",
+   "这很有帮助，Jun。所以按你的经验，当众说“是”可以表示愿意尽力，而当着大家说“不”，可能像是在质疑自己的领导。"
+  ],
+  [
+   2,
+   "Exactly. Where I work, you raise a problem quietly, after the meeting, so nobody has to lose face. Saying it publicly would be a little rude.",
+   "没错。在我工作的环境里，有问题要会后私下提，这样没人丢面子。当众说出来会有点失礼。"
+  ],
+  [
+   1,
+   "Huh. See, for me it's the opposite. If I ask a direct question, I take a direct answer as a sign of respect. Silence, or a vague yes, makes me think there's no problem.",
+   "哈。可对我来说正相反。如果我直接发问，我会把直接的回答看作尊重。沉默或含糊的“是”，会让我以为没有问题。"
+  ],
+  [
+   0,
+   "So Dana reads directness as trust, and Jun reads discretion as trust. Does that sound fair to both of you?",
+   "所以Dana把直率看作信任，Jun把含蓄看作信任。你们俩觉得这样说公平吗？"
+  ],
+  [
+   2,
+   "Fair. But I want to add something. Dana, in my team, the manager usually reads between the lines. We expect you to ask a second time if you sense hesitation.",
+   "公平。但我想补充一点。Dana，在我们团队，领导通常会听出弦外之音。如果感觉到犹豫，我们希望你再问一次。"
+  ],
+  [
+   1,
+   "That's a fair point, and honestly, I didn't know that. I'll admit I tend to take someone at their word. I don't want to turn every meeting into an interrogation, though.",
+   "这个说法有道理，说实话我之前不知道。我承认我习惯照字面理解别人的话。不过我也不想把每次会议都变成审问。"
+  ],
+  [
+   0,
+   "Nobody's asking for that. Let's look for a middle path. What if Dana asks open questions, like 'What could go wrong with this date?' instead of 'Is it realistic?'",
+   "没人要求这样。我们找个折中的办法吧。如果Dana用开放式问题，比如“这个日期可能出什么问题？”，而不是问“现实吗？”，怎么样？"
+  ],
+  [
+   2,
+   "That would help me a lot. A 'what could go wrong' question invites me to share risks without saying no to anyone.",
+   "那对我帮助很大。“可能出什么问题”这种问法，让我能说出风险，又不用对谁说“不”。"
+  ],
+  [
+   1,
+   "And in return, Jun, could you flag a risk in writing, say, in a short message that same day, if you're uneasy about a date?",
+   "作为交换，Jun，如果你对某个日期不放心，你能当天用书面形式提一下风险吗，比如发一条简短的消息？"
+  ],
+  [
+   2,
+   "Yes, a written note feels comfortable. It's private, and it's clear. I can do that.",
+   "可以，书面说明让我觉得自在。它私密，又清楚。我能做到。"
+  ],
+  [
+   0,
+   "Let me summarize, and please correct me. Dana will ask open questions. Jun will send a heads-up in writing the same day. And you'll both check in a day after any big commitment. Does that capture it?",
+   "我来总结一下，请纠正我。Dana会问开放式问题，Jun会当天书面预警。你们两位在任何重大承诺的第二天再确认一次。这样概括对吗？"
+  ],
+  [
+   1,
+   "That captures it. And Jun, I'm sorry I reacted so sharply. I assumed something that wasn't there.",
+   "概括得没错。Jun，对不起，我反应太激烈了。我假设了一些并不存在的东西。"
+  ],
+  [
+   2,
+   "Thank you, Dana. I also learned something today. Next time I will speak up sooner, in my own way.",
+   "谢谢你，Dana。我今天也学到了东西。下次我会更早开口，用我自己的方式。"
+  ]
+ ],
+ "pts": [
+  [
+   "blindsided",
+   "被打个措手不及",
+   ""
+  ],
+  [
+   "lose face",
+   "丢面子",
+   ""
+  ],
+  [
+   "take someone at their word",
+   "对方说什么就信什么",
+   ""
+  ]
+ ],
+ "source": {
+  "no": null,
+  "file": "Claude AI original",
+  "author": "Claude AI",
+  "keywords": [
+   "culture",
+   "mediation",
+   "directness",
+   "face",
+   "norms"
+  ]
+ },
+ "zh_status": "approved",
+ "keys": [
+  [
+   "blindsided",
+   "被打个措手不及",
+   ""
+  ],
+  [
+   "lose face",
+   "丢面子",
+   ""
+  ],
+  [
+   "take someone at their word",
+   "对方说什么就信什么",
+   ""
+  ],
+  [
+   "a heads-up",
+   "事先提醒，打招呼",
+   ""
+  ],
+  [
+   "speak up",
+   "大胆说出来，发声",
+   ""
+  ],
+  [
+   "Walk a mile in someone's shoes.",
+   "设身处地为他人着想",
+   ""
+  ]
+ ]
+}

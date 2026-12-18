@@ -1,0 +1,145 @@
+{
+ "id": "L3-A18.1-1",
+ "level": 3,
+ "topic": "A18",
+ "subtopic": "A18.1",
+ "format": "discuss",
+ "title": "Defending a Faster Ranker",
+ "zh": "为更快的排序模型辩护",
+ "names": [
+  "Priya",
+  "Principal Engineer Walsh",
+  "Tomás",
+  "Jun"
+ ],
+ "about": "Priya presents a new product-ranking model to a design review. A principal engineer and two teammates challenge latency, accuracy and the benchmark.",
+ "tip": "Practice answering a challenge in three steps: concede what is fair, give your evidence with uncertainty, then state what you will check next.",
+ "lines": [
+  [
+   0,
+   "Thanks, everyone. In the next fifteen minutes, I'll cover the design, the trade-off we made, and the evidence. The short version: we replaced the two-stage ranker with a single distilled model. Latency drops from one hundred twenty to forty-five milliseconds at the ninety-fifth percentile.",
+   "谢谢大家。接下来十五分钟，我会讲设计、我们做的取舍和证据。简单说：我们用一个蒸馏后的单一模型取代了两阶段排序器，第九十五百分位的延迟从一百二十毫秒降到四十五毫秒。"
+  ],
+  [
+   1,
+   "Let me stop you there. What did you give up for that? Nobody gets a seventy-five millisecond improvement for free.",
+   "我先打断一下。为此你放弃了什么？没有人能免费获得七十五毫秒的提升。"
+  ],
+  [
+   0,
+   "Fair question. Accuracy. Our offline metric, NDCG, fell from point six one to point five nine. That's a two-point drop, and our bootstrap interval is plus or minus point oh oh eight, so the drop is real, but small.",
+   "问得好。放弃的是准确率。我们的离线指标 NDCG 从零点六一降到了零点五九。下降了两个点，而我们的自助法置信区间是正负零点零零八，所以这个下降是真实的，但很小。"
+  ],
+  [
+   1,
+   "Small compared to what? A two-point drop on average could hide a twenty-point drop on a category that matters. Did you slice the data?",
+   "跟什么比小？平均两个点的下降，可能掩盖了某个重要类别上二十个点的下降。你按类别拆分过数据吗？"
+  ],
+  [
+   0,
+   "We did, by category and by query length. Most slices moved less than one point. The exception is long-tail queries, with fewer than fifty searches a week. There the drop is about five points, and the sample is thin, so I wouldn't lean on that number too hard.",
+   "我们做了，按类别和查询长度来切。大多数切片下降不到一点。例外是长尾查询，也就是每周搜索少于五十次的。那里大约下降五个点，而且样本很少，所以我不会过分依赖这个数字。"
+  ],
+  [
+   2,
+   "I have a different worry. The benchmark itself. You evaluated on last quarter's logs. Those logs were produced by the old ranker. Isn't there a bias, since users only clicked on what the old system showed?",
+   "我担心的是另一件事：基准本身。你是用上个季度的日志评估的，而那些日志是由旧排序器产生的。用户只点击了旧系统展示的内容，这里难道没有偏差吗？"
+  ],
+  [
+   0,
+   "Yes, that's a known limitation, and thank you for naming it. Offline evaluation favors the incumbent. That's exactly why we ran a two-week online test with one percent of traffic. Click-through was flat, plus point three percent, with an interval that includes zero.",
+   "是的，那是一个已知的局限，谢谢你指出来。离线评估偏向现有系统。这正是我们对百分之一的流量进行两周在线测试的原因。点击率基本持平，增加了零点三个百分点，置信区间包含零。"
+  ],
+  [
+   1,
+   "So you're telling me you can't distinguish the new model from the old one on clicks, but it's three times faster. Convince me that speed matters to users.",
+   "所以你是说，在点击率上你无法区分新旧模型，但它快了三倍。说服我，速度对用户是重要的。"
+  ],
+  [
+   0,
+   "We saw it in abandonment. Pages that took more than one second to render lost about four percent more sessions. Our new model brought the share of slow pages from nine percent to three. That's the mechanism we think drives revenue.",
+   "我们在放弃率上看到了。渲染超过一秒的页面，会多流失约百分之四的会话。新模型把慢页面的比例从百分之九降到了百分之三。这就是我们认为驱动收入的机制。"
+  ],
+  [
+   3,
+   "What about failure modes? If the distilled model drifts, how would we know?",
+   "那么失效模式呢？如果蒸馏模型发生漂移，我们怎么知道？"
+  ],
+  [
+   0,
+   "Three safeguards. First, we monitor score distributions daily and alert on a shift. Second, ten percent of traffic still gets the old ranker as a control. Third, we have a rollback that takes under five minutes.",
+   "三项保障。第一，我们每天监控分数分布，发生偏移就报警。第二，仍有百分之十的流量使用旧排序器作为对照。第三，回滚在五分钟内就能完成。"
+  ],
+  [
+   2,
+   "And scale? Black Friday is five times normal traffic.",
+   "那扩展性呢？黑色星期五的流量是平时的五倍。"
+  ],
+  [
+   0,
+   "Good catch. We load-tested to three times, not five. I'd rather say that plainly than guess. I'll run the five-times test this week and report the tail latency.",
+   "问得好。我们测试到三倍，没到五倍。我宁可直接说清楚，也不愿猜测。我这周会做五倍测试，并汇报尾部延迟。"
+  ],
+  [
+   1,
+   "That's an honest answer. My recommendation: ship to twenty percent, with the long-tail slice as a hard guardrail. Priya, put that in the doc.",
+   "这是个诚实的回答。我的建议是：上线百分之二十，并把长尾切片作为硬性防线。普丽娅，把这写进文档。"
+  ]
+ ],
+ "pts": [
+  [
+   "Let me stop you there",
+   "我先打断你一下",
+   ""
+  ],
+  [
+   "lean on",
+   "依赖；倚重",
+   ""
+  ],
+  [
+   "Good catch",
+   "问得好；这点抓得好",
+   ""
+  ]
+ ],
+ "source": {
+  "no": null,
+  "file": "Claude AI original",
+  "author": "Claude AI",
+  "keywords": [
+   "design review",
+   "latency",
+   "error bars",
+   "benchmark bias"
+  ]
+ },
+ "zh_status": "approved",
+ "keys": [
+  [
+   "Let me stop you there",
+   "我先打断你一下",
+   ""
+  ],
+  [
+   "lean on",
+   "依赖；倚重",
+   ""
+  ],
+  [
+   "slice the data",
+   "按类别拆分数据",
+   ""
+  ],
+  [
+   "Good catch",
+   "问得好；这点抓得好",
+   ""
+  ],
+  [
+   "hard guardrail",
+   "硬性护栏",
+   ""
+  ]
+ ]
+}

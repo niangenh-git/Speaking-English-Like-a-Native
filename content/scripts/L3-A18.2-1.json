@@ -1,0 +1,155 @@
+{
+ "id": "L3-A18.2-1",
+ "level": 3,
+ "topic": "A18",
+ "subtopic": "A18.2",
+ "format": "discuss",
+ "title": "Sizing a Meal-Kit Expansion",
+ "zh": "餐包业务扩张的市场测算",
+ "names": [
+  "Jessica",
+  "Committee Chair Dalton",
+  "Raj",
+  "Elena"
+ ],
+ "about": "Jessica presents a market-sizing and scenario analysis for launching a meal-kit service in three new cities. Committee members challenge her growth assumptions.",
+ "tip": "Practice walking through a model in order: market, share, unit economics, scenarios. Use 'the key driver is...' and always attach a number to each scenario.",
+ "lines": [
+  [
+   0,
+   "Thank you. I'll take ten minutes: market size, unit economics, three scenarios, and my recommendation on capital. The ask is eighteen million dollars over three years to enter Austin, Nashville and Charlotte.",
+   "谢谢。我用十分钟讲：市场规模、单位经济、三种情景，以及我对资金的建议。申请金额是三年一千八百万美元，用于进入奥斯汀、纳什维尔和夏洛特。"
+  ],
+  [
+   0,
+   "Start with the market. Those three metros have about two million households. We assume forty percent are in our income range, and that five percent of those will try a meal kit. That's forty thousand potential customers, or roughly one hundred sixty million dollars in annual spending.",
+   "先说市场。这三个都会区约有两百万户家庭。我们假设其中百分之四十属于我们的收入范围，而这些家庭中有百分之五会尝试餐包。那就是四万名潜在客户，每年大约一亿六千万美元的消费。"
+  ],
+  [
+   1,
+   "Five percent. Where does that come from? It's doing a lot of work in your model.",
+   "百分之五。从哪来的？它在你的模型里起很大作用。"
+  ],
+  [
+   0,
+   "It's the trial rate in our two existing cities after three years. I'd call it the single biggest driver. If it's three percent, the market falls to ninety-six million. If it's seven, it rises to two hundred twenty-four.",
+   "这是我们现有两个城市三年后的尝试率。我认为它是最大的单一驱动因素。如果是百分之三，市场降到九千六百万；如果是百分之七，则升到两亿两千四百万。"
+  ],
+  [
+   2,
+   "What about unit economics? Meal kits are famous for leaky buckets: people try it and leave.",
+   "那单位经济呢？餐包行业以“漏桶”著称：人们试用之后就离开了。"
+  ],
+  [
+   0,
+   "Fair point. Our average customer stays eleven months. Acquisition costs ninety dollars, and each order earns twelve dollars after food and shipping. So lifetime contribution is about two hundred sixty dollars against ninety in cost, a ratio near three to one. But churn in the first month is thirty-five percent, and that's the number I watch.",
+   "说得对。我们的平均客户停留十一个月。获客成本九十美元，每份订单扣除食材和运费后赚十二美元。所以终身贡献约二百六十美元，对应九十美元成本，比例接近三比一。但第一个月的流失率是百分之三十五，那才是我盯着看的数字。"
+  ],
+  [
+   1,
+   "Show me the scenarios.",
+   "给我看看情景。"
+  ],
+  [
+   0,
+   "Base case: eleven percent share of the potential customers in year three, revenue of seventeen million, break-even in month thirty. Bull case: sixteen percent share, revenue twenty-five million, break-even in month twenty-two. Bear case: six percent share, revenue nine million, and we don't break even before month forty-eight.",
+   "基准情景：第三年占潜在客户的百分之十一，收入一千七百万美元，第三十个月盈亏平衡。乐观情景：占比百分之十六，收入两千五百万，第二十二个月盈亏平衡。悲观情景：占比百分之六，收入九百万，第四十八个月之前无法盈亏平衡。"
+  ],
+  [
+   3,
+   "In the bear case, what's the maximum we lose?",
+   "在悲观情景下，我们最多亏多少？"
+  ],
+  [
+   0,
+   "About eleven million, since we'd stop after year two. That's why I propose releasing the money in tranches: six million up front, six more if the first-month churn is below thirty percent, and the rest only if we hit the base case.",
+   "大约一千一百万，因为我们会在第二年后停止。所以我建议分批拨款：先拨六百万，如果第一个月流失率低于百分之三十，再拨六百万，其余部分则要达到基准情景才发放。"
+  ],
+  [
+   1,
+   "Margin compression? Food costs rose nine percent last year.",
+   "利润率压缩呢？去年食材成本上涨了百分之九。"
+  ],
+  [
+   0,
+   "I've modeled it. If food costs rise another ten percent and we can't raise prices, contribution per order falls from twelve dollars to nine-fifty, and the base case slips to month thirty-eight. It's a real risk, so I've priced in a two-dollar price increase from year two.",
+   "我已经建模了。如果食材成本再涨百分之十而我们无法提价，每单贡献从十二美元降到九点五美元，基准情景推迟到第三十八个月。这是真实风险，所以我把第二年起提价两美元计入了。"
+  ],
+  [
+   2,
+   "I'm still uneasy about customer acquisition in cities where we have no brand.",
+   "我仍然对在没有品牌的城市获客感到不安。"
+  ],
+  [
+   0,
+   "That's why the tranche structure exists. Don't bite off more than you can chew. I'd rather spend six million to learn than eighteen million to hope.",
+   "这正是分批结构存在的原因。不要贪多嚼不烂。我宁愿花六百万去验证，也不愿花一千八百万去碰运气。"
+  ],
+  [
+   1,
+   "We'll vote on tranche one next week. Good work.",
+   "我们下周对第一批款项进行表决。做得好。"
+  ]
+ ],
+ "pts": [
+  [
+   "leaky buckets",
+   "漏水的桶（留不住客户）",
+   ""
+  ],
+  [
+   "in tranches",
+   "分批；分期",
+   ""
+  ],
+  [
+   "It's doing a lot of work",
+   "它起了很大作用（承担了很多关键假设）",
+   ""
+  ]
+ ],
+ "source": {
+  "no": null,
+  "file": "Claude AI original",
+  "author": "Claude AI",
+  "keywords": [
+   "market sizing",
+   "unit economics",
+   "scenarios",
+   "capital allocation"
+  ]
+ },
+ "zh_status": "approved",
+ "keys": [
+  [
+   "leaky buckets",
+   "漏水的桶（留不住客户）",
+   ""
+  ],
+  [
+   "in tranches",
+   "分批；分期",
+   ""
+  ],
+  [
+   "margin compression",
+   "利润率被挤压",
+   ""
+  ],
+  [
+   "the bear case",
+   "最悲观的情形",
+   ""
+  ],
+  [
+   "It's doing a lot of work",
+   "它起了很大作用（承担了很多关键假设）",
+   ""
+  ],
+  [
+   "Don't bite off more than you can chew",
+   "不要贪多嚼不烂；不要不自量力",
+   ""
+  ]
+ ]
+}

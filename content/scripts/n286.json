@@ -1,0 +1,98 @@
+{
+ "id": "n286",
+ "level": 3,
+ "topic": "A14",
+ "subtopic": "A14.1",
+ "format": "speech",
+ "title": "Abraham Lincoln’s Farewell Speech",
+ "zh": "亚伯拉罕·林肯的告别演说",
+ "names": [
+  "Speaker"
+ ],
+ "about": "This is Abraham Lincoln’s farewell speech to his town folks upon leaving his hometown for taking up presidency.",
+ "tip": "Read aloud once, then have learners repeat it sentence by sentence. Discuss the occasion and the audience.",
+ "lines": [
+  [
+   0,
+   "No one, not in my situation, can appreciate my feeling of sadness at this parting. To this place, and the kindness of these people, I owe everything. Here I have lived a quarter of a century, and have passed from a young to an old man.",
+   "不是处在我这种境地的人，无法体会我在此离别时的悲伤之情。我所拥有的一切，都归功于这个地方和这里人民的善意。我在这里生活了四分之一个世纪，从一个年轻人变成了老人。"
+  ],
+  [
+   0,
+   "Here my children have been born, and one is buried. I now leave, not knowing when or whether ever I may return, with a task before me greater than that which rested upon Washington. Without the assistance of the Divine Being who ever attended him, I cannot succeed. With that assistance, I cannot fail.",
+   "在这里，我的孩子们出生，其中一个长眠于此。我现在离开，不知何时、也不知是否还能回来，肩负的任务比华盛顿所承担的更重大。没有那位始终陪伴着他的神的帮助，我不会成功。有了那种帮助，我不会失败。"
+  ],
+  [
+   0,
+   "Trusting in Him who can go with me, and remain with you, and be everywhere for good, let us confidently hope that all will yet be well. To His care commending you, as I hope in your prayers you will commend me, I bid you an affectionate farewell.",
+   "相信那位能与我同行、又留在你们身边、无处不施善的神，让我们满怀信心地希望一切终将安好。我把你们托付给他照看，正如我希望你们在祈祷中把我托付给他一样，我向你们致以深情的告别。"
+  ]
+ ],
+ "pts": [
+  [
+   "bid farewell",
+   "告别；道别",
+   ""
+  ],
+  [
+   "owe everything to",
+   "一切归功于；全靠",
+   ""
+  ],
+  [
+   "commend someone to someone’s care",
+   "把某人托付给某人照料",
+   ""
+  ],
+  [
+   "A house divided against itself cannot stand.",
+   "分裂之家不能持久",
+   "Abraham Lincoln"
+  ]
+ ],
+ "source": {
+  "no": 286,
+  "file": "lincoln.doc",
+  "author": "王守仁、肖锁章 主编",
+  "keywords": [
+   "speeches on special occasions",
+   "farewell speech",
+   "Abraham Lincoln"
+  ]
+ },
+ "zh_status": "approved",
+ "keys": [
+  [
+   "bid farewell",
+   "告别；道别",
+   ""
+  ],
+  [
+   "owe everything to",
+   "一切归功于；全靠",
+   ""
+  ],
+  [
+   "commend someone to someone’s care",
+   "把某人托付给某人照料",
+   ""
+  ],
+  [
+   "With malice toward none, with charity for all.",
+   "对任何人都不怀恶意，对所有人都怀仁爱",
+   "Abraham Lincoln"
+  ],
+  [
+   "A house divided against itself cannot stand.",
+   "分裂之家不能持久",
+   "Abraham Lincoln"
+  ],
+  [
+   "Government of the people, by the people, for the people.",
+   "民有、民治、民享的政府",
+   "Abraham Lincoln"
+  ]
+ ],
+ "voice": "m",
+ "para": true
+}

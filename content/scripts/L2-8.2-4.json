@@ -1,0 +1,96 @@
+{
+ "id": "L2-8.2-4",
+ "level": 2,
+ "topic": "T08",
+ "subtopic": "8.2",
+ "format": "talk",
+ "title": "How I Found My First Hundred Customers",
+ "zh": "我如何找到最初的一百位顾客",
+ "names": [
+  "Rosa"
+ ],
+ "about": "Rosa, a candle maker, gives a short talk at a small-business meetup about how she found her first customers.",
+ "tip": "Notice the story structure: a problem, three attempts, and a lesson. Try retelling it in your own words using \"First,... Then,... Finally,...\"",
+ "lines": [
+  [
+   0,
+   "Hi, everyone. I'm Rosa, and I make candles in my garage in Tulsa. Two years ago, I had zero customers and about four hundred candles. Today I'd like to tell you how I got my first hundred. First, I spent three hundred dollars on online ads. Honestly, it was money down the drain. I learned a lesson from my mistake: always test small before you spend big. I got lots of clicks, but almost nobody bought anything. People don't trust a candle they can't smell.",
+   "大家好，我是Rosa，在塔尔萨的车库里做蜡烛。两年前，我一个顾客也没有，却有大约四百支蜡烛。今天我想讲讲我是怎么找到最初一百位顾客的。首先，我花了三百美元做网络广告，说实话那是白白浪费钱。我从错误中吸取了教训：花大钱之前，一定要先小规模试试。点击很多，但几乎没人买。人们不会信任一支闻不到的蜡烛。"
+  ],
+  [
+   0,
+   "So I changed course. I told myself, nothing to lose, and I took a table at a Saturday craft fair. Opportunity knocks but once, right? That was scary. I stood there, nervous, with my little sign. But when people picked up a candle and smelled it, they smiled. I sold forty that day. Here's the part I didn't expect. Those customers started telling their friends. One woman bought six as gifts for her book club. That's word of mouth, and it costs nothing.",
+   "于是我改变方向。我对自己说：反正没什么可损失的。我在周六的手工艺集市租了个摊位。机不可失，时不再来，对吧？那很吓人，我紧张地站在小牌子旁。但当人们拿起蜡烛闻一闻，就笑了。那天我卖了四十支。接下来是我没料到的。这些顾客开始告诉朋友。一位女士买了六支送给读书会的朋友。这就是口碑，而且不花钱。"
+  ],
+  [
+   0,
+   "Finally, I started asking every buyer one simple question: \"Would you leave me a review?\" The first time, I stammered, but it got easier every time. I put a little card in each box. Within three months, I had sixty reviews, and sales doubled. So what did I learn? Your first customers won't come from a big plan. They come from real people trying your product and talking about it. Get it into their hands, and let them do the talking.",
+   "最后，我开始问每位买家一个简单的问题：“您愿意给我写个评价吗？”第一次问时我结结巴巴，但每次都变得更容易一些。我在每个盒子里放了一张小卡片。三个月内，我有了六十条评价，销量翻了一倍。那我学到了什么？你最初的顾客不是来自宏大的计划，而是来自真人试用你的产品并谈论它。让他们亲手体验，让他们替你说话。"
+  ],
+  [
+   0,
+   "Thanks for listening. If you ever want to swap tips, come find me. I'll bring a candle.",
+   "谢谢聆听。如果你想交流心得，来找我吧，我会带一支蜡烛。"
+  ]
+ ],
+ "pts": [
+  [
+   "money down the drain",
+   "白白浪费的钱"
+  ],
+  [
+   "word of mouth",
+   "口口相传"
+  ],
+  [
+   "swap tips",
+   "交流心得"
+  ]
+ ],
+ "source": {
+  "no": null,
+  "file": "Claude AI original",
+  "author": "Claude AI",
+  "keywords": [
+   "small business",
+   "customers",
+   "word of mouth",
+   "storytelling"
+  ]
+ },
+ "zh_status": "approved",
+ "keys": [
+  [
+   "money down the drain",
+   "白白浪费的钱"
+  ],
+  [
+   "Here's the part I didn't expect.",
+   "接下来是我没料到的。"
+  ],
+  [
+   "word of mouth",
+   "口口相传"
+  ],
+  [
+   "Get it into their hands",
+   "让他们亲手体验"
+  ],
+  [
+   "let them do the talking",
+   "让他们替你说话"
+  ],
+  [
+   "swap tips",
+   "交流心得"
+  ]
+ ],
+ "para": true,
+ "src528": [
+  333,
+  507
+ ],
+ "qa_flags": [
+  "woven-528"
+ ]
+}

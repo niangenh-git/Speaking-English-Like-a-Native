@@ -1,0 +1,159 @@
+{
+ "id": "L3-A6.1-5",
+ "level": 3,
+ "topic": "A06",
+ "subtopic": "A6.1",
+ "format": "interview",
+ "title": "The Levee Question",
+ "zh": "堤坝问题",
+ "names": [
+  "Moderator Tom Alvarez",
+  "Director Nkechi Adeyemi"
+ ],
+ "about": "At a packed town hall, a moderator questions the county flood-control director about whether to raise an aging levee or buy out the homes closest to the river.",
+ "tip": "Practice explaining probability to non-experts, for example 'a one-in-a-hundred chance each year' does not mean 'once a century.' Notice how the director pairs numbers with plain comparisons.",
+ "lines": [
+  [
+   0,
+   "Good evening, neighbors. We have Director Nkechi Adeyemi from the county flood-control district. Director, the question on everyone's mind: is our levee safe?",
+   "各位邻居晚上好。我们请到了县防洪局的局长Nkechi Adeyemi。局长，大家最关心的问题是：我们的堤坝安全吗？"
+  ],
+  [
+   1,
+   "Thank you for asking it directly. The honest answer is: safer than it was, but not safe enough. The levee is rated to hold back what we call a one-in-a-hundred-year flood. That phrase is easy to misunderstand, so let me explain. It doesn't mean once every hundred years. It means a one percent chance in any given year. Over the length of a thirty-year mortgage, that adds up to roughly a one-in-four chance of at least one such flood.",
+   "谢谢您直接提出这个问题。诚实的回答是：比以前安全，但还不够安全。这条堤坝的设计标准是挡住所谓的百年一遇洪水。这个说法很容易被误解，让我来解释一下。它不是指一百年出现一次，而是指在任何一年发生的概率是百分之一。在一笔三十年期的房贷期间，这累计起来，至少遇到一次这样洪水的概率大约是四分之一。"
+  ],
+  [
+   0,
+   "That's a lot higher than people think.",
+   "这比大家想的要高得多。"
+  ],
+  [
+   1,
+   "It is, and I'd rather you hear it from me than learn it the hard way. Now, there's uncertainty in those numbers. Climate trends mean the historical record may understate future risk, so I treat the one percent as a floor, not a ceiling.",
+   "确实如此，我宁愿让您从我这里听到，而不是吃了苦头才明白。当然，这些数字存在不确定性。气候趋势意味着历史记录可能低估了未来的风险，所以我把百分之一看作下限，而不是上限。"
+  ],
+  [
+   0,
+   "The county has two options on the table. Walk us through them.",
+   "县里摆出了两个方案。请给我们讲讲。"
+  ],
+  [
+   1,
+   "Option one is raising and reinforcing the levee. It costs about ninety million dollars, protects roughly four thousand homes, and would take five years. Option two is a voluntary buyout of the three hundred homes closest to the river, at fair market value, combined with smaller repairs to the levee.",
+   "方案一是加高并加固堤坝，费用约九千万美元，保护大约四千户住宅，需要五年。方案二是以公平的市场价自愿收购离河最近的三百户房屋，同时对堤坝做较小规模的修补。"
+  ],
+  [
+   0,
+   "People in those three hundred homes feel like they're being asked to give up their lives for everyone else.",
+   "那三百户人家觉得，他们是被要求为别人牺牲自己的生活。"
+  ],
+  [
+   1,
+   "I hear that, and it's the hardest part of this decision. A house isn't just an asset. It's where your kids grew up. I'll say this clearly: no one will be forced out. The buyout is voluntary, and we'd also fund moving costs and help with finding housing nearby.",
+   "我明白，这是这个决定中最艰难的部分。房子不只是资产，它是你的孩子长大的地方。我要明确地说：没有人会被强迫搬走。收购是自愿的，我们还会承担搬家费用，并帮忙在附近找房子。"
+  ],
+  [
+   0,
+   "Why not simply build the bigger levee and protect everybody?",
+   "为什么不干脆建更高的堤坝，保护所有人？"
+  ],
+  [
+   1,
+   "It's a reasonable question. A higher levee reduces the chance of flooding, but it doesn't eliminate it, and when a levee fails, the water can be deeper and faster than in an unprotected area. That's a trade-off people rarely hear about. Taller walls can create a false sense of security.",
+   "这是个合理的问题。更高的堤坝降低了洪水的概率，但并不能消除，而且堤坝一旦溃决，水可能比无堤防的地区更深、更急。这是一个人们很少听说的权衡。更高的墙可能带来虚假的安全感。"
+  ],
+  [
+   0,
+   "Who pays? Some folks say their taxes are already too high.",
+   "谁来出钱？有些人说他们的税已经太高了。"
+  ],
+  [
+   1,
+   "Option one would require a small increase, about eleven dollars a month for a typical household, plus state and federal matching funds if we qualify. Option two costs less up front but needs voters to accept leaving some land as open floodplain. Neither option is free, and neither is risk-free.",
+   "方案一需要小幅增税，普通家庭每月约十一美元，如果符合条件还有州和联邦的配套资金。方案二前期花费较少，但需要选民接受把一部分土地留作开放的泛洪区。哪个方案都不免费，也都不是没有风险。"
+  ],
+  [
+   0,
+   "What would you do if it were your own home?",
+   "如果是您自己的家，您会怎么做？"
+  ],
+  [
+   1,
+   "I'd want the facts in writing, a second opinion, and time. So that's what I'm asking the board for: a ninety-day comment period, individual meetings with every affected family, and an independent engineering review before any vote. Remember, the time to repair the roof is when the sun is shining.",
+   "我会要求书面材料、第二意见和时间。所以我正在向委员会申请：九十天的意见征集期，与每个受影响的家庭单独会谈，并在任何投票之前进行独立的工程评审。记住，修屋顶要趁天晴。"
+  ],
+  [
+   0,
+   "Thank you, Director. We'll take questions from the floor.",
+   "谢谢局长。接下来我们接受现场提问。"
+  ]
+ ],
+ "pts": [
+  [
+   "a false sense of security",
+   "虚假的安全感",
+   ""
+  ],
+  [
+   "Hope for the best, prepare for the worst.",
+   "抱最好的希望，做最坏的准备",
+   ""
+  ],
+  [
+   "The time to repair the roof is when the sun is shining.",
+   "修屋顶要趁天晴",
+   "John F. Kennedy"
+  ]
+ ],
+ "source": {
+  "no": null,
+  "file": "Claude AI original",
+  "author": "Claude AI",
+  "keywords": [
+   "flood",
+   "risk",
+   "probability",
+   "trade-offs",
+   "town hall"
+  ]
+ },
+ "zh_status": "approved",
+ "keys": [
+  [
+   "learn it the hard way",
+   "吃苦头后才明白",
+   ""
+  ],
+  [
+   "a floor, not a ceiling",
+   "是底线而非上限",
+   ""
+  ],
+  [
+   "a false sense of security",
+   "虚假的安全感",
+   ""
+  ],
+  [
+   "a second opinion",
+   "另一位专家的意见",
+   ""
+  ],
+  [
+   "Come hell or high water.",
+   "无论如何，不管多大困难",
+   ""
+  ],
+  [
+   "Hope for the best, prepare for the worst.",
+   "抱最好的希望，做最坏的准备",
+   ""
+  ],
+  [
+   "The time to repair the roof is when the sun is shining.",
+   "修屋顶要趁天晴",
+   "John F. Kennedy"
+  ]
+ ]
+}

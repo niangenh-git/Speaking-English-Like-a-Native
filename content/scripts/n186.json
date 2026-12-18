@@ -1,0 +1,149 @@
+{
+ "id": "n186",
+ "level": 2,
+ "topic": "T11",
+ "subtopic": "11.1",
+ "format": "interview",
+ "title": "Interview on What to Do in One's Spare Time",
+ "zh": "采访：业余时间做什么",
+ "names": [
+  "Reporter",
+  "Person 1",
+  "Person 2",
+  "Person 3"
+ ],
+ "about": "A TV reporter interviews people on the street about what they like to do in their spare time.",
+ "tip": "Read aloud once, then have learners repeat it sentence by sentence. Discuss the occasion and the audience.",
+ "lines": [
+  [
+   0,
+   "Hi, I'm with the local news. We're asking people about their hobbies and interests. What do you like to do in your free time?",
+   "嗨，我是本地新闻台的。我们在采访大家的爱好和兴趣。你空闲时间喜欢做什么？"
+  ],
+  [
+   1,
+   "Me? Oh, I love going clubbing. I'm out every weekend. I usually head out around eleven and stay till the sun comes up.",
+   "我吗？哦，我爱去夜店。我每个周末都出去玩。我通常十一点左右出门，一直待到天亮。"
+  ],
+  [
+   0,
+   "What do you love about it?",
+   "你喜欢它什么？"
+  ],
+  [
+   1,
+   "Oh, the music, the people, the outfits, you know, the whole vibe.",
+   "哦，音乐、人群、穿搭，你懂的，整个氛围。"
+  ],
+  [
+   0,
+   "And you? What's your favorite way to unwind?",
+   "那你呢？你最喜欢怎么放松？"
+  ],
+  [
+   2,
+   "I like going to classical concerts. Beethoven's my favorite. I can't stand modern music, to be honest. I can't dance at all, either. I have two left feet.",
+   "我喜欢去听古典音乐会。贝多芬是我的最爱。说实话，我受不了现代音乐。我也完全不会跳舞，笨手笨脚的。"
+  ],
+  [
+   0,
+   "Hmm. All of it? Even jazz?",
+   "嗯。全部？连爵士也不喜欢？"
+  ],
+  [
+   2,
+   "Yep, all of it.",
+   "对，全部。"
+  ],
+  [
+   0,
+   "What a range of tastes! Excuse me, what do you like to do in your spare time?",
+   "口味真是五花八门！打扰一下，你空闲时间喜欢做什么？"
+  ],
+  [
+   3,
+   "Um, movies, just not horror. I can't handle all the blood and gore.",
+   "呃，看电影，就是不看恐怖片。我受不了那些血腥场面。"
+  ],
+  [
+   0,
+   "How often do you go?",
+   "你多久去一次？"
+  ],
+  [
+   3,
+   "Well, not on a fixed schedule, but at least once a week.",
+   "嗯，没有固定时间，不过至少每周一次。"
+  ],
+  [
+   0,
+   "Why do you love movies so much?",
+   "你为什么这么爱看电影？"
+  ],
+  [
+   3,
+   "I think it's because I always dreamed of being an actress when I was a kid.",
+   "我想是因为我小时候一直梦想当演员。"
+  ]
+ ],
+ "pts": [
+  [
+   "head out",
+   "出门"
+  ],
+  [
+   "the whole vibe",
+   "整体氛围"
+  ],
+  [
+   "I have two left feet",
+   "笨手笨脚"
+  ]
+ ],
+ "source": {
+  "no": 186,
+  "file": "syz34.doc",
+  "author": "（未注明）",
+  "keywords": [
+   "oral English",
+   "dialogue",
+   "interview",
+   "hobby",
+   "spare time"
+  ]
+ },
+ "zh_status": "approved",
+ "keys": [
+  [
+   "head out",
+   "出门"
+  ],
+  [
+   "the whole vibe",
+   "整体氛围"
+  ],
+  [
+   "blood and gore",
+   "血腥场面"
+  ],
+  [
+   "going clubbing",
+   "去夜店"
+  ],
+  [
+   "stay till the sun comes up",
+   "待到天亮"
+  ],
+  [
+   "I have two left feet",
+   "笨手笨脚"
+  ]
+ ],
+ "qa_flags": [
+  "dated-modernized",
+  "woven-528"
+ ],
+ "src528": [
+  404
+ ]
+}

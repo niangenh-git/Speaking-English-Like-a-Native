@@ -1,0 +1,159 @@
+{
+ "id": "L3-A3.1-4",
+ "level": 3,
+ "topic": "A03",
+ "subtopic": "A3.1",
+ "format": "discuss",
+ "title": "Peer Critique of a Draft",
+ "zh": "对论文初稿的同行点评",
+ "names": [
+  "Dr. Yoon",
+  "Camille",
+  "Reza"
+ ],
+ "about": "Camille shares a draft article on language anxiety with her colleague Reza and mentor Dr. Yoon, who give oral feedback in a writing group.",
+ "tip": "Notice how the critics soften criticism ('One thing that gave me pause...') and always offer a way forward. Use the sandwich pattern: praise, concern, suggestion.",
+ "lines": [
+  [
+   0,
+   "Camille, thanks for circulating the draft. Let's begin with what's working. Reza, would you go first?",
+   "Camille，谢谢你分发初稿。我们先从做得好的地方说起。Reza，你先说好吗？"
+  ],
+  [
+   2,
+   "Sure. I thought your introduction was really strong. The anecdote about the student who froze during her presentation set up the problem clearly. And I appreciated that you defined anxiety early rather than assuming we all share one definition.",
+   "好的。我觉得引言很有力。那个学生在演讲时僵住的小故事把问题交代得很清楚。我也欣赏你早早界定了焦虑，而不是假设大家理解一致。"
+  ],
+  [
+   1,
+   "Thank you, that's encouraging. I was nervous about the opening.",
+   "谢谢，这很鼓舞人。我对开头有些担心。"
+  ],
+  [
+   0,
+   "I agree it's strong. One thing that gave me pause, though, is the leap in section three. You move from 'anxious students speak less' to 'anxiety causes poor performance.' Those aren't the same claim.",
+   "我同意很有力。不过有一点让我犹豫，就是第三节的跳跃。你从『焦虑的学生说得少』跳到『焦虑导致表现差』。这不是同一个主张。"
+  ],
+  [
+   1,
+   "Hmm. You're right. I think I let the language slip because the pattern felt so obvious to me.",
+   "嗯，你说得对。我想是因为这个规律对我来说太明显，所以措辞松了。"
+  ],
+  [
+   2,
+   "It might help to say 'is associated with' rather than 'causes,' unless you can cite experimental evidence. Otherwise a reviewer will flag it immediately.",
+   "除非你能引用实验证据，否则用『与……相关』而不是『导致』或许更好。不然评审会立刻指出来。"
+  ],
+  [
+   0,
+   "And related to that, I wondered about your sources. Four of your five citations are from the same research group. Is that a deliberate choice, or did the search just bring them up?",
+   "与此相关，我想问你的文献来源。五个引用里有四个来自同一个研究团队。这是有意为之，还是检索只出现了他们？"
+  ],
+  [
+   1,
+   "Honestly, it was convenience. I should have looked more widely, especially for studies outside the U.S.",
+   "老实说，是图方便。我应该更广泛地查找，尤其是美国以外的研究。"
+  ],
+  [
+   2,
+   "There's a lot from East Asian contexts, which would really suit your participants. It could also turn a weakness into a contribution, since you could compare the findings.",
+   "东亚情境有很多研究，正适合你的受试者。这也能把弱点变成贡献，因为你可以比较研究结果。"
+  ],
+  [
+   0,
+   "One last point on style. Your sentences are accurate but quite long. In a seminar I'd say, 'Don't be afraid of a full stop.' As Strunk famously said, 'Omit needless words.' Try reading a paragraph aloud, and wherever you run out of breath, cut.",
+   "最后一点关于文风。你的句子准确但相当长。在研讨班上我会说：『别怕句号。』正如Strunk所说：『删去不必要的词。』试着朗读一段，哪里喘不过气就在哪里断开。"
+  ],
+  [
+   1,
+   "That's practical advice. It reminds me of Pascal: 'I have made this letter longer than usual because I lack the time to make it shorter.' So: soften the causal claim, widen the sources, and shorten the sentences. I'll send a revision in two weeks.",
+   "这是很实用的建议。这让我想起帕斯卡：『这封信写得比平常长，因为我没有时间把它写短。』所以：弱化因果表述，扩大文献来源，缩短句子。两周后我发修订稿。"
+  ],
+  [
+   2,
+   "One small thing in the abstract: it promises 'a new model', but the paper is really a literature review. I'd tone that down.",
+   "摘要里有个小问题：它承诺『一个新模型』，但论文实际上是文献综述。我会把口气降低。"
+  ],
+  [
+   1,
+   "Fair enough. I'll say 'a framework for future research' instead. It's more honest, and probably less likely to irritate reviewers.",
+   "有道理。我会改成『未来研究的框架』。更诚实，也可能更不容易惹恼评审。"
+  ],
+  [
+   0,
+   "Perfect. And well done on the draft, Camille. It's a promising piece.",
+   "很好。Camille，初稿写得好，这是一篇有前景的文章。"
+  ]
+ ],
+ "pts": [
+  [
+   "gave me pause",
+   "让我犹豫、停下来想想",
+   ""
+  ],
+  [
+   "let the language slip",
+   "用词不够严谨",
+   ""
+  ],
+  [
+   "turn a weakness into a contribution",
+   "化弱点为贡献",
+   ""
+  ],
+  [
+   "I have made this letter longer than usual because I lack the time to make it shorter.",
+   "这封信写得比平常长，因为我没有时间把它写短。",
+   "Blaise Pascal"
+  ]
+ ],
+ "source": {
+  "no": null,
+  "file": "Claude AI original",
+  "author": "Claude AI",
+  "keywords": [
+   "peer feedback",
+   "academic writing",
+   "causation",
+   "constructive critique"
+  ]
+ },
+ "zh_status": "approved",
+ "keys": [
+  [
+   "gave me pause",
+   "让我犹豫、停下来想想",
+   ""
+  ],
+  [
+   "let the language slip",
+   "用词不够严谨",
+   ""
+  ],
+  [
+   "tone that down",
+   "把它说得缓和些",
+   ""
+  ],
+  [
+   "turn a weakness into a contribution",
+   "化弱点为贡献",
+   ""
+  ],
+  [
+   "I have made this letter longer than usual because I lack the time to make it shorter.",
+   "这封信写得比平常长，因为我没有时间把它写短。",
+   "Blaise Pascal"
+  ],
+  [
+   "Omit needless words.",
+   "删去不必要的词。",
+   "William Strunk Jr."
+  ],
+  [
+   "a full stop",
+   "句号",
+   ""
+  ]
+ ]
+}

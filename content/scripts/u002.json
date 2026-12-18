@@ -1,0 +1,134 @@
+{
+ "id": "u002",
+ "level": 3,
+ "topic": "A14",
+ "subtopic": "A14.1",
+ "format": "speech",
+ "title": "Farewell Address to the Nation",
+ "zh": "告别演讲",
+ "names": [
+  "Speaker"
+ ],
+ "about": "In this excerpt from his farewell address, President Biden uses the Statue of Liberty to describe the soul of America, then asks the next generation to stand guard. These are the speaker's own words and views.",
+ "tip": "Notice how the image of the Statue of Liberty carries the whole message, from the first paragraph to the last.",
+ "lines": [
+  [
+   0,
+   "My fellow Americans, I am speaking to you tonight from the Oval Office. This will be my final address to you from — the American people from the Oval Office, from this desk as president. And I’ve been thinking a lot about who we are and, maybe more importantly, who we should be.",
+   "我的美国同胞们，今晚我在椭圆形办公室向大家讲话。这将是我作为总统，在椭圆形办公室、在这张办公桌前，向你们——向美国人民——发表的最后一次演讲。我一直在思考，我们是谁，以及也许更重要的，我们应当成为什么样的人。"
+  ],
+  [
+   0,
+   "Long ago, in New York Harbor, an ironworker installed beam after beam, day after day. He was joined by steelworkers, stone masons, engineers. They built not just a single structure but a beacon of freedom. The very idea of America was so big, we felt the entire world needed to see — the Statue of Liberty, a gift from France after our Civil War. Like the very idea of America, it was built not by one person but by many people, from every background and from around the world.",
+   "很久以前，在纽约港，一名结构铁工一根梁接一根梁、一天又一天地安装着。与他一起的还有钢铁工人、石匠和工程师。他们建造的不只是一座建筑，而是一座自由的灯塔。美国这一理念是如此宏大，我们觉得全世界都需要看到它——这就是自由女神像，是法国在我国内战之后赠送的礼物。就像美国这一理念本身一样，它不是由一个人建成的，而是由许多人建成的，他们来自各行各业，来自世界各地。"
+  ],
+  [
+   0,
+   "Like America, the Statue of Liberty is not standing still. Her foot literally steps forward atop a broken chain of human bondage. She’s on the march, and she literally moves. She was built to sway back and forth to withstand the fury of stormy weather, to stand the test of time, because storms are always coming. She sways a few inches, but she never falls into the current below — an engineering marvel.",
+   "和美国一样，自由女神像并不是静止不动的。她的脚真真切切地向前迈出，踏在一条断裂的奴役锁链之上。她在前进，她真的会动。她被建造成可以前后摇摆，以抵御狂暴的风雨，经受时间的考验，因为风暴总会到来。她会摇摆几英寸，但绝不会跌入下方的水流——这是工程上的奇迹。"
+  ],
+  [
+   0,
+   "The Statue of Liberty is also an enduring symbol of the soul of our nation, a soul shaped by forces that bring us together and by forces that pull us apart. And yet, through good times and tough times, we’ve withstood it all. A nation of pioneers and explorers, of dreamers and doers, of ancestors native to this land, of ancestors who came by force, a nation of immigrants who came to build a better life, a nation holding the torch of the most powerful idea ever in the history of the world that all of us — all of us are created equal.",
+   "自由女神像也是我们国家灵魂的持久象征，这种灵魂，由使我们团结的力量和使我们分裂的力量共同塑造。然而，无论顺境还是逆境，我们都挺了过来。我们是一个由拓荒者和探险者、梦想家和实干家组成的国家，有生活在这片土地上的原住民后裔，有被强迫而来的人的后裔，也是一个由为建设更美好生活而来的移民组成的国家，一个高举火炬的国家，火炬象征着世界历史上最强大的理念：我们所有人——我们所有人——生而平等。"
+  ],
+  [
+   0,
+   "That all of us deserve to be treated with dignity, justice, and fairness. That democracy must defend and be defined and be imposed, moved in every way possible. Our rights, our freedoms, our dreams.",
+   "我们所有人都应当得到尊严、公正和公平的对待。民主必须得到捍卫、得到界定，并在各个方面得到推进。我们的权利、我们的自由、我们的梦想。"
+  ],
+  [
+   0,
+   "Now it’s your turn to stand guard. May you all be the keeper of the flame. May you keep the faith. I love America. You love it too.",
+   "现在轮到你们站岗守卫了。愿你们每个人都成为火炬的守护人。愿你们坚守信念。我热爱美国。你们也热爱它。"
+  ]
+ ],
+ "keys": [
+  [
+   "stand the test of time",
+   "经受住时间的考验",
+   ""
+  ],
+  [
+   "keeper of the flame",
+   "薪火的守护者",
+   "metaphor: guardian of an ideal"
+  ],
+  [
+   "stand guard",
+   "站岗守卫；保持警惕",
+   ""
+  ],
+  [
+   "keep the faith",
+   "坚守信念",
+   ""
+  ],
+  [
+   "not standing still",
+   "并非停滞不前",
+   ""
+  ],
+  [
+   "through good times and tough times",
+   "无论顺境逆境",
+   ""
+  ],
+  [
+   "dreamers and doers",
+   "梦想家和实干家",
+   "paired nouns"
+  ],
+  [
+   "created equal",
+   "生而平等",
+   "echoes the Declaration of Independence"
+  ]
+ ],
+ "pts": [
+  [
+   "stand guard",
+   "站岗守卫；保持警惕",
+   ""
+  ],
+  [
+   "keeper of the flame",
+   "薪火的守护者",
+   "metaphor: guardian of an ideal"
+  ],
+  [
+   "keep the faith",
+   "坚守信念",
+   ""
+  ],
+  [
+   "dreamers and doers",
+   "梦想家和实干家",
+   "paired nouns"
+  ]
+ ],
+ "source": {
+  "no": 0,
+  "file": "biden_farewell_2025.docx",
+  "author": "Joe Biden",
+  "keywords": [
+   "farewell",
+   "democracy",
+   "power",
+   "technology"
+  ]
+ },
+ "zh_status": "approved",
+ "credit": "Joe Biden · Oval Office · January 15, 2025 (excerpt)",
+ "voice": "m",
+ "para": true,
+ "audio": "Biden_Farewell_2025-Excerpts.mp3",
+ "times": [
+  0,
+  18.7,
+  57.2,
+  87.6,
+  127.7,
+  148.3
+ ]
+}

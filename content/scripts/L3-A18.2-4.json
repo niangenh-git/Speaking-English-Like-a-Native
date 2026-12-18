@@ -1,0 +1,145 @@
+{
+ "id": "L3-A18.2-4",
+ "level": 3,
+ "topic": "A18",
+ "subtopic": "A18.2",
+ "format": "discuss",
+ "title": "Build, Buy, or Wait?",
+ "zh": "自建、收购还是等待？",
+ "names": [
+  "Daniel",
+  "Committee Chair Park",
+  "Ayesha",
+  "Greg"
+ ],
+ "about": "Daniel presents three options for growing a regional bakery chain: open new stores, acquire a competitor, or wait. A skeptical committee tests each growth assumption.",
+ "tip": "Practice comparing options in a table-like way: 'Option A costs..., returns..., and the main risk is...'. Then state your recommendation and why the other options lose.",
+ "lines": [
+  [
+   0,
+   "Thank you. We have forty-two stores and about one hundred eighty million dollars in revenue. I'll compare three options for deploying twenty-five million: build new stores, acquire a competitor, or hold the cash. I'll give you my recommendation at the end, but I'll show the numbers fairly.",
+   "谢谢。我们有四十二家门店，营业收入约一亿八千万美元。我会比较动用两千五百万美元的三个选项：新建门店、收购竞争对手，或者持有现金。建议放在最后说，但我会如实展示数字。"
+  ],
+  [
+   0,
+   "Option A, build. Twenty-five million opens ten stores. A new store costs two-point-five million, reaches maturity in two years, and then earns about seven hundred thousand dollars a year before tax. The return is roughly twenty-eight percent, but it arrives slowly.",
+   "选项A，自建。两千五百万美元可以开十家店。一家新店成本二百五十万美元，两年达到成熟，之后税前年利润约七十万美元。回报率约百分之二十八，但来得慢。"
+  ],
+  [
+   1,
+   "What if the new stores take longer than two years?",
+   "如果新店花的时间超过两年呢？"
+  ],
+  [
+   0,
+   "In our last expansion, three of eight stores took three years. If that repeated, the return falls to about twenty percent. So the key driver is ramp-up speed, and that depends on finding good locations, which is not easy.",
+   "在我们上一轮扩张中，八家店里有三家用了三年。如果再次发生，回报率降到约百分之二十。所以关键驱动因素是爬坡速度，这取决于能否找到好的位置，而这并不容易。"
+  ],
+  [
+   0,
+   "Option B, acquire. There's a twelve-store competitor, with fifty-two million in revenue. They're asking twenty-four million. Their margin is lower than ours, at six percent versus eleven, so the deal only works if we can lift them to nine percent through purchasing and scheduling.",
+   "选项B，收购。有一家十二家店的竞争对手，收入五千二百万美元。他们要价两千四百万。他们的利润率比我们低，是百分之六，我们是十一，所以这笔交易只有在我们能通过采购和排班把他们提高到百分之九时才成立。"
+  ],
+  [
+   2,
+   "That's the part I don't believe. Integration usually costs more and takes longer than the deal model says.",
+   "这就是我不相信的地方。整合通常比交易模型说的花费更多、用时更长。"
+  ],
+  [
+   0,
+   "I agree it's the weakest assumption. In the bear case, we only reach seven percent, we spend an extra three million on integration, and the return is about eight percent, which is below our cost of capital. In the bull case, we reach ten percent, and the return is twenty-two.",
+   "我同意这是最薄弱的假设。在悲观情景下，我们只能达到百分之七，整合还要额外花三百万美元，回报率约百分之八，低于我们的资金成本。在乐观情景下，我们达到百分之十，回报率为二十二。"
+  ],
+  [
+   3,
+   "And option C, wait?",
+   "那选项C，等待呢？"
+  ],
+  [
+   0,
+   "Holding cash isn't free. At current rates it earns about four percent. But it buys time. If interest rates fall or a better competitor comes up for sale, we keep the flexibility.",
+   "持有现金不是没有成本的。以目前的利率，它大约赚百分之四。但它能争取时间。如果利率下降，或者出现更好的竞争对手要出售，我们就保留了灵活性。"
+  ],
+  [
+   1,
+   "So where do you land?",
+   "那么你的结论是什么？"
+  ],
+  [
+   0,
+   "A hybrid. Spend ten million on four new stores in locations we already scouted, because that's our highest-confidence return. Hold fifteen million in reserve, and revisit the acquisition in six months, once we've seen whether the seller's price drops.",
+   "混合方案。拿一千万美元，在我们已经考察过的位置开四家新店，因为那是我们把握最大的回报。保留一千五百万美元作为储备，六个月后，等看过卖方价格是否下降，再重新考虑收购。"
+  ],
+  [
+   2,
+   "Why not the acquisition now?",
+   "为什么不现在就收购？"
+  ],
+  [
+   0,
+   "Because the acquisition has the widest spread of outcomes, from eight to twenty-two percent. As they say, cut your coat according to your cloth: I'd rather not commit that much capital when the gap between good and bad is that large.",
+   "因为收购的结果跨度最大，从百分之八到二十二。俗话说，量入为出：当好坏之间的差距这么大时，我不愿意投入那么多资金。"
+  ],
+  [
+   1,
+   "That's a defensible recommendation. We'll discuss it in executive session.",
+   "这是个站得住脚的建议。我们在内部会议上讨论。"
+  ]
+ ],
+ "pts": [
+  [
+   "in reserve",
+   "留作储备",
+   ""
+  ],
+  [
+   "Holding cash isn't free",
+   "持有现金并非没有成本",
+   ""
+  ],
+  [
+   "ramp-up speed",
+   "爬坡速度",
+   ""
+  ]
+ ],
+ "source": {
+  "no": null,
+  "file": "Claude AI original",
+  "author": "Claude AI",
+  "keywords": [
+   "capital allocation",
+   "build vs buy",
+   "scenarios",
+   "integration risk"
+  ]
+ },
+ "zh_status": "approved",
+ "keys": [
+  [
+   "in reserve",
+   "留作储备",
+   ""
+  ],
+  [
+   "Holding cash isn't free",
+   "持有现金并非没有成本",
+   ""
+  ],
+  [
+   "ramp-up speed",
+   "爬坡速度",
+   ""
+  ],
+  [
+   "a hybrid",
+   "折中方案",
+   ""
+  ],
+  [
+   "Cut your coat according to your cloth",
+   "量入为出",
+   ""
+  ]
+ ]
+}

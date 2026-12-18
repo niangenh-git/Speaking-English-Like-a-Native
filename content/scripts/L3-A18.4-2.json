@@ -1,0 +1,171 @@
+{
+ "id": "L3-A18.4-2",
+ "level": 3,
+ "topic": "A18",
+ "subtopic": "A18.4",
+ "format": "discuss",
+ "title": "Rent Caps and Disappearing Units",
+ "zh": "租金上限与消失的房源",
+ "names": [
+  "Chair Hendricks",
+  "Dr. Patel",
+  "Representative Cole",
+  "Ms. Tran"
+ ],
+ "about": "A housing committee considers a ten percent annual rent cap. Dr. Patel, an urban economist, testifies on likely market responses.",
+ "tip": "Dr. Patel keeps separating first-order effects from second-order effects. Practice sentences that begin 'In the short run... over time...'",
+ "lines": [
+  [
+   0,
+   "Dr. Patel, welcome. The committee appreciates your time. Please summarize your findings on the proposed rent cap, and keep in mind the bill is before us next week.",
+   "Patel博士，欢迎。委员会感谢你抽出时间。请概述你对拟议租金上限的研究结论，另外请记住，这项法案下周就要审议。"
+  ],
+  [
+   1,
+   "Thank you, Chair Hendricks. I'll distinguish between first-order and second-order effects, because they point in opposite directions. In the short run, a cap clearly benefits sitting tenants. Their rent growth is bounded, and displacement falls.",
+   "谢谢Hendricks主席。我要区分一阶效应和二阶效应，因为它们方向相反。短期内，租金上限显然有利于现有租户：租金涨幅受限，被迫搬离的情况减少。"
+  ],
+  [
+   1,
+   "Be careful what you wish for, though: over time, the incentives facing landlords change. If the permitted increase falls below the rise in maintenance and tax costs, the rational response is to defer repairs, convert units to condominiums, or exit the rental market altogether.",
+   "不过，许愿须谨慎：随着时间推移，房东面临的激励会发生变化。如果允许的涨幅低于维修和税费的上涨，理性的反应就是推迟维修、把房源改成共管公寓，或者干脆退出租赁市场。"
+  ],
+  [
+   2,
+   "With respect, Doctor, that sounds like a prediction. Landlords have made record profits. Why wouldn't they simply absorb a modest cap?",
+   "博士，恕我直言，这听起来像是预测。房东的利润创了纪录。为什么他们不能直接消化一个温和的上限呢？"
+  ],
+  [
+   1,
+   "Some will, Representative Cole. Aggregate profitability matters, but the decision is made at the margin. The owner of an older building with thin margins behaves differently from a large institutional investor.",
+   "有些会的，Cole众议员。整体盈利能力固然重要，但决策是在边际上做出的。利润微薄的老楼业主，行为和大型机构投资者不同。"
+  ],
+  [
+   2,
+   "So which buildings are most at risk?",
+   "那么哪些楼宇风险最大？"
+  ],
+  [
+   1,
+   "Older, smaller buildings, typically owned by individuals. Evidence from cities with comparable ordinances shows a measurable decline in rental supply, with a corresponding rise in rents for new tenants. So the benefit is concentrated among incumbents, while the cost is borne by newcomers.",
+   "较老、较小的楼宇，通常由个人持有。有类似条例的城市的证据显示，租赁供应出现了可测量的下降，新租户的租金相应上涨。所以好处集中在现有住户身上，成本则由新来者承担。"
+  ],
+  [
+   3,
+   "If I could interject. As someone who represents tenants, I'd say your framing neglects the cost of displacement. A family forced out loses its school, its job connections, everything. After all, a man's home is his castle.",
+   "我可以插一句吗？作为租户代表，我认为你的框架忽略了被迫搬离的代价。一个家庭被迫搬走，会失去学校、工作人脉，一切都没了。毕竟，人的家就是他的城堡。"
+  ],
+  [
+   1,
+   "That's a fair correction, Ms. Tran, and I don't dismiss it. Those costs are real and they're poorly captured in standard models. My argument isn't that the cap is without merit, but that its design determines whether the benefits outlast the distortions.",
+   "这个纠正很公道，Tran女士，我并不否认。这些成本是真实的，而标准模型很难准确捕捉。我的论点不是说上限没有价值，而是说它的设计决定了好处能否盖过扭曲。"
+  ],
+  [
+   0,
+   "What design features would you recommend, concretely?",
+   "具体来说，你建议哪些设计特征？"
+  ],
+  [
+   1,
+   "Three. First, index the cap to inflation rather than fixing it. Second, exempt new construction for a defined period, so we don't discourage the very supply we need. Third, allow a pass-through for documented capital improvements.",
+   "三点。第一，把上限与通胀挂钩，而不是固定数字。第二，在一定期限内豁免新建房屋，以免抑制我们最需要的供应。第三，允许将有凭证的资本改善费用转嫁给租户。"
+  ],
+  [
+   2,
+   "Doesn't that last provision invite abuse? A landlord could claim improvements to evade the cap entirely.",
+   "最后一条难道不会招来滥用吗？房东可能谎称做了改造来完全规避上限。"
+  ],
+  [
+   1,
+   "It could, which is why I'd pair it with an audit requirement and a statutory ceiling on the pass-through. Without enforcement capacity, any loophole becomes the rule.",
+   "有可能，所以我建议配套审计要求和转嫁额度的法定上限。没有执法能力，任何漏洞都会变成常态。"
+  ],
+  [
+   3,
+   "Then the agency needs funding, too. Otherwise tenants file complaints that go nowhere.",
+   "那么执法机构也需要经费。否则租户投诉只会石沉大海。"
+  ],
+  [
+   0,
+   "A point well taken. Dr. Patel, thank you. We'll recess for ten minutes before the next panel.",
+   "说得有道理。Patel博士，谢谢你。我们休会十分钟，然后进行下一组作证。"
+  ]
+ ],
+ "pts": [
+  [
+   "at the margin",
+   "在边际上",
+   ""
+  ],
+  [
+   "invite abuse",
+   "招致滥用",
+   ""
+  ],
+  [
+   "A point well taken",
+   "这点很有道理",
+   ""
+  ],
+  [
+   "A man's home is his castle",
+   "人的家就是他的城堡（住宅神圣不可侵犯）",
+   ""
+  ]
+ ],
+ "source": {
+  "no": null,
+  "file": "Claude AI original",
+  "author": "Claude AI",
+  "keywords": [
+   "rent cap",
+   "second-order effects",
+   "incentives",
+   "supply",
+   "enforcement"
+  ]
+ },
+ "zh_status": "approved",
+ "keys": [
+  [
+   "at the margin",
+   "在边际上",
+   ""
+  ],
+  [
+   "With respect, Doctor",
+   "恕我直言，博士",
+   ""
+  ],
+  [
+   "If I could interject",
+   "容我插一句",
+   ""
+  ],
+  [
+   "I don't dismiss it",
+   "我不会无视它",
+   ""
+  ],
+  [
+   "invite abuse",
+   "招致滥用",
+   ""
+  ],
+  [
+   "A point well taken",
+   "这点很有道理",
+   ""
+  ],
+  [
+   "Be careful what you wish for",
+   "许愿须谨慎；小心如愿以偿的后果",
+   ""
+  ],
+  [
+   "A man's home is his castle",
+   "人的家就是他的城堡（住宅神圣不可侵犯）",
+   ""
+  ]
+ ]
+}

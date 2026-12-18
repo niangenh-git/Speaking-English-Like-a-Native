@@ -1,0 +1,143 @@
+{
+ "id": "L2-2.2-1",
+ "level": 2,
+ "topic": "T02",
+ "subtopic": "2.2",
+ "format": "conv",
+ "title": "Directions to the Pharmacy",
+ "zh": "问路去药房",
+ "names": [
+  "Carlos",
+  "Linda"
+ ],
+ "about": "A visitor in a small downtown stops a local woman on the sidewalk to ask for directions and gets a little extra help.",
+ "tip": "When asking, soften your request with Excuse me and Could you tell me. When giving directions, use landmarks, not only street names.",
+ "lines": [
+  [
+   0,
+   "Excuse me, ma'am. Pardon the interruption. Could you tell me how to get to the Walgreens on Main Street?",
+   "打扰一下，女士。冒昧打断您一下。请问去缅因街上的沃尔格林药店怎么走？"
+  ],
+  [
+   1,
+   "Not a bother at all. You're actually pretty close. It's about a ten-minute walk from here.",
+   "一点也不打扰。你离得挺近的，从这儿走大约十分钟。"
+  ],
+  [
+   0,
+   "Great. Do I just keep going straight?",
+   "太好了。我就一直往前走吗？"
+  ],
+  [
+   1,
+   "Yes, go straight for two blocks until you hit the traffic light by the bank. Then turn left.",
+   "对，直走两个街区，到银行旁边的红绿灯，然后左转。"
+  ],
+  [
+   0,
+   "Uh-huh. Two blocks, then left at the bank. Got it.",
+   "嗯哼。两个街区，在银行那儿左转。明白了。"
+  ],
+  [
+   1,
+   "Then you'll see a big gas station on your right. The pharmacy is right across the street from it, next to a coffee shop.",
+   "然后你会在右边看到一个大加油站。药店就在它对面，挨着一家咖啡店。"
+  ],
+  [
+   0,
+   "Perfect. Is it open this late? It's almost nine.",
+   "太好了。这么晚还开门吗？已经快九点了。"
+  ],
+  [
+   1,
+   "Um, I believe it's open until ten, but let me double-check. Hang on a second.",
+   "呃，我记得开到十点，不过我再查一下。稍等。"
+  ],
+  [
+   0,
+   "Oh, you don't have to do that.",
+   "哦，您不用麻烦的。"
+  ],
+  [
+   1,
+   "It's just a quick check. Yep, the app says ten o'clock. You've got plenty of time.",
+   "就查一下而已。没错，应用上写着十点。你有的是时间。"
+  ],
+  [
+   0,
+   "Thank you so much. You've been a huge help.",
+   "太感谢您了。您帮了大忙。"
+  ],
+  [
+   1,
+   "Anytime. Are you looking for something in particular? If you need a good cough syrup, the one on the bottom shelf works better than the pricey ones.",
+   "不客气。你是要找什么特别的东西吗？如果你要买好用的止咳糖浆，最下面一层的那种比贵的更有效。"
+  ],
+  [
+   0,
+   "That's good to know. My daughter has a cold. I'll pick up a bottle.",
+   "这个我得记住。我女儿感冒了。我去买一瓶。"
+  ],
+  [
+   1,
+   "Hope she feels better soon! Kids bounce back quickly.",
+   "希望她早点好起来！孩子恢复得很快。"
+  ]
+ ],
+ "pts": [
+  [
+   "Hang on a second.",
+   "等一下。"
+  ],
+  [
+   "Not a bother at all.",
+   "一点也不麻烦。"
+  ],
+  [
+   "right across the street from",
+   "就在……正对面"
+  ]
+ ],
+ "source": {
+  "no": null,
+  "file": "Claude AI original",
+  "author": "Claude AI",
+  "keywords": [
+   "asking directions",
+   "offering help",
+   "landmarks",
+   "downtown"
+  ]
+ },
+ "zh_status": "approved",
+ "keys": [
+  [
+   "Not a bother at all.",
+   "一点也不麻烦。"
+  ],
+  [
+   "right across the street from",
+   "就在……正对面"
+  ],
+  [
+   "Hang on a second.",
+   "等一下。"
+  ],
+  [
+   "You've been a huge help.",
+   "你帮了大忙。"
+  ],
+  [
+   "works better than the pricey ones",
+   "比贵的那些还管用"
+  ],
+  [
+   "That's good to know.",
+   "这个我得记住。"
+  ]
+ ],
+ "src528": [],
+ "qa_flags": [
+  "woven-528"
+ ]
+}

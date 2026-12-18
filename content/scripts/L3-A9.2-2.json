@@ -1,0 +1,110 @@
+{
+ "id": "L3-A9.2-2",
+ "level": 3,
+ "topic": "A09",
+ "subtopic": "A9.2",
+ "format": "speech",
+ "title": "Overfitting for Three Audiences",
+ "zh": "三种听众讲过拟合",
+ "names": [
+  "Dr. Kenji Mori"
+ ],
+ "about": "A data scientist explains the concept of overfitting in machine learning to a teenager, to a colleague, and to a chief executive, shifting vocabulary at each step.",
+ "tip": "Notice the move from story to metric to money. In your own version, keep one core sentence identical in all three tiers, so the idea stays faithful.",
+ "lines": [
+  [
+   0,
+   "I'll explain overfitting three times, each in about ninety seconds of speech. Listen for what I keep and what I change. For a high schooler: imagine a student who memorizes last year's exam, word for word, answers included. On that exact exam, he gets a perfect score. Then the teacher changes the questions, and he fails, because he never learned the subject. As Pope wrote, a little learning is a dangerous thing.",
+   "我把过拟合讲三遍，每遍大约九十秒的口头表达。请听我保留了什么，改变了什么。对高中生来说：想象一个学生把去年的试卷连答案逐字背下来。在那份试卷上，他得满分。然后老师换了题，他不及格，因为他从没真正学会这门课。正如蒲柏所写，一知半解，危害不浅。"
+  ],
+  [
+   0,
+   "A computer model can do the same thing. If we train it too long on a small set of examples, it memorizes the quirks instead of learning the pattern. It looks smart in practice, and then collapses on new data. For a colleague: overfitting is high variance. The model fits noise in the training set, so training error keeps dropping while validation error turns upward. The classic signature is that gap between the two curves.",
+   "计算机模型也会这样。如果我们在一小组例子上训练太久，它会记住个别的怪癖，而不是学会规律。练习时它看起来很聪明，一遇到新数据就垮了。对同行来说：过拟合就是高方差。模型拟合了训练集中的噪声，所以训练误差不断下降，而验证误差却开始上升。典型特征就是两条曲线之间的差距。"
+  ],
+  [
+   0,
+   "We mitigate it with regularization, early stopping, dropout, and, most reliably, more data. Cross-validation helps us detect it, but beware of leakage. If information from the test set can sneak into training, your metrics will lie to you. One subtlety: with very large models, we sometimes see double descent, where error improves again past the interpolation point. So the old rule of thumb, bigger means worse, isn't always right.",
+   "我们用正则化、提前停止、dropout，以及最可靠的方式，增加数据来缓解它。交叉验证有助于发现它，但要当心数据泄漏。如果测试集的信息可能混进训练里，你的指标就会骗你。一个细节：对于非常大的模型，我们有时会看到双下降现象，即超过插值点后误差再次改善。所以“越大越糟”这条老经验并不总是对的。"
+  ],
+  [
+   0,
+   "For a CEO: here's the business risk. A model can look good on paper in our internal tests and still underperform once customers use it. If we launch on those numbers, we may overstate expected revenue and damage trust. Our fraud model, for example, tested at ninety-five percent accuracy, but in a pilot with fresh data it fell to eighty-four. That gap represents roughly three million dollars a year in missed fraud.",
+   "对首席执行官来说：业务风险在这里。一个模型在我们内部测试中可能纸面上看起来不错，而客户一用就表现不佳。如果我们依据这些数字上线，可能会高估预期收入并损害信任。比如我们的欺诈识别模型，测试时准确率是百分之九十五，但在用新数据的试点中降到了百分之八十四。这个差距相当于每年大约三百万美元漏掉的欺诈。"
+  ],
+  [
+   0,
+   "The fix isn't expensive. We ask for one additional safeguard, a holdout test on data the team has never touched, before any launch. It costs a week, and protects millions. Same concept, same core sentence: a model that memorizes instead of learning will fail on new cases. The story, the metrics, and the money are just three ways of making that sentence matter to different people.",
+   "解决办法并不昂贵。我们要求在任何上线之前，增加一道保障，在团队从未接触的数据上做留出测试。它花一周时间，保护的是数百万美元。同一个概念，同一个核心句子：一个死记硬背而不是真正学习的模型，会在新情况面前失败。故事、指标和金钱，只是让这个句子对不同的人变得重要的三种方式。"
+  ]
+ ],
+ "pts": [
+  [
+   "rule of thumb",
+   "经验法则;粗略的估计方法",
+   ""
+  ],
+  [
+   "look good on paper",
+   "纸面上看起来不错(实际未必行)",
+   ""
+  ],
+  [
+   "A little learning is a dangerous thing",
+   "一知半解,危害不浅",
+   "Alexander Pope"
+  ],
+  [
+   "All models are wrong, but some are useful",
+   "所有模型都是错的,但有些是有用的",
+   "George E. P. Box"
+  ]
+ ],
+ "source": {
+  "no": null,
+  "file": "Claude AI original",
+  "author": "Claude AI",
+  "keywords": [
+   "overfitting",
+   "register",
+   "metrics",
+   "business risk",
+   "analogy"
+  ]
+ },
+ "zh_status": "approved",
+ "keys": [
+  [
+   "rule of thumb",
+   "经验法则;粗略的估计方法",
+   ""
+  ],
+  [
+   "your metrics will lie to you",
+   "你的指标会骗你(数据表面好看但不可信)",
+   ""
+  ],
+  [
+   "sneak into",
+   "悄悄混入、偷偷渗入",
+   ""
+  ],
+  [
+   "look good on paper",
+   "纸面上看起来不错(实际未必行)",
+   ""
+  ],
+  [
+   "A little learning is a dangerous thing",
+   "一知半解,危害不浅",
+   "Alexander Pope"
+  ],
+  [
+   "All models are wrong, but some are useful",
+   "所有模型都是错的,但有些是有用的",
+   "George E. P. Box"
+  ]
+ ],
+ "voice": "m",
+ "para": true
+}

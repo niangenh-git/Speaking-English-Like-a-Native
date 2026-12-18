@@ -1,0 +1,213 @@
+{
+ "id": "n027",
+ "level": 2,
+ "topic": "T01",
+ "subtopic": "1.6",
+ "format": "conv",
+ "title": "Having a Problem",
+ "zh": "遇到麻烦",
+ "names": [
+  "Maya",
+  "Jess"
+ ],
+ "about": "Over coffee, two friends take turns venting about their problems: Maya's husband never helps at home, Jess's boyfriend is jealous when she works late, and Maya's friend Peter caused an awkward moment by greeting her mother with a kiss on both cheeks. They ask each other for advice.",
+ "tip": "Play once with English hidden. Then role-play in pairs and swap roles.",
+ "lines": [
+  [
+   0,
+   "I tell you, I'm going bananas! It's really getting to me!",
+   "跟你说，我快疯了！这真让我受不了！"
+  ],
+  [
+   1,
+   "Why? What's bothering you?",
+   "怎么了？什么事在困扰你？"
+  ],
+  [
+   0,
+   "Well, Sam gets home at seven every night and thinks his day is over.",
+   "山姆每晚七点到家，就觉得一天的事都结束了。"
+  ],
+  [
+   1,
+   "You mean he puts his feet up?",
+   "你是说他就翘着脚休息？"
+  ],
+  [
+   0,
+   "Does he ever! He flops on the sofa with a beer and scrolls through his phone. The only things he says are \"What's for dinner?\" and \"Did you pick up my shirts?\" He never asks about my day. He doesn't lift a finger around the house.",
+   "可不是嘛！他一屁股瘫在沙发上，拿着啤酒刷手机。他只会说“晚饭吃什么？”和“你取我的衬衫了吗？”，从不问我今天过得怎样，在家里一点忙都不帮。"
+  ],
+  [
+   1,
+   "Have you told him how you feel?",
+   "你跟他说过你的感受吗？"
+  ],
+  [
+   0,
+   "Yes, but he doesn't want to talk about it. What on earth can I do?",
+   "说过，可他不想谈。我到底该怎么办？"
+  ],
+  [
+   1,
+   "You've got to do something. Maybe put it in writing? Or pick a time when the kids are asleep and he can't wriggle out of it.",
+   "你一定要想想办法。要不写下来？或者选孩子睡着、他没法躲的时候谈。"
+  ],
+  [
+   0,
+   "Mm. That's not a bad idea. Thanks. Okay, enough about me. What's up with you? You've been quiet.",
+   "嗯，这主意不错，谢谢。好了，不说我了。你怎么样？你一直没怎么说话。"
+  ],
+  [
+   1,
+   "Oh, nothing. Well, all right, I need your advice on something. It's Danny.",
+   "哦，没什么。好吧，我有件事需要你出主意。是丹尼。"
+  ],
+  [
+   0,
+   "Oh? I thought you two were fine.",
+   "哦？我还以为你们俩挺好的。"
+  ],
+  [
+   1,
+   "Far from it. He's always going on at me about working late.",
+   "远非如此。他总是为我加班的事唠叨我。"
+  ],
+  [
+   0,
+   "Well, you can't help that. You need to work late if you want to get ahead.",
+   "这也没办法啊。想出人头地，就得加班。"
+  ],
+  [
+   1,
+   "I know, I know, but he's so jealous! I'm fed up with him. He thinks I'm trying to hook up with Mark from my team.",
+   "我知道，我知道，可他太爱吃醋了！我受够他了。他以为我想和我们组的马克搞在一起。"
+  ],
+  [
+   0,
+   "Are you?",
+   "你是吗？"
+  ],
+  [
+   1,
+   "I wouldn't mind, but no, I'd never do that. Danny's just paranoid. He won't even let me go to my evening coding class. He just doesn't trust me. What would you do?",
+   "其实也不是不想，但不会的，我绝不会那样做。丹尼就是疑神疑鬼，连我上晚上的编程班他都不让。他就是不信任我。换作是你会怎么做？"
+  ],
+  [
+   0,
+   "Honestly, I'd sit him down and tell him that trust goes both ways. Oh, speaking of awkward, I have to tell you about Peter.",
+   "说实话，我会让他坐下来，告诉他信任是双向的。哦，说到尴尬，我得告诉你彼得的事。"
+  ],
+  [
+   1,
+   "What about him?",
+   "他怎么了？"
+  ],
+  [
+   0,
+   "I don't know how to put it, really. Yesterday he came over, I introduced him to my mom, and he just said, \"Hello, Mrs. Mahmoud,\" and kissed her on both cheeks!",
+   "我真不知道怎么说。昨天他来我家，我把他介绍给我妈，他就说了句“你好，马哈茂德太太”，然后亲了她两边脸颊！"
+  ],
+  [
+   1,
+   "Er… okay. And what did she do?",
+   "呃……好吧。那她什么反应？"
+  ],
+  [
+   0,
+   "She screamed, shoved him away, and he fell on the floor!",
+   "她尖叫了一声，把他推开，他摔倒在地上！"
+  ],
+  [
+   1,
+   "Ha ha ha!",
+   "哈哈哈！"
+  ],
+  [
+   0,
+   "It's not funny. In my culture, a man only kisses his wife.",
+   "这不好笑。在我们的文化里，男人只亲吻自己的妻子。"
+  ],
+  [
+   1,
+   "Sorry. I know, I know. Oh dear, they really got off on the wrong foot, didn't they? What happened next?",
+   "抱歉，我知道。哎呀，他们一开始就闹得很不愉快，是吧？后来呢？"
+  ],
+  [
+   0,
+   "I had to ask him to leave because my mom was so angry. Now he's angry with me and won't talk to me, and my mom can't get over it. I don't know what to do. What would you do?",
+   "我妈气坏了，我只好请他走。现在他生我的气，不理我，我妈也过不去这个坎。我不知道怎么办。换作是你会怎么做？"
+  ]
+ ],
+ "pts": [
+  [
+   "going bananas",
+   "快疯了"
+  ],
+  [
+   "puts his feet up",
+   "翘起脚休息"
+  ],
+  [
+   "doesn't lift a finger",
+   "一根手指都不动"
+  ]
+ ],
+ "source": {
+  "no": 27,
+  "file": "oral-pls-20.doc",
+  "author": "何福胜",
+  "keywords": [
+   "speaking",
+   "dialogue",
+   "problem",
+   "asking for advice"
+  ]
+ },
+ "zh_status": "approved",
+ "keys": [
+  [
+   "going bananas",
+   "快疯了"
+  ],
+  [
+   "puts his feet up",
+   "翘起脚休息"
+  ],
+  [
+   "Does he ever!",
+   "他可不是嘛！"
+  ],
+  [
+   "doesn't lift a finger",
+   "一根手指都不动"
+  ],
+  [
+   "get ahead",
+   "出人头地，有所进步"
+  ],
+  [
+   "sit him down",
+   "让他坐下来好好谈"
+  ],
+  [
+   "got off on the wrong foot",
+   "一开始就没留下好印象"
+  ],
+  [
+   "can't get over it",
+   "无法释怀"
+  ]
+ ],
+ "qa_flags": [
+  "rewritten",
+  "needs-teacher:original was three separate conversations; merged into one friends-venting scene",
+  "woven-528"
+ ],
+ "src528": [
+  189,
+  162,
+  36,
+  47
+ ]
+}

@@ -1,0 +1,154 @@
+{
+ "id": "L3-A6.1-4",
+ "level": 3,
+ "topic": "A06",
+ "subtopic": "A6.1",
+ "format": "interview",
+ "title": "Who Audits the Algorithm?",
+ "zh": "谁来审计算法？",
+ "names": [
+  "Host Jamal Foster",
+  "Director Elena Park"
+ ],
+ "about": "A policy-podcast host interviews a state labor-department official about a proposed rule requiring audits of automated hiring tools.",
+ "tip": "Practice presenting trade-offs evenly: 'On one hand... on the other...'. Notice how the director answers a hostile question by conceding a point before defending the proposal.",
+ "lines": [
+  [
+   0,
+   "Today we're talking about a proposed state rule on automated hiring software. With me is Elena Park, director of the state's Office of Workforce Fairness. Elena, in plain terms, what does the rule do?",
+   "今天我们谈的是州里一项关于自动化招聘软件的拟议规定。和我一起的是州就业公平办公室主任Elena Park。Elena，请用通俗的话说，这项规定做什么？"
+  ],
+  [
+   1,
+   "Simply put, if an employer with more than a hundred workers uses software to screen applicants, they'd need an independent audit each year, checking whether the tool rejects some groups at noticeably higher rates. They'd also have to tell applicants a tool is being used.",
+   "简单说，如果一家员工超过一百人的雇主用软件筛选求职者，每年需要进行独立审计，检查该工具是否对某些群体的淘汰率明显偏高。雇主还须告知求职者正在使用这类工具。"
+  ],
+  [
+   0,
+   "Business groups say this is heavy-handed and will slow hiring. How do you respond?",
+   "商业团体说这太强硬，会拖慢招聘。你怎么回应？"
+  ],
+  [
+   1,
+   "I take that seriously. Compliance costs are real, especially for mid-sized firms. On one hand, we don't want to bury employers in red tape. On the other hand, a screening tool can reject ten thousand applicants in an afternoon, so one hidden flaw can do enormous damage very fast.",
+   "我认真对待这一点。合规成本是真实的，对中型企业尤其如此。一方面，我们不想让雇主淹没在繁文缛节里。另一方面，一个筛选工具一个下午就能淘汰一万名求职者，所以一个隐藏的缺陷可以非常迅速地造成巨大伤害。"
+  ],
+  [
+   0,
+   "Vendors argue their algorithms are trade secrets. Doesn't an audit force them to expose their code?",
+   "供应商主张算法是商业秘密。审计不是在逼他们暴露代码吗？"
+  ],
+  [
+   1,
+   "Good question. The audit tests outcomes, not source code. Think of a restaurant inspection. The inspector doesn't need your grandmother's recipe. They check whether the food is safe. Auditors would be bound by confidentiality, and the public would see a summary, not the formula.",
+   "好问题。审计检验的是结果，而不是源代码。想想餐厅检查。检查员不需要你祖母的食谱，他们只检查食物是否安全。审计人员要遵守保密义务，公众看到的是摘要，而不是配方。"
+  ],
+  [
+   0,
+   "But who decides what counts as bias? Different statistical tests give different answers.",
+   "但谁来决定什么算偏见？不同的统计检验会给出不同的答案。"
+  ],
+  [
+   1,
+   "You're right, and that's a genuine weakness in this field. There's no single perfect metric. The proposal uses a long-standing benchmark from federal employment guidance, and it allows employers to show a job-related reason for a gap. It's imperfect, but it's a workable starting point.",
+   "你说得对，这是这个领域真实存在的弱点。没有哪一个指标是完美的。提案采用了联邦就业指南中长期使用的基准，并允许雇主说明与工作相关的理由来解释差距。它并不完美，但是一个可行的起点。"
+  ],
+  [
+   0,
+   "Some advocates say it doesn't go far enough, because it doesn't ban these tools or require human review.",
+   "一些倡导者说这还不够，因为它既没有禁用这些工具，也没有要求人工复核。"
+  ],
+  [
+   1,
+   "I understand that view, and part of me shares it. But a ban would be a blunt instrument. Human screeners have biases too, and some automated tools may actually help widen the pool. Don't throw the baby out with the bathwater. I'd rather measure and improve than prohibit on a hunch.",
+   "我理解这种看法，我自己也有部分认同。但禁令是一种钝器。人工筛选者同样有偏见，有些自动化工具甚至可能扩大候选人范围。不要因噎废食。我宁愿测量并改进，而不是凭直觉禁止。"
+  ],
+  [
+   0,
+   "What happens if a company fails an audit?",
+   "如果公司没通过审计会怎样？"
+  ],
+  [
+   1,
+   "First, a chance to fix it. We'd give a ninety-day cure period, with technical guidance. Penalties would come into play for repeated or willful violations, scaled to company size.",
+   "首先是改正的机会。我们会给九十天的整改期，并提供技术指导。对重复或故意的违规才会处罚，并按公司规模区别对待。"
+  ],
+  [
+   0,
+   "Are you worried the rule could be outdated before it takes effect? This technology moves fast.",
+   "你担心这项规定在生效前就过时吗？这项技术发展得很快。"
+  ],
+  [
+   1,
+   "Absolutely, and we've built in a review after eighteen months. Writing rules for fast-moving technology means designing for adjustment, not permanence. Better a good rule we can fix than a perfect rule that arrives too late.",
+   "绝对担心，所以我们设置了十八个月后的复审。为快速变化的技术制定规则，意味着要为调整而设计，而不是追求永久。宁可有一个可以修正的好规定，也不要一个姗姗来迟的完美规定。"
+  ],
+  [
+   0,
+   "Elena, thank you.",
+   "Elena，谢谢你。"
+  ],
+  [
+   1,
+   "Thank you. And public comments are open through March. I'd encourage employers and job seekers alike to weigh in.",
+   "谢谢。公众意见征集到三月为止。我鼓励雇主和求职者都来发表意见。"
+  ]
+ ],
+ "pts": [
+  [
+   "heavy-handed",
+   "手段强硬的，过于严厉的",
+   ""
+  ],
+  [
+   "a blunt instrument",
+   "粗糙而不精准的手段",
+   ""
+  ],
+  [
+   "Don't throw the baby out with the bathwater.",
+   "不要因噎废食，别把好的一并丢掉",
+   ""
+  ]
+ ],
+ "source": {
+  "no": null,
+  "file": "Claude AI original",
+  "author": "Claude AI",
+  "keywords": [
+   "algorithm",
+   "audit",
+   "regulation",
+   "trade-offs",
+   "hiring"
+  ]
+ },
+ "zh_status": "approved",
+ "keys": [
+  [
+   "heavy-handed",
+   "手段强硬的，过于严厉的",
+   ""
+  ],
+  [
+   "a blunt instrument",
+   "粗糙而不精准的手段",
+   ""
+  ],
+  [
+   "on a hunch",
+   "凭直觉",
+   ""
+  ],
+  [
+   "red tape",
+   "繁文缛节",
+   ""
+  ],
+  [
+   "Don't throw the baby out with the bathwater.",
+   "不要因噎废食，别把好的一并丢掉",
+   ""
+  ]
+ ]
+}

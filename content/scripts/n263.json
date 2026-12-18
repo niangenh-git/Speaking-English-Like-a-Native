@@ -1,0 +1,163 @@
+{
+ "id": "n263",
+ "level": 2,
+ "topic": "T16",
+ "subtopic": "16.1",
+ "format": "interview",
+ "title": "The Dangers We Face from Air Pollutants",
+ "zh": "空气污染物给我们带来的危害",
+ "names": [
+  "Peter Whitehead",
+  "Frances Kelly"
+ ],
+ "about": "Frances Kelly, a spokesperson for the Campaign for Clean Air, is interviewed about the dangers of air pollutants such as sulfur dioxide, carbon monoxide and carbon dioxide. She argues that the government should impose stricter controls and pass laws to deal with emissions.",
+ "tip": "Play once with English hidden. Then role-play in pairs and swap roles.",
+ "lines": [
+  [
+   0,
+   "The Campaign for Clean Air has just passed a report on air pollution and we have in the studio Frances Kelly of the CCA who’s going to tell us something about the dangers we face from air pollutants.",
+   "清洁空气运动刚刚通过了一份关于空气污染的报告，我们演播室里请来了清洁空气运动组织的弗朗西丝·凯利，她将告诉我们空气污染物给我们带来的危害。"
+  ],
+  [
+   1,
+   "Hello.",
+   "你好。"
+  ],
+  [
+   0,
+   "Let's start with sulfur dioxide which causes acid rain. I thought the government was doing something about that.",
+   "我们先从造成酸雨的二氧化硫说起。我以为政府正在对此采取措施。"
+  ],
+  [
+   1,
+   "Well, they are, but slowly. Voluntary targets? It doesn't work. Sulfur dioxide emissions from power stations are still going on and the resulting acid rain is still killing off fishes and plant life in lakes and destroying the forests. And we in Britain are among the worst victims when it comes to this kind of pollution.",
+   "嗯，他们是在做，但很缓慢。自愿减排目标？行不通。发电站排放二氧化硫仍在继续，由此产生的酸雨仍在杀死湖里的鱼类和植物，并破坏森林。而在这类污染上，我们英国是受害最严重的国家之一。"
+  ],
+  [
+   0,
+   "What are the other pollutants?",
+   "其他污染物是什么？"
+  ],
+  [
+   1,
+   "Well, carbon monoxide and carbon dioxide. Carbon monoxide, which is mostly produced by motor vehicles can, even in small doses, cause sickness and a slowing of the reflexes and there is strong evidence to show that it has an effect on the growth of children.",
+   "嗯，一氧化碳和二氧化碳。一氧化碳主要由机动车产生，即使是少量也会引起不适和反应迟钝，而且有强有力的证据表明它会影响儿童的生长发育。"
+  ],
+  [
+   0,
+   "And carbon dioxide?",
+   "那二氧化碳呢？"
+  ],
+  [
+   1,
+   "Well, in a way this is the least dangerous of the pollutants we’ve mentioned but in the longer term it may be the most damaging.",
+   "嗯，从某种意义上说，这是我们提到的污染物中危险性最小的，但从长远来看，它可能是危害最大的。"
+  ],
+  [
+   0,
+   "Why?",
+   "为什么？"
+  ],
+  [
+   1,
+   "There is clear evidence that the build-up of carbon dioxide in the atmosphere is the main cause of the Greenhouse Effect. This will have dreadful results like the melting of the polar icecaps and subsequent flooding of low-lying areas.",
+   "有明确的证据表明，大气中二氧化碳的积累是温室效应的主要原因。这将带来可怕的后果，比如极地冰盖融化，以及随之而来的低洼地区被淹。"
+  ],
+  [
+   0,
+   "So what you’re saying is that the increased amounts of carbon dioxide in the atmosphere is making it warmer.",
+   "所以你的意思是，大气中二氧化碳含量的增加使气候变暖了。"
+  ],
+  [
+   1,
+   "Yes, that’s right and the results will be disastrous. It's a matter of life and death for millions.",
+   "是的，没错，后果将是灾难性的。这对千百万人来说事关生死。"
+  ],
+  [
+   0,
+   "And what should we be doing about this?",
+   "那我们应该怎么办？"
+  ],
+  [
+   1,
+   "Frankly, the government has got to impose far stricter controls on these emissions and make laws to deal with the problem. And they need to act without delay.",
+   "坦率地说，政府必须对这些排放实行严格得多的管控，并制定法律来处理这个问题。而且必须不再拖延。"
+  ],
+  [
+   0,
+   "Frances Kelly, thank you very much.",
+   "弗朗西丝·凯利，非常感谢你。"
+  ],
+  [
+   1,
+   "Thank you.",
+   "谢谢。"
+  ],
+  [
+   0,
+   "After the news we hope to be talking to the Minister of the Environment, Patrick Hilliard ...",
+   "新闻之后，我们希望采访环境大臣帕特里克·希利亚德……"
+  ]
+ ],
+ "pts": [
+  [
+   "when it comes to",
+   "一谈到；就……而言"
+  ],
+  [
+   "in the longer term",
+   "从长远来看"
+  ],
+  [
+   "So what you’re saying is",
+   "也就是说你的意思是"
+  ]
+ ],
+ "source": {
+  "no": 263,
+  "file": "syz08.doc",
+  "author": "（未注明）",
+  "keywords": [
+   "oral English",
+   "interview",
+   "environment",
+   "air pollution",
+   "pollution",
+   "acid rain"
+  ]
+ },
+ "zh_status": "approved",
+ "keys": [
+  [
+   "when it comes to",
+   "一谈到；就……而言"
+  ],
+  [
+   "strong evidence to show",
+   "有力的证据表明"
+  ],
+  [
+   "in the longer term",
+   "从长远来看"
+  ],
+  [
+   "So what you’re saying is",
+   "也就是说你的意思是"
+  ],
+  [
+   "deal with the problem",
+   "应对这个问题"
+  ],
+  [
+   "It's a matter of life and death.",
+   "事关重大，生死攸关。"
+  ]
+ ],
+ "src528": [
+  49,
+  172
+ ],
+ "qa_flags": [
+  "woven-528"
+ ]
+}

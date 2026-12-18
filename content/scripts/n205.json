@@ -1,0 +1,121 @@
+{
+ "id": "n205",
+ "level": 2,
+ "topic": "T12",
+ "subtopic": "12.1",
+ "format": "conv",
+ "title": "The Effect of TV",
+ "zh": "电视的影响",
+ "names": [
+  "Liz",
+  "Betty"
+ ],
+ "about": "Two friends are arguing over the effect of TV. One says TV is like an idol which demands our time but provides little valuable entertainment. The other says TV helps us learn foreign languages, and it broadens our mind.",
+ "tip": "Play once with English hidden. Then role-play in pairs and swap roles.",
+ "lines": [
+  [
+   0,
+   "Betty, what do you think of TV? I think it’s a false god, a dangerous \"idol\" that’s hurting our society.",
+   "贝蒂，你觉得电视怎么样？我认为它是个假神，一种危害我们社会的危险“偶像”。"
+  ],
+  [
+   1,
+   "Oh, how can you say that, Liz! You’re saying this great invention is bad for us? What do you mean, it’s an idol?",
+   "哦，你怎么能这么说，莉兹！你是说这伟大的发明对我们有害？你说它是偶像是什么意思？"
+  ],
+  [
+   0,
+   "I mean it sits there in the middle of our living rooms like a great idol in a temple, demanding our respect and our attention, but its values are false. Think of all the time we waste on ads when we could be doing something useful. And nobody has time to catch up on family news or just talk, because we always want to switch it on and see what’s on. And what is on? So much violence and sex: all the shooting and killing and love scenes!",
+   "我的意思是，它就坐在我们客厅中央，像庙里的大偶像，要求我们的敬意和注意力，但它的价值观是虚假的。想想我们浪费在看广告上的时间，本来可以做点有用的事。而且没人有时间聊聊家里的近况或者好好说说话，因为我们总想打开电视看看在放什么。可放的是什么？那么多暴力和性：满屏的枪战、杀戮和爱情戏！"
+  ],
+  [
+   1,
+   "Well, I’m afraid I can’t agree. Think of all the educational programs. We can learn French, Chinese or Japanese, and lessons in other subjects, right from the couch. Think how useful that is. And TV keeps the family together! Instead of going out drinking and dancing, we stay in and watch a show. That saves money, too! The violence is mostly make-believe, and I quite enjoy the romantic bits. It’s good entertainment.",
+   "嗯，恐怕我不同意。想想所有的教育节目。我们坐在沙发上就能学法语、汉语或日语，还有其他科目的课程。想想这有多有用。而且电视让家人团聚！我们不是出去喝酒跳舞，而是待在家里看节目。这样还省钱！暴力大多是虚构的，我还挺喜欢浪漫的部分。这是很好的娱乐。"
+  ],
+  [
+   0,
+   "But there’s more. The fact is, we don’t have to do anything. The entertainment is handed to us on a plate. We just sit there passively, not like learning to paint or play tennis, where we’re active ourselves. If you ask me, reading books is much more educational than staring at a screen. When we read, we think and study. We don’t just watch. We can’t go through life as spectators.",
+   "但还有别的。事实是，我们什么也不用做。娱乐是现成地端到我们面前的。我们只是被动地坐在那里，不像学画画或打网球，那是我们自己主动去做。依我看，读书比盯着屏幕有教育意义得多。读书时我们思考、学习，而不只是看。我们不能一辈子只做旁观者。"
+  ],
+  [
+   1,
+   "I hear you, Liz, but reading and watching are two sides of the same coin. What we see on screen can illustrate or bring to life what we read. And through TV we learn so much about the world around us, not just our own country but others, too. We may never get to travel to some places, but we can go there in spirit. We can be \"armchair travelers\" and broaden our minds with the help of a screen.",
+   "我明白你的意思，莉兹，但读书和看电视是一枚硬币的两面。我们在屏幕上看到的可以说明或让我们读到的东西变得生动。而且通过电视，我们了解周围的世界，不仅是自己的国家，还有别的国家。有些地方我们也许永远去不了，但可以在精神上去。我们可以做“坐在扶手椅里的旅行家”，借助屏幕拓宽视野。"
+  ],
+  [
+   0,
+   "Hey, Betty! Are we taking this too seriously? Let’s relax and have some tea.",
+   "嘿，贝蒂！我们是不是争得太认真了？放松一下，喝点茶吧。"
+  ],
+  [
+   1,
+   "This time I’m with you all the way. Tea is something we both love.",
+   "这次我完全赞成你。茶是我们俩都爱的东西。"
+  ]
+ ],
+ "pts": [
+  [
+   "catch up on",
+   "了解近况"
+  ],
+  [
+   "handed to us on a plate",
+   "轻而易举地送到面前"
+  ],
+  [
+   "two sides of the same coin",
+   "同一事物的两面"
+  ]
+ ],
+ "source": {
+  "no": 205,
+  "file": "effecttv.doc",
+  "author": "严诚忠、朱妙南 编",
+  "keywords": [
+   "giving opinions",
+   "dialogue",
+   "entertainment"
+  ]
+ },
+ "zh_status": "approved",
+ "keys": [
+  [
+   "catch up on",
+   "了解近况"
+  ],
+  [
+   "handed to us on a plate",
+   "轻而易举地送到面前"
+  ],
+  [
+   "two sides of the same coin",
+   "同一事物的两面"
+  ],
+  [
+   "bring to life",
+   "使生动起来"
+  ],
+  [
+   "I'm with you all the way",
+   "我完全赞同你"
+  ],
+  [
+   "How can you say that",
+   "你怎么能这么说"
+  ],
+  [
+   "I'm afraid I can't agree",
+   "恐怕我不能同意"
+  ],
+  [
+   "stay in",
+   "待在家里"
+  ]
+ ],
+ "qa_flags": [
+  "dated-modernized",
+  "woven-528"
+ ],
+ "src528": []
+}

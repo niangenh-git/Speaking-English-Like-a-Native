@@ -1,25 +1,111 @@
 {
-  "id": "5.2a",
-  "level": 1,
-  "title": "Making an Appointment",
-  "zh": "预约看诊",
-  "names": ["Mia","Ben"],
-  "about": "Mia books a check-up, turns down one day, and agrees on another.",
-  "tip": "Give learners a weekly calendar and have them negotiate a time that works for both.",
-  "lines": [
-    [0,"Hi, I'd like to make an appointment for a check-up.","你好，我想预约一次体检。"],
-    [1,"Sure. Are you free on Tuesday morning?","好的。您周二上午有空吗？"],
-    [0,"Tuesday doesn't work for me. How about Thursday?","周二我不行。周四怎么样？"],
-    [1,"Thursday at ten o'clock is available.","周四十点可以。"],
-    [0,"That works. Thank you.","可以。谢谢。"],
-    [1,"Could I have your name and phone number?","请告诉我您的姓名和电话号码好吗？"],
-    [0,"It's Mia Chen, 555-0142.","陈米娅，555-0142。"],
-    [1,"You're all set. See you Thursday at ten.","都安排好了。周四十点见。"]
+ "id": "5.2a",
+ "level": 1,
+ "topic": "T03",
+ "subtopic": "3.1",
+ "format": "conv",
+ "title": "Making an Appointment",
+ "zh": "预约看诊",
+ "names": [
+  "Mia",
+  "Ben"
+ ],
+ "about": "Mia books a check-up, turns down one day, and agrees on another.",
+ "tip": "Give learners a weekly calendar and have them negotiate a time that works for both.",
+ "lines": [
+  [
+   0,
+   "Hi, I'd like to make an appointment for a check-up.",
+   "你好，我想预约一次体检。"
   ],
-  "pts": [
-    ["I'd like to make an appointment.","我想预约。"],
-    ["Tuesday doesn't work for me.","周二我不行。"],
-    ["That works.","可以。"],
-    ["You're all set.","都安排好了。"]
+  [
+   1,
+   "Sure. Are you free on Tuesday morning?",
+   "好的。您周二上午有空吗？"
+  ],
+  [
+   0,
+   "Um, I can't make it on Tuesday. How about Thursday?",
+   "嗯，我周二去不了。周四怎么样？"
+  ],
+  [
+   1,
+   "Thursday at ten or eleven is available. It's up to you.",
+   "周四十点或十一点都有空位。由你决定。"
+  ],
+  [
+   0,
+   "Ten works for me. Thank you.",
+   "十点可以。谢谢。"
+  ],
+  [
+   1,
+   "Could I have your name? And how can I get in touch with you?",
+   "可以告诉我你的姓名吗？还有我怎样才能联系到你？"
+  ],
+  [
+   0,
+   "It's Mia Chen, 555-0142.",
+   "陈米娅，555-0142。"
+  ],
+  [
+   1,
+   "You're all set. I'll text you a reminder. See you Thursday at ten.",
+   "都安排好了。我会发短信提醒您。周四十点见。"
   ]
+ ],
+ "pts": [
+  [
+   "make an appointment",
+   "预约"
+  ],
+  [
+   "I can't make it",
+   "我去不了"
+  ],
+  [
+   "It's up to you.",
+   "由你决定。"
+  ],
+  [
+   "You're all set.",
+   "都安排好了。"
+  ]
+ ],
+ "keys": [
+  [
+   "make an appointment",
+   "预约"
+  ],
+  [
+   "Are you free on Tuesday morning?",
+   "周二上午你有空吗？"
+  ],
+  [
+   "I can't make it",
+   "我去不了"
+  ],
+  [
+   "It's up to you.",
+   "由你决定。"
+  ],
+  [
+   "You're all set.",
+   "都安排好了。"
+  ],
+  [
+   "I'll text you a reminder.",
+   "我会发短信提醒你。"
+  ]
+ ],
+ "zh_status": "approved",
+ "qa_flags": [
+  "dated-modernized",
+  "woven-528"
+ ],
+ "src528": [
+  119,
+  1,
+  3
+ ]
 }

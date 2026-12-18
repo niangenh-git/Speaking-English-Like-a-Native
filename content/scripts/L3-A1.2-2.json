@@ -1,0 +1,179 @@
+{
+ "id": "L3-A1.2-2",
+ "level": 3,
+ "topic": "A01",
+ "subtopic": "A1.2",
+ "format": "discuss",
+ "title": "A Senior Peer Pushes Back",
+ "zh": "资深同事的抵触",
+ "names": [
+  "Luis Ortega",
+  "Hannah Kessler",
+  "Beth Nguyen"
+ ],
+ "about": "Luis, an engineering manager, gives feedback to Hannah, a senior engineer who has missed two sprint deadlines. Beth from HR sits in at Hannah's request.",
+ "tip": "Notice how Luis never says \"you are careless.\" He describes what he observed and its effect, using I-statements. Practice staying calm when the other person pushes back, and always end with next steps.",
+ "lines": [
+  [
+   0,
+   "Hannah, thanks for sitting down with me. Beth is here because you asked, and that's completely fine. I want us both to leave with a clear plan. Can I start with what I've observed?",
+   "Hannah,谢谢你和我坐下来谈。Beth在这里是因为你要求,这完全没问题。我希望我们都带着清晰的计划离开。我可以先说说我观察到的吗?"
+  ],
+  [
+   1,
+   "Go ahead. Though I'll say upfront that I think this is unfair.",
+   "请说。不过我先说明,我觉得这不公平。"
+  ],
+  [
+   0,
+   "I hear that, and I want to understand why. Here's what I saw: the payment migration was due on the ninth, and it shipped on the twenty-first. The search update slipped by a week. When that happens, I get worried, because the release team can't plan.",
+   "我听到了,我也想了解原因。我看到的是:支付迁移原定九号完成,二十一号才上线。搜索更新晚了一周。出现这种情况我会担心,因为发布团队无法做计划。"
+  ],
+  [
+   1,
+   "You know I got pulled into three production fires in that window. Nobody counts that.",
+   "你知道那段时间我被拉去处理了三次线上事故。没人把这算进去。"
+  ],
+  [
+   0,
+   "You're right, and I should have accounted for it. So if I'm understanding you, the deadlines were set before the incidents, and the plan never changed. Is that fair?",
+   "你说得对,我应该把这点考虑进去。如果我理解正确的话,截止日期是在事故之前定的,而计划一直没调整。这样说对吗?"
+  ],
+  [
+   1,
+   "Yes. And frankly, I don't think I should be treated like a junior who needs a babysitter.",
+   "对。坦率地说,我不认为应该把我当成需要保姆的新手。"
+  ],
+  [
+   0,
+   "I don't see you that way at all. You're one of the strongest engineers I have. My concern isn't your skill. It's that I only found out about the slips after the deadlines passed, and that left me no room to help.",
+   "我完全不是那样看你的。你是我手下最强的工程师之一。我担心的不是你的能力,而是我在截止日期过了之后才知道延误,这让我没法提供帮助。"
+  ],
+  [
+   2,
+   "Hannah, would it be useful to hear what support looks like from your side?",
+   "Hannah,从你这边来看,你需要什么样的支持,说出来是否有帮助?"
+  ],
+  [
+   1,
+   "Honestly, I'd like to be told when priorities change. And I'd like someone to push back on new requests, so I'm not the one who has to say no.",
+   "说实话,我希望优先级变化时有人告诉我。我也希望有人替我拒绝新增的请求,不必每次都是我来说不。"
+  ],
+  [
+   0,
+   "That's reasonable, and I can take that on. I'll own the prioritization conversations with product. What I'd ask from you is a short Friday note on anything that might slip. A stitch in time saves nine, right?",
+   "这合理,我可以承担。我来负责和产品部门沟通优先级。我希望你做的是,周五发一条简短的说明,告诉我可能延误的事项。及时一针,省却九针(防患于未然),对吧?"
+  ],
+  [
+   1,
+   "A note I can do. I won't write a report.",
+   "说明我可以做。我不会写报告。"
+  ],
+  [
+   0,
+   "Three lines is plenty. Can we agree to try it for a month and review?",
+   "三行就够了。我们能约定试一个月再复盘吗?"
+  ],
+  [
+   1,
+   "Fine. A month.",
+   "行。一个月。"
+  ],
+  [
+   2,
+   "I'll check in with both of you at the end of the month. Thank you for staying open.",
+   "月底我会和你们两位跟进。谢谢你们保持开放的态度。"
+  ],
+  [
+   0,
+   "Thank you, Hannah. I appreciate you being straight with me.",
+   "谢谢你,Hannah。我很感谢你坦率地和我说。"
+  ],
+  [
+   1,
+   "One more thing, Luis. Thanks for not making this a lecture. I walked in expecting a warning, and I'm leaving with a plan.",
+   "还有一件事,Luis。谢谢你没有说教。我进来时以为会被警告,离开时却有了一个计划。"
+  ],
+  [
+   0,
+   "That's all I wanted. Let's put the first check-in on the calendar for the Friday after next.",
+   "这正是我想要的。我们把第一次跟进定在下下周五。"
+  ],
+  [
+   2,
+   "I'll send the invite.",
+   "我来发邀请。"
+  ]
+ ],
+ "pts": [
+  [
+   "got pulled into",
+   "被卷入;被拉去处理",
+   ""
+  ],
+  [
+   "if I'm understanding you",
+   "如果我没理解错的话",
+   ""
+  ],
+  [
+   "push back on",
+   "对……提出异议;抵挡",
+   ""
+  ],
+  [
+   "A stitch in time saves nine.",
+   "及时一针,省却九针(防患于未然)。",
+   ""
+  ]
+ ],
+ "source": {
+  "no": null,
+  "file": "Claude AI original",
+  "author": "Claude AI",
+  "keywords": [
+   "feedback",
+   "I-statements",
+   "deadlines",
+   "next steps"
+  ]
+ },
+ "zh_status": "approved",
+ "keys": [
+  [
+   "got pulled into",
+   "被卷入;被拉去处理",
+   ""
+  ],
+  [
+   "accounted for",
+   "把……考虑在内",
+   ""
+  ],
+  [
+   "if I'm understanding you",
+   "如果我没理解错的话",
+   ""
+  ],
+  [
+   "push back on",
+   "对……提出异议;抵挡",
+   ""
+  ],
+  [
+   "check in with",
+   "与……沟通/跟进近况",
+   ""
+  ],
+  [
+   "being straight with me",
+   "对我坦诚直言",
+   ""
+  ],
+  [
+   "A stitch in time saves nine.",
+   "及时一针,省却九针(防患于未然)。",
+   ""
+  ]
+ ]
+}

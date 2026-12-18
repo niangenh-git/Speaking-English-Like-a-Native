@@ -1,0 +1,97 @@
+{
+ "id": "L2-17.2-4",
+ "level": 2,
+ "topic": "T17",
+ "subtopic": "17.2",
+ "format": "talk",
+ "title": "How I Learned to Swim at Forty",
+ "zh": "四十岁学游泳",
+ "names": [
+  "Denise"
+ ],
+ "about": "Denise, a friendly speaker at a local book club, shares a short, honest story about facing a childhood fear as an adult.",
+ "tip": "Notice how Denise adds feelings to every step of the story: nervous, proud, embarrassed. Add your own feelings when you tell a story, because it makes listeners care.",
+ "lines": [
+  [
+   0,
+   "For most of my life, I was afraid of deep water. When I was seven, I slipped off a dock at my uncle's lake, and a cousin had to pull me out. After that, I never went near a pool without a knot in my stomach.",
+   "我大半辈子都怕深水。七岁的时候,我在舅舅家的湖边从码头上滑了下去,是一个表哥把我拉出来的。从那以后,我一靠近游泳池就胃里打结。"
+  ],
+  [
+   0,
+   "So for thirty-some years, I made excuses. \"I'm not in the mood,\" or \"I forgot my swimsuit.\" My friends stopped asking. I told myself, \"I don't have the nerve to do it,\" and that I didn't care, but deep down, I was kind of ashamed. Then, the year I turned forty, my daughter started swim team. Watching her dive in without a second thought, I realized I didn't want her to inherit my fear. Somebody had to go first.",
+   "所以三十多年来，我一直找借口。“我没心情”，或者“我忘带泳衣了”。朋友们也不再问了。我告诉自己：“我没胆量做这件事”，还说我不在乎，但内心深处，我有点羞愧。后来，在我四十岁那年，我女儿加入了游泳队。看着她毫不犹豫地跳进水里，我意识到我不想让她继承我的恐惧。总得有人先迈出第一步。"
+  ],
+  [
+   0,
+   "I signed up for an adult beginner class at the community center. Picture it: me, in a bright blue swim cap, standing in the shallow end next to a bunch of eight-year-olds. I've never felt so out of place in my life. The first lesson, I couldn't even put my face in the water. My hands were shaking. Part of me wanted to run for the locker room, but I told myself, \"Don't chicken out.\" And the teacher, a patient young man named Luis, said, \"Just breathe. Keep at it. We'll go at your speed.\" That really helped.",
+   "我报名参加了社区中心的成人初学者班。想象一下：我戴着亮蓝色泳帽，站在浅水区，旁边是一群八岁的孩子。我这辈子从没觉得这么格格不入。第一堂课，我连把脸埋进水里都做不到。我的手在发抖。我有点想冲回更衣室，但我告诉自己：“别临阵退缩。”而老师，一个叫Luis的耐心的年轻人，说：“只要呼吸。继续加油。我们按你的速度来。”这真的帮了我。"
+  ],
+  [
+   0,
+   "It took me four months to swim one full lap. When I touched the wall, I burst into tears, and my daughter, who was watching, cheered louder than anyone. That was one of the proudest moments of my life. So here's what I'd say to anyone who's scared of something. It's never too late. You don't have to be brave all at once. You just have to be brave for one more minute.",
+   "我花了四个月才游完一整圈。当我摸到池壁时,我哭了出来,而在一旁观看的女儿喊得比谁都大声。那是我人生中最自豪的时刻之一。所以我想对任何一个害怕某件事的人说:永远都不晚。你不必一下子变得勇敢,只需要再勇敢一分钟。"
+  ]
+ ],
+ "pts": [
+  [
+   "Somebody had to go first.",
+   "总得有人先迈出第一步。"
+  ],
+  [
+   "I'm not in the mood",
+   "我没心情"
+  ],
+  [
+   "a knot in my stomach",
+   "胃里打结（紧张害怕）"
+  ]
+ ],
+ "source": {
+  "no": null,
+  "file": "Claude AI original",
+  "author": "Claude AI",
+  "keywords": [
+   "fear",
+   "swimming",
+   "personal story",
+   "courage"
+  ]
+ },
+ "zh_status": "approved",
+ "keys": [
+  [
+   "a knot in my stomach",
+   "胃里打结（紧张害怕）"
+  ],
+  [
+   "without a second thought",
+   "毫不犹豫"
+  ],
+  [
+   "Somebody had to go first.",
+   "总得有人先迈出第一步。"
+  ],
+  [
+   "We'll go at your speed.",
+   "我们按你的节奏来。"
+  ],
+  [
+   "burst into tears",
+   "突然大哭起来"
+  ],
+  [
+   "I'm not in the mood",
+   "我没心情"
+  ]
+ ],
+ "para": true,
+ "src528": [
+  117,
+  171,
+  315
+ ],
+ "qa_flags": [
+  "woven-528"
+ ]
+}

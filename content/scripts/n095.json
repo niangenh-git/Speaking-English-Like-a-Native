@@ -1,0 +1,127 @@
+{
+ "id": "n095",
+ "level": 1,
+ "topic": "T06",
+ "subtopic": "6.2",
+ "format": "conv",
+ "title": "A Complaint about the Noise",
+ "zh": "关于噪音的投诉",
+ "names": [
+  "A",
+  "B"
+ ],
+ "about": "The manager in a hotel got a complaint from one of the guests who complained about the noise from his neighbor across the corridor.",
+ "tip": "Play once with English hidden. Then role-play in pairs and swap roles.",
+ "lines": [
+  [
+   0,
+   "Good evening, sir. I’m the Assistant Manager.",
+   "晚上好，先生。我是副经理。"
+  ],
+  [
+   1,
+   "Oh, hello.",
+   "哦，你好。"
+  ],
+  [
+   0,
+   "Yes, I'm afraid we've had a complaint about the noise from the room across the hall. He's trying to get some sleep as he has an early start tomorrow. I'm sure you understand.",
+   "是的，恐怕对面房间的客人投诉了噪音。他明天要早起，想睡一会儿。我相信您能理解。"
+  ],
+  [
+   1,
+   "Oh, I see.",
+   "哦，我明白了。"
+  ],
+  [
+   0,
+   "Do you think you could ask your friends to keep it down a little? We like to give all our guests a chance to get a good night's sleep. It's well past eleven.",
+   "您能不能请您的朋友们小声一点？我们希望所有客人都能睡个好觉。已经十一点多了。"
+  ],
+  [
+   1,
+   "Oh, um, I'm very sorry. I do apologize. I suppose we were getting rather loud. It's just that we've signed a really important contract and we were having a bit of a celebration.",
+   "哦，呃，万分抱歉。我真的很抱歉。我想我们是有点太吵了。只是我们刚签了一份很重要的合同，所以小小庆祝了一下。"
+  ],
+  [
+   0,
+   "That's quite all right. Congratulations! Shall I have Room Service send up some coffee?",
+   "没关系。恭喜！要我让客房服务送些咖啡上去吗？"
+  ],
+  [
+   1,
+   "Uh, no, that won't be necessary. We were just about to wrap up anyway. Let's call it a day.",
+   "呃，不用了。我们本来也正要收尾了。今天就到此为止吧。"
+  ],
+  [
+   0,
+   "Thank you, sir, and good night to you.",
+   "谢谢您，先生，晚安。"
+  ]
+ ],
+ "pts": [
+  [
+   "keep it down",
+   "小点声"
+  ],
+  [
+   "I'm very sorry",
+   "万分抱歉"
+  ],
+  [
+   "wrap up",
+   "收尾"
+  ],
+  [
+   "Let's call it a day.",
+   "今天就到此为止吧。"
+  ]
+ ],
+ "source": {
+  "no": 95,
+  "file": "oral-ltt-14.doc",
+  "author": "（未注明）",
+  "keywords": [
+   "oral English",
+   "dialogue",
+   "complaint",
+   "apologizing",
+   "noise",
+   "hotel"
+  ]
+ },
+ "zh_status": "approved",
+ "keys": [
+  [
+   "we've had a complaint about",
+   "我们接到了关于……的投诉"
+  ],
+  [
+   "keep it down",
+   "小点声"
+  ],
+  [
+   "I'm sure you understand.",
+   "我相信您能理解。"
+  ],
+  [
+   "I'm very sorry",
+   "万分抱歉"
+  ],
+  [
+   "wrap up",
+   "收尾"
+  ],
+  [
+   "Let's call it a day.",
+   "今天就到此为止吧。"
+  ]
+ ],
+ "src528": [
+  139,
+  28
+ ],
+ "qa_flags": [
+  "woven-528"
+ ]
+}

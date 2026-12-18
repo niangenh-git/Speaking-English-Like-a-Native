@@ -1,0 +1,120 @@
+{
+ "id": "L3-A7.1-2",
+ "level": 3,
+ "topic": "A07",
+ "subtopic": "A7.1",
+ "format": "speech",
+ "title": "Mosquitoes With a Gene Drive",
+ "zh": "带基因驱动的蚊子",
+ "names": [
+  "Dr. Samuel Odhiambo"
+ ],
+ "about": "A public-health geneticist briefs a national health committee on releasing gene-drive mosquitoes to reduce malaria, weighing benefits against ecological uncertainty.",
+ "tip": "Practice sentences that weigh both sides without choosing too early: 'The potential benefit is..., whereas the risk is...'. Mark estimates with 'we estimate' and 'the range is'.",
+ "lines": [
+  [
+   0,
+   "Members of the committee, thank you. I'll describe the technology, give you our best estimates with their ranges, and then lay out the ethical choice, which is yours, not mine. A gene drive is a genetic change designed to spread through a population faster than normal inheritance would allow. In this case, the change would make female mosquitoes unable to reproduce, so the local population would shrink.",
+   "各位委员，谢谢你们。我会介绍这项技术，给出我们最好的估计及其范围，然后说明伦理上的选择，这个选择属于你们，而不属于我。基因驱动是一种基因改变，其设计目的是比正常遗传更快地在种群中扩散。在这个案例中，这种改变会让雌蚊无法繁殖，因此当地种群数量会缩减。"
+  ],
+  [
+   0,
+   "The potential benefit is large. Malaria killed roughly six hundred thousand people last year, mostly children under five. In lab cages, this drive collapsed mosquito populations within about ten generations. That's a solid result, but a cage is not a village. In the field, we estimate a reduction in malaria cases of somewhere between thirty and seventy percent over five years. That range is wide because it depends on mosquito movement, local climate and how well other measures, like bed nets, continue to work.",
+   "潜在好处很大。去年疟疾导致大约六十万人死亡，大多是五岁以下的儿童。在实验室笼子里，这种驱动在大约十代内使蚊子种群崩溃。这是个扎实的结果，但笼子不是村庄。在野外，我们估计五年内疟疾病例会减少百分之三十到七十。这个范围很宽，因为它取决于蚊子的迁移、当地气候，以及蚊帐等其他措施能否继续有效。"
+  ],
+  [
+   0,
+   "Now, the risks. The most discussed worry is ecological. Will predators, like bats or fish, suffer if this species declines? The evidence suggests probably not, since many other insects fill a niche just like it, but I'd call that moderate confidence. We haven't tested it at scale.",
+   "现在谈风险。讨论最多的担忧是生态方面的。如果这个物种数量下降，蝙蝠或鱼之类的捕食者会受影响吗？证据表明可能不会，因为许多其他昆虫也占据着类似的生态位，但我只能说把握中等。我们还没有大规模测试过。"
+  ],
+  [
+   0,
+   "A second risk is the drive spreading beyond its target region. Mosquitoes don't respect borders. A low-probability event, perhaps a few percent over ten years, but with irreversible consequences, which is why it can't be dismissed. A third risk is that the mosquitoes evolve resistance, which would blunt the effect of the drive. That's actually less alarming. A failed drive wastes money, but it's less likely to cause harm.",
+   "第二个风险是驱动扩散到目标地区之外。蚊子不尊重国界。这是个低概率事件，十年内也许有百分之几，但后果不可逆转，所以不能忽视。第三个风险是蚊子进化出抗性，从而削弱驱动的效果。这其实不那么令人担忧。驱动失败会浪费资金，但不太可能造成伤害。"
+  ],
+  [
+   0,
+   "Here's the ethical tension. The precautionary principle asks us to hold back when the harm could be irreversible. But the people dying of malaria today are also bearing an irreversible harm, and waiting has a body count. There's a question of consent too. Whose permission is needed? The communities most affected, who live with the benefits and the risks, must have a real voice, not a mere formality. Trust takes years to build and one rushed release to lose.",
+   "这就是伦理上的张力。预防原则要求当伤害不可逆转时我们要克制。但今天死于疟疾的人所承受的，同样是不可逆转的伤害，而等待是有人命代价的。还有同意的问题。需要谁的许可？受影响最大的社区，也就是承担好处与风险的人，必须有真正的话语权，而不是走过场。信任要花数年建立，一次仓促的释放就能毁掉。"
+  ],
+  [
+   0,
+   "My recommendation is staged. First, a small, isolated island trial with independent monitoring and a pre-agreed stopping rule. Second, community consent processes led by local leaders. Third, only then, a regional decision. Let me close with a caution about my own field. Scientists tend to be optimistic about their tools. Please treat our estimates as informed bets, not guarantees. I'll gladly take your questions.",
+   "我的建议是分阶段推进。第一，在小型孤立岛屿上做试验，有独立监测和事先约定的停止规则。第二，由当地领导者主持的社区同意程序。第三，到那时才做区域性决定。最后我想就我自己的领域提个醒。科学家往往对自己的工具持乐观态度。请把我们的估计看作有依据的押注，而不是保证。我很乐意回答你们的问题。"
+  ]
+ ],
+ "pts": [
+  [
+   "hold back",
+   "克制，不采取行动",
+   ""
+  ],
+  [
+   "a mere formality",
+   "走过场，形式而已",
+   ""
+  ],
+  [
+   "open Pandora's box",
+   "打开潘多拉的盒子（引发无法控制的麻烦）",
+   ""
+  ],
+  [
+   "First, do no harm.",
+   "首先，不造成伤害（医学格言）",
+   ""
+  ]
+ ],
+ "source": {
+  "no": null,
+  "file": "Claude AI original",
+  "author": "Claude AI",
+  "keywords": [
+   "gene drive",
+   "malaria",
+   "precaution",
+   "consent",
+   "risk"
+  ]
+ },
+ "zh_status": "approved",
+ "keys": [
+  [
+   "blunt (the effect of)",
+   "削弱（效果）",
+   ""
+  ],
+  [
+   "hold back",
+   "克制，不采取行动",
+   ""
+  ],
+  [
+   "a mere formality",
+   "走过场，形式而已",
+   ""
+  ],
+  [
+   "fill a niche",
+   "占据某一生态位/空缺",
+   ""
+  ],
+  [
+   "open Pandora's box",
+   "打开潘多拉的盒子（引发无法控制的麻烦）",
+   ""
+  ],
+  [
+   "First, do no harm.",
+   "首先，不造成伤害（医学格言）",
+   ""
+  ],
+  [
+   "The road to hell is paved with good intentions.",
+   "通往地狱的路是由善意铺成的",
+   ""
+  ]
+ ],
+ "voice": "m",
+ "para": true
+}

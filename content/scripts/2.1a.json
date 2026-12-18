@@ -1,24 +1,109 @@
 {
-  "id": "2.1a",
-  "level": 1,
-  "title": "Come to My Party",
-  "zh": "来参加我的聚会",
-  "names": ["Mia","Ben"],
-  "about": "Ben invites Mia to a small party. She accepts and asks what to bring.",
-  "tip": "Teach three ways to accept (I'd love to / Sure / Sounds great) and two ways to decline politely.",
-  "lines": [
-    [1,"Are you free this Saturday?","这个周六你有空吗？"],
-    [0,"I think so. What's up?","应该有。有什么事？"],
-    [1,"I'm having a small party at my place. Can you come?","我在家办个小聚会。你能来吗？"],
-    [0,"I'd love to! What time?","我很乐意！几点？"],
-    [1,"Around six. Please bring a friend.","六点左右。欢迎带个朋友。"],
-    [0,"Great. Should I bring anything?","好的。我需要带点什么吗？"],
-    [1,"Just yourself. Make yourself at home when you get here.","人来就行。到了就别拘束。"]
+ "id": "2.1a",
+ "level": 1,
+ "topic": "T01",
+ "subtopic": "1.3",
+ "format": "conv",
+ "title": "Come to My Party",
+ "zh": "来参加我的聚会",
+ "names": [
+  "Mia",
+  "Ben"
+ ],
+ "about": "Ben invites Mia to a small party. She accepts and asks what to bring.",
+ "tip": "Teach three ways to accept (I'd love to / Sure / Sounds great) and two ways to decline politely.",
+ "lines": [
+  [
+   1,
+   "Are you free this Saturday?",
+   "这个周六你有空吗？"
   ],
-  "pts": [
-    ["Are you free this Saturday?","这个周六你有空吗？"],
-    ["I'd love to!","我很乐意！"],
-    ["Should I bring anything?","我需要带点什么吗？"],
-    ["Make yourself at home.","别拘束，当成自己家。"]
+  [
+   0,
+   "Hmm, I think so. What's up?",
+   "嗯，我想是的。什么事？"
+  ],
+  [
+   1,
+   "I'm having a small party at my place. Can you come?",
+   "我在家办个小聚会。你能来吗？"
+  ],
+  [
+   0,
+   "You bet, I'd love to! What time?",
+   "当然！我很乐意！几点？"
+  ],
+  [
+   1,
+   "Around six. Please bring a friend. The more, the merrier!",
+   "六点左右。请带个朋友来。人越多越热闹！"
+  ],
+  [
+   0,
+   "Great. Should I bring anything?",
+   "好的。我需要带点什么吗？"
+  ],
+  [
+   1,
+   "Just yourself. Make yourself at home when you get here.",
+   "人来就行。到了就别拘束。"
+  ],
+  [
+   0,
+   "Thanks, Ben. I'll be looking forward to it.",
+   "谢谢你，本。我会很期待的。"
   ]
+ ],
+ "pts": [
+  [
+   "Are you free this Saturday?",
+   "这个周六你有空吗？"
+  ],
+  [
+   "You bet!",
+   "当然！没问题！"
+  ],
+  [
+   "The more, the merrier.",
+   "人越多越热闹。"
+  ],
+  [
+   "I'll be looking forward to it.",
+   "我会很期待的。"
+  ]
+ ],
+ "keys": [
+  [
+   "Are you free this Saturday?",
+   "这个周六你有空吗？"
+  ],
+  [
+   "I'm having a small party at my place.",
+   "我在家办个小聚会。"
+  ],
+  [
+   "You bet!",
+   "当然！没问题！"
+  ],
+  [
+   "The more, the merrier.",
+   "人越多越热闹。"
+  ],
+  [
+   "Should I bring anything?",
+   "我要带点什么吗？"
+  ],
+  [
+   "I'll be looking forward to it.",
+   "我会很期待的。"
+  ]
+ ],
+ "zh_status": "approved",
+ "src528": [
+  62,
+  34
+ ],
+ "qa_flags": [
+  "woven-528"
+ ]
 }

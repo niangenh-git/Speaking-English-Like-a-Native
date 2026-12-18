@@ -1,0 +1,139 @@
+{
+ "id": "L3-A15.2-1",
+ "level": 3,
+ "topic": "A15",
+ "subtopic": "A15.2",
+ "format": "discuss",
+ "title": "Three Views of Remote Work",
+ "zh": "远程办公研究的三种观点",
+ "names": [
+  "Hannah Cole",
+  "Prof. Baptiste"
+ ],
+ "about": "In a graduate seminar on organizational behavior, Hannah Cole gives a four-minute briefing on three conflicting bodies of research about remote work and productivity. Prof. Baptiste introduces her and closes.",
+ "tip": "Group the literature before you evaluate it. Notice the signposts 'The first camp...', 'The second camp...', 'Where I come down is...' and reuse them with a topic of your own.",
+ "lines": [
+  [
+   1,
+   "Hannah, you have four minutes to give us a map of the remote-work debate. Please keep it analytical.",
+   "Hannah，你有四分钟时间给我们勾勒远程办公争论的全貌。请保持分析性。"
+  ],
+  [
+   0,
+   "Thank you. The research on remote work and productivity falls into roughly three camps, and they disagree less about the facts than about what counts as productivity.",
+   "谢谢。关于远程办公与生产力的研究大致分为三派，他们的分歧与其说在事实，不如说在于什么才算生产力。"
+  ],
+  [
+   0,
+   "The first camp, the optimists, relies on field experiments. In a well-known type of study, call-center workers are randomly assigned to home or office, and the home group handles more calls. The strength here is causal clarity. The weakness is that call volume is a narrow measure.",
+   "第一派是乐观派，依靠的是田野实验。在一类著名的研究中，客服中心员工被随机分配在家或在办公室工作，在家的一组处理的电话更多。它的优势是因果关系清晰，弱点是通话量只是一个狭窄的指标。"
+  ],
+  [
+   0,
+   "The second camp, the skeptics, draws on large surveys and company data on creative and collaborative work. They find that spontaneous contact drops when people go remote, and with it, the cross-team ideas that fuel innovation. Their evidence is broader, but it's correlational, so it's harder to say remote work caused the decline.",
+   "第二派是怀疑派，利用大规模问卷和公司数据来研究创造性和协作性工作。他们发现，员工远程办公后，自发的接触减少，随之减少的还有推动创新的跨团队想法。他们的证据范围更广，但属于相关性证据，所以很难说是远程办公造成了下降。"
+  ],
+  [
+   0,
+   "The third camp, which I'd call the contingency school, argues that both sides are right but about different jobs. Solitary, well-defined tasks benefit from remoteness, while ambiguous, interdependent tasks suffer. This shifts the question from whether remote work works to for whom and for what.",
+   "第三派我称之为情境派，认为两边都对，只是谈的是不同的工作。独立、界定清晰的任务受益于远程，而模糊、相互依赖的任务则受损。这就把问题从远程办公是否有效，转变成对谁有效、对什么有效。"
+  ],
+  [
+   0,
+   "What strikes me is that the methodologies line up with the conclusions. Experiments favor the optimists, because they can only test measurable outputs. Surveys favor the skeptics, because they capture the texture of collaboration. So some of the disagreement is simply built into the tools.",
+   "让我印象深刻的是，研究方法与结论是相互对应的。实验支持乐观派，因为它们只能检验可测量的产出。问卷支持怀疑派，因为它们能捕捉协作的质感。所以部分分歧其实是由工具本身带来的。"
+  ],
+  [
+   0,
+   "Where I come down is closest to the third camp, but with a caveat. The contingency school can sound unfalsifiable if it explains every result by saying the job was different. It needs a way to classify tasks in advance.",
+   "我的立场最接近第三派，但有一个保留。如果情境派用工作不同来解释每一个结果，听起来就会变得无法证伪。它需要一种事先对任务分类的方法。"
+  ],
+  [
+   0,
+   "My own lens is organizational design. I'm interested in how managers decide, task by task, what truly needs to happen in the same room, and how they know they've decided well.",
+   "我自己的视角是组织设计。我关心的是管理者如何逐项任务决定哪些事情真正需要在同一个房间里完成，以及他们如何知道自己做出了好的决定。"
+  ],
+  [
+   0,
+   "So my takeaway is this: stop asking whether remote work is good, and start asking which work, measured how, over what time horizon. The literature is arguing about averages, and averages hide the interesting cases.",
+   "所以我的结论是：别再问远程办公好不好，而要问是哪种工作、如何衡量、在多长的时间范围内。文献在争论平均值，而平均值掩盖了有趣的个案。"
+  ],
+  [
+   0,
+   "One caution about all three camps: most of the data come from the period of emergency remote work, when kids were home and offices were closed. That's an unusual setting, and I'd hesitate to project those results forward.",
+   "对三派都要提醒一点：大部分数据来自紧急远程办公时期，那时孩子在家、办公室关闭。这是一种特殊情形，我不敢把这些结果直接外推到未来。"
+  ],
+  [
+   0,
+   "Another gap is time. Almost nobody tracks careers over five years, so we know little about promotions, mentoring, and who quietly falls behind. Out of sight, out of mind, as the saying goes.",
+   "另一个空白是时间跨度。几乎没有人追踪五年以上的职业发展，所以对于晋升、指导，以及谁在悄悄落后，我们知之甚少。俗话说，眼不见，心不念。"
+  ],
+  [
+   1,
+   "Thank you, Hannah. That's four minutes, and you spent them well. Let's open it up.",
+   "谢谢你，Hannah。刚好四分钟，而且你用得很好。我们开放讨论吧。"
+  ]
+ ],
+ "pts": [
+  [
+   "where I come down",
+   "我最终倾向的立场",
+   ""
+  ],
+  [
+   "unfalsifiable",
+   "无法证伪的",
+   ""
+  ],
+  [
+   "Out of sight, out of mind.",
+   "眼不见,心不念。",
+   ""
+  ]
+ ],
+ "source": {
+  "no": null,
+  "file": "Claude AI original",
+  "author": "Claude AI",
+  "keywords": [
+   "literature review",
+   "synthesis",
+   "remote work",
+   "signposting"
+  ]
+ },
+ "zh_status": "approved",
+ "keys": [
+  [
+   "where I come down",
+   "我最终倾向的立场",
+   ""
+  ],
+  [
+   "line up with",
+   "与……一致,吻合",
+   ""
+  ],
+  [
+   "unfalsifiable",
+   "无法证伪的",
+   ""
+  ],
+  [
+   "averages hide",
+   "平均数会掩盖(个别情况)",
+   ""
+  ],
+  [
+   "hesitate to",
+   "不太愿意,犹豫于",
+   ""
+  ],
+  [
+   "Out of sight, out of mind.",
+   "眼不见,心不念。",
+   ""
+  ]
+ ],
+ "voice": "f"
+}

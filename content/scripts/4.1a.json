@@ -1,24 +1,108 @@
 {
-  "id": "4.1a",
-  "level": 1,
-  "title": "I Had a Bad Day",
-  "zh": "我今天过得很糟",
-  "names": ["Mia","Ben"],
-  "about": "Ben notices Mia is upset, listens, and cheers her up.",
-  "tip": "Ask learners to name a small problem from their own day and have a partner respond with comfort phrases.",
-  "lines": [
-    [1,"You look upset. What's wrong?","你看起来不开心。怎么了？"],
-    [0,"I had a terrible day. I missed my bus and was late for work.","我今天糟透了。我错过了公交车，上班迟到了。"],
-    [1,"Oh no. That's a pain in the neck.","哦不。真让人烦。"],
-    [0,"And my boss was not happy.","而且老板也不高兴。"],
-    [1,"Don't worry. Everyone has bad days.","别担心。谁都有糟糕的日子。"],
-    [0,"Thanks. I just needed to talk.","谢谢。我只是需要找人说说。"],
-    [1,"Cheer up! Let's get some coffee.","振作起来！我们去喝杯咖啡吧。"]
+ "id": "4.1a",
+ "level": 1,
+ "topic": "T01",
+ "subtopic": "1.6",
+ "format": "conv",
+ "title": "I Had a Bad Day",
+ "zh": "我今天过得很糟",
+ "names": [
+  "Mia",
+  "Ben"
+ ],
+ "about": "Ben notices Mia is upset, listens, and cheers her up.",
+ "tip": "Ask learners to name a small problem from their own day and have a partner respond with comfort phrases.",
+ "lines": [
+  [
+   1,
+   "You look upset. What's bothering you?",
+   "你看起来不开心。什么事在困扰你？"
   ],
-  "pts": [
-    ["What's wrong?","怎么了？"],
-    ["Don't worry.","别担心。"],
-    ["Cheer up!","振作起来！"],
-    ["It's a pain in the neck.","真让人烦。"]
+  [
+   0,
+   "I had a terrible day. I missed my bus and was late for work.",
+   "我今天糟透了。我错过了公交车，上班迟到了。"
+  ],
+  [
+   1,
+   "Oh no. It's a pain in the neck when that happens.",
+   "哦不。碰上这种事真让人头疼。"
+  ],
+  [
+   0,
+   "And my boss was not happy. When it rains, it pours!",
+   "而且我老板很不高兴。真是屋漏偏逢连夜雨！"
+  ],
+  [
+   1,
+   "Don't worry. Everyone has bad days. Everything will be fine.",
+   "别担心。谁都有倒霉的日子。一切都会好的。"
+  ],
+  [
+   0,
+   "Mm. Thanks. I just needed to talk.",
+   "嗯。谢谢。我只是需要找人聊聊。"
+  ],
+  [
+   1,
+   "Cheer up! Let's talk over coffee.",
+   "振作起来！我们边喝咖啡边聊吧。"
   ]
+ ],
+ "pts": [
+  [
+   "What's bothering you?",
+   "什么事在困扰你？"
+  ],
+  [
+   "It's a pain in the neck.",
+   "真让人头疼。"
+  ],
+  [
+   "When it rains, it pours.",
+   "屋漏偏逢连夜雨。"
+  ],
+  [
+   "Cheer up!",
+   "振作起来！"
+  ]
+ ],
+ "keys": [
+  [
+   "What's bothering you?",
+   "什么事在困扰你？"
+  ],
+  [
+   "It's a pain in the neck.",
+   "真让人头疼。"
+  ],
+  [
+   "When it rains, it pours.",
+   "屋漏偏逢连夜雨。"
+  ],
+  [
+   "Everything will be fine.",
+   "一切都会好的。"
+  ],
+  [
+   "Cheer up!",
+   "振作起来！"
+  ],
+  [
+   "Let's talk over coffee.",
+   "我们边喝咖啡边聊吧。"
+  ]
+ ],
+ "zh_status": "approved",
+ "src528": [
+  189,
+  38,
+  430,
+  156,
+  318,
+  85
+ ],
+ "qa_flags": [
+  "woven-528"
+ ]
 }

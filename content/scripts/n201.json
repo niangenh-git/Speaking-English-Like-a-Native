@@ -1,0 +1,117 @@
+{
+ "id": "n201",
+ "level": 2,
+ "topic": "T11",
+ "subtopic": "11.3",
+ "format": "interview",
+ "title": "Too old at Twenty",
+ "zh": "二十岁就太老了",
+ "names": [
+  "Tom",
+  "Sally"
+ ],
+ "about": "The reporter, Tom Parker, interviewed Sally Green, who broke all the records in swimming at the last Olympics. But Sally has decided not to swim for she thinks she is too old to win.",
+ "tip": "Play once with English hidden. Then role-play in pairs and swap roles.",
+ "lines": [
+  [
+   0,
+   "Is it true that you don’t swim at all now?",
+   "你现在真的完全不游泳了吗？"
+  ],
+  [
+   1,
+   "Mm. I’m afraid so. I’m too old.",
+   "嗯。恐怕是的。我太老了。"
+  ],
+  [
+   0,
+   "But you’re only twenty! You’re too hard on yourself.",
+   "可你才二十岁！你对自己太苛刻了。"
+  ],
+  [
+   1,
+   "That’s too old for a swimmer. Truthfully, if I swam in an international competition now, I wouldn’t win. So I’d rather not swim at all.",
+   "对游泳运动员来说已经太老了。说真的，如果我现在去参加国际比赛，是赢不了的。所以我宁愿根本不游。"
+  ],
+  [
+   0,
+   "But don’t you enjoy swimming?",
+   "可是你不喜欢游泳吗？"
+  ],
+  [
+   1,
+   "Well, I used to, when I was little. But if you enter big competitions, you have to work incredibly hard. I used to get up at 6 a.m. to go to the pool. I had to train before school, after school and at weekends. I swam thirty-five miles every week!",
+   "嗯，我小时候喜欢。但如果你参加大型比赛，就得拼命苦练。我过去早上六点起床去游泳池。我得在上学前、放学后和周末训练。我每周游三十五英里！"
+  ],
+  [
+   0,
+   "But you were famous at fifteen. And look at all those trophies.",
+   "可是你十五岁就出名了。看看那些奖杯。"
+  ],
+  [
+   1,
+   "You’re laying it on thick. Would you like to polish them? It’s true that I have some wonderful memories. I loved visiting other countries, and the Olympics were really exciting. But I missed out on more important things. While other girls were growing up, I was swimming. What can I do about that now?",
+   "你把话说得太夸张了。你想擦擦它们吗？我确实有一些美好的回忆。我喜欢去别的国家，奥运会也非常令人兴奋。但我错过了更重要的东西。别的女孩在成长的时候，我在游泳。我现在还能怎么办呢？"
+  ]
+ ],
+ "pts": [
+  [
+   "I'm afraid so",
+   "恐怕是这样"
+  ],
+  [
+   "I'd rather not",
+   "我还是不要了"
+  ],
+  [
+   "You’re laying it on thick",
+   "你把话说得太夸张了"
+  ]
+ ],
+ "source": {
+  "no": 201,
+  "file": "syz35.doc",
+  "author": "（未注明）",
+  "keywords": [
+   "oral English",
+   "dialogue",
+   "interview",
+   "swim",
+   "competition",
+   "Olympics"
+  ]
+ },
+ "zh_status": "approved",
+ "keys": [
+  [
+   "I'm afraid so",
+   "恐怕是这样"
+  ],
+  [
+   "I'd rather not",
+   "我还是不要了"
+  ],
+  [
+   "work incredibly hard",
+   "拼命努力"
+  ],
+  [
+   "look at all those trophies",
+   "看看那些奖杯"
+  ],
+  [
+   "What can I do about that now",
+   "我现在还能怎么办"
+  ],
+  [
+   "You’re laying it on thick",
+   "你把话说得太夸张了"
+  ]
+ ],
+ "src528": [
+  361
+ ],
+ "qa_flags": [
+  "woven-528"
+ ]
+}

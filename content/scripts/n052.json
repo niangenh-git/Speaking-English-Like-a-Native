@@ -1,0 +1,162 @@
+{
+ "id": "n052",
+ "level": 1,
+ "topic": "T04",
+ "subtopic": "4.1",
+ "format": "conv",
+ "title": "At the Stationery Shop",
+ "zh": "在文具店",
+ "names": [
+  "W",
+  "M"
+ ],
+ "about": "A man customer wants to exchange a pen that doesn’t work. A woman shop assistant promises to order another pen just like that one.",
+ "tip": "Play once with English hidden. Then role-play in pairs and swap roles.",
+ "lines": [
+  [
+   0,
+   "Can I help you?",
+   "需要帮忙吗？"
+  ],
+  [
+   1,
+   "Yes, my son and daughter bought this pen here for my wife’s birthday, but it doesn’t work, so I’d like to exchange it.",
+   "是的，我的儿子和女儿在这儿买了这支笔，作为我妻子的生日礼物，可是它不能用，所以我想换一支。"
+  ],
+  [
+   0,
+   "I see. Do you have the receipt with you?",
+   "明白了。您带着收据吗？"
+  ],
+  [
+   1,
+   "Yes, here it is.",
+   "有，在这儿。"
+  ],
+  [
+   0,
+   "OK. Let me see the pen please. Hmm. It doesn’t work at all, does it? Was it dropped or anything?",
+   "好的。请让我看看这支笔。嗯，它完全不能用，是吗？有没有摔过什么的？"
+  ],
+  [
+   1,
+   "No, but you can see that the point is bent a little bit.",
+   "没有，不过您可以看到笔尖有点弯了。"
+  ],
+  [
+   0,
+   "Yes, it is, isn’t it? We’ll be happy to exchange it for you. Let’s see. I’m afraid we don’t have another purple one.",
+   "是的，确实是，不是吗？我们很乐意给您换。让我看看。恐怕我们没有别的紫色的了。"
+  ],
+  [
+   1,
+   "Oh great. Now what will I do?",
+   "哦，太好了。那我该怎么办呢？"
+  ],
+  [
+   0,
+   "Would you like to choose a different color? It's up to you. We do have this pen in black and yellow.",
+   "你想选别的颜色吗？由你决定。这支笔我们有黑色和黄色的。"
+  ],
+  [
+   1,
+   "My wife doesn’t care for either of those colors. You don’t have any other colors?",
+   "我妻子这两种颜色都不喜欢。你们没有别的颜色吗？"
+  ],
+  [
+   0,
+   "We have it with a red leather cover. That’s three dollars more.",
+   "我们有红色皮套的，要多三美元。"
+  ],
+  [
+   1,
+   "I don’t think so. The children worked hard to save up the eleven dollars for this one. They would probably be upset if I paid for part of their present.",
+   "我想不必了。孩子们辛辛苦苦攒了十一美元才买了这支。如果我再替他们付一部分钱，他们大概会不高兴的。"
+  ],
+  [
+   0,
+   "If you want, we can order another pen just like this one. There wouldn't be any extra charge for it.",
+   "如果您愿意，我们可以再订一支和这支一模一样的。不会收额外的费用。"
+  ],
+  [
+   1,
+   "That sounds like a good idea. Would you please go ahead and do that?",
+   "这主意不错。请您帮我订一下好吗？"
+  ],
+  [
+   0,
+   "We'd be very happy to. I'll place the order myself. It'll take a week or ten days. We'll text you when it comes in.",
+   "我们很乐意。我亲自来下订单。大约要一周或十天。到货后我们会发短信通知您。"
+  ],
+  [
+   1,
+   "Thank you very much.",
+   "非常感谢。"
+  ],
+  [
+   0,
+   "My pleasure. Come to me if you're in any difficulty.",
+   "别客气。有困难就来找我。"
+  ]
+ ],
+ "pts": [
+  [
+   "it doesn't work",
+   "它坏了，不能用"
+  ],
+  [
+   "doesn't care for",
+   "不喜欢"
+  ],
+  [
+   "save up",
+   "攒钱"
+  ]
+ ],
+ "source": {
+  "no": 52,
+  "file": "stationer.doc",
+  "author": "严诚忠、朱妙南 编",
+  "keywords": [
+   "exchange goods",
+   "dialogue",
+   "stationery"
+  ]
+ },
+ "zh_status": "approved",
+ "keys": [
+  [
+   "it doesn't work",
+   "它坏了，不能用"
+  ],
+  [
+   "Do you have the receipt with you?",
+   "你带收据了吗？"
+  ],
+  [
+   "Was it dropped or anything?",
+   "是摔过还是怎么了？"
+  ],
+  [
+   "doesn't care for",
+   "不喜欢"
+  ],
+  [
+   "Now what will I do?",
+   "这下我该怎么办？"
+  ],
+  [
+   "save up",
+   "攒钱"
+  ]
+ ],
+ "qa_flags": [
+  "dated-modernized",
+  "woven-528"
+ ],
+ "src528": [
+  49,
+  1,
+  151
+ ]
+}

@@ -1,0 +1,151 @@
+{
+ "id": "L3-A12.2-4",
+ "level": 3,
+ "topic": "A12",
+ "subtopic": "A12.2",
+ "format": "discuss",
+ "title": "The Bike Lane Complaint",
+ "zh": "自行车道的投诉",
+ "names": [
+  "Councilmember Reed",
+  "Mr. Dunn",
+  "Yolanda",
+  "Walt"
+ ],
+ "about": "At a town hall, a resident asks a loaded question about a bike lane. A council member and a traffic engineer defuse the premise and move the conversation to evidence.",
+ "tip": "Notice how Reed accepts the person's concern but not the premise: 'I hear the frustration, and I'd like to separate two questions.' Use it when a question smuggles in an assumption.",
+ "lines": [
+  [
+   0,
+   "Mr. Dunn, you have the floor for your question.",
+   "Dunn先生,请您提问。"
+  ],
+  [
+   1,
+   "Yes. When are you going to stop wasting taxpayer money on the bike lane that everybody knows is dangerous and that nobody uses?",
+   "好的。你们什么时候才会停止在那条人人都知道很危险、而且没人使用的自行车道上浪费纳税人的钱?"
+  ],
+  [
+   0,
+   "Thank you, Mr. Dunn. I hear the frustration, and I want to take it seriously. That's a loaded question, so if you'll allow me, I'd like to separate three questions that are folded into that one: is the lane dangerous, is it used, and what did it cost?",
+   "谢谢您,Dunn先生。我听到了您的不满,并且会认真对待。这是个带有预设立场的问题,所以如果您允许,我想把这个问题里包含的三个问题分开来谈:车道是否危险,是否有人使用,以及花了多少钱?"
+  ],
+  [
+   1,
+   "Fine, but everyone I talk to says it's a mess.",
+   "好吧,但我谈过的每个人都说那里一团糟。"
+  ],
+  [
+   0,
+   "I believe you, and those conversations matter. I'd just add that how many people say something isn't the same as how many incidents occur. As Daniel Patrick Moynihan said, \"Everyone is entitled to his own opinion, but not to his own facts.\" Yolanda, you're our traffic engineer. What does the data show?",
+   "我相信您,那些交谈很重要。只是我想补充,说某件事的人有多少,和实际发生的事故有多少,并不是一回事。正如丹尼尔·帕特里克·莫伊尼汉所说:“每个人都有权拥有自己的观点,但无权拥有自己的事实。”Yolanda,你是我们的交通工程师,数据怎么说?"
+  ],
+  [
+   2,
+   "Since the lane opened in April, we've recorded two minor collisions. In the same stretch last year, before the lane existed, there were five. Daily counts average about three hundred cyclists.",
+   "自四月车道开通以来,我们记录了两起轻微碰撞。去年同期,车道尚不存在时,有五起。每日平均约有三百名骑行者。"
+  ],
+  [
+   1,
+   "Three hundred? I never see anybody.",
+   "三百人?我从来没看到有人。"
+  ],
+  [
+   2,
+   "That's reasonable, honestly. Most of the traffic is early morning and around six in the evening. If you drive through at midday, it can look empty.",
+   "老实说,这很合理。大部分骑行在清晨和傍晚六点左右。如果您中午开车经过,看上去可能是空的。"
+  ],
+  [
+   0,
+   "So here's how I'd reframe it. The lane may feel unsafe or empty from where you sit, and that's a real experience. And separately, the data suggest it hasn't made things worse. Both can be true.",
+   "所以我会这样重新表述。从您所在的位置看,这条车道可能让人觉得不安全或空荡荡,这是真实的体验。同时,数据表明它没有让情况变糟。两者可以都为真。"
+  ],
+  [
+   1,
+   "So you're saying it can feel unsafe and still not be worse than before?",
+   "所以您的意思是,它可以让人觉得不安全,但并不比以前更糟?"
+  ],
+  [
+   3,
+   "Can I add something, as a shop owner on that block? My concern isn't the safety. It's the lost parking. My lunch customers can't find a spot.",
+   "我能补充一点吗?我是那个街区的店主。我的担心不是安全,而是失去的停车位。我的午餐顾客找不到车位。"
+  ],
+  [
+   0,
+   "Thank you, Walt, that's a different and fair concern, and it's actually more specific than the one we started with. Yolanda, are there options?",
+   "谢谢,Walt,这是另一个不同的合理关切,而且比我们一开始的问题具体得多。Yolanda,有什么选项吗?"
+  ],
+  [
+   2,
+   "We could add a short-term loading zone, fifteen-minute parking, on the side street. That recovers about eight spaces without touching the lane.",
+   "我们可以在侧街增设十五分钟的短时停车区。这能找回大约八个车位,而不必动车道。"
+  ],
+  [
+   1,
+   "Well, that I could live with. I still think the lane was a mistake, but at least that's something.",
+   "好吧,这个我能接受。我仍然觉得这条车道是个错误,但至少这是个办法。"
+  ],
+  [
+   0,
+   "I appreciate that, Mr. Dunn. Let's put on the agenda a parking fix, and review the safety numbers again in six months.",
+   "谢谢您,Dunn先生。我们把停车方案列入议程,并在六个月后重新审视安全数据。"
+  ]
+ ],
+ "pts": [
+  [
+   "a loaded question",
+   "带有预设立场的问题;诱导性问题",
+   ""
+  ],
+  [
+   "live with",
+   "勉强接受,能忍受",
+   ""
+  ],
+  [
+   "Everyone is entitled to his own opinion, but not to his own facts.",
+   "每个人都有权拥有自己的观点,但无权拥有自己的事实。",
+   "Daniel Patrick Moynihan"
+  ]
+ ],
+ "source": {
+  "no": null,
+  "file": "Claude AI original",
+  "author": "Claude AI",
+  "keywords": [
+   "loaded question",
+   "premise",
+   "reframing",
+   "public meeting",
+   "evidence"
+  ]
+ },
+ "zh_status": "approved",
+ "keys": [
+  [
+   "a loaded question",
+   "带有预设立场的问题;诱导性问题",
+   ""
+  ],
+  [
+   "folded into",
+   "被包含/糅合在……里",
+   ""
+  ],
+  [
+   "live with",
+   "勉强接受,能忍受",
+   ""
+  ],
+  [
+   "put on the agenda",
+   "列入议程",
+   ""
+  ],
+  [
+   "Everyone is entitled to his own opinion, but not to his own facts.",
+   "每个人都有权拥有自己的观点,但无权拥有自己的事实。",
+   "Daniel Patrick Moynihan"
+  ]
+ ]
+}

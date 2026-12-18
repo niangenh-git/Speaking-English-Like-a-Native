@@ -1,0 +1,159 @@
+{
+ "id": "n179",
+ "level": 1,
+ "topic": "T11",
+ "subtopic": "11.1",
+ "format": "conv",
+ "title": "Colors",
+ "zh": "颜色",
+ "names": [
+  "Ann",
+  "Tom"
+ ],
+ "about": "Ann and Tom are discussing the colors they like. They agree that each color seems to have its own personality.",
+ "tip": "Play once with English hidden. Then role-play in pairs and swap roles.",
+ "lines": [
+  [
+   0,
+   "So what’s your favorite color?",
+   "那么，你最喜欢什么颜色？"
+  ],
+  [
+   1,
+   "Hmm, that’s a hard question because I like different colors for different things. I don’t know, probably blue.",
+   "嗯，这是个难题，因为不同的东西我喜欢不同的颜色。我也说不准，大概是蓝色吧。"
+  ],
+  [
+   0,
+   "That doesn't surprise me. Blue is by far the most popular color.",
+   "我不意外。蓝色是迄今为止最受欢迎的颜色。"
+  ],
+  [
+   1,
+   "Each color seems to have its own personality, doesn’t it?",
+   "每种颜色似乎都有自己的个性，是吧？"
+  ],
+  [
+   0,
+   "You can say that again. For example, red is the densest color, that is why it was chosen for stop signs. Red also has a very royal look. Red and gold is a hot color combination.",
+   "你说得太对了。比如，红色是最浓的颜色，所以被选作停车标志。红色也很有皇家气派。红色配金色是很热门的配色。"
+  ],
+  [
+   1,
+   "I like black and gold myself. I heard that mosquitoes hate orange, and that’s why the color of the can of a popular mosquito repellent is orange.",
+   "我自己喜欢黑色和金色。我听说蚊子讨厌橙色，所以一种很流行的驱蚊剂罐子是橙色的。"
+  ],
+  [
+   0,
+   "I’ve never heard that before, but it sounds believable. Yellow seems to make things look new or futuristic.",
+   "我以前没听说过，但听起来可信。黄色似乎能让东西看起来新颖或有未来感。"
+  ],
+  [
+   1,
+   "Black and white checks always remind me of the floor of a 1950s malt shop. I think any color plus black looks good.",
+   "黑白格子总让我想起上世纪五十年代麦芽奶昔店的地板。我觉得任何颜色加上黑色都好看。"
+  ],
+  [
+   0,
+   "Oh, yeah. Also, those red “comic book” dots that Roy Lichtenstein uses in his paintings epitomize pop art to me.",
+   "哦，是的。还有罗伊·利希滕斯坦在画里用的那些红色“漫画”圆点，在我看来是波普艺术的缩影。"
+  ],
+  [
+   1,
+   "Speaking of Pop Art, I love the colors that Andy Warhol uses in his screenprints. He had such a color sense.",
+   "说到波普艺术，我喜欢安迪·沃霍尔在丝网版画里用的颜色。他的色彩感太棒了。"
+  ],
+  [
+   0,
+   "I prefer muted colors to bold colors.",
+   "比起鲜艳的颜色，我更喜欢柔和的颜色。"
+  ],
+  [
+   1,
+   "Not me. I've always liked bright colors. I want a bright pink Mini Cooper.",
+   "我可不是。我一直喜欢鲜亮的颜色。我想要一辆亮粉色的Mini Cooper。"
+  ],
+  [
+   0,
+   "You’re too funny, but I have to admit, pink does fit your personality.",
+   "你太搞笑了，不过我得承认，粉色确实适合你的个性。"
+  ],
+  [
+   1,
+   "Green is another one of my favorite colors. That’s why I love summer so much, because everything is green.",
+   "绿色是我另一个最喜欢的颜色。这就是我这么喜欢夏天的原因，因为到处都是绿色。"
+  ],
+  [
+   0,
+   "Absolutely. Green is a very relaxing color. But I still can’t figure out why they call the waiting room for actors or musicians in theaters the green room – especially when it’s not painted green.",
+   "绝对如此。绿色是非常让人放松的颜色。但我还是弄不明白，为什么剧院里演员或音乐家的候场室叫“绿屋”，尤其它根本没刷成绿色。"
+  ],
+  [
+   1,
+   "Um, I haven’t got a clue, but I know that I like green eyes on a woman.",
+   "呃，我不知道，不过我知道我喜欢女人长一双绿眼睛。"
+  ],
+  [
+   0,
+   "Oh, Tom!",
+   "哦，汤姆！"
+  ]
+ ],
+ "pts": [
+  [
+   "by far",
+   "到目前为止；远远"
+  ],
+  [
+   "Speaking of",
+   "说到……"
+  ],
+  [
+   "haven't got a clue",
+   "毫无头绪"
+  ]
+ ],
+ "source": {
+  "no": 179,
+  "file": "color.doc",
+  "author": "肖恩·霍利、隋刚",
+  "keywords": [
+   "likes and dislikes",
+   "dialogue",
+   "color"
+  ]
+ },
+ "zh_status": "approved",
+ "keys": [
+  [
+   "by far",
+   "到目前为止；远远"
+  ],
+  [
+   "Speaking of",
+   "说到……"
+  ],
+  [
+   "I have to admit",
+   "我得承认"
+  ],
+  [
+   "haven't got a clue",
+   "毫无头绪"
+  ],
+  [
+   "That doesn't surprise me",
+   "我并不意外"
+  ],
+  [
+   "You're too funny",
+   "你真逗"
+  ]
+ ],
+ "src528": [
+  224
+ ],
+ "qa_flags": [
+  "woven-528"
+ ]
+}

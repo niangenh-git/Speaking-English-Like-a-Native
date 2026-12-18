@@ -1,0 +1,161 @@
+{
+ "id": "L3-A11.2-1",
+ "level": 3,
+ "topic": "A11",
+ "subtopic": "A11.2",
+ "format": "discuss",
+ "title": "The Four-Day School Week",
+ "zh": "四天制上学周",
+ "names": [
+  "Ms. Patel",
+  "Owen",
+  "Rosa",
+  "Dr. Kim"
+ ],
+ "about": "In a graduate seminar on education policy, Owen, who opposes four-day school weeks, is asked to argue in favor of them. The group tests whether he can state the case at its strongest.",
+ "tip": "Notice how Owen announces his role before arguing: 'Let me play devil's advocate.' Practice stating the other side so well that its supporters would nod.",
+ "lines": [
+  [
+   0,
+   "Okay, here's today's exercise. Owen, you've told us you're against four-day school weeks. I'd like you to make the best possible case for them, the version a thoughtful supporter would actually recognize.",
+   "好,今天的练习是这样。Owen,你说过你反对四天制上学周。我希望你为它提出最有力的论证,也就是一位有思想的支持者会认可的版本。"
+  ],
+  [
+   1,
+   "Sure. Just to be clear, I'm playing devil's advocate here, and my own view is otherwise. But let me try. The strongest argument isn't about saving money. It's about teachers.",
+   "好。先说明一下,我这里是在扮演唱反调的人,我自己的看法并非如此。但我试试。最有力的论证不是省钱,而是关于教师。"
+  ],
+  [
+   0,
+   "Go ahead, and keep the strongest version in mind.",
+   "请继续,并记住要用最强的版本。"
+  ],
+  [
+   1,
+   "Rural districts can't fill teaching jobs. A four-day week is a recruiting tool worth more than a small raise. Districts that adopted it report more applicants and less burnout. A tired teacher, five days a week, isn't helping anyone.",
+   "农村学区招不到老师。四天制是一种比小幅加薪更有价值的招聘工具。采用它的学区报告说,应聘者增多,职业倦怠减少。每周五天都疲惫不堪的老师,对谁都没有帮助。"
+  ],
+  [
+   2,
+   "But isn't the cost borne by kids? Longer days, a lost day of school meals for families who rely on them?",
+   "但代价不是由孩子承担吗?每天上课更久,还有靠学校供餐的家庭会少一天饭?"
+  ],
+  [
+   1,
+   "That's the best objection, and a strong version of my argument has to answer it. So: districts can run that fifth day as optional enrichment with meals, staffed by community partners. It keeps the benefit, minus the burden.",
+   "这是最好的反对意见,而我这个论证的强版本必须回应它。所以:学区可以把第五天作为可选的拓展日,提供餐食,由社区伙伴来负责。这样保留了好处,去掉了负担。"
+  ],
+  [
+   3,
+   "Let me check my understanding. Owen's claim is that the real prize is teacher retention, and meals are a design problem rather than a deal-breaker. Owen, is that fair?",
+   "让我确认一下我的理解。Owen的主张是,真正的收获在于留住教师,而餐食是设计问题,不是致命缺陷。Owen,这样概括公平吗?"
+  ],
+  [
+   1,
+   "Yes, that's fair. I'd add one more thing a supporter would say. Test scores in studies are mostly flat, so the burden of proof falls on critics to show actual harm.",
+   "对,很公平。我再加一点支持者会说的话。研究中的考试成绩大多持平,所以证明确有伤害的举证责任在批评者一方。"
+  ],
+  [
+   0,
+   "Rosa, you were skeptical. Did that version change anything for you?",
+   "Rosa,你之前持怀疑态度。这个版本改变了你的想法吗?"
+  ],
+  [
+   2,
+   "Partly. I hadn't thought of it as a staffing policy. But I still worry that the studies are short, and that effects on younger children show up later. Flat scores today don't prove there's no cost.",
+   "部分改变了。我之前没把它当作用人政策。但我仍然担心这些研究期限太短,而且对年幼孩子的影响要晚些才会显现。今天成绩持平,并不能证明没有代价。"
+  ],
+  [
+   1,
+   "That's a legitimate gap, I'd concede. A steel-man isn't a proof; it's the strongest case available, and it has a weak spot there.",
+   "这确实是个缺口,我承认。强化版论证并不是证明,它只是现有的最强论证,而在这一点上它有弱处。"
+  ],
+  [
+   3,
+   "I appreciate that you flagged it instead of hiding it. It makes the position more credible. Now, switch roles for a minute. Rosa, state Owen's real position as strongly as he would.",
+   "我很欣赏你指出了这一点而没有回避。这让这个立场更可信。现在互换一下角色。Rosa,请像Owen本人那样有力地陈述他的真实立场。"
+  ],
+  [
+   2,
+   "Okay. Owen would say that schools do more than teach. They feed, shelter and supervise children. Change the calendar, and you change the safety net of the most vulnerable families first.",
+   "好的。Owen会说,学校的功能不止教学,还给孩子提供饮食、庇护和看护。改变日程,首先动摇的是最脆弱家庭的安全网。"
+  ],
+  [
+   1,
+   "That's exactly right, and better than I'd have put it. Thank you, Rosa.",
+   "完全正确,比我自己说的还好。谢谢你,Rosa。"
+  ],
+  [
+   0,
+   "Good. That's what steel-manning looks like: your opponent says, 'Yes, that's my argument.' As John Stuart Mill wrote, \"He who knows only his own side of the case knows little of that.\" Let's debrief on how it felt.",
+   "很好。这就是强化对方论证的样子:对手会说“对,这正是我的论点”。正如约翰·斯图尔特·密尔所写:“只知己方论点者,对此所知甚少。”我们来复盘一下感觉如何。"
+  ]
+ ],
+ "pts": [
+  [
+   "devil's advocate",
+   "故意唱反调的人",
+   ""
+  ],
+  [
+   "steel-man",
+   "(把对方观点)以最强版本陈述",
+   ""
+  ],
+  [
+   "He who knows only his own side of the case knows little of that.",
+   "只知己方论点者,对此所知甚少。",
+   "John Stuart Mill"
+  ]
+ ],
+ "source": {
+  "no": null,
+  "file": "Claude AI original",
+  "author": "Claude AI",
+  "keywords": [
+   "steel-man",
+   "devil's advocate",
+   "burden of proof",
+   "concede",
+   "education"
+  ]
+ },
+ "zh_status": "approved",
+ "keys": [
+  [
+   "devil's advocate",
+   "故意唱反调的人",
+   ""
+  ],
+  [
+   "steel-man",
+   "(把对方观点)以最强版本陈述",
+   ""
+  ],
+  [
+   "borne by",
+   "由……承担",
+   ""
+  ],
+  [
+   "deal-breaker",
+   "致命缺陷;谈不拢的关键点",
+   ""
+  ],
+  [
+   "a legitimate gap",
+   "一个合理的缺口",
+   ""
+  ],
+  [
+   "I'd concede",
+   "我愿承认",
+   ""
+  ],
+  [
+   "He who knows only his own side of the case knows little of that.",
+   "只知己方论点者,对此所知甚少。",
+   "John Stuart Mill"
+  ]
+ ]
+}

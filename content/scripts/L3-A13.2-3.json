@@ -1,0 +1,154 @@
+{
+ "id": "L3-A13.2-3",
+ "level": 3,
+ "topic": "A13",
+ "subtopic": "A13.2",
+ "format": "interview",
+ "title": "Learning English at Forty",
+ "zh": "四十岁学英语",
+ "names": [
+  "Host Dev Raman",
+  "Dr. Wen Zhao"
+ ],
+ "about": "A linguist who studies adult language learners talks on a podcast about why grown-ups often feel stuck, using the story of one night-class student to challenge the idea that adults learn languages poorly.",
+ "tip": "Notice how Dr. Zhao corrects the 'critical period' simplification with a story and then admits what science doesn't know. Use 'The short version is... but the longer version is...'",
+ "lines": [
+  [
+   0,
+   "Dr. Zhao, I'll admit my own prejudice. Everyone says kids learn languages easily and you can't teach an old dog new tricks. So is trying to learn English at forty basically a lost cause?",
+   "Zhao博士,我承认自己有偏见。人人都说孩子学语言容易,而老狗学不会新把戏。所以四十岁学英语基本上是徒劳,对吗?"
+  ],
+  [
+   1,
+   "The short version is that kids do have advantages, particularly in pronunciation. The longer version is more hopeful, and I'd like to tell you about a student, Mr. Tran.",
+   "简短的说法是,孩子确实有优势,尤其是在发音上。较长的说法则更乐观,我想给你讲讲一位学生,Tran先生。"
+  ],
+  [
+   0,
+   "Go on, I'm curious. I think a lot of our listeners are in exactly that spot, studying for months and still freezing when someone talks fast.",
+   "请讲,我很好奇。我想我们很多听众正处在这种境地:学了几个月,别人一说快就卡住。"
+  ],
+  [
+   1,
+   "Mr. Tran ran a small bakery in Houston for years, speaking almost no English. At forty-three, he started night classes. For the first six months, he told me, he felt like a failure. He'd study for hours and still freeze at the counter.",
+   "Tran先生在休斯敦开了多年的小面包店,几乎不说英语。四十三岁时,他开始上夜校。他告诉我,头六个月他觉得自己是个失败者。他学了好几个小时,却仍然在柜台前说不出话。"
+  ],
+  [
+   0,
+   "That matches my stereotype. So what changed?",
+   "这符合我的刻板印象。那后来发生了什么变化?"
+  ],
+  [
+   1,
+   "He changed how he practiced. Instead of memorizing lists, he started recording the actual sentences customers said to him, and rehearsing replies on his drive home. Within a year, he was negotiating with suppliers in English.",
+   "他改变了练习方式。他不再背单词表,而是把顾客对他说的真实句子录下来,在开车回家的路上练习回答。一年之内,他已经能用英语和供应商谈判了。"
+  ],
+  [
+   0,
+   "So he beat the odds. But isn't he just an exception?",
+   "所以他打破了常规。但他不就是个例外吗?"
+  ],
+  [
+   1,
+   "That's a reasonable worry, and I want to be careful. One swallow doesn't make a summer, and one story doesn't prove a rule. But the research points the same way. Adults tend to learn grammar and vocabulary faster than children at the start. What they struggle with is time, confidence, and opportunities to practice.",
+   "这个担心合理,而我想谨慎一些。一燕不成夏,一个故事证明不了规律。但研究指向同一个方向。成年人起步时学语法和词汇往往比孩子更快。他们的困难在于时间、信心和练习的机会。"
+  ],
+  [
+   0,
+   "So the problem isn't the brain; it's the life around it.",
+   "所以问题不在大脑,而在围绕大脑的生活。"
+  ],
+  [
+   1,
+   "Largely, yes, though I'd stop short of saying brains don't matter. Accent is harder to change after childhood, and science hasn't settled why. Some researchers say biology, others say that adults simply hear their first language more.",
+   "大体如此,不过我不会说大脑不重要。童年之后口音更难改变,而科学界还没有定论原因。一些研究者说是生物学原因,另一些说是成年人听第一语言的机会更多。"
+  ],
+  [
+   0,
+   "What do you tell people who are discouraged?",
+   "对灰心的人,您怎么说?"
+  ],
+  [
+   1,
+   "I tell them that feeling stuck is normal at month six, and it isn't a verdict. What matters is that the practice is realistic: real sentences, spoken out loud, in situations that matter to you.",
+   "我告诉他们,第六个月觉得卡住是正常的,这不是判决。重要的是练习要贴近现实:真实的句子,大声说出来,放在对你有意义的场景中。"
+  ],
+  [
+   0,
+   "And an accent?",
+   "那口音呢?"
+  ],
+  [
+   1,
+   "Mr. Tran still has one, and his customers love it. Clear is the goal, not identical. Wittgenstein said the limits of my language mean the limits of my world, and Mr. Tran's world keeps getting bigger.",
+   "Tran先生至今还有口音,他的顾客很喜欢。目标是清晰,而不是一模一样。维特根斯坦说,我的语言的界限意味着我的世界的界限,而Tran先生的世界还在不断变大。"
+  ],
+  [
+   0,
+   "That's a lovely place to end. Thank you, Dr. Zhao.",
+   "这是个美好的结尾。谢谢您,Zhao博士。"
+  ],
+  [
+   1,
+   "My pleasure. And Mr. Tran, if you're listening, thank you for the croissants.",
+   "我的荣幸。还有Tran先生,如果您在收听,谢谢您的羊角面包。"
+  ]
+ ],
+ "pts": [
+  [
+   "beat the odds",
+   "逆势成功,打破常规",
+   ""
+  ],
+  [
+   "You can't teach an old dog new tricks.",
+   "老狗学不会新把戏。(老人难学新东西)",
+   ""
+  ],
+  [
+   "The limits of my language mean the limits of my world.",
+   "我的语言的界限意味着我的世界的界限。",
+   "Ludwig Wittgenstein"
+  ]
+ ],
+ "source": {
+  "no": null,
+  "file": "Claude AI original",
+  "author": "Claude AI",
+  "keywords": [
+   "adult learners",
+   "anecdote",
+   "humility",
+   "language learning",
+   "podcast"
+  ]
+ },
+ "zh_status": "approved",
+ "keys": [
+  [
+   "a lost cause",
+   "没有希望的事,徒劳之举",
+   ""
+  ],
+  [
+   "beat the odds",
+   "逆势成功,打破常规",
+   ""
+  ],
+  [
+   "You can't teach an old dog new tricks.",
+   "老狗学不会新把戏。(老人难学新东西)",
+   ""
+  ],
+  [
+   "One swallow doesn't make a summer.",
+   "一燕不成夏。(一个例子说明不了规律)",
+   ""
+  ],
+  [
+   "The limits of my language mean the limits of my world.",
+   "我的语言的界限意味着我的世界的界限。",
+   "Ludwig Wittgenstein"
+  ]
+ ]
+}

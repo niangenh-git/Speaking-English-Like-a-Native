@@ -1,0 +1,119 @@
+{
+ "id": "n116",
+ "level": 3,
+ "topic": "A09",
+ "subtopic": "A9.1",
+ "format": "speech",
+ "title": "View on Tourism",
+ "zh": "对旅游业的看法",
+ "names": [
+  "Speaker"
+ ],
+ "about": "A speaker reflects on what travel gives us today, from new perspectives and personal growth to the problems of crowded cities and the environment, and suggests simple habits for more responsible tourism.",
+ "tip": "Read aloud once, then have learners repeat it sentence by sentence. Discuss the occasion and the audience.",
+ "voice": "f",
+ "lines": [
+  [
+   0,
+   "Good evening, everyone. I'd like to start with a quote from Mark Twain: \"Travel is fatal to prejudice, bigotry, and narrow-mindedness.\" I think that is still true today, even though travel looks very different from how it did a generation ago. These days we can book a flight, a hotel and a table at a restaurant from our phones in about ten minutes.",
+   "大家晚上好。我想先引用马克·吐温的一句话：“旅行是偏见、偏执和狭隘的克星。”我认为这句话放到今天依然成立，尽管旅行和上一代人的时候已经大不一样了。如今我们用手机大约十分钟就能订好机票、酒店和餐厅座位。"
+  ],
+  [
+   0,
+   "But the real value of travel has not changed. It takes us out of our daily routine and shows us how many different ways there are to live. When you step out of your comfort zone, even something small, like ordering breakfast in a language you barely speak, teaches you patience, humility and a sense of humor.",
+   "但旅行的真正价值并没有变。它把我们从日常生活中带出来，让我们看到生活原来有这么多种方式。当你走出舒适区，哪怕只是用自己几乎不会说的语言点一份早餐，也会教会你耐心、谦逊和幽默感。"
+  ],
+  [
+   0,
+   "Travel also helps you broaden your horizons. You meet people who think differently and you begin to question things you take for granted. And travel does not have to mean a luxury holiday. Some of my best memories come from cheap trains, small guesthouses and long walks.",
+   "旅行也能帮你开阔眼界。你会遇到想法不同的人，开始质疑自己一直以来想当然的事情。而且旅行不一定意味着奢华的度假。我最美好的一些回忆，来自便宜的火车、小旅馆和漫长的散步。"
+  ],
+  [
+   0,
+   "As Tolkien wrote, \"Not all those who wander are lost.\" Sometimes the best trips are the ones where you leave a little room for surprises. In recent years, many travelers have also been looking for places that are off the beaten track, instead of joining the crowds at the same famous spots.",
+   "正如托尔金所写：“并非所有流浪的人都迷失了方向。”有时最棒的旅行，恰恰是给意外留出一点空间的那种。近些年，许多旅行者也开始寻找人迹罕至的地方，而不是挤在那几个同样的著名景点里。"
+  ],
+  [
+   0,
+   "That is partly because of social media. A single photo can send thousands of visitors to a quiet village almost overnight. Which brings me to the other side of the story. Tourism is a double-edged sword. It creates jobs and supports local businesses, but in some popular cities, residents say that rents are rising and the streets feel too crowded.",
+   "这在一定程度上是因为社交媒体。一张照片几乎可以在一夜之间把成千上万的游客引到一个安静的小村庄。这就引出了事情的另一面。旅游业是一把双刃剑。它创造就业、支持本地商家，但在一些热门城市，居民说房租在上涨，街道也变得过于拥挤。"
+  ],
+  [
+   0,
+   "Climate change is part of the picture too. Flying has a real impact on the environment, so many of us are asking whether we should travel less often but stay longer. So what can we do? I'd suggest a few simple habits. Visit in the off season when you can. Eat in local restaurants and buy from local shops. Respect the places you visit.",
+   "气候变化也是其中一部分。乘飞机对环境有实实在在的影响，所以我们许多人在思考，是否应该少出行几次，但每次停留得久一些。那么我们能做什么呢？我建议几个简单的习惯。可以的话，在淡季出行。在当地餐馆吃饭，在当地商店购物。尊重你所到访的地方。"
+  ],
+  [
+   0,
+   "The old saying for hikers still works for all of us: take nothing but pictures, leave nothing but footprints. In the end, travel is about curiosity and respect. If we bring both with us, the world gets a little smaller, and a little kinder. Thank you for listening.",
+   "徒步者的那句老话对我们所有人依然适用：除了照片什么都不要带走，除了脚印什么都不要留下。说到底，旅行靠的是好奇心和尊重。如果我们带上这两样东西，世界就会变得小一点，也温暖一点。谢谢大家的聆听。"
+  ]
+ ],
+ "keys": [
+  [
+   "Travel is fatal to prejudice, bigotry, and narrow-mindedness",
+   "旅行是偏见、偏执和狭隘的克星",
+   "Mark Twain, The Innocents Abroad"
+  ],
+  [
+   "Not all those who wander are lost",
+   "并非所有流浪的人都迷失了方向",
+   "J. R. R. Tolkien, The Fellowship of the Ring"
+  ],
+  [
+   "step out of your comfort zone",
+   "走出舒适区",
+   ""
+  ],
+  [
+   "broaden your horizons",
+   "开阔你的眼界",
+   ""
+  ],
+  [
+   "off the beaten track",
+   "偏离常规路线；人迹罕至",
+   ""
+  ],
+  [
+   "take nothing but pictures, leave nothing but footprints",
+   "除了照片什么都不带走，除了脚印什么都不留下",
+   "Conservationists' motto"
+  ],
+  [
+   "take for granted",
+   "认为理所当然",
+   ""
+  ]
+ ],
+ "source": {
+  "no": null,
+  "file": "Claude AI original",
+  "author": "Claude AI",
+  "keywords": [
+   "giving opinions",
+   "speech",
+   "tourism",
+   "travel"
+  ]
+ },
+ "zh_status": "approved",
+ "pts": [
+  [
+   "Travel is fatal to prejudice, bigotry, and narrow-mindedness",
+   "旅行是偏见、偏执和狭隘的克星",
+   "Mark Twain, The Innocents Abroad"
+  ],
+  [
+   "Not all those who wander are lost",
+   "并非所有流浪的人都迷失了方向",
+   "J. R. R. Tolkien, The Fellowship of the Ring"
+  ],
+  [
+   "broaden your horizons",
+   "开阔你的眼界",
+   ""
+  ]
+ ],
+ "para": true
+}

@@ -1,0 +1,148 @@
+{
+ "id": "n236",
+ "level": 1,
+ "topic": "T13",
+ "subtopic": "13.4",
+ "format": "conv",
+ "title": "Women's Liberation",
+ "zh": "妇女解放",
+ "names": [
+  "Martin",
+  "Ruth",
+  "Helen",
+  "Gordon",
+  "Robert"
+ ],
+ "about": "Five people are discussing whether it is right to say that women who stay at home are trapped.  Everyone is being trapped in one way or another.",
+ "tip": "Play once with English hidden. Then role-play in pairs and swap roles.",
+ "lines": [
+  [
+   0,
+   "You could say a lot of women are tied to the kitchen sink. On the other hand, they're free from the need to go out and work.",
+   "可以说，很多女性被拴在了厨房水槽边。但另一方面，她们不必出门工作。"
+  ],
+  [
+   1,
+   "Hmm. To work? In what sense?",
+   "嗯。出门工作？从什么意义上说？"
+  ],
+  [
+   0,
+   "Work in the sense of having responsibility: earning a living, supporting a family.",
+   "就是承担责任的那种工作：谋生，养家糊口。"
+  ],
+  [
+   1,
+   "Hold on, don't jump to conclusions. Do you think the work they do at home doesn't carry any responsibility?",
+   "等等，别急于下结论。你觉得她们在家里做的事就没有责任吗？"
+  ],
+  [
+   0,
+   "Yes, but they're free from the responsibility of actually going out to work.",
+   "有，但她们不用承担真正出门上班的责任。"
+  ],
+  [
+   2,
+   "Is that really a responsibility? If you go out to work and sit and file papers all day, is that more responsible...",
+   "那真的算责任吗？如果你出去上班，整天坐着归档文件，就更有责任感了吗……"
+  ],
+  [
+   0,
+   "Yes, but you're faced with the responsibility of the mortgage, the...",
+   "是，但你要面对房贷的责任，还有……"
+  ],
+  [
+   1,
+   "Yes, but that's your own choice, though.",
+   "是，不过那是你自己的选择。"
+  ],
+  [
+   0,
+   "Sure, it's easy to say that to people after they've been trapped, but freedom of choice just disappears after a while. Women get trapped by the kids and the house; men get trapped by their jobs, the mortgage, the burden of it all. To say one group is more privileged than the other is nonsense.",
+   "当然，等人们已经陷进去了再这么说很容易，但选择的自由过一阵子就没了。女人被孩子和房子困住；男人被工作、房贷和这一切的重担困住。说哪一方比另一方更有特权，纯属胡说。"
+  ],
+  [
+   3,
+   "But to pretend you can go through life without being trapped in any way, to want that complete freedom, is just a misconception of what life's all about.",
+   "但假装你可以一辈子不被任何东西困住，想要那种彻底的自由，只是对生活本质的误解。"
+  ],
+  [
+   0,
+   "Yes, sure. Nobody can really tell who has it worse. The grass is always greener, isn't it?",
+   "是啊，当然。谁也说不准谁更惨。总是别人的草地更绿，不是吗？"
+  ],
+  [
+   1,
+   "At least you get the freedom to choose which trap you're going to fall into.",
+   "至少你可以自由选择自己要掉进哪种陷阱。"
+  ],
+  [
+   4,
+   "That's all very nice in theory, but it ignores the basic fact that women are designed by nature to have and look after children.",
+   "这一切理论上都很好，但它忽略了一个基本事实：女人天生就适合生育和照顾孩子。"
+  ],
+  [
+   1,
+   "Well, I agree. I couldn't possibly dispute \"have\" (laughter), but I could dispute \"look after\"...",
+   "嗯，我同意。我绝不可能反对“生育”（笑声），但我可以反对“照顾”……"
+  ]
+ ],
+ "pts": [
+  [
+   "In what sense?",
+   "从什么意义上说？"
+  ],
+  [
+   "all very nice in theory",
+   "理论上都很好"
+  ],
+  [
+   "The grass is always greener",
+   "总是看着别人家的草更绿"
+  ]
+ ],
+ "source": {
+  "no": 236,
+  "file": "womenlib.doc",
+  "author": "L. G. Alexander et al.",
+  "keywords": [
+   "giving opinions",
+   "dialogue",
+   "women's  liberation"
+  ]
+ },
+ "zh_status": "approved",
+ "keys": [
+  [
+   "tied to the kitchen sink",
+   "被拴在厨房里"
+  ],
+  [
+   "In what sense?",
+   "从什么意义上说？"
+  ],
+  [
+   "what life’s all about",
+   "生活的真谛"
+  ],
+  [
+   "all very nice in theory",
+   "理论上都很好"
+  ],
+  [
+   "couldn’t possibly dispute",
+   "绝不可能反驳"
+  ],
+  [
+   "The grass is always greener",
+   "总是看着别人家的草更绿"
+  ]
+ ],
+ "qa_flags": [
+  "needs-teacher:1970s-style debate on gender roles; opinions are the speakers' own",
+  "woven-528"
+ ],
+ "src528": [
+  133
+ ]
+}

@@ -1,0 +1,153 @@
+{
+ "id": "n207",
+ "level": 2,
+ "topic": "T12",
+ "subtopic": "12.1",
+ "format": "talk",
+ "title": "The Problem Panel",
+ "zh": "问题讨论组",
+ "names": [
+  "Host",
+  "Gloria",
+  "Dr. Fields",
+  "Dr. Burke"
+ ],
+ "about": "The Problem Panel is a call-in radio show where two experts give advice. Gloria calls in because she is having a hard time getting along with her mother-in-law, who has moved in with the family.",
+ "tip": "Play once with English hidden. Then role-play in pairs and swap roles.",
+ "lines": [
+  [
+   0,
+   "Good morning, and welcome to \"The Problem Panel.\" Call us, or send a voice message through our app, and tell us what’s on your mind. I’m your host, Martin White. Our two experts this morning are Dr. Joseph Fields, a psychologist, and Dr. Joan Burke, a social worker. We’ve got our first caller on the line. Go ahead, please.",
+   "早上好，欢迎收听《问题讨论组》。请打电话给我们，或通过我们的应用发语音留言，说说您的烦恼。我是您的主持人马丁·怀特。今天上午我们的两位专家是心理学家约瑟夫·菲尔兹博士和社会工作者琼·伯克博士。第一位来电者已在线上。请讲。"
+  ],
+  [
+   1,
+   "Hi, my name is Gloria, and I’m having a hard time with my mother-in-law. She moved in with us three months ago. I love her, but sometimes I’m fed up. It's really difficult. She’s always on my case. She doesn’t like my cooking or the way I take care of the kids.",
+   "你好，我叫格洛丽亚，我和婆婆相处得很吃力。她三个月前搬来和我们住。我爱她，但有时我真的受够了。真的很难。她总是挑我的毛病。她不喜欢我做的饭，也不喜欢我带孩子的方式。"
+  ],
+  [
+   0,
+   "OK. Dr. Fields, what advice do you have for Gloria?",
+   "好的。菲尔兹博士，您对格洛丽亚有什么建议？"
+  ],
+  [
+   2,
+   "Keep your chin up, Gloria. It’s a big change for everyone. Have you talked to your husband about it?",
+   "别灰心，格洛丽亚。这对每个人来说都是很大的改变。你和丈夫谈过这件事吗？"
+  ],
+  [
+   1,
+   "Oh, yes. Many times. It’s hard for him, too. He’s stuck in the middle.",
+   "哦，谈过。很多次了。这对他也不容易。他夹在中间。"
+  ],
+  [
+   2,
+   "I think you and your husband should see a family counselor. It’s easier to talk about this kind of thing with a neutral third person. It can help you understand each other’s feelings, and your mother-in-law’s.",
+   "我认为您和丈夫应该去见一位家庭咨询师。和中立的第三方谈这类事会容易些。这能帮助你们理解彼此的感受，还有您婆婆的感受。"
+  ],
+  [
+   1,
+   "Thank you.",
+   "谢谢。"
+  ],
+  [
+   0,
+   "Now let’s hear from Dr. Burke.",
+   "现在听听伯克博士的意见。"
+  ],
+  [
+   3,
+   "Gloria, I have a couple of ideas, but first, how big is your house?",
+   "格洛丽亚，我有几个想法，不过首先，您的房子有多大？"
+  ],
+  [
+   1,
+   "We’re lucky. It’s pretty big.",
+   "我们很幸运。房子挺大的。"
+  ],
+  [
+   3,
+   "Well then, here’s a suggestion. You could set up a little apartment for your mother-in-law, just a small kitchen, a bathroom and a bedroom. That way she can feel independent without being alone or lonely. Remember, it’s a big change for her, too. She needs something to do.",
+   "那么，我有个建议。您可以为婆婆布置一个小套间，只要一个小厨房、一个卫生间和一间卧室。这样她既能感到独立，又不会孤单寂寞。记住，这对她来说也是很大的改变。她需要有事可做。"
+  ],
+  [
+   1,
+   "Hmm. We could, but it’ll cost a fortune. I’m really in a bind. I don't know...",
+   "嗯。我们可以，但那得花一大笔钱。我真是左右为难。我不知道……"
+  ],
+  [
+   0,
+   "I’m sorry, we’ve got a lot of callers waiting. Gloria, you’ve got some good advice from our experts. I hope one of their suggestions works out.",
+   "抱歉，还有很多来电者在等。格洛丽亚，您从专家那里得到了一些很好的建议。我希望他们的某个建议行得通。"
+  ],
+  [
+   1,
+   "Thanks so much. I’ll try to smooth things over. I’ll talk to my husband as soon as he gets home tonight.",
+   "非常感谢。我会设法化解矛盾。今晚我丈夫一到家，我就跟他谈。"
+  ]
+ ],
+ "pts": [
+  [
+   "I’m fed up",
+   "我受够了"
+  ],
+  [
+   "smooth things over",
+   "设法化解矛盾"
+  ],
+  [
+   "having a hard time with",
+   "和……相处艰难"
+  ]
+ ],
+ "source": {
+  "no": 207,
+  "file": "oral-pls-21.doc",
+  "author": "何福胜",
+  "keywords": [
+   "speaking",
+   "discussion",
+   "problem",
+   "asking for advice",
+   "radio",
+   "talk show"
+  ]
+ },
+ "zh_status": "approved",
+ "keys": [
+  [
+   "having a hard time with",
+   "和……相处艰难"
+  ],
+  [
+   "stuck in the middle",
+   "夹在中间"
+  ],
+  [
+   "have a couple of ideas",
+   "有几个想法"
+  ],
+  [
+   "here’s a suggestion",
+   "我有个建议"
+  ],
+  [
+   "I’m fed up",
+   "我受够了"
+  ],
+  [
+   "smooth things over",
+   "设法化解矛盾"
+  ]
+ ],
+ "qa_flags": [
+  "dated-modernized",
+  "woven-528"
+ ],
+ "src528": [
+  367,
+  359,
+  372,
+  243
+ ]
+}

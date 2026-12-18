@@ -1,0 +1,104 @@
+{
+ "id": "n283",
+ "level": 3,
+ "topic": "A08",
+ "subtopic": "A8.1",
+ "format": "speech",
+ "title": "A Speech to Introduce a Speaker",
+ "zh": "介绍演讲嘉宾的致辞",
+ "names": [
+  "Speaker"
+ ],
+ "about": "This is a speech to introduce a speaker. It introduces the speaker’s education and qualifications before presenting him to the audience.",
+ "tip": "Read aloud once, then have learners repeat it sentence by sentence. Discuss the occasion and the audience.",
+ "lines": [
+  [
+   0,
+   "It is, indeed, a rare privilege for me to have the opportunity of introducing our guest speaker for this evening. Dr. Tardanico has been an active member of our state society for almost twenty years. He graduated from Palmer College of Chiropractic with the highest honors.",
+   "能有机会介绍今晚的演讲嘉宾，确实是我难得的荣幸。塔尔达尼科博士在我们州协会担任积极会员已近二十年。他以最优异的成绩毕业于帕尔默脊椎按摩学院。"
+  ],
+  [
+   0,
+   "He has served on many committees and has been elected to the four highest offices of the profession on our state society. He served in all these positions with great distinction and acclaim. His reputation as a brilliant practitioner and eloquent speaker has taken him throughout most of the United States lecturing and conducting seminars.",
+   "他在许多委员会任过职，并被选为我们州协会本行业的四个最高职务。他在所有这些职位上都表现出杰出的才能并受到赞誉。他作为杰出的从业者和雄辩的演说家的声誉，使他走遍了美国大部分地区，进行演讲和主持研讨会。"
+  ],
+  [
+   0,
+   "He has achieved a national reputation as a spokesman for the chiropractic profession and has appeared on many national radio and television talk programs. Last year he was the recipient of the “Chiropractor of the Year” award – a coveted honor since it represents the love, respect and admiration of the entire membership… his peers.",
+   "他作为脊椎按摩行业的发言人已享誉全国，并多次出现在许多全国性的广播和电视谈话节目中。去年他获得了“年度脊椎按摩师”奖——这是一项令人梦寐以求的荣誉，因为它代表了全体会员……他的同行们的爱戴、尊敬和钦佩。"
+  ],
+  [
+   0,
+   "Without further ado, it is a great personal honor to present to you our esteemed colleague and guest speaker this evening, Dr. Philip A. Tardanico.",
+   "闲话少叙，我深感荣幸，向各位介绍我们尊敬的同事、今晚的演讲嘉宾，菲利普·A·塔尔达尼科博士。"
+  ]
+ ],
+ "pts": [
+  [
+   "a rare privilege",
+   "难得的荣幸",
+   ""
+  ],
+  [
+   "a coveted honor",
+   "令人梦寐以求的荣誉",
+   ""
+  ],
+  [
+   "without further ado",
+   "不再多说；闲话少叙",
+   ""
+  ],
+  [
+   "Speech is the mirror of the soul.",
+   "言为心声",
+   "Publilius Syrus"
+  ]
+ ],
+ "source": {
+  "no": 283,
+  "file": "introduce.doc",
+  "author": "Albert J. Vasile & Harold K. Mintz",
+  "keywords": [
+   "speeches on special occasions",
+   "speech",
+   "speech of introduction"
+  ]
+ },
+ "zh_status": "approved",
+ "keys": [
+  [
+   "a rare privilege",
+   "难得的荣幸",
+   ""
+  ],
+  [
+   "with great distinction and acclaim",
+   "成绩卓著，备受赞誉",
+   ""
+  ],
+  [
+   "a coveted honor",
+   "令人梦寐以求的荣誉",
+   ""
+  ],
+  [
+   "without further ado",
+   "不再多说；闲话少叙",
+   ""
+  ],
+  [
+   "needs no introduction",
+   "无需介绍；众所周知",
+   ""
+  ],
+  [
+   "Speech is the mirror of the soul.",
+   "言为心声",
+   "Publilius Syrus"
+  ]
+ ],
+ "voice": "m",
+ "voice_note": "speaker gender not stated; guess m",
+ "para": true
+}

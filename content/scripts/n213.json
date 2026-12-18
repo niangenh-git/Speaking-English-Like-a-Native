@@ -1,0 +1,199 @@
+{
+ "id": "n213",
+ "level": 3,
+ "topic": "A04",
+ "subtopic": "A4.1",
+ "format": "discuss",
+ "title": "Television and the Internet",
+ "zh": "电视与互联网",
+ "names": [
+  "Bob",
+  "Zhang",
+  "Wu",
+  "Qian"
+ ],
+ "about": "Four students compare television and the internet: online shopping, live-stream selling, video doctor visits and two-way communication, and why the internet has more advantages over TV.",
+ "tip": "Play once with English hidden. Then role-play in pairs and swap roles.",
+ "lines": [
+  [
+   0,
+   "I’m amazed at how many students here do pretty much everything on their phones. When did you guys start using the internet?",
+   "我很惊讶这里有这么多学生几乎什么事都用手机做。你们是什么时候开始上网的？"
+  ],
+  [
+   1,
+   "I got my first smartphone in middle school, so I’ve never really known life without it. Now I can’t live without it.",
+   "我初中就有了第一部智能手机，所以我真的没经历过没有它的生活。现在我离不开它了。"
+  ],
+  [
+   0,
+   "How much do you shop online? Do you like it?",
+   "你网购得多吗？喜欢吗？"
+  ],
+  [
+   1,
+   "A lot, honestly. Most people here pay by scanning a QR code and order everything through apps. Do most Americans shop online?",
+   "说实话很多。这里大多数人扫码付款，什么东西都通过应用下单。大多数美国人也网购吗？"
+  ],
+  [
+   0,
+   "Yeah, plenty do. Online shopping is easy and fast. I hate shopping, but I have to do it, so having stuff delivered makes life easier.",
+   "是的，很多人都网购。网上购物又简单又快。我讨厌逛街，可又不得不买，所以送货上门让生活轻松多了。"
+  ],
+  [
+   2,
+   "It sounds like you hardly ever go into stores.",
+   "听起来你几乎不去商店。"
+  ],
+  [
+   0,
+   "Except the grocery store. Do you ever shop through live streams?",
+   "除了超市。你们看直播买东西吗？"
+  ],
+  [
+   3,
+   "All the time. My mom’s hooked. But to me, half of it is just ads in disguise.",
+   "一直都在看。我妈就上瘾了。但在我看来，有一半只是伪装起来的广告。"
+  ],
+  [
+   0,
+   "Some of it is, sure. And there are misleading ads and fake reviews online, too. You’ve got to be careful.",
+   "有些是，当然。网上也有误导性的广告和刷出来的好评。你得小心。"
+  ],
+  [
+   2,
+   "I read recently that doctors in different countries now consult on patients over video. That’s a real breakthrough!",
+   "我最近读到，不同国家的医生现在可以通过视频一起会诊病人。这真是个突破！"
+  ],
+  [
+   1,
+   "Yeah, I’ve had a video appointment with a doctor myself. It saved me a trip to the clinic. I remember one case where a girl’s life was saved thanks to doctors in China, the U.S. and Germany working together online.",
+   "是啊，我自己就做过视频问诊。省得我跑一趟诊所。我记得有一例，一个女孩因为中国、美国和德国的医生在网上共同努力而得救。"
+  ],
+  [
+   3,
+   "That’s something TV can’t do.",
+   "这是电视做不到的事。"
+  ],
+  [
+   0,
+   "In the U.S., you can book a virtual visit through an app and get a prescription sent straight to your pharmacy.",
+   "在美国，你可以通过应用预约线上问诊，处方直接发到你的药店。"
+  ],
+  [
+   3,
+   "Do you think a doctor can diagnose complicated symptoms without seeing the patient in person?",
+   "你认为医生不当面见病人，能诊断复杂的症状吗？"
+  ],
+  [
+   0,
+   "Not really. For anything serious, you still have to go in.",
+   "不太能。严重的情况还是得亲自去。"
+  ],
+  [
+   1,
+   "But for the flu, a cough or a rash, it’s really handy. Honestly, the pandemic was a blessing in disguise for video visits.",
+   "但对于流感、咳嗽或皮疹之类的小毛病，真的很方便。说实话，疫情对视频问诊来说算是因祸得福。"
+  ],
+  [
+   3,
+   "That’s because online chat works both ways. TV is a one-way street. Stations used to wait ages to get feedback from their audiences.",
+   "那是因为网上交流是双向的。电视是单行道。电视台过去要等很久才能得到观众的反馈。"
+  ],
+  [
+   2,
+   "These days shows do try, with on-screen hashtags, live polls and viewers’ comments read out on air. But I don’t think it’s as effective as chatting online.",
+   "如今节目也在努力，比如屏幕上打话题标签、做实时投票、在节目里读观众评论。但我觉得不如在线交流有效。"
+  ],
+  [
+   3,
+   "Honestly, I feel awkward watching a host read out viewers’ messages all night. It feels more like radio.",
+   "说实话，看着主持人整晚念观众留言，我觉得别扭。更像电台。"
+  ],
+  [
+   2,
+   "But that’s pretty much all TV can do. After all, the medium is the message. TV is a show. The internet is where people actually talk.",
+   "但电视几乎也只能这样了。毕竟媒介即讯息。电视是场表演。而互联网是人们真正交谈的地方。"
+  ],
+  [
+   0,
+   "And these days most of us watch TV over the internet anyway, on streaming apps.",
+   "而且如今我们大多数人看电视本来就是通过互联网，用流媒体应用。"
+  ],
+  [
+   1,
+   "True! So I guess the debate is kind of over.",
+   "没错！所以我想这场争论基本上已经结束了。"
+  ]
+ ],
+ "pts": [
+  [
+   "ads in disguise",
+   "伪装成内容的广告",
+   ""
+  ],
+  [
+   "a one-way street",
+   "单行道、单向的事",
+   ""
+  ],
+  [
+   "save someone a trip",
+   "省得某人跑一趟",
+   ""
+  ],
+  [
+   "The medium is the message.",
+   "媒介即讯息。",
+   "Marshall McLuhan"
+  ]
+ ],
+ "source": {
+  "no": 213,
+  "file": "oral-bsc-13.doc",
+  "author": "左焕琪",
+  "keywords": [
+   "oral English",
+   "conversation",
+   "television",
+   "internet",
+   "online"
+  ]
+ },
+ "zh_status": "approved",
+ "keys": [
+  [
+   "ads in disguise",
+   "伪装成内容的广告",
+   ""
+  ],
+  [
+   "a real breakthrough",
+   "真正的突破",
+   ""
+  ],
+  [
+   "a one-way street",
+   "单行道、单向的事",
+   ""
+  ],
+  [
+   "save someone a trip",
+   "省得某人跑一趟",
+   ""
+  ],
+  [
+   "The medium is the message.",
+   "媒介即讯息。",
+   "Marshall McLuhan"
+  ],
+  [
+   "a blessing in disguise",
+   "因祸得福、伪装的福气",
+   ""
+  ]
+ ],
+ "qa_flags": [
+  "rewritten"
+ ]
+}

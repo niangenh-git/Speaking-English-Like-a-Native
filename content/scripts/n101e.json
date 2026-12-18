@@ -1,0 +1,122 @@
+{
+ "id": "n101e",
+ "level": 1,
+ "topic": "T06",
+ "subtopic": "6.3",
+ "format": "conv",
+ "title": "Asking for Directions (5)",
+ "zh": "问路（5）",
+ "names": [
+  "A",
+  "B"
+ ],
+ "about": "There are five short dialogues for asking for and giving directions to a certain room.",
+ "tip": "Play once with English hidden. Then role-play in pairs and swap roles.",
+ "lines": [
+  [
+   0,
+   "Excuse me, may I bother you for a moment? Do you know where the print room is, please?",
+   "打扰一下，可以麻烦你一下吗？请问你知道打印室在哪里吗？"
+  ],
+  [
+   1,
+   "Yeah, take the elevator to the second floor. Walk straight along the corridor in front of you, and turn right at the end.",
+   "在，乘电梯到三楼。沿您面前的走廊一直走，到尽头右拐。"
+  ],
+  [
+   0,
+   "Right at the end. And then?",
+   "到尽头右拐。然后呢？"
+  ],
+  [
+   1,
+   "It's the last door on the right, just before the stairs.",
+   "右边最后一扇门，就在楼梯前面。"
+  ],
+  [
+   0,
+   "Mm, just before the stairs. Is it open to everyone, or do I need a key card?",
+   "嗯，就在楼梯前面。是对所有人开放的，还是需要门禁卡？"
+  ],
+  [
+   1,
+   "You'll need your key card to get in. Just tap it on the reader.",
+   "进去要用门禁卡。在读卡器上贴一下就行。"
+  ],
+  [
+   0,
+   "Oh, that makes sense. Good to know. Thanks very much.",
+   "哦，有道理。知道了真好。非常感谢。"
+  ],
+  [
+   1,
+   "It's nothing.",
+   "没什么。"
+  ]
+ ],
+ "pts": [
+  [
+   "may I bother you for a moment?",
+   "打扰一下可以吗？"
+  ],
+  [
+   "key card",
+   "门禁卡"
+  ],
+  [
+   "tap it on the reader",
+   "在读卡器上刷一下"
+  ],
+  [
+   "It's nothing.",
+   "没什么。"
+  ]
+ ],
+ "source": {
+  "no": 101,
+  "file": "direction.doc",
+  "author": "严诚忠、朱妙南 编",
+  "keywords": [
+   "speaking",
+   "asking for directions",
+   "dialogue"
+  ]
+ },
+ "zh_status": "approved",
+ "keys": [
+  [
+   "may I bother you for a moment?",
+   "打扰一下可以吗？"
+  ],
+  [
+   "take the elevator to the second floor",
+   "乘电梯到二楼"
+  ],
+  [
+   "just before the stairs",
+   "就在楼梯前面"
+  ],
+  [
+   "key card",
+   "门禁卡"
+  ],
+  [
+   "tap it on the reader",
+   "在读卡器上刷一下"
+  ],
+  [
+   "It's nothing.",
+   "没什么。"
+  ]
+ ],
+ "qa_flags": [
+  "rewritten",
+  "dated-modernized",
+  "woven-528"
+ ],
+ "src528": [
+  468,
+  292,
+  100
+ ]
+}

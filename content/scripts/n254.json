@@ -1,0 +1,162 @@
+{
+ "id": "n254",
+ "level": 1,
+ "topic": "T15",
+ "subtopic": "15.1",
+ "format": "conv",
+ "title": "You Saw the Man out of the Bank?",
+ "zh": "你看到那个人从银行出来了？",
+ "names": [
+  "Police officer",
+  "Woman"
+ ],
+ "about": "A police officer is asking a woman about the looks of a man who’s a criminal suspect. The man has wavy hair, a large long nose, thin lips, wears glasses, and is clean-shaven.",
+ "tip": "Play once with English hidden. Then role-play in pairs and swap roles.",
+ "lines": [
+  [
+   0,
+   "Now, ma’am, you saw this man as he came out of the bank, is that right?",
+   "好，女士，那个人从银行出来时您看见他了，对吗？"
+  ],
+  [
+   1,
+   "Yes, that’s right. But he got into a car right away, so I didn’t see him very well.",
+   "是的，没错。不过他马上就上了一辆车，所以我没看清楚。"
+  ],
+  [
+   0,
+   "Okay, let’s see if you can describe him. No rush. What sort of hair did he have?",
+   "好，我们看看你能不能描述一下他。不用急。他是什么样的头发？"
+  ],
+  [
+   1,
+   "Um, it was quite long, I think, and dark brown in color.",
+   "嗯，相当长，我想，深棕色的。"
+  ],
+  [
+   0,
+   "Don’t worry about the color, ma’am. This long hair – was it straight or wavy?",
+   "别担心颜色，女士。这长头发——是直的还是卷的？"
+  ],
+  [
+   1,
+   "Hmm, wavy, I think.",
+   "嗯，卷的，我想。"
+  ],
+  [
+   0,
+   "Good. What about his eyes? Did you notice anything about his eyes? Were they wide or …?",
+   "好。他的眼睛呢？您注意到他的眼睛有什么特点吗？是大眼睛还是……？"
+  ],
+  [
+   1,
+   "I really don’t know. I don’t think I looked at his eyes.",
+   "我真不知道。我想我没看他的眼睛。"
+  ],
+  [
+   0,
+   "Okay, never mind. What about his nose? Did he have a large nose?",
+   "好吧，没关系。他的鼻子呢？他的鼻子大吗？"
+  ],
+  [
+   1,
+   "Quite large. Well, it was long rather than large. Long and thin.",
+   "相当大。嗯，是长而不是大。又长又细。"
+  ],
+  [
+   0,
+   "Good. And his mouth. Did you notice his mouth?",
+   "好。他的嘴呢？您注意到他的嘴了吗？"
+  ],
+  [
+   1,
+   "Oh yes, I did. He had very thin lips, not a nice mouth at all. Oh, and I’ve just remembered – he was wearing glasses.",
+   "哦，我注意到了。他嘴唇很薄，嘴型一点也不好看。哦，我刚想起来——他戴着眼镜。"
+  ],
+  [
+   0,
+   "Glasses? That’s helpful. We’re getting somewhere. Now finally, what about his chin? He didn’t have a beard, did he?",
+   "眼镜？这很有帮助。我们有进展了。最后，他的下巴呢？他没有胡子吧？"
+  ],
+  [
+   1,
+   "No, he was clean-shaven. And he had a dimpled chin.",
+   "没有，他把胡子刮得很干净。而且他的下巴有个酒窝。"
+  ],
+  [
+   0,
+   "Dimpled?",
+   "酒窝？"
+  ],
+  [
+   1,
+   "Yes, you know, with a little dent in it, like Henry Cavill. I’m quite sure about it.",
+   "是的，您知道，下巴上有个小凹陷，像亨利·卡维尔那样。我很确定。"
+  ],
+  [
+   0,
+   "Okay, thank you, ma’am. You’ve been very helpful.",
+   "好的，谢谢您，女士。您帮了大忙。"
+  ],
+  [
+   1,
+   "Not at all. I hope you catch him.",
+   "别客气。希望你们抓住他。"
+  ]
+ ],
+ "pts": [
+  [
+   "Don’t worry about",
+   "别担心……"
+  ],
+  [
+   "never mind",
+   "没关系；算了"
+  ],
+  [
+   "let’s see if you can describe him",
+   "看看你能否描述一下他"
+  ]
+ ],
+ "source": {
+  "no": 254,
+  "file": "manbank.doc",
+  "author": "齐伟钧 主编",
+  "keywords": [
+   "describing a person",
+   "dialogue"
+  ]
+ },
+ "zh_status": "approved",
+ "keys": [
+  [
+   "let’s see if you can describe him",
+   "看看你能否描述一下他"
+  ],
+  [
+   "What sort of",
+   "什么样的"
+  ],
+  [
+   "Don’t worry about",
+   "别担心……"
+  ],
+  [
+   "never mind",
+   "没关系；算了"
+  ],
+  [
+   "I’ve just remembered",
+   "我刚想起来"
+  ],
+  [
+   "I’m quite sure about it",
+   "我很确定"
+  ]
+ ],
+ "qa_flags": [
+  "dated-modernized",
+  "woven-528"
+ ],
+ "src528": []
+}

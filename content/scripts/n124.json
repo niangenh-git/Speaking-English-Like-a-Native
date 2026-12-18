@@ -1,0 +1,155 @@
+{
+ "id": "n124",
+ "level": 1,
+ "topic": "T07",
+ "subtopic": "7.1",
+ "format": "conv",
+ "title": "Talking About Job-Hunting",
+ "zh": "谈找工作",
+ "names": [
+  "Benny",
+  "Helen",
+  "Daniel"
+ ],
+ "about": "Benny is about to graduate, and most of his classmates already have jobs. He hasn't found one yet and is worried. His friends Helen and Daniel try to cheer him up.",
+ "tip": "Play once with English hidden. Then role-play in pairs and swap roles.",
+ "lines": [
+  [
+   1,
+   "Hey, Benny! How's it going?",
+   "嘿，本尼！最近怎么样？"
+  ],
+  [
+   0,
+   "Hey, Helen. Hi, Daniel. Uh, not great, to be honest. I'm under a lot of pressure.",
+   "嘿，海伦。你好，丹尼尔。呃，不太好，说实话。我压力很大。"
+  ],
+  [
+   2,
+   "What's wrong? I heard most of our classmates already have jobs lined up.",
+   "怎么了？我听说我们大多数同学都已经找到工作了。"
+  ],
+  [
+   0,
+   "I know. That's the problem. I've sent out about fifty applications online, and I've only had two interviews.",
+   "我知道。问题就在这儿。我在网上投了大约五十份申请，只有两次面试。"
+  ],
+  [
+   1,
+   "Did they give you any feedback?",
+   "他们给你反馈了吗？"
+  ],
+  [
+   0,
+   "Not really. Most companies never even write back. They just ghost you.",
+   "没有。大多数公司根本不回复。他们直接对你已读不回。"
+  ],
+  [
+   2,
+   "Hmm, that's rough. Have you talked to the career center?",
+   "嗯，真够难的。你和就业指导中心聊过吗？"
+  ],
+  [
+   0,
+   "Yes, and they gave me some tips. They said I should network more and update my résumé.",
+   "找过，他们给了我一些建议。他们说我应该多拓展人脉，更新简历。"
+  ],
+  [
+   1,
+   "That's a good idea. My cousin got her job through a friend of a friend. It's all about who you know sometimes.",
+   "这个主意不错。我表姐的工作就是通过朋友的朋友找到的。有时候就看你认识谁。"
+  ],
+  [
+   2,
+   "Yeah. Why don't you message some alumni on LinkedIn? Lots of people are happy to help.",
+   "是啊。你为什么不在领英上给一些校友发消息呢？很多人都乐意帮忙。"
+  ],
+  [
+   0,
+   "You've got a point there. I'll try that tonight.",
+   "你说得挺有道理。我今晚就试试。"
+  ],
+  [
+   1,
+   "Don't stress out about it, Benny. You're smart and hardworking. Something will come up. Everything will be fine.",
+   "别为这事太焦虑，本尼。你聪明又勤奋。总会有机会的。一切都会好的。"
+  ],
+  [
+   2,
+   "Hang in there. Keep your chin up!",
+   "坚持住。打起精神来！"
+  ],
+  [
+   0,
+   "Thanks, guys. I really needed to hear that.",
+   "谢谢你们。我真的需要听到这些话。"
+  ]
+ ],
+ "pts": [
+  [
+   "lined up",
+   "已经安排好"
+  ],
+  [
+   "They just ghost you.",
+   "他们干脆不理你。"
+  ],
+  [
+   "It's all about who you know",
+   "关键看你认识谁"
+  ],
+  [
+   "stress out about",
+   "为……焦虑"
+  ]
+ ],
+ "source": {
+  "no": 124,
+  "file": "syz53.doc",
+  "author": "（未注明）",
+  "keywords": [
+   "oral English",
+   "dialogue",
+   "comfort",
+   "job",
+   "graduate"
+  ]
+ },
+ "zh_status": "approved",
+ "keys": [
+  [
+   "lined up",
+   "已经安排好"
+  ],
+  [
+   "They just ghost you.",
+   "他们干脆不理你。"
+  ],
+  [
+   "It's all about who you know",
+   "关键看你认识谁"
+  ],
+  [
+   "stress out about",
+   "为……焦虑"
+  ],
+  [
+   "Hang in there.",
+   "坚持住。"
+  ],
+  [
+   "Keep your chin up!",
+   "打起精神来！"
+  ]
+ ],
+ "qa_flags": [
+  "rewritten",
+  "woven-528"
+ ],
+ "src528": [
+  71,
+  394,
+  156,
+  492
+ ]
+}

@@ -1,0 +1,145 @@
+{
+ "id": "L3-A18.1-2",
+ "level": 3,
+ "topic": "A18",
+ "subtopic": "A18.1",
+ "format": "discuss",
+ "title": "Is Our Benchmark Telling the Truth?",
+ "zh": "我们的基准测试可信吗？",
+ "names": [
+  "Dr. Aisha Khan",
+  "Principal Engineer Moss",
+  "Leo",
+  "Dr. Sato"
+ ],
+ "about": "Dr. Khan defends the evaluation of a new language-model summarizer before reviewers who suspect data contamination and cherry-picked results.",
+ "tip": "Use hedged but precise claims such as 'the evidence suggests' and 'within the error bars'. Practice stating a limitation before the reviewer finds it.",
+ "lines": [
+  [
+   0,
+   "Thanks for having me. I'll make three claims, and I'll tell you how confident I am in each. Claim one: our summarizer beats the baseline on our benchmark. High confidence. Claim two: that gain transfers to real documents. Medium confidence. Claim three: it's safe to deploy for legal summaries. I'm not claiming that.",
+   "谢谢邀请。我会提出三个论断，并告诉你们我对每个有多大把握。论断一：我们的摘要模型在自己的基准上胜过基线，把握很高。论断二：这个增益能迁移到真实文档上，把握中等。论断三：它可以安全部署于法律摘要，这点我不主张。"
+  ],
+  [
+   1,
+   "Start with claim one. Your gain is two-point-one ROUGE points. How did you pick the test set?",
+   "从论断一开始。你的提升是两点一个 ROUGE 分。测试集是怎么选的？"
+  ],
+  [
+   0,
+   "Two thousand documents, sampled randomly from a pool of forty thousand, with the seed fixed in advance. We ran five seeds. The gain ranged from one-point-six to two-point-six, so I'd report it as about two points, give or take half a point.",
+   "两千份文档，从四万份的池子中随机抽取，种子提前固定。我们跑了五个种子。提升在一点六到二点六之间，所以我会说约两点，上下浮动半点。"
+  ],
+  [
+   2,
+   "Sorry to jump in. Do ROUGE scores even correlate with what readers think is a good summary? In my experience they don't, beyond a certain point.",
+   "抱歉插一句。ROUGE 分数真的和读者认为的好摘要相关吗？据我的经验，超过某个点就不相关了。"
+  ],
+  [
+   0,
+   "That's the weakest link in claim one, and you're right to push. We ran a human evaluation on two hundred summaries. Raters preferred ours in fifty-eight percent of comparisons, but the interval runs from fifty-one to sixty-five, so it's a modest preference, not a landslide.",
+   "这是论断一里最薄弱的一环，你追问得对。我们对两百份摘要做了人工评估。评审在百分之五十八的比较中偏好我们的，但区间是五十一到六十五，所以这是适度的偏好，不是压倒性的。"
+  ],
+  [
+   1,
+   "Now contamination. Your model was trained on web data. Could the test documents have leaked into training?",
+   "现在说数据污染。你的模型是用网页数据训练的。测试文档有没有可能泄露进了训练集？"
+  ],
+  [
+   0,
+   "We checked for exact and near-duplicate matches, and we found about three percent overlap. When I remove those documents, the gain drops by point three. So contamination explains a small part of the effect, not all of it.",
+   "我们检查了完全重复和近似重复，发现约百分之三的重叠。把这些文档去掉后，提升下降了零点三。所以污染只解释了效果的一小部分，不是全部。"
+  ],
+  [
+   3,
+   "On claim two, transfer. Your benchmark is news articles. What about meeting transcripts, where speakers interrupt each other?",
+   "论断二，迁移。你们的基准是新闻文章。那么会议记录呢？在那里人们会互相打断。"
+  ],
+  [
+   0,
+   "We tried fifty transcripts as a pilot. The gain shrank to about one point and the interval includes zero. So honestly, I can't claim transfer to that format yet. The evidence suggests it, but it doesn't establish it.",
+   "我们用五十份会议记录做了试点。提升缩到约一点，而且区间包含零。所以说实话，我还不能主张它能迁移到那种格式。证据暗示如此，但不足以证明。"
+  ],
+  [
+   1,
+   "And failure modes? Where does it go wrong?",
+   "那失效模式呢？它在哪里会出错？"
+  ],
+  [
+   0,
+   "Two patterns. It sometimes merges two people's statements into one, and it sometimes drops numbers. In a sample of three hundred, about six percent of summaries had a wrong number. For finance or law, that rate is unacceptable.",
+   "有两种模式。它有时会把两个人的话合成一个，有时会丢掉数字。在三百份样本中，约百分之六的摘要有数字错误。对金融或法律来说，这个比率不可接受。"
+  ],
+  [
+   2,
+   "So what do you recommend?",
+   "那你的建议是什么？"
+  ],
+  [
+   0,
+   "Ship it for low-stakes news digests, with a flag on any summary containing numbers. Hold the legal use case until the number error is below one percent. I'd also like the group to adopt the contamination check as a standard step.",
+   "在低风险的新闻摘要上线，并对含数字的摘要加标记。法律用途要等数字错误率低于百分之一再说。我也希望团队把污染检查作为标准步骤。"
+  ],
+  [
+   1,
+   "Agreed on all three. Write it up.",
+   "三点我都同意。写出来吧。"
+  ]
+ ],
+ "pts": [
+  [
+   "give or take half a point",
+   "上下浮动半个点",
+   ""
+  ],
+  [
+   "the weakest link",
+   "最薄弱的一环",
+   ""
+  ],
+  [
+   "you're right to push",
+   "你追问得对",
+   ""
+  ]
+ ],
+ "source": {
+  "no": null,
+  "file": "Claude AI original",
+  "author": "Claude AI",
+  "keywords": [
+   "benchmark validity",
+   "uncertainty",
+   "contamination",
+   "model evaluation"
+  ]
+ },
+ "zh_status": "approved",
+ "keys": [
+  [
+   "give or take half a point",
+   "上下浮动半个点",
+   ""
+  ],
+  [
+   "you're right to push",
+   "你追问得对",
+   ""
+  ],
+  [
+   "the weakest link",
+   "最薄弱的一环",
+   ""
+  ],
+  [
+   "a modest preference, not a landslide",
+   "小幅偏好，而非压倒性优势",
+   ""
+  ],
+  [
+   "leaked into training",
+   "泄露进了训练数据",
+   ""
+  ]
+ ]
+}

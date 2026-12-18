@@ -1,0 +1,130 @@
+{
+ "id": "L1-5.2-1",
+ "level": 1,
+ "topic": "T05",
+ "subtopic": "5.2",
+ "format": "conv",
+ "title": "Moving Day",
+ "zh": "搬家日",
+ "names": [
+  "Lily",
+  "Jake"
+ ],
+ "about": "A woman and her friend are carrying boxes into her new apartment on moving day.",
+ "tip": "Learn simple moving words: box, truck, heavy, carry, and unpack. Say them out loud while you act them out.",
+ "lines": [
+  [
+   0,
+   "Thanks for helping me move, Jake. I really appreciate it.",
+   "谢谢你帮我搬家，杰克。我真的很感激。"
+  ],
+  [
+   1,
+   "Glad to help, Lily. Where do these boxes go?",
+   "乐意帮忙，莉莉。这些箱子放哪？"
+  ],
+  [
+   0,
+   "The kitchen boxes go in the kitchen. The books go in the bedroom.",
+   "厨房的箱子放厨房。书放卧室。"
+  ],
+  [
+   1,
+   "Okay. Wow, this one is heavy. What's in it?",
+   "好。哇，这个好重。里面是什么？"
+  ],
+  [
+   0,
+   "Oh, that's my books. I have too many!",
+   "哦，那是我的书。我书太多了！"
+  ],
+  [
+   1,
+   "Ha! I can see that. Um, should I put the sofa near the window?",
+   "哈！看得出来。呃，我把沙发放在窗户旁边好吗？"
+  ],
+  [
+   0,
+   "Yes, please. That's a good spot.",
+   "好的，麻烦了。那个位置不错。"
+  ],
+  [
+   1,
+   "Where is the TV? Is it still in the truck?",
+   "电视在哪儿？还在卡车上吗？"
+  ],
+  [
+   0,
+   "Yes. Let's carry it up together. It's too big for one person. Shake a leg, or we'll be here all night.",
+   "对。我们一起把它搬上去，一个人搬太大了。快点，不然我们要搬到半夜。"
+  ],
+  [
+   1,
+   "Good idea. After this, let's get pizza or tacos. I'm hungry!",
+   "好主意。忙完我们去吃披萨或者玉米卷吧。我饿了！"
+  ],
+  [
+   0,
+   "You choose. My treat! You deserve it.",
+   "你来选。我请客！你值得。"
+  ]
+ ],
+ "pts": [
+  [
+   "Shake a leg",
+   "快点"
+  ],
+  [
+   "My treat!",
+   "我请客！"
+  ],
+  [
+   "You deserve it.",
+   "你应得的。"
+  ]
+ ],
+ "source": {
+  "no": null,
+  "file": "Claude AI original",
+  "author": "Claude AI",
+  "keywords": [
+   "moving",
+   "boxes",
+   "apartment",
+   "help"
+  ]
+ },
+ "zh_status": "approved",
+ "keys": [
+  [
+   "Where do these boxes go?",
+   "这些箱子放哪儿？"
+  ],
+  [
+   "Shake a leg",
+   "快点"
+  ],
+  [
+   "My treat!",
+   "我请客！"
+  ],
+  [
+   "You deserve it.",
+   "你应得的。"
+  ],
+  [
+   "too big for one person",
+   "一个人搬太大"
+  ],
+  [
+   "carry it up together",
+   "一起搬上去"
+  ]
+ ],
+ "src528": [
+  335
+ ],
+ "qa_flags": [
+  "woven-528"
+ ]
+}

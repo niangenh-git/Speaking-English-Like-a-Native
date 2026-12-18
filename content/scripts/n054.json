@@ -1,0 +1,161 @@
+{
+ "id": "n054",
+ "level": 1,
+ "topic": "T04",
+ "subtopic": "4.1",
+ "format": "conv",
+ "title": "Going Shopping",
+ "zh": "去购物",
+ "names": [
+  "Mr. Green",
+  "Mrs. Green",
+  "Xiao Yang"
+ ],
+ "about": "A foreign couple is shopping in a department store. A friend, Xiao Yang, goes with them as they pick out vases and jade brooches.",
+ "tip": "Play once with English hidden. Then role-play in pairs and swap roles.",
+ "lines": [
+  [
+   0,
+   "Oh, look at those vases over there. They're lovely. Don't you think so, dear?",
+   "哦，看那边那些花瓶。真漂亮。你不觉得吗，亲爱的？"
+  ],
+  [
+   1,
+   "Yes, I do. I think they're beautiful.",
+   "是的，我也觉得。我觉得很美。"
+  ],
+  [
+   0,
+   "(to the shop assistant) How much are those cloisonné vases? (The shop assistant tells him the price.) That's rather expensive, isn't it?",
+   "（对店员）那些景泰蓝花瓶多少钱？（店员告诉了他价格。）这相当贵，不是吗？"
+  ],
+  [
+   1,
+   "Do you think so? I think it's a reasonable price. What do you think, Xiao Yang?",
+   "你这么认为吗？我觉得价钱合理，不太贵。你觉得呢，小杨？"
+  ],
+  [
+   2,
+   "I’m not very familiar with prices for such things, but it seems fairly reasonable to me.",
+   "我对这类东西的价格不太熟悉，不过我觉得挺合理的。"
+  ],
+  [
+   0,
+   "Then we'll take two of those vases. The blue ones. I think they'll look great in our living room. (Mr. Green pays by card.)",
+   "那我们就买两个花瓶。蓝色的。我觉得放在我们客厅里会很好看。（格林先生刷卡付款。）"
+  ],
+  [
+   1,
+   "I'd like to have a look at the brooches, rings and bracelets. Where are they? Do you know, Xiao Yang?",
+   "我想看看胸针、戒指和手镯。在哪儿呢？你知道吗，小杨？"
+  ],
+  [
+   2,
+   "I think they are on the third floor. Shall we go there now?",
+   "我想在三楼。我们现在去吗？"
+  ],
+  [
+   0,
+   "Yes, let's go. (On the third floor)",
+   "好，我们走吧。（在三楼）"
+  ],
+  [
+   0,
+   "Wow, they have such a wide selection! What do you think of this ring?",
+   "哇，他们的品种好多啊！你觉得这枚戒指怎么样？"
+  ],
+  [
+   1,
+   "How exquisite! And so rich in colour! This is beyond compare. But I'm afraid I can't afford it. It's too high-end. Let's look at something cheaper. Look at these brooches. Aren't they pretty?",
+   "多精致啊！色彩又那么丰富！这是无与伦比的。但恐怕我负担不起，太高档了。我们看看便宜点的吧。看这些胸针，是不是很漂亮？"
+  ],
+  [
+   2,
+   "What do you think of these jade brooches, Mrs. Green? Look, this one is in the shape of a lamb and this one is a phoenix. Oh, and this one is a little tiger!",
+   "格林太太，您觉得这些玉胸针怎么样？看，这个是小羊的形状，这个是凤凰。哦，这个是只小老虎！"
+  ],
+  [
+   1,
+   "I think I'll take these three. One for our daughter, and the rest will come in handy as gifts. I'm not sure I really like the jade tiger, though.",
+   "我想我就要这三个。一个给我们女儿，其余的送人正好用得上。不过我不太确定是否真的喜欢这只玉老虎。"
+  ],
+  [
+   0,
+   "Then what about this sleeping cat?",
+   "那这只睡觉的猫怎么样？"
+  ],
+  [
+   1,
+   "Yes. I prefer that one.",
+   "好的。我更喜欢那个。"
+  ]
+ ],
+ "pts": [
+  [
+   "a wide selection",
+   "品种繁多"
+  ],
+  [
+   "too high-end",
+   "太高档了"
+  ],
+  [
+   "I can't afford it.",
+   "我负担不起。"
+  ],
+  [
+   "This is beyond compare.",
+   "这是无与伦比的。"
+  ]
+ ],
+ "source": {
+  "no": 54,
+  "file": "syz27.doc",
+  "author": "（未注明）",
+  "keywords": [
+   "oral English",
+   "dialogue",
+   "shopping",
+   "department store",
+   "giving advice",
+   "reasonable",
+   "price",
+   "variety"
+  ]
+ },
+ "zh_status": "approved",
+ "keys": [
+  [
+   "That's rather expensive, isn't it?",
+   "这相当贵，不是吗？"
+  ],
+  [
+   "a wide selection",
+   "品种繁多"
+  ],
+  [
+   "too high-end",
+   "太高档了"
+  ],
+  [
+   "I can't afford it.",
+   "我负担不起。"
+  ],
+  [
+   "This is beyond compare.",
+   "这是无与伦比的。"
+  ],
+  [
+   "come in handy",
+   "派得上用场"
+  ]
+ ],
+ "src528": [
+  182,
+  181,
+  365
+ ],
+ "qa_flags": [
+  "woven-528"
+ ]
+}

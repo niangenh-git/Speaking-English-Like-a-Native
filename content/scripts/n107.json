@@ -1,0 +1,153 @@
+{
+ "id": "n107",
+ "level": 2,
+ "topic": "T06",
+ "subtopic": "6.3",
+ "format": "interview",
+ "title": "Interview on Traffic Control",
+ "zh": "关于交通管制的采访",
+ "names": [
+  "Professor McLaren",
+  "Susan Grey"
+ ],
+ "about": "Susan Grey is a journalist from a local newspaper. She is now interviewing Professor McLaren on his view toward heavy traffic.",
+ "tip": "Play once with English hidden. Then role-play in pairs and swap roles.",
+ "lines": [
+  [
+   0,
+   "Pleased to meet you, Susan. Come on in.",
+   "很高兴见到你，苏珊。请进。"
+  ],
+  [
+   1,
+   "Thanks for seeing me, Professor McLaren. Do you mind if I record this and ask a few questions?",
+   "谢谢您抽空见我，麦克拉伦教授。您介意我录音并问几个问题吗？"
+  ],
+  [
+   0,
+   "Not at all. Fire away.",
+   "一点也不介意。请问吧。"
+  ],
+  [
+   1,
+   "So, traffic in town has gotten really heavy lately. Wouldn't it make sense to just ban cars from the town centre altogether?",
+   "城里的交通最近真的很拥堵。干脆完全禁止车辆进入市中心，不是更合理吗？"
+  ],
+  [
+   0,
+   "Uh, no, I don't think so. Frankly, that would hurt the local shops and make life really hard for people who can't walk far.",
+   "呃，不，我不这么认为。坦率地说，那会伤害本地商店，也会让走不远的人日子很难过。"
+  ],
+  [
+   1,
+   "What about the big delivery trucks that keep clogging up the high street? What should the council do about those?",
+   "那些总是堵在主街上的大型送货卡车呢？市政府应该怎么办？"
+  ],
+  [
+   0,
+   "Well, bear in mind that we already have weight limits on the roads in town. And deliveries now have to happen early in the morning.",
+   "嗯，别忘了我们已经对城里的道路实行了限重。而且现在送货必须在清晨进行。"
+  ],
+  [
+   1,
+   "Yes, but wouldn't it be even smarter to keep the heavy trucks out of the centre altogether and use smaller electric vans?",
+   "是的，但干脆不让重型卡车进市中心，改用较小的电动货车，不是更明智吗？"
+  ],
+  [
+   0,
+   "Mm, it would, and it seems to me the government could help us here by funding a bypass. That way, we could re-route most of the through traffic around the town.",
+   "嗯，会的，而且我觉得政府可以出资修一条绕城公路来帮我们。这样，大部分过境车辆就可以绕城而行了。"
+  ],
+  [
+   1,
+   "And would a bypass really solve it?",
+   "那修一条绕城公路真能解决问题吗？"
+  ],
+  [
+   0,
+   "Hmm. Hoping a bypass fixes everything would be wishful thinking, but it would certainly help.",
+   "嗯。指望一条绕城路解决一切是一厢情愿的想法，但它肯定会有帮助。"
+  ],
+  [
+   1,
+   "And what about public transport? Would more buses and cycle lanes make a difference?",
+   "那公共交通呢？增加公交和自行车道会有帮助吗？"
+  ],
+  [
+   0,
+   "Definitely. If people have a reliable alternative, plenty of them will leave the car at home. It's all about giving people a real choice.",
+   "当然。如果人们有可靠的替代方式，很多人会把车留在家里。关键在于给人们真正的选择。"
+  ],
+  [
+   1,
+   "So it really comes down to choice, not bans. Thank you, Professor McLaren. This has been really helpful.",
+   "这么说关键在于选择，而不是禁令。谢谢您，麦克拉伦教授。这次采访很有帮助。"
+  ],
+  [
+   0,
+   "You've hit the nail on the head. My pleasure. Happy to help.",
+   "你说到点子上了。不客气，很乐意帮忙。"
+  ]
+ ],
+ "pts": [
+  [
+   "Fire away.",
+   "尽管问吧。"
+  ],
+  [
+   "bear in mind",
+   "记住；考虑到"
+  ],
+  [
+   "It's all about",
+   "关键在于"
+  ]
+ ],
+ "source": {
+  "no": 107,
+  "file": "syz30.doc",
+  "author": "（未注明）",
+  "keywords": [
+   "oral English",
+   "interview",
+   "journalist",
+   "traffic"
+  ]
+ },
+ "zh_status": "approved",
+ "keys": [
+  [
+   "Fire away.",
+   "尽管问吧。"
+  ],
+  [
+   "bear in mind",
+   "记住；考虑到"
+  ],
+  [
+   "clogging up",
+   "堵塞"
+  ],
+  [
+   "make a difference",
+   "起作用"
+  ],
+  [
+   "It's all about",
+   "关键在于"
+  ],
+  [
+   "wishful thinking",
+   "一厢情愿的想法"
+  ]
+ ],
+ "qa_flags": [
+  "rewritten",
+  "dated-modernized",
+  "woven-528"
+ ],
+ "src528": [
+  357,
+  351
+ ]
+}

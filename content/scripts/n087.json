@@ -1,0 +1,162 @@
+{
+ "id": "n087",
+ "level": 1,
+ "topic": "T05",
+ "subtopic": "5.3",
+ "format": "conv",
+ "title": "A New Neighbor",
+ "zh": "新邻居",
+ "names": [
+  "Betty",
+  "Julie",
+  "Male Voice"
+ ],
+ "about": "Mr. Murphy is a new neighbor of Mrs. Henderson. He calls to ask about the neighborhood, such as which day the bins go out, where to find a good corner shop and where the police station is. Mrs. Henderson is kind and invites him to tea.",
+ "tip": "Play once with English hidden. Then role-play in pairs and swap roles.",
+ "lines": [
+  [
+   0,
+   "Mum, your phone's ringing. It's a number we don't know. Can I answer it?",
+   "妈妈，你的手机响了。是个我们不认识的号码。我能接吗？"
+  ],
+  [
+   1,
+   "Go on, then. But answer politely.",
+   "好吧，接吧。不过要礼貌地接。"
+  ],
+  [
+   0,
+   "(excited) Hello. This is Betty.",
+   "（兴奋地）喂，我是贝蒂。"
+  ],
+  [
+   2,
+   "Uh... good evening. Is this Mrs. Henderson's number?",
+   "呃……晚上好。这是亨德森太太的号码吗？"
+  ],
+  [
+   0,
+   "Yes, it is. Would you like to talk to my mother?",
+   "是的。您想找我妈妈吗？"
+  ],
+  [
+   2,
+   "Well... yes, I'd like to talk to Mrs. Henderson, please.",
+   "嗯……是的，请让亨德森太太接电话。"
+  ],
+  [
+   0,
+   "Just a moment. I'll get her.",
+   "请稍等。我去叫她。"
+  ],
+  [
+   1,
+   "Mrs. Henderson speaking. Who's calling, please?",
+   "我是亨德森太太。请问哪位？"
+  ],
+  [
+   2,
+   "This is Brian Murphy, Mrs. Henderson. I'm your new neighbor. I moved in yesterday.",
+   "亨德森太太，我是布莱恩·墨菲。我是您的新邻居，昨天刚搬来。"
+  ],
+  [
+   1,
+   "Oh, good evening, Mr. Murphy. Welcome to Oak Lane. Can we give you any help?",
+   "哦，晚上好，墨菲先生。欢迎来到橡树巷。有什么需要我们帮忙的吗？"
+  ],
+  [
+   2,
+   "Sorry to bother you, Mrs. Henderson, but I'd like to ask you some questions. I won't take much time.",
+   "打扰了，亨德森太太，我想问您几个问题。不会花您很多时间。"
+  ],
+  [
+   1,
+   "I'm never too busy to help a neighbor, Mr. Murphy. No need to rush. What would you like to know?",
+   "我再忙也乐意帮邻居的忙，墨菲先生。不用急。你想了解什么？"
+  ],
+  [
+   2,
+   "Um, first, which day do the bins go out? And when does the recycling get collected? Is there a good corner shop around here? (pause) Oh, yes... where's the nearest police station?",
+   "嗯，首先，垃圾桶哪天放出去？回收物什么时候收？这附近有好的街角小店吗？（停顿）哦，对了……最近的警察局在哪里？"
+  ],
+  [
+   1,
+   "My goodness, Mr. Murphy. You have got a lot of questions. Look, I have an idea. Why don't you come over for tea tomorrow afternoon? Then we can meet you and answer all your questions.",
+   "天哪，墨菲先生，您问题可真多。这样吧，我有个主意。您明天下午过来喝茶怎么样？这样我们就可以见见您，也能回答您所有的问题。"
+  ],
+  [
+   2,
+   "That's very kind of you, Mrs. Henderson. What time shall I come?",
+   "您真是太好了，亨德森太太。我什么时候去合适？"
+  ],
+  [
+   1,
+   "It's my pleasure. Any time after 3 o'clock. We look forward to meeting you. Bye for now.",
+   "这是我的荣幸。下午3点以后随时来。我们期待见到您。回头见。"
+  ],
+  [
+   2,
+   "Bye, Mrs. Henderson. See you tomorrow.",
+   "再见，亨德森太太。明天见。"
+  ]
+ ],
+ "pts": [
+  [
+   "Go on, then.",
+   "去吧。"
+  ],
+  [
+   "Bye for now.",
+   "回头见。"
+  ],
+  [
+   "Who's calling, please?",
+   "请问是哪位？"
+  ]
+ ],
+ "source": {
+  "no": 87,
+  "file": "oral-ltt-3.doc",
+  "author": "（未注明）",
+  "keywords": [
+   "oral English",
+   "conversation",
+   "new neighbor"
+  ]
+ },
+ "zh_status": "approved",
+ "keys": [
+  [
+   "Go on, then.",
+   "去吧。"
+  ],
+  [
+   "Who's calling, please?",
+   "请问是哪位？"
+  ],
+  [
+   "the bins go out",
+   "把垃圾桶放出去"
+  ],
+  [
+   "come over for tea",
+   "过来喝茶"
+  ],
+  [
+   "We look forward to meeting you.",
+   "我们期待见到您。"
+  ],
+  [
+   "Bye for now.",
+   "回头见。"
+  ]
+ ],
+ "qa_flags": [
+  "dated-modernized",
+  "woven-528"
+ ],
+ "src528": [
+  98,
+  271
+ ]
+}

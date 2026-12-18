@@ -1,0 +1,173 @@
+{
+ "id": "n034",
+ "level": 2,
+ "topic": "T02",
+ "subtopic": "2.3",
+ "format": "conv",
+ "title": "Making Suggestions and Giving advice, Persuading",
+ "zh": "提出建议、给予劝告、说服",
+ "names": [
+  "Ken",
+  "Sue"
+ ],
+ "about": "Ken smokes a lot. Sue used to smoke but quit. She tries to help Ken stop by suggesting he cut down, try nicotine patches or gum, or even see a hypnotist.",
+ "tip": "Play once with English hidden. Then role-play in pairs and swap roles.",
+ "lines": [
+  [
+   0,
+   "Sue? Want a cigarette?",
+   "苏？来根烟吗？"
+  ],
+  [
+   1,
+   "Thanks, but no thanks. I quit.",
+   "谢谢，不用了，我戒了。"
+  ],
+  [
+   0,
+   "Do you mind if I smoke?",
+   "你介意我抽烟吗？"
+  ],
+  [
+   1,
+   "No, I don't mind.",
+   "不介意。"
+  ],
+  [
+   0,
+   "Man, to be honest, I'm really hooked on these things.",
+   "唉，老实说，我真是对这玩意儿上瘾了。"
+  ],
+  [
+   1,
+   "Well, I never smoked much, so I thought it would be better to just quit.",
+   "嗯，我本来就抽得不多，所以觉得干脆戒了更好。"
+  ],
+  [
+   0,
+   "(coughs) Sorry about that. I smoke too much, I think!",
+   "（咳嗽）抱歉。我想我抽得太多了！"
+  ],
+  [
+   1,
+   "Hmm. That sounds like a really bad cough. You should see a doctor about that cough.",
+   "嗯。这咳嗽听起来真严重。你的咳嗽该去看医生了。"
+  ],
+  [
+   0,
+   "Mm. It does sound bad, I'm sure.",
+   "嗯，确实听着挺糟的。"
+  ],
+  [
+   1,
+   "Why don't you quit smoking, Ken? You've got to do something. It's bad for your health.",
+   "你为什么不戒烟呢，肯？你得想想办法。这对健康有害。"
+  ],
+  [
+   0,
+   "Sue, that's all very well, but smoking means something to me. It's very important.",
+   "苏，那倒是不错，可是吸烟对我有意义，很重要。"
+  ],
+  [
+   1,
+   "Listen, Ken, you could always cut down. Say, to ten cigarettes a day.",
+   "听着，肯，你至少可以减少一点，比如每天十根。"
+  ],
+  [
+   0,
+   "Sue, that's easier said than done. But you see, smoking helps keep me calm.",
+   "苏，说起来容易做起来难。你看，吸烟能让我保持冷静。"
+  ],
+  [
+   1,
+   "Oh, I see what you mean. Well, have you ever thought about nicotine patches?",
+   "哦，我明白你的意思。那你有没有想过尼古丁贴片？"
+  ],
+  [
+   0,
+   "Patches? They'd drive me crazy. Anyway, you don't seem to understand that smoking helps keep me slim.",
+   "贴片？那会把我逼疯的。再说，你好像不明白，吸烟能帮我保持苗条。"
+  ],
+  [
+   1,
+   "I've heard that's true, but why don't you try nicotine gum instead?",
+   "我听说这是真的，不过你为什么不试试尼古丁口香糖呢？"
+  ],
+  [
+   0,
+   "Mm. That's a good idea. Here goes nothing. But if I chewed gum, I'd just be a nasty, irritable gum-chewer!",
+   "嗯，好主意。那就试试吧。可要是我嚼口香糖，我就变成一个讨厌又易怒的嚼口香糖的人了！"
+  ],
+  [
+   1,
+   "Hey, listen, I've got a great idea. Why don't you go to a hypnotist?",
+   "嘿，听着，我有个好主意。你为什么不去找催眠师？"
+  ],
+  [
+   0,
+   "That's a great idea. Now I've heard everything!",
+   "好主意。这下我什么都听过了！"
+  ]
+ ],
+ "pts": [
+  [
+   "you could always cut down",
+   "你总可以少抽点"
+  ],
+  [
+   "easier said than done",
+   "说起来容易做起来难"
+  ],
+  [
+   "You've got to do something.",
+   "你一定要想想办法。"
+  ]
+ ],
+ "source": {
+  "no": 34,
+  "file": "oral-foe-12.doc",
+  "author": "Leo Jones, C. von Baeyer",
+  "keywords": [
+   "oral English",
+   "dialogue",
+   "suggestion",
+   "advice",
+   "smoking"
+  ]
+ },
+ "zh_status": "approved",
+ "keys": [
+  [
+   "Thanks, but no thanks",
+   "谢谢，不用了"
+  ],
+  [
+   "I'm really hooked on",
+   "我真的上瘾了"
+  ],
+  [
+   "you could always cut down",
+   "你总可以少抽点"
+  ],
+  [
+   "easier said than done",
+   "说起来容易做起来难"
+  ],
+  [
+   "You've got to do something.",
+   "你一定要想想办法。"
+  ],
+  [
+   "Now I've heard everything!",
+   "这下我什么都听到了！"
+  ]
+ ],
+ "qa_flags": [
+  "dated-modernized",
+  "woven-528"
+ ],
+ "src528": [
+  162,
+  503
+ ]
+}

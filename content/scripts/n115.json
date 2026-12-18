@@ -1,0 +1,115 @@
+{
+ "id": "n115",
+ "level": 1,
+ "topic": "T06",
+ "subtopic": "6.4",
+ "format": "conv",
+ "title": "The Modern Craze for Travel",
+ "zh": "现代旅行热",
+ "names": [
+  "Jill",
+  "Jack"
+ ],
+ "about": "People travel much more these days, and for many reasons. In the old days they traveled very little because travel was slow and difficult.",
+ "tip": "Play once with English hidden. Then role-play in pairs and swap roles.",
+ "lines": [
+  [
+   0,
+   "Why do you think everybody travels so much these days? What's this modern craze for travel all about? Budget airlines and travel apps are doing a roaring trade.",
+   "你认为如今大家为什么这么爱旅行？这种旅行热是怎么回事？廉价航空和旅行应用生意兴隆。"
+  ],
+  [
+   1,
+   "Well, you know, people travel for all sorts of reasons. Traveling for pleasure is only one of them. People travel on business, to get to work, for adventure, even to study. Travel is supposed to broaden the mind, you know. There's more leisure and money about, and flights are cheaper, so travel has become available to many people. You can book everything on your phone now.",
+   "嗯，你知道，人们旅行的原因各种各样。为了享受只是其中之一。人们为了出差、上下班、冒险，甚至为了学习而旅行。旅行被认为能开阔视野。现在闲暇和金钱都多了，机票也便宜了，所以很多人都有条件旅行。现在什么都可以用手机预订。"
+  ],
+  [
+   0,
+   "In the old days, I suppose, people traveled very little because travel was so slow and difficult. It used to take a fortnight to get from London to Edinburgh by coach. Now you can fly there in about an hour! It's incredible.",
+   "我想，在过去，人们很少旅行，因为旅行又慢又困难。从伦敦乘马车到爱丁堡过去要花两个星期。现在坐飞机大约一个小时就到了！真是难以置信。"
+  ],
+  [
+   1,
+   "And you can fly halfway round the world in a day!",
+   "而且一天就能飞到地球另一端！"
+  ],
+  [
+   0,
+   "You can say that again! Isn't it amazing? And to think that the next generation will take it all for granted.",
+   "你说得太对了！难道不神奇吗？想想下一代会把这一切视为理所当然。"
+  ],
+  [
+   1,
+   "Think of what Columbus and his contemporaries would have thought. Crossing the Atlantic seemed miraculous to them. Distances have shrunk to almost nothing these days. Traveling to far away places has become a common activity. Maybe we all need to slow down and enjoy life once in a while, though.",
+   "想想哥伦布和他同时代的人会怎么想。对他们来说，横渡大西洋简直是奇迹。如今距离几乎缩小到了零。去遥远的地方已成了寻常的活动。不过，我们或许也该偶尔慢下来，好好享受生活。"
+  ],
+  [
+   0,
+   "Hmm, yes, but traveling on this planet is quite enough for me. You won't ever catch me on one of those space tourism rockets, thank you very much!",
+   "嗯，是啊，不过在这个星球上旅行对我来说就足够了。你绝对别想看到我坐上那种太空旅游火箭，谢谢啦！"
+  ]
+ ],
+ "pts": [
+  [
+   "doing a roaring trade",
+   "生意兴隆"
+  ],
+  [
+   "broaden the mind",
+   "开阔眼界"
+  ],
+  [
+   "halfway round the world",
+   "绕半个地球"
+  ],
+  [
+   "take it all for granted",
+   "视为理所当然"
+  ]
+ ],
+ "source": {
+  "no": 115,
+  "file": "oral-syt-14.doc",
+  "author": "J. F. de Freitas",
+  "keywords": [
+   "oral English",
+   "dialogue",
+   "travel"
+  ]
+ },
+ "zh_status": "approved",
+ "keys": [
+  [
+   "doing a roaring trade",
+   "生意兴隆"
+  ],
+  [
+   "broaden the mind",
+   "开阔眼界"
+  ],
+  [
+   "halfway round the world",
+   "绕半个地球"
+  ],
+  [
+   "take it all for granted",
+   "视为理所当然"
+  ],
+  [
+   "You won't ever catch me on",
+   "我绝不会去坐"
+  ],
+  [
+   "You can say that again.",
+   "你说得太对了。"
+  ]
+ ],
+ "qa_flags": [
+  "dated-modernized",
+  "woven-528"
+ ],
+ "src528": [
+  103,
+  224
+ ]
+}

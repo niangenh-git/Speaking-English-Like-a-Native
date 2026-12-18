@@ -1,0 +1,150 @@
+{
+ "id": "L3-A18.3-4",
+ "level": 3,
+ "topic": "A18",
+ "subtopic": "A18.3",
+ "format": "discuss",
+ "title": "Is the Exercise Program Worth Funding?",
+ "zh": "这项运动计划值得资助吗？",
+ "names": [
+  "Dr. Svensson",
+  "Councilor Reyes",
+  "Dr. Banerjee",
+  "Ms. Cole"
+ ],
+ "about": "Dr. Svensson briefs a city health committee on a hypothetical trial of a group exercise program for older adults with knee pain, helping them decide whether to fund it.",
+ "tip": "This is an invented case for teaching. Practice a 'bottom line first' opening and then qualify it with 'however', 'in this population', and 'we cannot say'.",
+ "lines": [
+  [
+   0,
+   "Good evening. This is an educational briefing with invented data. Bottom line first: the program probably helps, the benefit is modest, and the evidence has gaps. Let me explain, then I'll answer your funding question.",
+   "晚上好。这是一次使用虚构数据的教学简报。先说结论：这个项目大概有帮助，益处适中，证据有缺口。我先解释，然后回答你们的资助问题。"
+  ],
+  [
+   0,
+   "In the trial, six hundred adults over sixty with knee osteoarthritis were randomly assigned to a twelve-week group exercise program or to usual care. Pain was measured on a scale from zero to one hundred.",
+   "在试验中，六百名六十岁以上的膝骨关节炎成人被随机分配到十二周的团体运动项目或常规护理。疼痛用零到一百的量表测量。"
+  ],
+  [
+   0,
+   "The exercise group improved by nine points more than usual care. That's statistically significant. Now, what's the smallest change that patients themselves say they notice? In the literature, it's about ten points.",
+   "运动组比常规护理组多改善九分。这在统计学上有显著性。那么，患者自己说能感觉到的最小变化是多少？文献中大约是十分。"
+  ],
+  [
+   1,
+   "So nine is just below what people notice. Why should the city pay for it?",
+   "那么九分刚好低于人们能感觉到的程度。城市为什么要出钱？"
+  ],
+  [
+   0,
+   "Fair challenge. The nine points is an average. When we look at who improved by ten points or more, it's fifty-two percent in the exercise group and thirty-one percent in usual care. So for about one in five additional people, the improvement was noticeable.",
+   "这个质疑很公平。九分是平均值。看看谁改善了十分或更多，运动组是百分之五十二，常规护理组是三十一。所以每多出约五分之一的人，改善是可以感觉到的。"
+  ],
+  [
+   2,
+   "That's a better way to say it. Average differences hide who benefits.",
+   "这种说法更好。平均差异会掩盖谁受益。"
+  ],
+  [
+   0,
+   "Exactly. It's also worth noting that participants weren't blinded, since you can't hide from people that they're exercising. Some of the improvement may reflect expectation. That's a limitation we can't fix.",
+   "没错。还要指出，参与者没有被盲法处理，因为你没法让人们不知道自己在运动。部分改善可能反映了期望。这是我们无法弥补的局限。"
+  ],
+  [
+   3,
+   "What about cost, and about people who couldn't attend?",
+   "成本呢？还有那些无法参加的人呢？"
+  ],
+  [
+   0,
+   "The program costs about three hundred dollars per participant. In the trial, thirty percent had to drop out, mostly because of transportation. That matters for ethics: if only people with cars can join, we may fund a program that helps those already better off.",
+   "这个项目每位参与者约三百美元。在试验中，有百分之三十的人不得不中途退出，主要是因为交通问题。这对伦理很重要：如果只有有车的人才能参加，我们可能资助的是一个帮助本来就更优越者的项目。"
+  ],
+  [
+   1,
+   "Would a recommendation to fund it be responsible?",
+   "建议资助它是负责任的吗？"
+  ],
+  [
+   0,
+   "I'd say yes, with conditions. Fund a pilot, include transportation support, and collect outcomes for a year, including injuries, because exercise programs carry a small risk. I'd avoid claiming that it prevents joint replacement; the trial didn't test that.",
+   "我会说是的，但有条件。资助一个试点，包含交通支持，并收集一年的结果，包括受伤情况，因为运动项目有小的风险。我不会声称它能预防关节置换；试验没有检验这一点。"
+  ],
+  [
+   2,
+   "What would you tell residents who ask whether they should join?",
+   "如果居民问是否该参加，你会怎么说？"
+  ],
+  [
+   0,
+   "That it's likely to help many people, that it won't help everyone, and that anyone with health concerns should check with their own clinician first. Use it or lose it, as they say, but they should start gently.",
+   "会说它很可能帮到许多人，但不会帮到每个人，而且有健康顾虑的人应该先向自己的临床医生咨询。俗话说“用进废退”，但要从轻柔的活动开始。"
+  ],
+  [
+   1,
+   "Thank you. I'll bring a pilot proposal to the next meeting.",
+   "谢谢。我会在下次会议上提出试点方案。"
+  ]
+ ],
+ "pts": [
+  [
+   "Bottom line first",
+   "先说结论",
+   ""
+  ],
+  [
+   "drop out",
+   "退出；中途退出",
+   ""
+  ],
+  [
+   "Use it or lose it",
+   "用进废退",
+   ""
+  ]
+ ],
+ "source": {
+  "no": null,
+  "file": "Claude AI original",
+  "author": "Claude AI",
+  "keywords": [
+   "clinical significance",
+   "trial evidence",
+   "public health policy",
+   "ethics"
+  ]
+ },
+ "zh_status": "approved",
+ "keys": [
+  [
+   "Bottom line first",
+   "先说结论",
+   ""
+  ],
+  [
+   "drop out",
+   "退出；中途退出",
+   ""
+  ],
+  [
+   "It's also worth noting",
+   "还值得一提的是",
+   ""
+  ],
+  [
+   "Fair challenge",
+   "质疑得有道理",
+   ""
+  ],
+  [
+   "fund a pilot",
+   "资助试点项目",
+   ""
+  ],
+  [
+   "Use it or lose it",
+   "用进废退",
+   ""
+  ]
+ ]
+}

@@ -1,0 +1,160 @@
+{
+ "id": "L3-A17.1-2",
+ "level": 3,
+ "topic": "A17",
+ "subtopic": "A17.1",
+ "format": "discuss",
+ "title": "Why Our Chatbot Misses Dialects",
+ "zh": "为什么我们的聊天机器人听不懂方言",
+ "names": [
+  "Dr. Nakamura",
+  "Moderator Hughes",
+  "Dr. Mensah",
+  "Prof. Duarte"
+ ],
+ "about": "At a computational linguistics symposium, Dr. Nakamura presents error rates of a speech system across English dialects, then handles an accented question and a very indirect challenge.",
+ "tip": "Notice how the speaker replaces idioms with plain words and repeats numbers slowly. When a question is unclear, try the pattern: 'So, if I understand correctly, you are asking...'.",
+ "lines": [
+  [
+   1,
+   "Our next paper is by Dr. Yuki Nakamura, on speech recognition across regional dialects of English. You have fifteen minutes, Dr. Nakamura.",
+   "下一篇论文由中村由纪博士报告，主题是英语地区方言中的语音识别。中村博士，您有十五分钟。"
+  ],
+  [
+   0,
+   "Thank you, Moderator. Today I will do three things. I will explain the problem, I will present our evaluation, and I will suggest what developers can do next. Please feel free to follow the numbers on the slides.",
+   "谢谢主持人。今天我要做三件事：说明问题，展示我们的评估，并建议开发者接下来可以怎么做。请大家看着幻灯片上的数字。"
+  ],
+  [
+   0,
+   "First, the problem. Commercial speech systems are usually trained on a narrow range of voices. When a speaker uses a different dialect, the system makes more mistakes, and too much is lost in translation. Those mistakes are not distributed equally.",
+   "第一，问题。商用语音系统通常是用范围狭窄的声音训练的。当说话者使用不同的方言时，系统会出更多错误，很多意思在翻译中流失了。这些错误的分布并不均衡。"
+  ],
+  [
+   0,
+   "Second, our evaluation. We recorded six hundred speakers from nine regions. The word error rate was eight percent for the best-represented dialect, and twenty-three percent for the least represented. I will repeat that: eight, and twenty-three.",
+   "第二，我们的评估。我们录制了来自九个地区的六百位说话者。代表性最高的方言，词错误率是百分之八；代表性最低的，是百分之二十三。我再重复一遍：八，和二十三。"
+  ],
+  [
+   0,
+   "Why does this happen? Our analysis suggests two causes. The training data contains very few examples, and the pronunciation dictionary does not include local variants. Both causes can be corrected.",
+   "为什么会这样？我们的分析指出两个原因：训练数据里的样本很少，而且发音词典里没有当地的变体。这两个原因都可以纠正。"
+  ],
+  [
+   0,
+   "Third, recommendations. Developers should collect data from underrepresented communities, with permission and fair payment, and they should report error rates for each group, not only one average number. Thank you for your attention.",
+   "第三，建议。开发者应当在征得同意并给予合理报酬的前提下，从代表性不足的群体收集数据，并且应当报告每个群体的错误率，而不仅仅是一个平均数。感谢各位的聆听。"
+  ],
+  [
+   1,
+   "Thank you. Questions, please. Yes, in the third row.",
+   "谢谢。请提问。好的，第三排这位。"
+  ],
+  [
+   2,
+   "Good afternoon. Kwame Mensah, University of Ghana. Your data... the part about the, uh, the recordings quality. In my experience, the recording quality it varies, and so the results, they might not be, ehm, comparable?",
+   "下午好。我是加纳大学的夸梅·门萨。您的数据……就是关于录音质量的部分。据我的经验，录音质量会有差异，所以结果可能，呃，不具有可比性？"
+  ],
+  [
+   0,
+   "Thank you, Dr. Mensah. Let me make sure I have understood. Are you asking whether differences in microphones and background noise, rather than dialect, could explain the gap in error rates?",
+   "谢谢门萨博士。我确认一下是否理解正确：您是在问，造成错误率差距的，会不会是麦克风和背景噪音的差异，而不是方言本身？"
+  ],
+  [
+   2,
+   "Yes, precisely. That is my concern.",
+   "是的，正是如此。这就是我的担心。"
+  ],
+  [
+   0,
+   "That is an important point. We controlled for it in two ways. All speakers used the same phone model in a quiet room, and we also added artificial noise to every recording. The gap remained, so we believe dialect is the main factor.",
+   "这一点很重要。我们用两种方式做了控制：所有说话者都在安静房间里使用同一型号的手机，而且我们还给每段录音加了人工噪音。差距依然存在，所以我们认为方言是主要因素。"
+  ],
+  [
+   3,
+   "Thank you. Ana Duarte, from Lisbon. I would not wish to be unkind, but one might say that your recommendations are, how do you say, easier said than done.",
+   "谢谢。我是里斯本的安娜·杜阿尔特。我不想显得不友善，但有人可能会说，您的建议，怎么说呢，说起来容易做起来难。"
+  ],
+  [
+   0,
+   "I think you are suggesting that collecting such data is difficult in practice. Is that your meaning?",
+   "我想您的意思是，在实践中收集这样的数据很困难。是这个意思吗？"
+  ],
+  [
+   3,
+   "Exactly. Companies say it is too expensive.",
+   "没错。公司会说成本太高。"
+  ],
+  [
+   0,
+   "It is a real obstacle, and I do not want to minimize it. However, our pilot cost about forty thousand dollars for nine regions, which is small compared with the cost of a product that fails for millions of users. I would be happy to discuss the budget with you after the session.",
+   "这确实是个实际障碍，我不想轻描淡写。不过，我们的试点在九个地区花了大约四万美元，相比一个让数百万用户用不了的产品所造成的损失，这个数目很小。会后我很乐意和您详细谈谈预算。"
+  ],
+  [
+   1,
+   "Thank you. We must move to the next paper. Let us thank Dr. Nakamura.",
+   "谢谢。我们要进入下一篇论文了。让我们感谢中村博士。"
+  ]
+ ],
+ "pts": [
+  [
+   "a real obstacle",
+   "一个现实的障碍",
+   ""
+  ],
+  [
+   "make sure I have understood",
+   "确认我理解无误",
+   ""
+  ],
+  [
+   "lost in translation",
+   "翻译中流失了原意;难以沟通",
+   ""
+  ],
+  [
+   "not distributed equally",
+   "分布不均",
+   ""
+  ]
+ ],
+ "source": {
+  "no": null,
+  "file": "Claude AI original",
+  "author": "Claude AI",
+  "keywords": [
+   "dialects",
+   "speech recognition",
+   "signposting",
+   "intelligibility"
+  ]
+ },
+ "zh_status": "approved",
+ "keys": [
+  [
+   "not distributed equally",
+   "分布不均",
+   ""
+  ],
+  [
+   "I do not want to minimize it.",
+   "我并不想轻描淡写",
+   ""
+  ],
+  [
+   "lost in translation",
+   "翻译中流失了原意;难以沟通",
+   ""
+  ],
+  [
+   "a real obstacle",
+   "一个现实的障碍",
+   ""
+  ],
+  [
+   "make sure I have understood",
+   "确认我理解无误",
+   ""
+  ]
+ ]
+}

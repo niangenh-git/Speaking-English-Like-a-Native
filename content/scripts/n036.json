@@ -1,0 +1,149 @@
+{
+ "id": "n036",
+ "level": 2,
+ "topic": "T02",
+ "subtopic": "2.4",
+ "format": "conv",
+ "title": "Describing things, Instructing, Checking understanding",
+ "zh": "描述事物、给予指导、确认理解",
+ "names": [
+  "Ken",
+  "Sue"
+ ],
+ "about": "This dialogue is about how to give step-by-step instructions. Sue shows Ken how to use a new coffee machine, checking that he understands each step, and soon he's ready to use it on his own.",
+ "tip": "Play once with English hidden. Then role-play in pairs and swap roles.",
+ "lines": [
+  [
+   0,
+   "Sue, this coffee machine looks like a spaceship! How does it work?",
+   "苏，这台咖啡机看起来像艘宇宙飞船！它怎么用啊？"
+  ],
+  [
+   1,
+   "Okay, first things first: you've got to plug it in. There's no on/off switch. It just wakes up on its own.",
+   "好，首先最重要的：得先插上电。它没有开关，自己就会启动。"
+  ],
+  [
+   0,
+   "Got it. So how do I open it?",
+   "明白了。那怎么打开呢？"
+  ],
+  [
+   1,
+   "You lift the lever on top. Then you pop a pod in. Just make sure the foil side is facing down, or it'll make a mess.",
+   "把顶上的扳手抬起来，然后放进一颗咖啡胶囊。一定要让锡纸那面朝下，不然会弄得一团糟。"
+  ],
+  [
+   0,
+   "Sorry, can you say that again?",
+   "抱歉，能再说一遍吗？"
+  ],
+  [
+   1,
+   "Sure. Pod in, foil side down. Okay so far?",
+   "当然。胶囊放进去，锡纸面朝下。到这儿都明白吗？"
+  ],
+  [
+   0,
+   "Mm-hm. I'm following you.",
+   "嗯哼。我跟得上。"
+  ],
+  [
+   1,
+   "Great. Now close the lever and hit the big button on the left, the one with the cup on it. Press it firmly.",
+   "好。现在把扳手压下去，按左边那个大按钮，上面有个杯子图案的。要按紧一点。"
+  ],
+  [
+   0,
+   "Okay. Uh, what's that red light blinking for?",
+   "好的。呃，那个红灯为什么在闪？"
+  ],
+  [
+   1,
+   "Oh, no worries, that just means it needs water. Don't let it run dry, or you'll burn out the pump.",
+   "哦，别担心，那只是说要加水了。别让它干烧，不然水泵会烧坏的。"
+  ],
+  [
+   0,
+   "And the little button next to it is for a double shot?",
+   "那旁边的小按钮是做双份浓缩的吗？"
+  ],
+  [
+   1,
+   "That's right.",
+   "没错。"
+  ],
+  [
+   0,
+   "And I just press it again to stop?",
+   "要停的话再按一次就行了？"
+  ],
+  [
+   1,
+   "Yep! I think you're good to go on your own!",
+   "对！我想你可以自己操作了！"
+  ],
+  [
+   0,
+   "Okay, here goes!",
+   "好，那我来了！"
+  ]
+ ],
+ "pts": [
+  [
+   "first things first",
+   "先做最要紧的"
+  ],
+  [
+   "run dry",
+   "（水）干了"
+  ],
+  [
+   "How does it work?",
+   "这个怎么用？"
+  ]
+ ],
+ "source": {
+  "no": 36,
+  "file": "oral-foe-9.doc",
+  "author": "Leo Jones, C. von Baeyer",
+  "keywords": [
+   "oral English",
+   "dialogue",
+   "giving instructions"
+  ]
+ },
+ "zh_status": "approved",
+ "keys": [
+  [
+   "How does it work?",
+   "这个怎么用？"
+  ],
+  [
+   "first things first",
+   "先做最要紧的"
+  ],
+  [
+   "pop a pod in",
+   "放进一个咖啡胶囊"
+  ],
+  [
+   "Just make sure",
+   "一定要确保"
+  ],
+  [
+   "Okay so far?",
+   "到这儿都明白吗？"
+  ],
+  [
+   "run dry",
+   "（水）干了"
+  ]
+ ],
+ "qa_flags": [
+  "rewritten",
+  "dated-modernized",
+  "woven-528"
+ ],
+ "src528": []
+}

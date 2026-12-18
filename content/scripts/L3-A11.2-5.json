@@ -1,0 +1,146 @@
+{
+ "id": "L3-A11.2-5",
+ "level": 3,
+ "topic": "A11",
+ "subtopic": "A11.2",
+ "format": "discuss",
+ "title": "Arguing for Free College",
+ "zh": "为免学费大学辩护",
+ "names": [
+  "Priscilla",
+  "Marcus",
+  "Dr. Zhao",
+  "Tess"
+ ],
+ "about": "A budget-conscious economist agrees to argue for tuition-free public college in a campus think-tank session, while a progressive student agrees to argue against it.",
+ "tip": "Study how the two sides avoid strawmen by asking 'Would you say that's the strongest version?' Use that check-in question in your own debates.",
+ "lines": [
+  [
+   0,
+   "Thanks for having me. I'm the one who worries about costs, so arguing for free tuition is a stretch. But let me give it the best defense I can.",
+   "谢谢邀请。我是那个担心成本的人,所以为免学费辩护有点勉强。但我会尽力提出最好的辩护。"
+  ],
+  [
+   1,
+   "Please go on. What's the strongest version?",
+   "请继续。最强的版本是什么?"
+  ],
+  [
+   0,
+   "The strongest argument isn't generosity. It's that college returns flow to everyone: higher tax revenue, lower public-assistance costs, healthier communities. When the public gets the return, public payment makes sense.",
+   "最有力的论证不是慷慨,而是大学的回报惠及所有人:更高的税收、更低的公共援助开支、更健康的社区。当公众获得回报时,由公众出资就合情合理。"
+  ],
+  [
+   1,
+   "Would you say that's the strongest version? Because I've heard it, and the usual problem is that most of the benefit goes to the person with the degree.",
+   "你会说这是最强的版本吗?因为我听过这个论证,通常的问题是大部分好处归了拿学位的人本人。"
+  ],
+  [
+   0,
+   "Good question. A supporter would add a behavioral point. Sticker price scares off talented low-income students before they even apply. Free tuition removes that fear, and the evidence on promise programs is encouraging.",
+   "问得好。支持者会补充一个行为方面的点。标价就把有才华的低收入学生在申请之前吓跑了。免学费消除了这种恐惧,而关于承诺型资助项目的证据是令人鼓舞的。"
+  ],
+  [
+   2,
+   "I'll mention one more point a supporter would raise. Debt isn't just a burden; it shapes career choices. Graduates avoid teaching and nonprofits to service loans.",
+   "我再提一点支持者会提出的观点。债务不仅是负担,它还影响职业选择。毕业生为了还贷而避开教学和非营利工作。"
+  ],
+  [
+   3,
+   "Marcus, I'm a student, and I'm supposed to be against this. That feels odd, so I'll say plainly that I'm playing the skeptic. Let me argue the cost of it.",
+   "Marcus,我是学生,却要反对这个主张,感觉怪怪的,所以我直说,我在扮演怀疑者。让我来论证它的代价。"
+  ],
+  [
+   1,
+   "Go ahead, Tess. Make it count.",
+   "请说,Tess。让它有分量。"
+  ],
+  [
+   3,
+   "Free tuition is regressive in practice. Wealthy families would capture a large share of the subsidy, while the neediest students' real obstacles, rent, food and childcare, are untouched. Money would be better targeted at living costs.",
+   "免学费在实践中是累退的。富裕家庭会拿走很大一部分补贴,而最需要帮助的学生真正面临的障碍,房租、伙食和托儿费用,却没有触及。资金更适合定向用于生活成本。"
+  ],
+  [
+   1,
+   "That's a serious critique, and I want to restate it fairly. Tess is saying that the subsidy is poorly aimed, and a smarter policy would fix the real barriers first. Did I get it?",
+   "这是个严肃的批评,我想公平地复述一下。Tess是说补贴的瞄准不准,更聪明的政策应当先解决真正的障碍。我说对了吗?"
+  ],
+  [
+   3,
+   "Yes, you did. And I'd add that funding free tuition could squeeze budgets, forcing schools to cut classes or cap enrollment. Free doesn't help if the seat isn't there.",
+   "对,说对了。我再补充一点,为免学费筹资可能挤压预算,迫使学校削减课程或限制招生。如果没有座位,免费也没用。"
+  ],
+  [
+   0,
+   "That's the concern I'd normally raise myself, so I'm going to take it seriously rather than answer it quickly. A defender would suggest phasing: start with community colleges, where the need is greatest.",
+   "这正是我平时会提出的担忧,所以我要认真对待,而不是匆匆回应。辩护者会建议分阶段:先从社区学院开始,那里的需求最大。"
+  ],
+  [
+   2,
+   "I'll note that both of you ended in the same place: targeted and phased. When two opposing sides converge, that's useful information.",
+   "我要指出,两位最后落在了同一个地方:定向且分阶段。当对立双方趋于一致时,这是有用的信息。"
+  ],
+  [
+   0,
+   "I'd agree. Neither side won, but the real question became clearer: not whether to help, but how to aim the help.",
+   "我同意。没有哪一方获胜,但真正的问题更清楚了:不是要不要帮助,而是怎样把帮助用在刀刃上。"
+  ]
+ ],
+ "pts": [
+  [
+   "sticker price",
+   "标价;账面价格",
+   ""
+  ],
+  [
+   "squeeze budgets",
+   "挤压预算",
+   ""
+  ],
+  [
+   "scares off",
+   "把……吓跑",
+   ""
+  ]
+ ],
+ "source": {
+  "no": null,
+  "file": "Claude AI original",
+  "author": "Claude AI",
+  "keywords": [
+   "tuition",
+   "steel-man",
+   "devil's advocate",
+   "regressive",
+   "phasing"
+  ]
+ },
+ "zh_status": "approved",
+ "keys": [
+  [
+   "sticker price",
+   "标价;账面价格",
+   ""
+  ],
+  [
+   "scares off",
+   "把……吓跑",
+   ""
+  ],
+  [
+   "squeeze budgets",
+   "挤压预算",
+   ""
+  ],
+  [
+   "restate it fairly",
+   "公允地复述",
+   ""
+  ],
+  [
+   "aim the help",
+   "把援助精准投向",
+   ""
+  ]
+ ]
+}

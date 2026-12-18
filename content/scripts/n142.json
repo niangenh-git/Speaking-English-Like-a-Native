@@ -1,0 +1,212 @@
+{
+ "id": "n142",
+ "level": 2,
+ "topic": "T08",
+ "subtopic": "8.2",
+ "format": "interview",
+ "title": "A Market Survey",
+ "zh": "市场调查",
+ "names": [
+  "Man",
+  "Woman"
+ ],
+ "about": "A man from a cosmetics company does a market survey with Linda Davis: how she heard about the brand, what she buys and earns, and where to send a free sample.",
+ "tip": "Play once with English hidden. Then role-play in pairs and swap roles.",
+ "lines": [
+  [
+   0,
+   "Good morning. We're doing a market survey. It's just a quick one. Do you have a few minutes to answer some questions?",
+   "早上好。我们在做市场调查，很简短。您有几分钟时间回答几个问题吗？"
+  ],
+  [
+   1,
+   "Sure, I guess that's OK.",
+   "行，我想可以。"
+  ],
+  [
+   0,
+   "Have you ever heard of Creamnac?",
+   "你听说过Creamnac吗？"
+  ],
+  [
+   1,
+   "Oh, yeah. I use their Soft Skin moisturizer. It works pretty well, actually.",
+   "哦，听说过。我用他们的Soft Skin保湿霜，其实挺管用的。"
+  ],
+  [
+   0,
+   "How did you hear about our company?",
+   "你是怎么知道我们公司的？"
+  ],
+  [
+   1,
+   "Mostly from Instagram. I follow a few skincare influencers.",
+   "主要是在Instagram上。我关注了几个护肤博主。"
+  ],
+  [
+   0,
+   "I see. Do you read any magazines or newspapers?",
+   "明白了。你看杂志或报纸吗？"
+  ],
+  [
+   1,
+   "Not really. I get most of my news on my phone.",
+   "不怎么看。我的新闻大多是在手机上看的。"
+  ],
+  [
+   0,
+   "Have you seen our new summer range? It's a line of products called SkinCare, and they're great for hot weather.",
+   "你看过我们的夏季新品系列吗？是一个叫SkinCare的产品线，很适合炎热的天气。"
+  ],
+  [
+   1,
+   "Oh, nice. I'm mainly looking for good sun protection, to be honest.",
+   "哦，不错。老实说，我主要想找好的防晒产品。"
+  ],
+  [
+   0,
+   "Then SkinCare is just what you need. Would you like a free sample?",
+   "那SkinCare正是你需要的。想要一份免费试用装吗？"
+  ],
+  [
+   1,
+   "Yes, please!",
+   "好的，请给我！"
+  ],
+  [
+   0,
+   "Sure. We'll send one out to you. Can I get your name, please?",
+   "没问题，我们会寄给你。能告诉我你的名字吗？"
+  ],
+  [
+   1,
+   "Linda Davis. That's D-A-V-I-S.",
+   "琳达·戴维斯，D-A-V-I-S。"
+  ],
+  [
+   0,
+   "Thanks. And your email address?",
+   "谢谢。你的电子邮箱呢？"
+  ],
+  [
+   1,
+   "It's linda.davis at gmail dot com.",
+   "是 linda.davis@gmail.com。"
+  ],
+  [
+   0,
+   "Great. Do you mind if I ask a few personal questions?",
+   "好的。我可以问几个私人问题吗？"
+  ],
+  [
+   1,
+   "Um, what kind of questions?",
+   "嗯，是什么样的问题？"
+  ],
+  [
+   0,
+   "How much do you earn?",
+   "你的收入是多少？"
+  ],
+  [
+   1,
+   "About thirty-five thousand pounds a year, before tax.",
+   "一年大约三万五千英镑，税前。"
+  ],
+  [
+   0,
+   "And how much do you spend on cosmetics?",
+   "你在化妆品上花多少钱？"
+  ],
+  [
+   1,
+   "Oh, it adds up. Maybe six hundred a year, including trips to the hairdresser.",
+   "哦，这笔钱可不少。一年大概六百英镑，包括去理发店做头发。"
+  ],
+  [
+   0,
+   "If you don't mind me asking, what do you do for a living?",
+   "如果你不介意我问，你是做什么工作的？"
+  ],
+  [
+   1,
+   "I'm a production manager at a small company that makes office furniture.",
+   "我是一家生产办公家具的小公司的生产经理。"
+  ],
+  [
+   0,
+   "Great. Thanks so much, Ms. Davis. You've been really helpful. Your sample should arrive in a few days.",
+   "好的。非常感谢，戴维斯女士。你帮了大忙。试用装几天内就会寄到。"
+  ],
+  [
+   1,
+   "Glad to help. I hope the sample arrives soon.",
+   "乐意帮忙。希望样品早点寄到。"
+  ]
+ ],
+ "pts": [
+  [
+   "Do you have a few minutes",
+   "你有几分钟吗"
+  ],
+  [
+   "to be honest",
+   "老实说"
+  ],
+  [
+   "just what you need",
+   "正是你需要的"
+  ],
+  [
+   "it adds up",
+   "积少成多"
+  ]
+ ],
+ "source": {
+  "no": 142,
+  "file": "syz15.doc",
+  "author": "（未注明）",
+  "keywords": [
+   "oral English",
+   "dialogue",
+   "interview",
+   "survey",
+   "market",
+   "cosmetics",
+   "brochure",
+   "fashion"
+  ]
+ },
+ "zh_status": "approved",
+ "keys": [
+  [
+   "Do you have a few minutes",
+   "你有几分钟吗"
+  ],
+  [
+   "It works pretty well",
+   "效果相当不错"
+  ],
+  [
+   "to be honest",
+   "老实说"
+  ],
+  [
+   "just what you need",
+   "正是你需要的"
+  ],
+  [
+   "it adds up",
+   "积少成多"
+  ],
+  [
+   "what do you do for a living",
+   "你做什么工作"
+  ]
+ ],
+ "qa_flags": [
+  "dated-modernized",
+  "woven-528"
+ ],
+ "src528": []
+}

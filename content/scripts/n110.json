@@ -1,0 +1,140 @@
+{
+ "id": "n110",
+ "level": 1,
+ "topic": "T06",
+ "subtopic": "6.4",
+ "format": "conv",
+ "title": "About Canada",
+ "zh": "聊聊加拿大",
+ "names": [
+  "A",
+  "B"
+ ],
+ "about": "Two cities of Canada, Montreal and Ottawa, are being compared. One of the speakers, who just came back from the two cities, says Montreal is good for shopping while Ottawa is a lovely place for sightseeing.",
+ "tip": "Play once with English hidden. Then role-play in pairs and swap roles.",
+ "lines": [
+  [
+   0,
+   "Oh, hi, Joanne. When did you get back from Canada?",
+   "哦，嗨，乔安妮。你什么时候从加拿大回来的？"
+  ],
+  [
+   1,
+   "Just last week.",
+   "就上星期。"
+  ],
+  [
+   0,
+   "How was it?",
+   "怎么样？"
+  ],
+  [
+   1,
+   "Oh, I loved it. I only visited Montreal and Ottawa, you know. But I had a great time.",
+   "哦，我喜欢极了。你知道，我只去了蒙特利尔和渥太华，但我玩得很开心。"
+  ],
+  [
+   0,
+   "Well, tell me, what are they like?",
+   "嗯，告诉我，它们是什么样的？"
+  ],
+  [
+   1,
+   "Oh, they are both lovely cities, but I especially loved the downtown part of Montreal.",
+   "哦，两座城市都很可爱，不过我特别喜欢蒙特利尔的市中心。"
+  ],
+  [
+   0,
+   "Montreal’s good for shopping, isn’t it?",
+   "蒙特利尔适合购物，对吧？"
+  ],
+  [
+   1,
+   "Oh yes, much better than Ottawa, really. There are some fabulous shops and it's got some really great restaurants too. I can't resist sweets, so I spent a lot of time in the bakeries!",
+   "哦是的，比渥太华好多了。有一些很棒的商店，还有一些非常好的餐厅。我抵挡不住甜食，所以在面包甜点店里待了很久！"
+  ],
+  [
+   0,
+   "Hmm. And Ottawa?",
+   "嗯。那渥太华呢？"
+  ],
+  [
+   1,
+   "Well, Ottawa's a nice place, cleaner and quieter than Montreal. It's somewhere you can stop and smell the roses, and a lovely place for sightseeing. There are all sorts of museums and galleries.",
+   "嗯，渥太华是个不错的地方，比蒙特利尔更干净、更安静。在那里你可以慢下来享受生活，也是个很棒的观光地。有各式各样的博物馆和美术馆。"
+  ],
+  [
+   0,
+   "So which one would you pick?",
+   "那你会选哪一个？"
+  ],
+  [
+   1,
+   "Well, it depends. If you want excitement, you need to go to a big city like Montreal.",
+   "这得看情况。如果你想要刺激，就得去蒙特利尔这样的大城市。"
+  ]
+ ],
+ "pts": [
+  [
+   "get back from",
+   "从……回来"
+  ],
+  [
+   "had a great time",
+   "玩得很开心"
+  ],
+  [
+   "good for shopping",
+   "适合购物"
+  ],
+  [
+   "all sorts of",
+   "各种各样的"
+  ]
+ ],
+ "source": {
+  "no": 110,
+  "file": "canada.doc",
+  "author": "严诚忠、朱妙南 编",
+  "keywords": [
+   "talking about places",
+   "Canada",
+   "dialogue",
+   "museum"
+  ]
+ },
+ "zh_status": "approved",
+ "keys": [
+  [
+   "get back from",
+   "从……回来"
+  ],
+  [
+   "had a great time",
+   "玩得很开心"
+  ],
+  [
+   "good for shopping",
+   "适合购物"
+  ],
+  [
+   "a lovely place for sightseeing",
+   "观光的好地方"
+  ],
+  [
+   "all sorts of",
+   "各种各样的"
+  ],
+  [
+   "if you want excitement",
+   "如果你想要刺激"
+  ]
+ ],
+ "src528": [
+  301,
+  405
+ ],
+ "qa_flags": [
+  "woven-528"
+ ]
+}

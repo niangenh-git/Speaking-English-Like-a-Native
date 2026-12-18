@@ -1,0 +1,285 @@
+{
+ "id": "n061",
+ "level": 1,
+ "topic": "T04",
+ "subtopic": "4.2",
+ "format": "conv",
+ "title": "In a restaurant",
+ "zh": "在餐厅",
+ "names": [
+  "A",
+  "B",
+  "C"
+ ],
+ "about": "In a restaurant, a waitress is serving two customers. They ordered soup, main courses, beverages but no dessert. Finally, they decided not to come to this restaurant again.",
+ "tip": "Play once with English hidden. Then role-play in pairs and swap roles.",
+ "lines": [
+  [
+   0,
+   "Good afternoon. Are you ready to order?",
+   "下午好。你们准备好点菜了吗？"
+  ],
+  [
+   1,
+   "Yes, I think so. Betty, what will you have?",
+   "是的，我想好了。贝蒂，你要点什么？"
+  ],
+  [
+   2,
+   "Um, I think I’ll start off with a cup of soup. What kind of soup do you have today?",
+   "嗯，我想先来一杯汤。今天有什么汤？"
+  ],
+  [
+   0,
+   "Clam chowder and chicken rice.",
+   "蛤蜊浓汤和鸡肉米饭汤。"
+  ],
+  [
+   2,
+   "I’ll have a cup of chicken rice.",
+   "我要一杯鸡肉米饭汤。"
+  ],
+  [
+   0,
+   "Okay.",
+   "好的。"
+  ],
+  [
+   2,
+   "And a hamburger with French fries.",
+   "再来一份汉堡配炸薯条。"
+  ],
+  [
+   0,
+   "Deluxe or regular?",
+   "要豪华版还是普通版？"
+  ],
+  [
+   2,
+   "I think the regular will be fine.",
+   "我想普通版就行了。"
+  ],
+  [
+   0,
+   "Anything to drink?",
+   "要喝点什么吗？"
+  ],
+  [
+   2,
+   "Uh, yes, iced tea.",
+   "呃，要，冰茶。"
+  ],
+  [
+   0,
+   "And you, sir?",
+   "那您呢，先生？"
+  ],
+  [
+   1,
+   "Uh, ah yes, can you tell me what a pizza burger is?",
+   "呃，啊，是的，能告诉我披萨汉堡是什么吗？"
+  ],
+  [
+   0,
+   "That’s a hamburger covered with tomato sauce and mozzarella cheese.",
+   "那是一个汉堡，上面盖着番茄酱和马苏里拉奶酪。"
+  ],
+  [
+   1,
+   "No, I don’t think so. That’s not for me. How about a cold salad platter? What does the tuna fish salad platter come with?",
+   "不，我想不要。那不适合我。冷沙拉拼盘怎么样？金枪鱼沙拉拼盘里都有什么？"
+  ],
+  [
+   0,
+   "Lettuce, tomato, hard-boiled egg, cole slaw, and tomato salad.",
+   "生菜、番茄、煮鸡蛋、凉拌卷心菜丝和番茄沙拉。"
+  ],
+  [
+   1,
+   "That sounds delicious. I can already taste it. I'll have that.",
+   "听起来很好吃。我都能想象出那味道了。我就点这个。"
+  ],
+  [
+   0,
+   "One tuna fish salad platter.",
+   "一份金枪鱼沙拉拼盘。"
+  ],
+  [
+   1,
+   "And a cup of coffee, please.",
+   "再来一杯咖啡。"
+  ],
+  [
+   0,
+   "A cup of coffee. Would you like any dessert? Ice cream? Chocolate cake? Apple pie?",
+   "一杯咖啡。你们想要甜点吗？冰淇淋？巧克力蛋糕？苹果派？"
+  ],
+  [
+   1,
+   "No, thanks, not for me.",
+   "不用了，谢谢，我不要。"
+  ],
+  [
+   0,
+   "And you ma’am?",
+   "女士您呢？"
+  ],
+  [
+   2,
+   "Uh, I have a sweet tooth, but no, not today.",
+   "呃，我爱吃甜食，不过今天不要了。"
+  ],
+  [
+   0,
+   "So that’s a cup of soup, a hamburger and fries, a tuna fish salad platter an iced tea, and a cup of coffee. Fine, thanks.",
+   "那么一共是一杯汤、一份汉堡配炸薯条、一份金枪鱼沙拉拼盘、一杯冰茶和一杯咖啡。好的，谢谢。"
+  ],
+  [
+   1,
+   "Oh yes, excuse me.",
+   "哦，对了，打扰一下。"
+  ],
+  [
+   0,
+   "Yes?",
+   "什么事？"
+  ],
+  [
+   1,
+   "Yes. Can we have some water too?",
+   "是的。我们也能要些水吗？"
+  ],
+  [
+   0,
+   "I’ll get some right away",
+   "我马上去拿。"
+  ],
+  [
+   1,
+   "Thanks.",
+   "谢谢。"
+  ],
+  [
+   0,
+   "(Some time later ...)",
+   "（过了一会儿……）"
+  ],
+  [
+   2,
+   "Excuse me. This soup's cold. Could you bring me some hot soup, please?",
+   "打扰一下。这汤是凉的。能给我换一碗热汤吗？"
+  ],
+  [
+   0,
+   "I’m sorry. Sure, I’ll get you some right away.",
+   "对不起。当然，我马上给您拿。"
+  ],
+  [
+   1,
+   "And could you bring me another cup of coffee? This one's weak.",
+   "还有，能再给我一杯咖啡吗？这杯太淡了。"
+  ],
+  [
+   0,
+   "Sure.",
+   "当然。"
+  ],
+  [
+   1,
+   "How’s your hamburger?",
+   "你的汉堡怎么样？"
+  ],
+  [
+   2,
+   "Terrible. It’s too well done, and the French fries are very salty. I hope your platter’s better than this.",
+   "糟透了。煎得太老了，薯条又太咸。我希望你的拼盘比这个好。"
+  ],
+  [
+   1,
+   "Well, the tuna fish is not very fresh, but the potato salad and cole slaw are not bad. Why don’t you take some?",
+   "嗯，金枪鱼不太新鲜，不过土豆沙拉和凉拌卷心菜丝还不错。你为什么不吃点呢？"
+  ],
+  [
+   2,
+   "No, I'm not that hungry any more ... Let's face it, we're not coming back to this place again.",
+   "不了，我已经不饿了……说实话，我们不会再来这家店了。"
+  ],
+  [
+   1,
+   "That’s for sure.",
+   "那是肯定的。"
+  ]
+ ],
+ "pts": [
+  [
+   "start off with",
+   "先来；以……开始"
+  ],
+  [
+   "too well done",
+   "烤得太老"
+  ],
+  [
+   "not very fresh",
+   "不太新鲜"
+  ],
+  [
+   "Let's face it.",
+   "让我们面对现实吧。"
+  ]
+ ],
+ "source": {
+  "no": 61,
+  "file": "oral-pls-06.doc",
+  "author": "何福胜",
+  "keywords": [
+   "speaking",
+   "conversation",
+   "food",
+   "eating",
+   "restaurant"
+  ]
+ },
+ "zh_status": "approved",
+ "keys": [
+  [
+   "Are you ready to order?",
+   "准备好点餐了吗？"
+  ],
+  [
+   "start off with",
+   "先来；以……开始"
+  ],
+  [
+   "Deluxe or regular?",
+   "豪华版还是普通版？"
+  ],
+  [
+   "Anything to drink?",
+   "要喝点什么吗？"
+  ],
+  [
+   "What does ... come with?",
+   "……配什么？"
+  ],
+  [
+   "too well done",
+   "烤得太老"
+  ],
+  [
+   "not very fresh",
+   "不太新鲜"
+  ],
+  [
+   "Let's face it.",
+   "让我们面对现实吧。"
+  ]
+ ],
+ "src528": [
+  53,
+  425
+ ],
+ "qa_flags": [
+  "woven-528"
+ ]
+}

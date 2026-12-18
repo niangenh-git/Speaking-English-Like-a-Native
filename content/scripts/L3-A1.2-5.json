@@ -1,0 +1,180 @@
+{
+ "id": "L3-A1.2-5",
+ "level": 3,
+ "topic": "A01",
+ "subtopic": "A1.2",
+ "format": "discuss",
+ "title": "Feeling Blamed After the Outage",
+ "zh": "宕机之后感到被责怪",
+ "names": [
+  "Dev Patel",
+  "Sam Okoye",
+  "Kara Lindqvist",
+  "Rosa Marin"
+ ],
+ "about": "After a service outage, Dev, a team lead, meets Sam, who feels singled out. Sam's teammate Kara and a facilitator, Rosa, join to make the conversation fair and focused on learning.",
+ "tip": "Notice the shift from \"who\" to \"how.\" Dev and Rosa ask what the process allowed, not who failed. Practice sentences like \"The pattern I see is...\" and \"How can we make this easier to get right?\"",
+ "lines": [
+  [
+   3,
+   "Thanks for being here. The goal today is learning, not blame. Dev, would you open?",
+   "谢谢大家到场。今天的目标是学习,而不是追责。Dev,你先开始好吗?"
+  ],
+  [
+   0,
+   "Sure. Sam, first, I want to say that I know the last week has been hard. Our checkout service was down for fifty minutes last Thursday, and I heard you say you felt blamed in the retro.",
+   "好的。Sam,首先我想说,我知道上周很不容易。我们的结账服务上周四宕机了五十分钟,我听说你在复盘会上觉得自己被责怪了。"
+  ],
+  [
+   1,
+   "I did. Everyone knew it was my deploy. I could feel people looking at me.",
+   "是的。每个人都知道那是我的部署。我能感觉到大家在看我。"
+  ],
+  [
+   0,
+   "Thank you for saying that plainly. So what I'm hearing is that the focus landed on you personally rather than on what happened. Is that how it felt?",
+   "谢谢你坦率地说出来。我听到的是,焦点落在你个人身上,而不是发生了什么事。是这种感觉吗?"
+  ],
+  [
+   1,
+   "Yes. And I already felt terrible. I didn't need an audience.",
+   "是的。而且我本来就已经很难受了。我不需要观众。"
+  ],
+  [
+   2,
+   "Sam, I think some of that was me. When I said \"this one's on the deploy,\" I didn't mean you. But I can see how it sounded.",
+   "Sam,我想有一部分是我的问题。我说\"这次问题出在部署\"时,我并不是指你。但我看得出那听起来是什么样。"
+  ],
+  [
+   1,
+   "Thanks, Kara. I appreciate that.",
+   "谢谢,Kara。我很感激。"
+  ],
+  [
+   3,
+   "Let's shift to the system. Sam, walk us through what happened, step by step, without judging yourself.",
+   "我们把视角转到系统上。Sam,按步骤给我们讲讲发生了什么,不用评判自己。"
+  ],
+  [
+   1,
+   "I deployed at 4:40, as scheduled. The tests passed. But the config file for the payment gateway was from an older branch, and nothing caught it.",
+   "我在四点四十分按计划部署的。测试通过了。但支付网关的配置文件来自一个旧分支,没有任何环节发现这一点。"
+  ],
+  [
+   0,
+   "So the pattern I see is that one person can push a change without a second check on configuration. That's a gap in our process, not a flaw in your judgment.",
+   "所以我看到的模式是:一个人可以在没有配置二次检查的情况下推送变更。这是我们流程中的漏洞,而不是你判断力的缺陷。"
+  ],
+  [
+   1,
+   "I never thought about it that way.",
+   "我从没这样想过。"
+  ],
+  [
+   2,
+   "I'd add that I've pushed config changes alone too, and I was just lucky. To err is human; to forgive, divine.",
+   "我补充一点,我也曾经独自推送过配置变更,只是我运气好。犯错乃人之常情,宽恕才是神性。"
+  ],
+  [
+   3,
+   "So how can we make this easier to get right?",
+   "那么我们怎样才能让它更容易做对呢?"
+  ],
+  [
+   0,
+   "I'd propose a required second reviewer for any config change, plus an automatic check that compares the file against the live version.",
+   "我建议对任何配置变更要求有第二位评审人,并增加一个把文件与线上版本自动对比的检查。"
+  ],
+  [
+   1,
+   "I can build that check this sprint. And I'd like to present what we learned at the next team meeting, in my own words.",
+   "这个迭代我可以做出这个检查。我也想在下次团队会议上用自己的话介绍我们学到的东西。"
+  ],
+  [
+   0,
+   "I think that's a strong idea. Thank you, Sam.",
+   "我觉得这个想法很好。谢谢你,Sam。"
+  ],
+  [
+   3,
+   "Thank you, everyone. To summarize: a required second reviewer, an automatic config check built by Sam this sprint, and a short learning share at the team meeting. Dev, will you track it?",
+   "谢谢大家。总结一下:要求第二位评审人,Sam在本迭代做出自动配置检查,并在团队会议上做简短的经验分享。Dev,你来跟进吗?"
+  ],
+  [
+   0,
+   "Yes, I'll track it and report back in two weeks.",
+   "好,我来跟进,两周后汇报。"
+  ],
+  [
+   1,
+   "And thanks, everyone, for making this feel safe.",
+   "也谢谢大家让我觉得这里是安全的。"
+  ]
+ ],
+ "pts": [
+  [
+   "the focus landed on",
+   "焦点落到了……身上",
+   ""
+  ],
+  [
+   "a gap in our process",
+   "流程中的漏洞",
+   ""
+  ],
+  [
+   "learning, not blame",
+   "重在学习,而非追责",
+   ""
+  ],
+  [
+   "To err is human; to forgive, divine.",
+   "犯错乃人之常情,宽恕才是神性。",
+   "Alexander Pope"
+  ]
+ ],
+ "source": {
+  "no": null,
+  "file": "Claude AI original",
+  "author": "Claude AI",
+  "keywords": [
+   "blameless review",
+   "outage",
+   "feedback",
+   "process"
+  ]
+ },
+ "zh_status": "approved",
+ "keys": [
+  [
+   "walk us through",
+   "带我们一步步过一遍",
+   ""
+  ],
+  [
+   "the focus landed on",
+   "焦点落到了……身上",
+   ""
+  ],
+  [
+   "the pattern I see",
+   "我看到的规律是",
+   ""
+  ],
+  [
+   "a gap in our process",
+   "流程中的漏洞",
+   ""
+  ],
+  [
+   "learning, not blame",
+   "重在学习,而非追责",
+   ""
+  ],
+  [
+   "To err is human; to forgive, divine.",
+   "犯错乃人之常情,宽恕才是神性。",
+   "Alexander Pope"
+  ]
+ ]
+}

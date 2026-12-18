@@ -1,0 +1,161 @@
+{
+ "id": "n163",
+ "level": 2,
+ "topic": "T09",
+ "subtopic": "9.3",
+ "format": "conv",
+ "title": "Learning English",
+ "zh": "学英语",
+ "names": [
+  "Emi",
+  "Richard"
+ ],
+ "about": "Emi doesn't see why she should study English. Richard shows her how far English can take her, from work to the internet to the shows she already watches.",
+ "tip": "Play once with English hidden. Then role-play in pairs and swap roles.",
+ "lines": [
+  [
+   0,
+   "Why does everyone keep telling me I should study English?",
+   "为什么大家老是叫我学英语？"
+  ],
+  [
+   1,
+   "Because it opens doors. English is basically your ticket to the world.",
+   "因为它能为你打开很多扇门。英语基本上就是你走向世界的通行证。"
+  ],
+  [
+   0,
+   "Oh, come on! I've heard that before, but I'm not buying it. I get by just fine without any English.",
+   "哎呀，得了吧！这话我以前听过，但我不信。我不会英语也过得好好的。"
+  ],
+  [
+   1,
+   "Maybe, but you'd be selling yourself short. Seize the opportunity.",
+   "也许吧，但你这是在小看自己。要抓住机会。"
+  ],
+  [
+   0,
+   "How so?",
+   "怎么说？"
+  ],
+  [
+   1,
+   "Well, English is the common language of science, business, aviation, you name it. Hundreds of millions of people speak at least some of it, so it's a huge plus on your resume.",
+   "嗯，英语是科学、商业、航空等等领域的通用语言。数以亿计的人至少会说一点，所以它在简历上是个大加分项。"
+  ],
+  [
+   0,
+   "Hmm. What good would it do me in Europe?",
+   "嗯。在欧洲它对我有什么用？"
+  ],
+  [
+   1,
+   "Say a Japanese engineer flies to Germany for work. Odds are they'll talk in English, since it's a second language for both of them.",
+   "比如一位日本工程师飞去德国出差，他们很可能会用英语交流，因为对双方来说英语都是第二语言。"
+  ],
+  [
+   0,
+   "I can just work online, though.",
+   "可我可以在网上工作啊。"
+  ],
+  [
+   1,
+   "Not without English. A huge chunk of the internet is in English, and even lots of sites from non-English-speaking countries have an English version.",
+   "没有英语可不行。网上有一大部分内容是英文的，连很多非英语国家的网站也都有英文版。"
+  ],
+  [
+   0,
+   "Okay, but I can get around locally in my own language.",
+   "好吧，但在本地我用自己的语言就够用了。"
+  ],
+  [
+   1,
+   "True. But even your own language is full of English words, like \"app\" and \"Wi-Fi\" and \"podcast.\" And new English words show up every year and spread to other languages.",
+   "没错。但你自己的语言里也满是英语词，像“app”“Wi-Fi”“播客”。而且每年都有新的英语词冒出来，再传到其他语言里。"
+  ],
+  [
+   0,
+   "Huh. I never thought about it that way. Honestly, half the shows I binge are in English with subtitles.",
+   "咦，我从没这么想过。说真的，我追的剧有一半是英文原声配字幕。"
+  ],
+  [
+   1,
+   "See? You're already picking it up without realizing it. Imagine how much more you'd enjoy them without subtitles. The more you hear it, the better you get, after all.",
+   "你看？你已经在不知不觉中学了。想想看，不用字幕你会多享受这些剧。听得越多，进步越快嘛。"
+  ],
+  [
+   0,
+   "Okay, okay, you've got a point. Gotta run!",
+   "好啦好啦，你说得有道理。我得走了！"
+  ],
+  [
+   1,
+   "Where are you headed?",
+   "你要去哪儿？"
+  ],
+  [
+   0,
+   "To sign up for the nearest English conversation class!",
+   "去报名离我最近的英语会话班！"
+  ]
+ ],
+ "pts": [
+  [
+   "I'm not buying it",
+   "我不信"
+  ],
+  [
+   "get by",
+   "勉强过得去"
+  ],
+  [
+   "selling yourself short",
+   "小看自己"
+  ]
+ ],
+ "source": {
+  "no": 163,
+  "file": "learneng.doc",
+  "author": "肖恩·霍利、隋刚",
+  "keywords": [
+   "language learning",
+   "dialogue",
+   "learning English",
+   "lingua franca"
+  ]
+ },
+ "zh_status": "approved",
+ "keys": [
+  [
+   "I'm not buying it",
+   "我不信"
+  ],
+  [
+   "get by",
+   "勉强过得去"
+  ],
+  [
+   "selling yourself short",
+   "小看自己"
+  ],
+  [
+   "you've got a point",
+   "你说得有道理"
+  ],
+  [
+   "it opens doors",
+   "它打开机会之门"
+  ],
+  [
+   "a huge chunk of",
+   "很大一部分"
+  ]
+ ],
+ "qa_flags": [
+  "rewritten",
+  "woven-528"
+ ],
+ "src528": [
+  518
+ ]
+}

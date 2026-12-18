@@ -1,25 +1,109 @@
 {
-  "id": "9.2a",
-  "level": 1,
-  "title": "Checking In at the Airport",
-  "zh": "机场办理登机",
-  "names": ["Mia","Ben"],
-  "about": "Mia checks in for her flight and asks where the bathroom is.",
-  "tip": "Prepare a mock boarding pass. Practice numbers: gate 12, nine thirty.",
-  "lines": [
-    [1,"Good morning. May I see your passport, please?","早上好。请出示您的护照。"],
-    [0,"Here you are.","给您。"],
-    [1,"Are you checking any bags?","您有行李要托运吗？"],
-    [0,"Just this one.","就这一个。"],
-    [1,"Your flight leaves from Gate 12. Boarding starts at nine thirty.","您的航班从12号登机口出发。九点半开始登机。"],
-    [0,"Where is the bathroom?","洗手间在哪里？"],
-    [1,"It's right over there, past the café.","就在那边，过了咖啡馆。"],
-    [0,"Thank you.","谢谢。"]
+ "id": "9.2a",
+ "level": 1,
+ "topic": "T06",
+ "subtopic": "6.3",
+ "format": "conv",
+ "title": "Checking In at the Airport",
+ "zh": "机场办理登机",
+ "names": [
+  "Mia",
+  "Ben"
+ ],
+ "about": "Mia checks in for her flight and asks where the bathroom is.",
+ "tip": "Prepare a mock boarding pass. Practice numbers: gate 12, nine thirty.",
+ "lines": [
+  [
+   1,
+   "Good morning. May I see your passport, please?",
+   "早上好。请出示您的护照。"
   ],
-  "pts": [
-    ["May I see your passport, please?","请出示您的护照。"],
-    ["Here you are.","给您。"],
-    ["Where is the bathroom?","洗手间在哪里？"],
-    ["Boarding starts at nine thirty.","九点半开始登机。"]
+  [
+   0,
+   "Here you are.",
+   "给您。"
+  ],
+  [
+   1,
+   "Are you checking any bags?",
+   "您有行李要托运吗？"
+  ],
+  [
+   0,
+   "Uh, just this one.",
+   "呃，就这一个。"
+  ],
+  [
+   1,
+   "Here's your boarding pass. Your flight leaves from Gate 12. Boarding starts at nine thirty.",
+   "这是您的登机牌。您的航班从12号登机口出发。九点半开始登机。"
+  ],
+  [
+   0,
+   "Where is the bathroom?",
+   "洗手间在哪里？"
+  ],
+  [
+   1,
+   "It's right over there, past the café. You can't miss it.",
+   "就在那边，过了咖啡馆就是。你不会错过的。"
+  ],
+  [
+   0,
+   "Thank you. I can't wait for the trip.",
+   "谢谢。我已经迫不及待想去旅行了。"
   ]
+ ],
+ "pts": [
+  [
+   "May I see your passport, please?",
+   "请出示您的护照好吗？"
+  ],
+  [
+   "Are you checking any bags?",
+   "您有托运行李吗？"
+  ],
+  [
+   "boarding pass",
+   "登机牌"
+  ],
+  [
+   "Where is the bathroom?",
+   "洗手间在哪里？"
+  ]
+ ],
+ "keys": [
+  [
+   "May I see your passport, please?",
+   "请出示您的护照好吗？"
+  ],
+  [
+   "Here you are.",
+   "给您。"
+  ],
+  [
+   "Are you checking any bags?",
+   "您有托运行李吗？"
+  ],
+  [
+   "boarding pass",
+   "登机牌"
+  ],
+  [
+   "Boarding starts at",
+   "开始登机时间是"
+  ],
+  [
+   "Where is the bathroom?",
+   "洗手间在哪里？"
+  ]
+ ],
+ "zh_status": "approved",
+ "qa_flags": [
+  "dated-modernized",
+  "woven-528"
+ ],
+ "src528": [
+  4
+ ]
 }

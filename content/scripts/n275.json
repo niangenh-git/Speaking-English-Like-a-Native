@@ -1,0 +1,99 @@
+{
+ "id": "n275",
+ "level": 3,
+ "topic": "A08",
+ "subtopic": "A8.1",
+ "format": "speech",
+ "title": "A Speech to Present an Award",
+ "zh": "颁奖致辞",
+ "names": [
+  "Speaker"
+ ],
+ "about": "This is a speech to present an award. The speaker introduces the award, the achievements of the recipient and finally announces the recipient’s name.",
+ "tip": "Read aloud once, then have learners repeat it sentence by sentence. Discuss the occasion and the audience.",
+ "lines": [
+  [
+   0,
+   "The award I’m about to present is a very special one. It is the “Outstanding Athlete Award.” What makes it very very special is that not only does it represent the student’s ability and accomplishments in athletics, but perhaps even more significant is the fact that the winner is chosen, by vote, by his fellow students.",
+   "我即将颁发的奖项非常特别。它是“杰出运动员奖”。它之所以非常非常特别，不仅因为它代表了这名学生在体育方面的能力和成就，而且更重要的也许是，获奖者是由他的同学们投票选出的。"
+  ],
+  [
+   0,
+   "In the four years he’s been here, he’s excelled in soccer, track, and baseball, helping to bring championships in those sports to this school. He’s been active in various school activities and if that weren’t enough, he is graduating with a 4.0 average. A sound mind in a sound body, as the old saying goes. Many of his classmates know him as a “regular” guy who was always ready to help someone.",
+   "在他来这里的四年里，他在足球、田径和棒球方面表现出色，帮助学校赢得了这些项目的冠军。他积极参加各种学校活动，如果这还不够的话，他还以4.0的平均成绩毕业。健全的精神寓于健康的身体，正如老话所说。他的许多同学都知道他是个随和的“普通”小伙子，总是乐于帮助别人。"
+  ],
+  [
+   0,
+   "Next year he will be a freshman at Stonehill College. I’m sure it won’t take them very long to realize what a quality young man he is. After all, cream rises to the top. I’m very proud to present “The Outstanding Athlete Award” to someone we’re all going to miss… Albert James.",
+   "明年他将成为斯通希尔学院的新生。我相信他们用不了多久就会意识到他是多么优秀的年轻人。毕竟，奶油总会浮上来，人才终会出众。我非常自豪地把“杰出运动员奖”颁给一位我们都将会想念的人……阿尔伯特·詹姆斯。"
+  ]
+ ],
+ "pts": [
+  [
+   "excel in",
+   "在……方面表现出色",
+   ""
+  ],
+  [
+   "if that weren’t enough",
+   "如果这还不够的话",
+   ""
+  ],
+  [
+   "Cream rises to the top.",
+   "奶油总会浮上来（人才终会出众）",
+   ""
+  ],
+  [
+   "Genius is one percent inspiration and ninety-nine percent perspiration.",
+   "天才是百分之一的灵感加百分之九十九的汗水",
+   "Thomas Edison"
+  ]
+ ],
+ "source": {
+  "no": 275,
+  "file": "presaward.doc",
+  "author": "Albert J. Vasile & Harold K. Mintz",
+  "keywords": [
+   "speeches on special occasions",
+   "speech",
+   "award"
+  ]
+ },
+ "zh_status": "approved",
+ "keys": [
+  [
+   "excel in",
+   "在……方面表现出色",
+   ""
+  ],
+  [
+   "if that weren’t enough",
+   "如果这还不够的话",
+   ""
+  ],
+  [
+   "a regular guy",
+   "随和的普通人；平易近人的人",
+   ""
+  ],
+  [
+   "Cream rises to the top.",
+   "奶油总会浮上来（人才终会出众）",
+   ""
+  ],
+  [
+   "A sound mind in a sound body.",
+   "健全的精神寓于健康的身体",
+   "Juvenal"
+  ],
+  [
+   "Genius is one percent inspiration and ninety-nine percent perspiration.",
+   "天才是百分之一的灵感加百分之九十九的汗水",
+   "Thomas Edison"
+  ]
+ ],
+ "voice": "m",
+ "voice_note": "speaker gender not stated; guess m",
+ "para": true
+}

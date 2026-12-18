@@ -1,0 +1,153 @@
+{
+ "id": "L2-12.2-3",
+ "level": 2,
+ "topic": "T12",
+ "subtopic": "12.2",
+ "format": "discuss",
+ "title": "Phones at the Dinner Table",
+ "zh": "餐桌上的手机",
+ "names": [
+  "Host Carla",
+  "Dennis",
+  "Alisha",
+  "Mr. Wong"
+ ],
+ "about": "On a local radio call-in show, host Carla talks with three guests about whether phones should be banned at family dinners.",
+ "tip": "In a discussion, use phrases like 'I see your point, but...' to disagree politely. Try to give a reason after every opinion.",
+ "lines": [
+  [
+   0,
+   "Welcome back, everyone. Today's question is a simple one: should phones be banned at the dinner table? Dennis, you first.",
+   "欢迎回来，各位。今天的问题很简单：餐桌上该不该禁用手机？丹尼斯，你先说。"
+  ],
+  [
+   1,
+   "Yes, absolutely. At my house, the buck stops here. Everybody drops their phones in a basket by the door. We actually talk now.",
+   "是的，绝对应该。在我家，责任到此为止，由我负责。大家都把手机丢进门口的篮子里。我们现在真的会聊天了。"
+  ],
+  [
+   0,
+   "Alisha, you look like you disagree.",
+   "艾莉莎，你看起来不同意。"
+  ],
+  [
+   2,
+   "Um, I see your point, but playing the devil's advocate for a second, a total ban feels extreme to me, Dennis. Sometimes we look up a recipe or settle an argument with a quick search.",
+   "呃，我明白你的意思，但我故意唱反调说一句，全面禁止对我来说太极端了，丹尼斯。有时我们会查食谱，或者用快速搜索解决一场争论。"
+  ],
+  [
+   1,
+   "Sure, but honestly, that's how it starts. One quick search, and then you're scrolling for twenty minutes.",
+   "是，但说真的，事情就是这样开始的。查一下，然后你就刷了二十分钟。"
+  ],
+  [
+   2,
+   "Hmm. Fair enough. Maybe the rule should be no phones unless everyone agrees.",
+   "嗯。有道理。也许规则应该是：除非大家都同意，否则不用手机。"
+  ],
+  [
+   0,
+   "Mr. Wong, you're a grandfather. What do you see at your table?",
+   "黄先生，您是位祖父。您家餐桌上是什么情形？"
+  ],
+  [
+   3,
+   "Well, back in my day the only thing we fought over was who got the last dumpling. Now my grandkids sit together and don't say a word.",
+   "嗯，我年轻的时候，我们唯一争的就是谁吃最后一个饺子。现在孙辈们坐在一起，一句话也不说。"
+  ],
+  [
+   1,
+   "That's exactly my point.",
+   "这正是我的观点。"
+  ],
+  [
+   3,
+   "But I'll admit, I like it when my son video-calls us from overseas during dinner. Then the phone brings us closer.",
+   "不过我得承认，儿子在国外时在饭点给我们打视频电话，我很喜欢。那时手机让我们更亲近。"
+  ],
+  [
+   2,
+   "Exactly! It's not the phone itself. It's how you use it.",
+   "就是嘛！问题不在手机本身，而在怎么用。"
+  ],
+  [
+   0,
+   "So a middle ground, then. Dennis, could you live with that?",
+   "那就是折中的办法了。丹尼斯，你能接受吗？"
+  ],
+  [
+   1,
+   "I could, as long as the default is phones away. If somebody needs one, they ask first.",
+   "可以，只要默认是把手机收起来。谁需要用，就先问一声。"
+  ],
+  [
+   3,
+   "That sounds reasonable. Manners never go out of style.",
+   "这听起来合理。礼貌永远不会过时。"
+  ],
+  [
+   0,
+   "On that note, we'll take a short break. When we come back, we'll hear from your calls.",
+   "那我们就说到这里，先休息一下。回来后我们听听各位听众的来电。"
+  ]
+ ],
+ "pts": [
+  [
+   "playing the devil's advocate",
+   "故意唱反调"
+  ],
+  [
+   "Manners never go out of style.",
+   "礼貌永不过时。"
+  ],
+  [
+   "drops their phones in a basket",
+   "把手机丢进篮子里"
+  ]
+ ],
+ "source": {
+  "no": null,
+  "file": "Claude AI original",
+  "author": "Claude AI",
+  "keywords": [
+   "phones",
+   "family dinner",
+   "manners",
+   "debate"
+  ]
+ },
+ "zh_status": "approved",
+ "keys": [
+  [
+   "drops their phones in a basket",
+   "把手机丢进篮子里"
+  ],
+  [
+   "feels extreme",
+   "感觉太极端"
+  ],
+  [
+   "settle an argument",
+   "解决争论"
+  ],
+  [
+   "playing the devil's advocate",
+   "故意唱反调"
+  ],
+  [
+   "a middle ground",
+   "折中办法"
+  ],
+  [
+   "Manners never go out of style.",
+   "礼貌永不过时。"
+  ]
+ ],
+ "src528": [
+  235,
+  241
+ ],
+ "qa_flags": [
+  "woven-528"
+ ]
+}

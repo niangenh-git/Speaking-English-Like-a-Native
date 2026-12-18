@@ -1,0 +1,163 @@
+{
+ "id": "n135",
+ "level": 3,
+ "topic": "A01",
+ "subtopic": "A1.1",
+ "format": "discuss",
+ "title": "How Much for Doing What?",
+ "zh": "做什么该拿多少钱？",
+ "names": [
+  "Sheila",
+  "Dan",
+  "Bing",
+  "Howard",
+  "Stella"
+ ],
+ "about": "Five friends discuss how much different jobs should pay. They consider doing boring work, supply and demand, years of training, the value society places on a job, and whether everyone should earn the same.",
+ "tip": "Play once with English hidden. Then role-play in pairs and swap roles.",
+ "lines": [
+  [
+   0,
+   "I mean, I think in some cases you could argue people should be paid more for doing really boring work, rather than work they actually enjoy. There's a case for paying everybody the same, or for paying assembly-line workers more than, say, people who sit behind a desk.",
+   "我是说，我觉得在某些情况下，做特别枯燥的工作应该比做自己喜欢的工作拿得更多。有理由支持人人同酬，或者让流水线工人比坐办公室的人拿得更多。"
+  ],
+  [
+   1,
+   "But if you look at any job, you can make an excuse for why it should pay more than it does now. It boils down to this: is there any objective reason why one person should earn more than another?",
+   "可是任何一份工作，你都能找出理由说它该拿得更多。归根结底就是：有没有什么客观理由，说明一个人该比另一个人挣得多？"
+  ],
+  [
+   2,
+   "Well, it seems to come down to supply and demand, doesn't it? I mean, there's no earthly reason why some bank CEO should be pulling in, I don't know, three million a year. He's obviously not worth a hundred times what you or I are.",
+   "嗯，这似乎归结为供求关系，不是吗？我是说，某个银行CEO一年赚三百万，真是毫无道理。他显然不值得比你我多一百倍。"
+  ],
+  [
+   3,
+   "True. But there's no shortage of people who'd happily have a crack at running a bank. If it were really supply and demand, he'd be earning a lot less. Same with the Prime Minister.",
+   "没错。可是想试试掌管一家银行的人多的是。如果真是供求关系，他赚的该少得多。首相也一样。"
+  ],
+  [
+   0,
+   "That's right. Yes.",
+   "对，没错。"
+  ],
+  [
+   3,
+   "I mean, there's no shortage of people who'd love to be Prime Minister, and yet it's pretty well paid. Parliament's full of people who want the job.",
+   "我是说，想当首相的人多得是，可首相的薪水还是相当高。议会里全是想要这份工作的人。"
+  ],
+  [
+   4,
+   "One thing you do have to factor in, especially with doctors, is how many years of training they put in before they reach a professional level.",
+   "有一点你必须考虑进去，尤其是医生：他们要经过多少年的培训才能达到专业水平。"
+  ],
+  [
+   2,
+   "Sure, but you could say that about plenty of other jobs too. Most of them, really.",
+   "当然，但很多其他工作也可以这么说。其实大多数都是。"
+  ],
+  [
+   4,
+   "It's also a question of how people value what a job contributes, isn't it? How much status a job has depends on the country, and that keeps changing. Think of how nurses were treated during the pandemic.",
+   "这也关系到人们怎么看待一份工作的贡献，对吧？一份工作的地位因国家而异，而且一直在变。想想疫情期间护士受到的对待。"
+  ],
+  [
+   2,
+   "Sure!",
+   "当然！"
+  ],
+  [
+   0,
+   "So what would be the case for paying everyone the same? Not everybody would want to be an eye surgeon and go through that kind of training.",
+   "那么，支持人人同酬的理由是什么呢？毕竟不是每个人都想当眼科医生，去经历那样的培训。"
+  ],
+  [
+   1,
+   "And a lot of people would say, \"I don't particularly want the responsibility. Just tell me what to do and let me get on with it.\"",
+   "而且很多人会说：“我不是特别想担责任。告诉我做什么，让我干活就行。”"
+  ],
+  [
+   2,
+   "So the same wage for whatever they're doing? Sheila, same wages for everybody?",
+   "所以不管做什么都拿同样的工资？希拉，人人同酬？"
+  ],
+  [
+   4,
+   "It'd never work. There'd be no incentive!",
+   "这行不通，没有激励啊！"
+  ],
+  [
+   0,
+   "Well, I'm not so sure. Who's ever tried it? We should give it a chance.",
+   "嗯，我不太确定。谁试过呢？我们应该给它一个机会。"
+  ]
+ ],
+ "pts": [
+  [
+   "There's a case for",
+   "有理由支持……"
+  ],
+  [
+   "It boils down to",
+   "归根结底是……"
+  ],
+  [
+   "no earthly reason",
+   "根本没有理由"
+  ],
+  [
+   "pulling in",
+   "赚进（大笔钱）"
+  ]
+ ],
+ "source": {
+  "no": 135,
+  "file": "howmuch.doc",
+  "author": "L. G. Alexander et al.",
+  "keywords": [
+   "giving opinions",
+   "dialogue",
+   "job",
+   "salary"
+  ]
+ },
+ "zh_status": "approved",
+ "keys": [
+  [
+   "There's a case for",
+   "有理由支持……"
+  ],
+  [
+   "It boils down to",
+   "归根结底是……"
+  ],
+  [
+   "no earthly reason",
+   "根本没有理由"
+  ],
+  [
+   "pulling in",
+   "赚进（大笔钱）"
+  ],
+  [
+   "no shortage of",
+   "不缺……"
+  ],
+  [
+   "have a crack at",
+   "试一试"
+  ],
+  [
+   "give it a chance",
+   "给它一个机会"
+  ],
+  [
+   "It'd never work",
+   "这行不通"
+  ]
+ ],
+ "qa_flags": [
+  "rewritten",
+  "needs-teacher:original was a messy radio transcript with overlapping speakers; rewritten as a clean modern 5-person discussion"
+ ]
+}

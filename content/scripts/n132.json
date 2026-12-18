@@ -1,0 +1,119 @@
+{
+ "id": "n132",
+ "level": 1,
+ "topic": "T07",
+ "subtopic": "7.3",
+ "format": "conv",
+ "title": "Career Opportunities",
+ "zh": "职业机会",
+ "names": [
+  "Sidney",
+  "John"
+ ],
+ "about": "Young people today can choose university, college or apprenticeships. Teachers, careers fairs and online advice help them find the career that suits them best.",
+ "tip": "Play once with English hidden. Then role-play in pairs and swap roles.",
+ "lines": [
+  [
+   0,
+   "What kind of career options do young people have in England these days?",
+   "如今在英国，年轻人有哪些职业选择？"
+  ],
+  [
+   1,
+   "Quite a lot, actually. If you've got the grades and you're willing to work hard, there are plenty of good options. More and more young people are going for apprenticeships or training in a particular trade or profession.",
+   "其实相当多。如果你成绩够好又肯努力，好的选择很多。越来越多的年轻人选择学徒项目，或者接受某个行业或专业的培训。"
+  ],
+  [
+   0,
+   "Hmm, but how do they pay for it?",
+   "嗯，但他们怎么付学费呢？"
+  ],
+  [
+   1,
+   "Well, if they get into a university or college, they can usually take out a student loan to cover tuition and living costs. And apprenticeships actually pay you while you learn.",
+   "嗯，如果他们考上大学或学院，通常可以申请学生贷款来支付学费和生活费。而学徒项目甚至在你学习的同时就发工资。"
+  ],
+  [
+   0,
+   "That makes sense. I've noticed a lot of young people never settle on a career because they're not sure what they want to do or what's out there.",
+   "有道理。我注意到很多年轻人一直定不下职业，因为他们不确定自己想做什么，也不知道有哪些选择。"
+  ],
+  [
+   1,
+   "Yeah, that's true. But your strengths usually show up at school, don't they? Teachers should point students toward careers that suit them. And there's loads of advice online and at careers fairs. Young people should check those out properly, shouldn't they? God helps those who help themselves, after all.",
+   "是啊，确实如此。不过你的长处通常在学校里就会显现出来，不是吗？老师应该引导学生走向适合他们的职业。网上和招聘会上也有大量建议。年轻人应该好好看看这些，对吧？毕竟天助自助者。"
+  ],
+  [
+   0,
+   "They should. I was lucky, actually. I got lots of encouragement and good advice when I was at school. And opportunity knocks but once, so you have to be ready.",
+   "是该这样。其实我很幸运，在学校时得到了很多鼓励和好建议。而且机不可失，时不再来，所以你得做好准备。"
+  ]
+ ],
+ "pts": [
+  [
+   "take out a student loan",
+   "申请助学贷款"
+  ],
+  [
+   "settle on a career",
+   "选定职业"
+  ],
+  [
+   "show up",
+   "显现出来"
+  ],
+  [
+   "God helps those who help themselves.",
+   "天助自助者。"
+  ]
+ ],
+ "source": {
+  "no": 132,
+  "file": "oral-syt-1.doc",
+  "author": "J. F. de Freitas",
+  "keywords": [
+   "oral English",
+   "dialogue",
+   "career",
+   "opportunities",
+   "training",
+   "professions"
+  ]
+ },
+ "zh_status": "approved",
+ "keys": [
+  [
+   "if you've got the grades",
+   "如果你成绩够好"
+  ],
+  [
+   "take out a student loan",
+   "申请助学贷款"
+  ],
+  [
+   "settle on a career",
+   "选定职业"
+  ],
+  [
+   "show up",
+   "显现出来"
+  ],
+  [
+   "God helps those who help themselves.",
+   "天助自助者。"
+  ],
+  [
+   "Opportunity knocks but once.",
+   "机不可失，时不再来。"
+  ]
+ ],
+ "qa_flags": [
+  "dated-modernized",
+  "woven-528"
+ ],
+ "src528": [
+  321,
+  333,
+  292
+ ]
+}

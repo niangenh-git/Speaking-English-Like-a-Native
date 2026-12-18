@@ -1,0 +1,137 @@
+{
+ "id": "L2-16.2-3",
+ "level": 2,
+ "topic": "T16",
+ "subtopic": "16.2",
+ "format": "discuss",
+ "title": "Animal Testing: Necessary or Cruel?",
+ "zh": "动物实验:必要还是残忍?",
+ "names": [
+  "Prof. Hall",
+  "Nora",
+  "Sam",
+  "Elena"
+ ],
+ "about": "A professor and three students discuss animal testing in medical research during a seminar on bioethics.",
+ "tip": "Practice the move of conceding a point and then adding your own view: \"You're right that..., however...\". Try it on a different topic.",
+ "lines": [
+  [
+   0,
+   "Let's turn to animal testing. Many life-saving drugs were tested on animals first. Nora, what's your view?",
+   "我们来谈谈动物实验。很多救命药物都是先在动物身上测试的。Nora,你怎么看?"
+  ],
+  [
+   1,
+   "Honestly, I'm torn. I love animals, so it breaks my heart. But I also know a vaccine saved my little brother's life.",
+   "说实话,我很矛盾。我爱动物,所以很心痛。但我也知道有一种疫苗救了我弟弟的命。"
+  ],
+  [
+   2,
+   "I'm on the other side. Animals can't give consent, plain and simple. We're making them suffer for our benefit, and that's just wrong.",
+   "我站在另一边。动物无法表示同意，就是这么简单。我们让它们为我们的利益受苦，这就是不对。"
+  ],
+  [
+   3,
+   "Mm. You're right that they can't consent. However, mice and humans react differently to drugs, so a lot of tests don't even predict what happens in people.",
+   "嗯。你说得对,它们不能同意。不过,小鼠和人对药物的反应不同,所以很多实验甚至不能预测人体的情况。"
+  ],
+  [
+   0,
+   "That's an important scientific point, Elena. Are there alternatives?",
+   "这是个重要的科学观点,Elena。有替代方法吗?"
+  ],
+  [
+   3,
+   "Yes. Scientists can grow tiny organs in the lab from human cells, and computer models are getting better every year.",
+   "有。科学家可以用人体细胞在实验室里培育微型器官,而且计算机模型每年都在进步。"
+  ],
+  [
+   2,
+   "Fair enough. So why not switch completely, then?",
+   "有道理。那为什么不彻底换掉呢？"
+  ],
+  [
+   3,
+   "Well, because they can't copy a whole living body yet. Blood, hormones, the immune system, it's all connected.",
+   "嗯，因为它们还不能模拟整个活的身体。血液、激素、免疫系统,都是相互关联的。"
+  ],
+  [
+   1,
+   "Exactly. So maybe the answer is to cut back step by step, and use animals only when there's no other way.",
+   "没错。所以也许办法是逐步减少，只在别无他法时才使用动物。"
+  ],
+  [
+   0,
+   "Right. That's actually close to the \"three Rs\" principle many labs follow: replace, reduce, refine.",
+   "对。这其实很接近许多实验室遵循的\"三R原则\":替代、减少、优化。"
+  ],
+  [
+   2,
+   "I'll admit that's a step in the right direction, but I'd want the rules to be enforced, not just written down.",
+   "我承认这是朝着正确方向迈出的一步,但我希望规定能真正执行,而不只是写在纸上。"
+  ],
+  [
+   0,
+   "Fair point. Everyone, keep that in mind for next week.",
+   "说得对。大家请牢记这一点，下周再谈。"
+  ]
+ ],
+ "pts": [
+  [
+   "a step in the right direction",
+   "朝正确方向迈出的一步"
+  ],
+  [
+   "I'm torn.",
+   "我很矛盾。"
+  ],
+  [
+   "it breaks my heart",
+   "让我心碎"
+  ]
+ ],
+ "source": {
+  "no": null,
+  "file": "Claude AI original",
+  "author": "Claude AI",
+  "keywords": [
+   "animal testing",
+   "bioethics",
+   "alternatives",
+   "consent"
+  ]
+ },
+ "zh_status": "approved",
+ "keys": [
+  [
+   "I'm torn.",
+   "我很矛盾。"
+  ],
+  [
+   "it breaks my heart",
+   "让我心碎"
+  ],
+  [
+   "I'm on the other side.",
+   "我站在另一边。"
+  ],
+  [
+   "a step in the right direction",
+   "朝正确方向迈出的一步"
+  ],
+  [
+   "I'll admit",
+   "我承认"
+  ],
+  [
+   "there's no other way",
+   "别无他法"
+  ]
+ ],
+ "src528": [
+  32
+ ],
+ "qa_flags": [
+  "woven-528"
+ ]
+}

@@ -1,0 +1,132 @@
+{
+ "id": "L1-12.3-3",
+ "level": 1,
+ "topic": "T12",
+ "subtopic": "12.3",
+ "format": "conv",
+ "title": "Can I Borrow a Charger?",
+ "zh": "可以借个充电器吗",
+ "names": [
+  "Sam",
+  "Lena"
+ ],
+ "about": "Sam's phone is almost dead at a cafe. He asks Lena, who is sitting at the next table, if he can borrow her charger.",
+ "tip": "Practice the polite request 'Do you mind if I...?' and the short answers. Keep your voice friendly and slow.",
+ "lines": [
+  [
+   0,
+   "Excuse me. Hi. Do you happen to have a phone charger?",
+   "打扰一下。你好。你有手机充电器吗？"
+  ],
+  [
+   1,
+   "I do. What kind of phone do you have?",
+   "有。你用的是什么手机？"
+  ],
+  [
+   0,
+   "This one. The battery is at two percent!",
+   "这个。电量只剩百分之二了！"
+  ],
+  [
+   1,
+   "Oh no. Let me see. Yes, my charger fits.",
+   "哎呀。我看看。对，我的充电器能用。"
+  ],
+  [
+   0,
+   "Great. Uh, do you mind if I borrow it for a few minutes?",
+   "太好了。呃，我借用几分钟，你介意吗？"
+  ],
+  [
+   1,
+   "Be my guest. The outlet is over there, behind the chair.",
+   "请便。插座在那边，椅子后面。"
+  ],
+  [
+   0,
+   "Thank you so much. I need to call my wife in ten minutes.",
+   "非常感谢。我十分钟后要给我太太打电话。"
+  ],
+  [
+   1,
+   "No problem. It's good to charge it for half an hour.",
+   "没问题。最好充半个小时。"
+  ],
+  [
+   0,
+   "I'll buy you a coffee to say thanks. It's my treat.",
+   "我请你喝杯咖啡表示感谢。这次我请客。"
+  ],
+  [
+   1,
+   "That's very kind, but really, it's no trouble. You don't have to.",
+   "你真好心，不过真的没什么麻烦。你不用这样。"
+  ],
+  [
+   0,
+   "I insist. What would you like?",
+   "我坚持。你想喝什么？"
+  ],
+  [
+   1,
+   "Well, okay. A small latte, please.",
+   "那好吧。请来一杯小杯拿铁。"
+  ]
+ ],
+ "pts": [
+  [
+   "Do you mind if I borrow it",
+   "我借用一下你介意吗"
+  ],
+  [
+   "I insist.",
+   "我坚持。"
+  ],
+  [
+   "The battery is at two percent!",
+   "电量只剩百分之二了！"
+  ]
+ ],
+ "source": {
+  "no": null,
+  "file": "Claude AI original",
+  "author": "Claude AI",
+  "keywords": [
+   "charger",
+   "battery",
+   "borrow",
+   "cafe"
+  ]
+ },
+ "zh_status": "approved",
+ "keys": [
+  [
+   "The battery is at two percent!",
+   "电量只剩百分之二了！"
+  ],
+  [
+   "my charger fits",
+   "我的充电器能用"
+  ],
+  [
+   "Do you mind if I borrow it",
+   "我借用一下你介意吗"
+  ],
+  [
+   "The outlet is over there",
+   "插座在那边"
+  ],
+  [
+   "I insist.",
+   "我坚持。"
+  ]
+ ],
+ "src528": [
+  10,
+  25
+ ],
+ "qa_flags": [
+  "woven-528"
+ ]
+}

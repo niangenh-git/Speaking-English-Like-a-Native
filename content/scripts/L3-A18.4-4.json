@@ -1,0 +1,151 @@
+{
+ "id": "L3-A18.4-4",
+ "level": 3,
+ "topic": "A18",
+ "subtopic": "A18.4",
+ "format": "discuss",
+ "title": "Price Transparency in Hospital Care",
+ "zh": "医院价格透明化的意外后果",
+ "names": [
+  "Chair Delgado",
+  "Dr. Ashworth",
+  "Ms. Kim",
+  "Senator Reyes"
+ ],
+ "about": "A health committee examines a rule forcing hospitals to publish negotiated prices. Dr. Ashworth, a hospital administrator, testifies about market effects.",
+ "tip": "Dr. Ashworth uses hedging such as 'it is plausible that' and 'the evidence suggests.' Copy these to sound precise without overclaiming.",
+ "lines": [
+  [
+   0,
+   "Dr. Ashworth, you've submitted comments on the proposed transparency rule. Please begin with your central concern.",
+   "Ashworth博士，你已提交了对拟议透明化规则的意见。请从你的核心关切开始。"
+  ],
+  [
+   1,
+   "Thank you, Chair Delgado. Let me say at the outset that transparency is a worthy objective. My concern is narrower: that publishing negotiated rates may produce an outcome opposite to the one intended.",
+   "谢谢Delgado主席。首先我要说，透明化是值得追求的目标。我的担忧更具体：公布协商价格，可能产生与预期相反的结果。"
+  ],
+  [
+   1,
+   "Consider the incentives. Today, insurers negotiate privately, and a hospital with less leverage may accept a lower rate. Once every rate is public, it is plausible that the lowest-priced hospitals will raise prices toward the median, because they now know what their competitors are receiving.",
+   "请考虑其中的激励。如今保险公司私下谈判，议价能力较弱的医院可能接受较低的费率。一旦所有费率公开，很可能是价格最低的医院会向中位数靠拢，因为它们现在知道竞争对手拿到了多少。"
+  ],
+  [
+   2,
+   "That's an argument economists call tacit collusion, correct? Does the evidence actually support it in health care?",
+   "这就是经济学家所说的默契合谋，对吗？在医疗领域有证据支持吗？"
+  ],
+  [
+   1,
+   "The evidence suggests it occurs in concentrated markets, Ms. Kim, though not uniformly. In regions with one dominant system, we've seen price convergence upward. In competitive urban markets, the effect is much weaker.",
+   "证据表明在集中度高的市场中会发生，Kim女士，但并非处处如此。在由一家大系统主导的地区，我们看到了价格向上趋同。在竞争激烈的城市市场，这种效应要弱得多。"
+  ],
+  [
+   3,
+   "Doctor, forgive me, but that cuts both ways. If a market is concentrated, patients are already being overcharged. Isn't sunlight the best remedy?",
+   "博士，请原谅，但这话也可以反过来说。如果市场集中，患者本来就在被多收费。阳光难道不是最好的消毒剂吗？"
+  ],
+  [
+   1,
+   "In principle, Senator Reyes, I agree. But sunlight helps only when patients can act on what they see. Most people don't shop for an emergency appendectomy. So publication benefits large employers and insurers, not the individual in the ambulance.",
+   "原则上我同意，Reyes参议员。但只有患者能够据此采取行动，阳光才有用。多数人不会货比三家去做急诊阑尾切除术。因此公开价格惠及的是大雇主和保险公司，而不是救护车里的个人。"
+  ],
+  [
+   2,
+   "So who gains from the rule, in your view?",
+   "那么在你看来，谁从这项规则中受益？"
+  ],
+  [
+   1,
+   "Sophisticated purchasers, mainly. That isn't a reason to reject it, but it is a reason to calibrate expectations. And there's an administrative burden. A mid-sized hospital maintains thousands of price combinations, and reporting them accurately requires significant staffing.",
+   "主要是精明的采购方。这不是否决它的理由，但是调整预期的理由。另外还有行政负担。一家中型医院有成千上万种价格组合，要准确申报，需要大量人手。"
+  ],
+  [
+   3,
+   "Would you accept a phased rollout starting with the most common elective procedures?",
+   "你能接受从最常见的择期手术开始分阶段推行吗？"
+  ],
+  [
+   1,
+   "Yes, and that is where I'd urge the committee to focus. Caveat emptor only works when buyers can actually compare, so shoppable services first, with standardized formats, so patients can compare like with like.",
+   "可以，我也希望委员会把重点放在这里。“买者自慎”只有在买家真能比较时才行得通，所以先从可比价的服务做起，采用标准化格式，让患者能拿同类项目相互比较。"
+  ],
+  [
+   2,
+   "And enforcement? The current penalty is small enough that some hospitals simply pay it.",
+   "那执法呢？目前的罚款小到一些医院干脆交钱了事。"
+  ],
+  [
+   1,
+   "That's fair. A penalty below the cost of compliance is not a penalty; it's a fee. I'd support scaling it to hospital revenue.",
+   "说得对。低于合规成本的罚款不算处罚，只是一笔费用。我支持让罚款与医院收入挂钩。"
+  ],
+  [
+   0,
+   "Thank you, Doctor. Your testimony has been helpful, and the committee will weigh these points carefully.",
+   "谢谢博士。你的证词很有帮助，委员会会认真权衡这些要点。"
+  ]
+ ],
+ "pts": [
+  [
+   "cuts both ways",
+   "双刃剑；两方面都说得通",
+   ""
+  ],
+  [
+   "calibrate expectations",
+   "调整预期",
+   ""
+  ],
+  [
+   "compare like with like",
+   "同类对比",
+   ""
+  ]
+ ],
+ "source": {
+  "no": null,
+  "file": "Claude AI original",
+  "author": "Claude AI",
+  "keywords": [
+   "transparency",
+   "tacit collusion",
+   "enforcement",
+   "hedging",
+   "health policy"
+  ]
+ },
+ "zh_status": "approved",
+ "keys": [
+  [
+   "at the outset",
+   "一开始；首先",
+   ""
+  ],
+  [
+   "cuts both ways",
+   "双刃剑；两方面都说得通",
+   ""
+  ],
+  [
+   "calibrate expectations",
+   "调整预期",
+   ""
+  ],
+  [
+   "compare like with like",
+   "同类对比",
+   ""
+  ],
+  [
+   "a phased rollout",
+   "分阶段推行",
+   ""
+  ],
+  [
+   "Caveat emptor",
+   "买者自慎",
+   ""
+  ]
+ ]
+}

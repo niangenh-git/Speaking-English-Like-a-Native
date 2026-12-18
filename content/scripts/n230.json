@@ -1,0 +1,126 @@
+{
+ "id": "n230",
+ "level": 1,
+ "topic": "T13",
+ "subtopic": "13.3",
+ "format": "conv",
+ "title": "Do You Always Have to Cry?",
+ "zh": "你总是非得哭吗？",
+ "names": [
+  "Woman",
+  "Man"
+ ],
+ "about": "The two people are in conflict about her interrupting his TV viewing to talk about a movie.",
+ "tip": "Play once with English hidden. Then role-play in pairs and swap roles.",
+ "lines": [
+  [
+   0,
+   "I'm home! The movie was so good. Too bad you didn't come with us.",
+   "我回来啦！那部电影太好看了。可惜你没跟我们一起去。"
+  ],
+  [
+   1,
+   "Uh-huh. Maybe next time.",
+   "嗯哼。下次吧。"
+  ],
+  [
+   0,
+   "I just love Larry Livingstone. Don't you think he's a great actor?",
+   "我太喜欢拉里·利文斯通了。你不觉得他是个了不起的演员吗？"
+  ],
+  [
+   1,
+   "I'm watching TV.",
+   "我在看电视。"
+  ],
+  [
+   0,
+   "Oh, I know, but you wouldn't believe how much this movie got to me. It was so powerful.",
+   "哦，我知道，可你绝对想不到这部电影多么触动我。太震撼了。"
+  ],
+  [
+   1,
+   "What's with you? Can't you see I'm watching the game? Can't we talk about the movie later?",
+   "你怎么回事？没看到我在看比赛吗？电影的事不能待会儿再说吗？"
+  ],
+  [
+   0,
+   "I didn't mean to bother you. I just wanted to tell you about the movie. (She starts crying.)",
+   "我不是故意打扰你。我只是想跟你聊聊那部电影。（她开始哭了。）"
+  ],
+  [
+   1,
+   "Don't get on my nerves! Seriously, do you have to get upset? I just asked you to wait. Is that so unreasonable?",
+   "别惹我心烦！说真的，你非得生气吗？我只是让你等一等。这很过分吗？"
+  ],
+  [
+   0,
+   "No, but... I couldn't help it.",
+   "不过分，可是……我实在忍不住。"
+  ],
+  [
+   1,
+   "Why do you always have to cry? It's very annoying. I hate that.",
+   "你为什么总是要哭？真烦人。我讨厌这样。"
+  ]
+ ],
+ "pts": [
+  [
+   "What’s with you?",
+   "你怎么回事？"
+  ],
+  [
+   "Can’t you see",
+   "你没看见吗"
+  ],
+  [
+   "I didn’t mean to bother you.",
+   "我不是故意打扰你。"
+  ]
+ ],
+ "source": {
+  "no": 230,
+  "file": "cry.doc",
+  "author": "Karen Carlisi & Susana Christie",
+  "keywords": [
+   "men and women",
+   "dialogue",
+   "conflict"
+  ]
+ },
+ "zh_status": "approved",
+ "keys": [
+  [
+   "What’s with you?",
+   "你怎么回事？"
+  ],
+  [
+   "Can’t you see",
+   "你没看见吗"
+  ],
+  [
+   "I didn’t mean to bother you.",
+   "我不是故意打扰你。"
+  ],
+  [
+   "Is that so unreasonable?",
+   "这很过分吗？"
+  ],
+  [
+   "Why do you always have to",
+   "你为什么总是要"
+  ],
+  [
+   "you wouldn’t believe how much",
+   "你都想不到有多么"
+  ]
+ ],
+ "src528": [
+  29,
+  145,
+  155
+ ],
+ "qa_flags": [
+  "woven-528"
+ ]
+}

@@ -1,0 +1,141 @@
+{
+ "id": "n167",
+ "level": 1,
+ "topic": "T10",
+ "subtopic": "10.1",
+ "format": "conv",
+ "title": "Seeing a Doctor",
+ "zh": "看医生",
+ "names": [
+  "Patient",
+  "Dr. Clyde"
+ ],
+ "about": "A patient is reporting to a doctor that he’s always feeling tired and rundown. After checking his case history, the doctor asks a few questions. The doctor  wants the patient to check in tonight and he will make further tests tomorrow morning.",
+ "tip": "Play once with English hidden. Then role-play in pairs and swap roles.",
+ "lines": [
+  [
+   0,
+   "Dr. Clyde, I just don't know what's wrong with me. I'm not myself today, and honestly, I haven't been for weeks. I'm always tired and run-down. My wife finally talked me into coming in to find out what's going on.",
+   "克莱德医生，我就是不知道自己哪儿不对劲。我今天状态不对，说实话已经好几个星期都这样了。我总是又累又没精神。我妻子终于说服我来，看看到底是怎么回事。"
+  ],
+  [
+   1,
+   "Looking at your chart, I see you had pneumonia four years ago and a minor operation last year. Did you have any lingering after-effects?",
+   "看你的病历，四年前你得过肺炎，去年做过一次小手术。有没有留下什么长期的后遗症？"
+  ],
+  [
+   0,
+   "Um, honestly, I don't remember, so...",
+   "呃，说实话，我不记得了，所以……"
+  ],
+  [
+   1,
+   "Well, for instance, how long did you stay home from work each time?",
+   "比如说，每次你在家休息了多久？"
+  ],
+  [
+   0,
+   "Just a couple of days. But about six months ago, I was home for two weeks with a cold or something.",
+   "就几天。不过大约六个月前，我感冒还是什么的，在家待了两个星期。"
+  ],
+  [
+   1,
+   "Did you see a doctor then, or did you just tough it out at home?",
+   "当时你看了医生，还是就在家硬扛？"
+  ],
+  [
+   0,
+   "No, I didn't see anyone. The symptoms were pretty much the same as now. Once I started feeling better, I went back to work.",
+   "没有，我没看医生。症状跟现在差不多。我一感觉好点就回去上班了。"
+  ],
+  [
+   1,
+   "Uh-huh. And when did you start feeling this wiped out again?",
+   "嗯哼。那你是什么时候又开始觉得这么筋疲力尽的？"
+  ],
+  [
+   0,
+   "About ten days ago, I guess. I'm under a lot of pressure at work, and one night I came home and just couldn't see any reason to go back the next day.",
+   "大概十天前吧。我工作压力很大，有天晚上回到家，就是觉得没有理由第二天再去上班。"
+  ],
+  [
+   1,
+   "Hmm. It sounds like your problem might have something to do with your job. The tests I just ran don't show anything really wrong, but I'd like to run a few more at the hospital.",
+   "嗯。听起来你的问题可能和工作有关。我刚做的检查没发现什么大问题，不过我想在医院再做几项检查。"
+  ],
+  [
+   0,
+   "Sure, that's fine with me.",
+   "好，我没问题。"
+  ],
+  [
+   1,
+   "Great. You can check in tonight, and we'll run the tests first thing tomorrow morning. Try not to worry. I'm sure we'll get to the bottom of this.",
+   "好。你今晚可以办入院，我们明天一早就做检查。别太担心，我相信我们能查出原因的。"
+  ]
+ ],
+ "pts": [
+  [
+   "I'm under a lot of pressure",
+   "我压力很大"
+  ],
+  [
+   "run-down",
+   "疲惫不堪"
+  ],
+  [
+   "talked me into",
+   "说服我"
+  ],
+  [
+   "tough it out",
+   "硬撑过去"
+  ]
+ ],
+ "source": {
+  "no": 167,
+  "file": "doctor.doc",
+  "author": "严诚忠、戚元方 编著",
+  "keywords": [
+   "describing symptoms",
+   "dialogue",
+   "case history",
+   "pneumonia"
+  ]
+ },
+ "zh_status": "approved",
+ "keys": [
+  [
+   "I'm under a lot of pressure",
+   "我压力很大"
+  ],
+  [
+   "run-down",
+   "疲惫不堪"
+  ],
+  [
+   "talked me into",
+   "说服我"
+  ],
+  [
+   "tough it out",
+   "硬撑过去"
+  ],
+  [
+   "first thing tomorrow morning",
+   "明天一早"
+  ],
+  [
+   "find out what's going on",
+   "查明怎么回事"
+  ]
+ ],
+ "qa_flags": [
+  "dated-modernized",
+  "woven-528"
+ ],
+ "src528": [
+  52,
+  71
+ ]
+}

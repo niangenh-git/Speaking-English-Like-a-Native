@@ -1,0 +1,171 @@
+{
+ "id": "L3-A11.2-4",
+ "level": 3,
+ "topic": "A11",
+ "subtopic": "A11.2",
+ "format": "discuss",
+ "title": "Housing Next Door",
+ "zh": "房子盖到隔壁",
+ "names": [
+  "Anna",
+  "Hector",
+  "Dev",
+  "Meredith"
+ ],
+ "about": "At a neighborhood association's debate night, a homeowner argues for apartment buildings on her own street, while a pro-housing renter argues the opposite, each defending the view they usually reject.",
+ "tip": "Notice the civil, personal tone. These speakers acknowledge feelings before facts. Practice 'I can see why that would worry people.'",
+ "lines": [
+  [
+   0,
+   "Welcome to debate night. We're trying something different. Hector owns a house on Elm Street and usually opposes new apartments. Tonight he argues for them. Meredith, a renter who usually favors them, argues against.",
+   "欢迎来到辩论之夜。我们这次尝试点不一样的。Hector在榆树街拥有一栋房子,通常反对新建公寓。今晚他要为公寓辩护。Meredith是租客,通常支持公寓,今晚她要反对。"
+  ],
+  [
+   1,
+   "Okay, here goes, and it feels strange. If I were arguing for apartments, I'd start with my own kids. They can't afford to live in the town where they grew up.",
+   "好,开始吧,感觉很奇怪。如果我来为公寓辩护,我会从自己的孩子说起。他们负担不起在自己长大的小镇生活。"
+  ],
+  [
+   0,
+   "Please go on, Hector.",
+   "请继续,Hector。"
+  ],
+  [
+   1,
+   "The honest case is that a neighborhood that only welcomes people who already own is a neighborhood that slowly empties of teachers, nurses and young families. Rents have risen eighteen percent in two years, and scarcity is the cause.",
+   "诚实的论点是:一个只欢迎已有房产者的社区,会慢慢流失教师、护士和年轻家庭。两年来租金上涨了18%,而稀缺就是原因。"
+  ],
+  [
+   2,
+   "As a mediator, may I flag one thing? The strongest pro-housing argument usually adds the environmental angle: shorter commutes, fewer cars.",
+   "作为调解人,我可以指出一点吗?最强的支持住房的论证通常还会加上环境角度:更短的通勤,更少的汽车。"
+  ],
+  [
+   1,
+   "Yes, thank you, Dev. Add that, and the argument says apartments help the town's values, not just its budget.",
+   "对,谢谢Dev。加上这一点,论证就变成公寓有益于小镇的价值观,而不仅仅是预算。"
+  ],
+  [
+   0,
+   "Meredith, your turn. Make the case that Hector would genuinely recognize.",
+   "Meredith,轮到你了。提出一个让Hector真心认可的论点。"
+  ],
+  [
+   3,
+   "Hm. I can see why long-time residents worry, so I'll start with feelings, which opponents rarely get credit for. A street is also a shared memory. People bought their homes expecting a certain quiet, and that expectation isn't irrational.",
+   "嗯。我能理解老居民为什么担心,所以我先从感受说起,这是反对者很少得到认可的地方。街道也是共同的记忆。人们买房时期待某种安静,这种期待并不是不理性的。"
+  ],
+  [
+   1,
+   "Go on. I'm listening.",
+   "请继续,我在听。"
+  ],
+  [
+   3,
+   "There's also a practical point. Our water and sewer lines are old. Adding a hundred units without upgrading them could mean failures that everyone pays for. Growth should come with the infrastructure to carry it.",
+   "还有一个实际问题。我们的供水和排水管道已经老化。不升级就增加一百套住房,可能造成故障,而代价由所有人承担。增长应当带着承载它的基础设施一起来。"
+  ],
+  [
+   0,
+   "Hector, is that a fair rendering of what you believe?",
+   "Hector,这是对你所相信的东西的公平表述吗?"
+  ],
+  [
+   1,
+   "Honestly, it's better than I'd say it. Though I'd add that a lot of 'character' arguments are really about change, the classic \"Not in my backyard,\" and change isn't automatically harm.",
+   "老实说,比我自己说得还好。不过我想补充,很多“社区特色”的论点其实是关于变化,也就是典型的“别建在我家后院”,而变化并不必然是伤害。"
+  ],
+  [
+   3,
+   "That's a fair challenge, and I'd accept it. The infrastructure point stays, but I'll grant that 'character' can't be a blanket veto.",
+   "这是个公平的质疑,我接受。基础设施的观点依然成立,但我承认“社区特色”不能成为一票否决的理由。"
+  ],
+  [
+   2,
+   "This is what I hoped for: two people who disagreed, now each describing the other's real concern.",
+   "这正是我所希望的:两个意见相左的人,现在各自描述了对方真正的关切。"
+  ],
+  [
+   0,
+   "Thank you both for listening so closely. Let's end with one question for the room: what would a proposal need to include for both Hector's real self and Meredith's to say yes?",
+   "谢谢两位如此专注地倾听。最后向在座各位提一个问题:一份提案需要包含什么,才能让Hector本人和Meredith本人都说“可以”?"
+  ]
+ ],
+ "pts": [
+  [
+   "a fair rendering of",
+   "对……的公允转述",
+   ""
+  ],
+  [
+   "I'll grant that",
+   "我承认这一点",
+   ""
+  ],
+  [
+   "a blanket veto",
+   "一律否决",
+   ""
+  ],
+  [
+   "Not in my backyard",
+   "别建在我家后院(邻避心态)",
+   ""
+  ]
+ ],
+ "source": {
+  "no": null,
+  "file": "Claude AI original",
+  "author": "Claude AI",
+  "keywords": [
+   "housing",
+   "steel-man",
+   "civil debate",
+   "fair rendering",
+   "concede"
+  ]
+ },
+ "zh_status": "approved",
+ "keys": [
+  [
+   "flag one thing",
+   "提一点提醒",
+   ""
+  ],
+  [
+   "a fair rendering of",
+   "对……的公允转述",
+   ""
+  ],
+  [
+   "better than I'd say it",
+   "比我自己说得还好",
+   ""
+  ],
+  [
+   "I'll grant that",
+   "我承认这一点",
+   ""
+  ],
+  [
+   "a blanket veto",
+   "一律否决",
+   ""
+  ],
+  [
+   "I can see why long-time residents worry",
+   "我能理解老住户为何担心",
+   ""
+  ],
+  [
+   "If I were arguing for",
+   "如果我是为……辩护",
+   ""
+  ],
+  [
+   "Not in my backyard",
+   "别建在我家后院(邻避心态)",
+   ""
+  ]
+ ]
+}

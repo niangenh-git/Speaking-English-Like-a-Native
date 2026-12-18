@@ -1,0 +1,160 @@
+{
+ "id": "L3-A15.1-5",
+ "level": 3,
+ "topic": "A15",
+ "subtopic": "A15.1",
+ "format": "discuss",
+ "title": "Stream Recovery After Restoration",
+ "zh": "溪流修复后的生态恢复答辩",
+ "names": [
+  "Tomás Delgado",
+  "Dr. Ibsen",
+  "Prof. Mwangi",
+  "Dr. Park"
+ ],
+ "about": "Tomás Delgado defends a master's thesis on whether a restored stream recovered its insect life. The committee questions his sampling plan and what the results mean for future restoration.",
+ "tip": "Listen for how Tomás separates what the data show from what they suggest. Practice 'The data are consistent with...' to avoid overclaiming.",
+ "lines": [
+  [
+   0,
+   "Thank you. Stream restoration is expensive, yet most projects are judged by how they look, not by whether the animals return. My thesis asks whether a restored creek recovered its aquatic insect community within five years.",
+   "谢谢。溪流修复成本很高，但大多数项目是凭外观来评判的，而不是看动物是否回来了。我的论文探讨的是，一条修复后的小溪在五年内水生昆虫群落是否恢复。"
+  ],
+  [
+   1,
+   "Thank you, Tomás. Please justify your sampling design.",
+   "谢谢你，Tomás。请说明你的采样设计的理由。"
+  ],
+  [
+   0,
+   "I sampled the restored reach and two reference reaches upstream, at twelve points each, in spring and autumn. Using reference reaches gives me a benchmark for what recovery should look like.",
+   "我在修复河段和上游两个参照河段各设十二个采样点，春秋两季采样。使用参照河段，让我有了一个衡量恢复应该是什么样子的基准。"
+  ],
+  [
+   2,
+   "Only two reference sites? That seems thin.",
+   "只有两个参照点？这似乎太少了。"
+  ],
+  [
+   0,
+   "You're right, and I acknowledge it. Access was limited by private land. I partly compensated by comparing against a regional database of forty similar streams, which showed my reference sites were fairly typical.",
+   "您说得对，我承认这一点。采样受限于私人土地的通行权。我用一个包含四十条类似溪流的区域数据库做了部分弥补，结果表明我的参照点相当有代表性。"
+  ],
+  [
+   3,
+   "You report that diversity reached ninety percent of the reference level. How do you interpret that?",
+   "你报告说多样性达到了参照水平的百分之九十。你如何解释？"
+  ],
+  [
+   0,
+   "Cautiously. The data are consistent with substantial recovery, but pollution-sensitive species were still scarce. So the headline number may overstate how healthy the system is.",
+   "很谨慎。数据与显著恢复是一致的，但对污染敏感的物种仍然稀少。所以这个醒目的数字可能夸大了系统的健康程度。"
+  ],
+  [
+   1,
+   "Could the recovery simply be natural, with or without the restoration work?",
+   "这种恢复会不会只是自然发生的，不管有没有修复工程？"
+  ],
+  [
+   0,
+   "That's the central alternative explanation, and I can't fully rule it out without a before-and-after dataset. What I can say is that a nearby unrestored stretch stayed degraded over the same period, which points toward the restoration doing some of the work.",
+   "这是最核心的替代解释，没有修复前后的对照数据，我无法完全排除。我能说的是，附近一段未修复的河段在同一时期仍然处于退化状态，这表明修复工程确实起了一部分作用。"
+  ],
+  [
+   2,
+   "But one comparison stretch is hardly a control group.",
+   "但一段对照河段很难算是对照组。"
+  ],
+  [
+   0,
+   "Agreed. I describe it as supporting evidence, not proof.",
+   "同意。我把它描述为佐证，而不是证明。"
+  ],
+  [
+   3,
+   "Is a single year of sampling enough to detect trends?",
+   "一年的采样足以发现趋势吗？"
+  ],
+  [
+   0,
+   "Honestly, no. It gives a snapshot. That's why I'd recommend that the county fund annual monitoring for another decade. Without it, we can't tell whether this recovery is stable or temporary.",
+   "老实说，不够。它只提供了一个快照。所以我建议县里再资助十年的年度监测。没有它，我们无法判断这次恢复是稳定的还是暂时的。"
+  ],
+  [
+   3,
+   "One more thing. Do your results change if you drop the two autumn samples taken right after the storm?",
+   "还有一点。如果去掉风暴刚过后采集的两份秋季样本，你的结果会改变吗？"
+  ],
+  [
+   0,
+   "I ran that sensitivity check, and the diversity figure dropped by only three points. So the storm didn't drive the conclusion, though I do report it as a caveat in the methods chapter.",
+   "我做了这个敏感性检验，多样性数字只下降了三个点。所以风暴并没有左右结论，不过我仍在方法一章中把它作为一个注意事项写了出来。"
+  ],
+  [
+   2,
+   "Before we finish, what would you tell a town planning its own restoration project?",
+   "结束前，如果一个镇正在规划自己的修复项目，你会对它们说什么？"
+  ],
+  [
+   0,
+   "I'd tell them to budget for monitoring from day one, and to measure sensitive species, not just the total count. In nature nothing exists alone, and a creek that looks lovely can still be missing the animals that matter most.",
+   "我会告诉他们从第一天起就为监测预留预算，并且要测量敏感物种，而不是只看总数。在自然界，没有什么是孤立存在的，一条看起来很漂亮的小溪，仍然可能缺少最重要的那些动物。"
+  ],
+  [
+   1,
+   "Thank you, Tomás. That was clear and appropriately modest.",
+   "谢谢你，Tomás。回答清楚，也恰如其分地谦虚。"
+  ]
+ ],
+ "pts": [
+  [
+   "overstate",
+   "夸大",
+   ""
+  ],
+  [
+   "In nature nothing exists alone.",
+   "在自然界,没有什么是孤立存在的。",
+   "Rachel Carson"
+  ],
+  [
+   "a benchmark for",
+   "……的基准,参照标准",
+   ""
+  ]
+ ],
+ "source": {
+  "no": null,
+  "file": "Claude AI original",
+  "author": "Claude AI",
+  "keywords": [
+   "defense",
+   "sampling",
+   "alternative explanation",
+   "monitoring"
+  ]
+ },
+ "zh_status": "approved",
+ "keys": [
+  [
+   "a benchmark for",
+   "……的基准,参照标准",
+   ""
+  ],
+  [
+   "consistent with",
+   "与……相符",
+   ""
+  ],
+  [
+   "overstate",
+   "夸大",
+   ""
+  ],
+  [
+   "In nature nothing exists alone.",
+   "在自然界,没有什么是孤立存在的。",
+   "Rachel Carson"
+  ]
+ ]
+}

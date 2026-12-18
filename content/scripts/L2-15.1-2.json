@@ -1,0 +1,150 @@
+{
+ "id": "L2-15.1-2",
+ "level": 2,
+ "topic": "T15",
+ "subtopic": "15.1",
+ "format": "conv",
+ "title": "Witness to a Break-In",
+ "zh": "目击汽车被砸",
+ "names": [
+  "Detective Flores",
+  "Mr. Chen"
+ ],
+ "about": "A detective takes a statement from Mr. Chen, who saw someone breaking into cars on his street late last night.",
+ "tip": "Practice describing events in order with 'first', 'then', and 'after that'. Use past tense carefully: saw, heard, walked, ran.",
+ "lines": [
+  [
+   0,
+   "Mr. Chen, thank you for coming in. I know it's early. I'd like you to tell me in your own words what you saw last night.",
+   "陈先生，谢谢您过来。我知道时间还早。请您用自己的话告诉我昨晚看到了什么。"
+  ],
+  [
+   1,
+   "Um, sure. It was about eleven thirty. I was letting my dog out when I heard glass breaking.",
+   "呃，好的。大约十一点半。我正放狗出去，听到玻璃破碎的声音。"
+  ],
+  [
+   0,
+   "Where was the sound coming from?",
+   "声音是从哪里传来的？"
+  ],
+  [
+   1,
+   "From the parking lot across the street. I stepped out to take a look, and I saw a guy leaning into a silver sedan.",
+   "从街对面的停车场。我走出去看了看，看见一个男的探身在一辆银色轿车里。"
+  ],
+  [
+   0,
+   "Uh-huh. Can you describe him?",
+   "嗯哼。您能描述一下他吗？"
+  ],
+  [
+   1,
+   "Medium height, maybe thirty. He was wearing a dark hoodie and a red backpack. I couldn't see his face because he had the hood up.",
+   "中等身材，大约三十岁。穿深色连帽衫，背红色背包。他戴着帽子，我看不到他的脸。"
+  ],
+  [
+   0,
+   "Did he notice you?",
+   "他注意到您了吗？"
+  ],
+  [
+   1,
+   "Uh, I think so. I shouted, 'Hey!' and he took off running toward the train station. I can't imagine why anyone would risk it on a lit street.",
+   "呃，我想是的。我喊了声“嘿！”，他就朝火车站跑了。我想不通为什么有人会在灯火通明的街上冒这个险。"
+  ],
+  [
+   0,
+   "And did you call 911?",
+   "您打911了吗？"
+  ],
+  [
+   1,
+   "Right away. The dispatcher told me to stay inside and wait for the patrol car, so I did.",
+   "马上打了。调度员让我待在屋里等巡逻车，我就照做了。"
+  ],
+  [
+   0,
+   "That was the right call. Did you notice anything else, like a license plate or a car he might have used?",
+   "您做得对。您还注意到别的吗，比如车牌，或者他可能用的车？"
+  ],
+  [
+   1,
+   "Hmm, no car that I saw. But there's a camera on my garage. It might have caught something.",
+   "嗯，我没看到车。但我的车库上有个摄像头。它可能拍到了什么。"
+  ],
+  [
+   0,
+   "That could be a big help. Would you be willing to share the footage with us? Today would be ideal.",
+   "那可能帮大忙。您愿意把录像分享给我们吗？今天最好。"
+  ],
+  [
+   1,
+   "Of course. Honestly, anything to help. I'll send it to you this afternoon.",
+   "当然。说真的，只要能帮上忙。我今天下午发给您。"
+  ],
+  [
+   0,
+   "Thank you. We'll be in touch if we need anything else.",
+   "谢谢。如果还需要什么，我们会再联系您。"
+  ]
+ ],
+ "pts": [
+  [
+   "took off running",
+   "拔腿就跑"
+  ],
+  [
+   "I can't imagine why",
+   "我想不通为什么"
+  ],
+  [
+   "That was the right call.",
+   "你做了正确的决定。"
+  ]
+ ],
+ "source": {
+  "no": null,
+  "file": "Claude AI original",
+  "author": "Claude AI",
+  "keywords": [
+   "witness",
+   "statement",
+   "break-in",
+   "detective"
+  ]
+ },
+ "zh_status": "approved",
+ "keys": [
+  [
+   "in your own words",
+   "用你自己的话"
+  ],
+  [
+   "heard glass breaking",
+   "听到玻璃破碎"
+  ],
+  [
+   "leaning into a silver sedan",
+   "探身进一辆银色轿车"
+  ],
+  [
+   "took off running",
+   "拔腿就跑"
+  ],
+  [
+   "I can't imagine why",
+   "我想不通为什么"
+  ],
+  [
+   "That was the right call.",
+   "你做了正确的决定。"
+  ]
+ ],
+ "src528": [
+  105
+ ],
+ "qa_flags": [
+  "woven-528"
+ ]
+}

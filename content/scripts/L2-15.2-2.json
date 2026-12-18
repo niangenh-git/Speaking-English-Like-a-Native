@@ -1,0 +1,157 @@
+{
+ "id": "L2-15.2-2",
+ "level": 2,
+ "topic": "T15",
+ "subtopic": "15.2",
+ "format": "discuss",
+ "title": "Should Kids Walk to School?",
+ "zh": "孩子该自己走路上学吗",
+ "names": [
+  "Host Dave",
+  "Barbara",
+  "Tyrone",
+  "Jenny"
+ ],
+ "about": "A parenting podcast host talks with three parents about whether ten-year-olds should be allowed to walk to school alone.",
+ "tip": "Practice sharing a personal example to support your opinion: 'When I was a kid...'. Notice how each speaker softens a disagreement.",
+ "lines": [
+  [
+   0,
+   "Welcome to the show. Today we're asking: at what age is it okay for kids to walk to school alone? Barbara, start us off.",
+   "欢迎收听节目。今天我们问的是：孩子几岁可以自己走路上学？芭芭拉，请你先说。"
+  ],
+  [
+   1,
+   "Um, when I was a kid, I walked a mile to school at seven. Nobody thought twice about it. These days I wouldn't dream of it. I don't have the nerve to do it.",
+   "呃，我小时候七岁就步行一英里去上学。没人多想。现在我想都不敢想。我没胆量这么做。"
+  ],
+  [
+   0,
+   "Why not?",
+   "为什么不敢？"
+  ],
+  [
+   1,
+   "There's more traffic, more distracted drivers, and honestly, I'd just worry the whole time.",
+   "车更多了，分心的司机更多了，而且老实说，我会一直担心。"
+  ],
+  [
+   2,
+   "Mm. I hear you, but I let my son walk at ten, and it's been great for him. He's more confident and more independent.",
+   "嗯。我理解，但我儿子十岁就自己走路了，对他很好。他更自信，也更独立。"
+  ],
+  [
+   1,
+   "Isn't it risky, though?",
+   "可是这不危险吗？"
+  ],
+  [
+   2,
+   "We practiced the route together for weeks. He knows where to cross, and he carries a phone. Statistically, the streets are safer than people think.",
+   "我们一起把路线练了好几个星期。他知道在哪儿过马路，也带着手机。从统计上看，街道比人们想的安全。"
+  ],
+  [
+   3,
+   "I'm somewhere in the middle. My daughter's school is two miles away, so walking alone isn't realistic. But I do let her walk to the park with a friend.",
+   "我介于两者之间。我女儿的学校离家两英里，自己走不现实。但我让她和朋友一起走去公园。"
+  ],
+  [
+   0,
+   "So walking in a pair makes you more comfortable?",
+   "所以结伴走让你更放心？"
+  ],
+  [
+   3,
+   "Definitely. There's safety in numbers.",
+   "当然。人多更安全。"
+  ],
+  [
+   1,
+   "Hmm. That's a good point. Maybe I'm too much of a worrier.",
+   "嗯。这说得对。也许我太爱操心了。"
+  ],
+  [
+   2,
+   "Nothing wrong with caution. But realistically, we can't wrap them in bubble wrap forever.",
+   "小心谨慎没有错。但说实在的，我们不可能永远把他们裹在气泡膜里。"
+  ],
+  [
+   0,
+   "Is there an age you'd all agree on?",
+   "有没有一个你们都同意的年龄？"
+  ],
+  [
+   3,
+   "Every child is different. It varies with the child and the route, not just a number.",
+   "每个孩子都不一样。这取决于孩子和路线，而不只是一个数字。"
+  ],
+  [
+   1,
+   "Fair enough. Maybe I'll start with a walk-along, where I follow a block behind.",
+   "有道理。也许我先试试陪走，我在后面隔一个街区跟着。"
+  ],
+  [
+   0,
+   "What a gentle way to begin. Thank you all.",
+   "这个开始方式真温和。谢谢大家。"
+  ]
+ ],
+ "pts": [
+  [
+   "I don't have the nerve to do it.",
+   "我没胆量这么做。"
+  ],
+  [
+   "safety in numbers",
+   "人多更安全"
+  ],
+  [
+   "wrap them in bubble wrap",
+   "把他们裹在泡沫膜里"
+  ]
+ ],
+ "source": {
+  "no": null,
+  "file": "Claude AI original",
+  "author": "Claude AI",
+  "keywords": [
+   "children",
+   "walking to school",
+   "parenting",
+   "safety"
+  ]
+ },
+ "zh_status": "approved",
+ "keys": [
+  [
+   "thought twice about it",
+   "多想一想"
+  ],
+  [
+   "I don't have the nerve to do it.",
+   "我没胆量这么做。"
+  ],
+  [
+   "distracted drivers",
+   "分心的司机"
+  ],
+  [
+   "practiced the route",
+   "练习了路线"
+  ],
+  [
+   "safety in numbers",
+   "人多更安全"
+  ],
+  [
+   "wrap them in bubble wrap",
+   "把他们裹在泡沫膜里"
+  ]
+ ],
+ "src528": [
+  171
+ ],
+ "qa_flags": [
+  "woven-528"
+ ]
+}

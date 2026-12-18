@@ -1,0 +1,126 @@
+{
+ "id": "n270",
+ "level": 1,
+ "topic": "T17",
+ "subtopic": "17.1",
+ "format": "conv",
+ "title": "Past Experiences",
+ "zh": "过去的经历",
+ "names": [
+  "A",
+  "B"
+ ],
+ "about": "A woman asks Keith whether he has ever been chased by a dog. He hasn't, but a couple of weekends ago he was chased by a bull in the country. She then tells him about someone who was bitten by a dog while jogging.",
+ "tip": "Play once with English hidden. Then role-play in pairs and swap roles.",
+ "lines": [
+  [
+   0,
+   "Have you ever been chased by a dog, Keith?",
+   "基思，你被狗追过吗？"
+  ],
+  [
+   1,
+   "Well, no, I haven’t, but I have been chased by a bull.",
+   "嗯，没有，不过我被公牛追过。"
+  ],
+  [
+   0,
+   "Really? Are you pulling my leg?",
+   "真的吗？你在开我玩笑吧？"
+  ],
+  [
+   1,
+   "Yes, it was a couple of weekends ago. I was, um… I was going for a walk out in the country following this footpath that went through a field, and I was so busy watching for the path that I didn’t notice the field was full of young bullocks. And the trouble was I was wearing this bright red anorak, and suddenly they started bucking and jumping around and then they started chasing me.",
+   "是的，那是几个周末前。我当时……呃……我在乡下散步，沿着一条小路走，小路穿过一片田野，我只顾着找路，没注意到田野里全是小公牛。问题是我穿着一件鲜红色的防寒外套，突然公牛们开始乱蹦乱跳，然后追着我跑。"
+  ],
+  [
+   0,
+   "What did you do?",
+   "你怎么办？"
+  ],
+  [
+   1,
+   "Well, I was pretty scared. I just ran for the nearest fence and jumped over it. That was a close call.",
+   "嗯，我吓坏了，就朝最近的篱笆跑，翻了过去。好险！"
+  ],
+  [
+   0,
+   "Actually I do know somebody who once got bitten by a dog while he was jogging.",
+   "其实我认识一个人，他有一次慢跑时被狗咬了。"
+  ],
+  [
+   1,
+   "Oh, was he? How did that happen?",
+   "哦，是吗？怎么回事？"
+  ],
+  [
+   0,
+   "Well, he was running past a farm when suddenly this sheepdog came out and started barking at him, so he tried to kick it out of the way but then suddenly the dog jumped up and bit him in the leg. He told me, \"It hurts like hell!\" I think he had to go to the doctor to make sure it wasn’t infected.",
+   "嗯，他跑过一个农场时，突然冲出一条牧羊犬，对着他叫，他想把它踢开，结果狗突然跳起来咬了他的腿。他告诉我：“疼死了！”我想他得去看医生，确保没有感染。"
+  ]
+ ],
+ "pts": [
+  [
+   "a couple of weekends ago",
+   "几个周末前"
+  ],
+  [
+   "pretty scared",
+   "相当害怕"
+  ],
+  [
+   "That was a close call.",
+   "好险！"
+  ],
+  [
+   "It hurts like hell!",
+   "疼死了！"
+  ]
+ ],
+ "source": {
+  "no": 270,
+  "file": "oral-ltt-12.doc",
+  "author": "（未注明）",
+  "keywords": [
+   "oral Engish",
+   "dialogue",
+   "past event",
+   "experiences"
+  ]
+ },
+ "zh_status": "approved",
+ "keys": [
+  [
+   "Have you ever been chased by",
+   "你被……追过吗"
+  ],
+  [
+   "a couple of weekends ago",
+   "几个周末前"
+  ],
+  [
+   "pretty scared",
+   "相当害怕"
+  ],
+  [
+   "ran for the nearest fence",
+   "朝最近的篱笆跑"
+  ],
+  [
+   "That was a close call.",
+   "好险！"
+  ],
+  [
+   "It hurts like hell!",
+   "疼死了！"
+  ]
+ ],
+ "src528": [
+  33,
+  64,
+  122
+ ],
+ "qa_flags": [
+  "woven-528"
+ ]
+}

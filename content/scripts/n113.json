@@ -1,0 +1,139 @@
+{
+ "id": "n113",
+ "level": 1,
+ "topic": "T06",
+ "subtopic": "6.4",
+ "format": "conv",
+ "title": "Talking About Sightseeing in London",
+ "zh": "聊聊伦敦观光",
+ "names": [
+  "Wu",
+  "Janice"
+ ],
+ "about": "Wu, a Chinese visitor, is getting advice from a local friend, Janice, on what to sightsee in London. Janice suggests the Changing of the Horse Guards, the Speaker’s Corner, and the Thames, among other places.",
+ "tip": "Play once with English hidden. Then role-play in pairs and swap roles.",
+ "lines": [
+  [
+   0,
+   "Janice, what would you advise me to see here? As you know, I’ve only got today and tomorrow in London. I’d like to see as much as possible.",
+   "珍妮丝，你建议我在这里看些什么？你知道，我在伦敦只有今天和明天。我想尽可能多看一些。"
+  ],
+  [
+   1,
+   "Oh, there are so many places of historical interest to see. I'm afraid two days isn't enough to see everything. Well, personally, I would suggest the Changing of the Horse Guards.",
+   "哦，有太多历史名胜可看了。恐怕两天时间不够你把所有地方都看完。嗯，就我个人而言，我建议你去看皇家骑兵卫队换岗。"
+  ],
+  [
+   0,
+   "Ah, the Changing of the Horse Guards. Yes, that's a good idea. Now tomorrow's Sunday and I was told they change the Horse Guards earlier on Sundays, so perhaps we could see the Changing of the Guards at Buckingham Palace as well.",
+   "啊，骑兵卫队换岗。对，这个主意不错。明天是星期天，我听说他们星期天换岗更早，所以也许我们还可以看白金汉宫的卫兵换岗。"
+  ],
+  [
+   1,
+   "You're right. Would you like to go to Hyde Park to see Speakers' Corner? Maybe we'll be lucky enough to catch a great speech. Let's take a break and have some coffee there, too.",
+   "你说得对。你想去海德公园看演讲者之角吗？也许我们运气好，能听到一场精彩的演讲。我们也可以在那里休息一下，喝点咖啡。"
+  ],
+  [
+   0,
+   "Hmm, I'm afraid we don't have time to listen to speeches.",
+   "嗯，恐怕我们没时间听演讲。"
+  ],
+  [
+   1,
+   "In that case, we can take a boat trip. You’ll enjoy the magnificent sights along the Thames.",
+   "那样的话，我们可以乘船游览。你会喜欢泰晤士河沿岸的壮丽景色。"
+  ],
+  [
+   0,
+   "That sounds interesting. I'd also like to see the Tower of London and Tower Bridge. I've long heard about them.",
+   "听起来很有意思。我还想看伦敦塔和塔桥。我早就听说过它们了。"
+  ],
+  [
+   1,
+   "OK. We can go there, and I don't think you should miss the British Museum and Madame Tussaud's. They're worth seeing. Are you going to see the National Gallery and Greenwich Observatory as well?",
+   "好的。我们可以去那里，而且我觉得你不应该错过大英博物馆和杜莎夫人蜡像馆。它们值得一看。你还打算去看国家美术馆和格林尼治天文台吗？"
+  ],
+  [
+   0,
+   "I'm not sure yet. I'd love to, if we can spare some time for that.",
+   "我还不确定。如果我们能抽出点时间的话，我很想去。"
+  ],
+  [
+   1,
+   "Good. If you like, I can take you to Oxford Street. There are a lot of shops there. Probably you’d like to buy some souvenirs for your friends in China.",
+   "好。如果你愿意，我可以带你去牛津街。那里有很多商店。你也许想给你在中国的朋友买些纪念品。"
+  ],
+  [
+   0,
+   "That's a good idea. Now let's check the map on my phone and plan our route.",
+   "好主意。现在我们在手机上看看地图，规划一下路线吧。"
+  ],
+  [
+   1,
+   "Right. And for the evening, let's play it by ear.",
+   "好。晚上嘛，我们见机行事吧。"
+  ]
+ ],
+ "pts": [
+  [
+   "as much as possible",
+   "尽可能多"
+  ],
+  [
+   "I would suggest",
+   "我建议"
+  ],
+  [
+   "in that case",
+   "那样的话"
+  ],
+  [
+   "worth seeing",
+   "值得一看"
+  ]
+ ],
+ "source": {
+  "no": 113,
+  "file": "london.doc",
+  "author": "严诚忠、朱妙南 编",
+  "keywords": [
+   "talking about places",
+   "dialogue",
+   "London"
+  ]
+ },
+ "zh_status": "approved",
+ "keys": [
+  [
+   "what would you advise me to see",
+   "你建议我看什么"
+  ],
+  [
+   "as much as possible",
+   "尽可能多"
+  ],
+  [
+   "I would suggest",
+   "我建议"
+  ],
+  [
+   "in that case",
+   "那样的话"
+  ],
+  [
+   "worth seeing",
+   "值得一看"
+  ],
+  [
+   "spare some time",
+   "抽出些时间"
+  ]
+ ],
+ "src528": [
+  83,
+  499
+ ],
+ "qa_flags": [
+  "woven-528"
+ ]
+}

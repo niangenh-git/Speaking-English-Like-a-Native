@@ -1,0 +1,142 @@
+{
+ "id": "L1-7.3-3",
+ "level": 1,
+ "topic": "T07",
+ "subtopic": "7.3",
+ "format": "conv",
+ "title": "What Job Do You Want?",
+ "zh": "你想做什么工作",
+ "names": [
+  "Ellie",
+  "Paul"
+ ],
+ "about": "A high school student, Ellie, talks with her uncle Paul about the job she wants in the future.",
+ "tip": "Practice \"I want to be...\" and \"I'm good at...\". Say your own dream job aloud using the same sentences.",
+ "lines": [
+  [
+   0,
+   "Um, Uncle Paul, can I ask you something about work?",
+   "呃，保罗叔叔，我能问你一些关于工作的事吗？"
+  ],
+  [
+   1,
+   "Sure, Ellie. What do you want to know?",
+   "当然，Ellie。你想知道什么？"
+  ],
+  [
+   0,
+   "I'm in my last year of high school. I don't know what job I want.",
+   "我高中最后一年了，还不知道想做什么工作。"
+  ],
+  [
+   1,
+   "That's okay. Lots of people don't know at your age. The most difficult thing in life is to know yourself. What are you good at?",
+   "没关系，你这个年纪很多人都不知道。人生最难的是认识自己。你擅长什么？"
+  ],
+  [
+   0,
+   "I'm good at drawing. And I like helping people.",
+   "我擅长画画，也喜欢帮助别人。"
+  ],
+  [
+   1,
+   "Don't sell yourself short. Those are great things. You could be a designer. Or a teacher.",
+   "别小看自己。这些都是很棒的特长。你可以当设计师，或者老师。"
+  ],
+  [
+   0,
+   "A teacher? Hmm. I never thought about that.",
+   "老师？嗯，我从没想过。"
+  ],
+  [
+   1,
+   "You like kids, right? Maybe you could teach art.",
+   "你喜欢孩子，对吧？也许你可以教美术。"
+  ],
+  [
+   0,
+   "That's a nice idea. But the pay is low, isn't it?",
+   "这个主意不错。不过工资很低，对吧？"
+  ],
+  [
+   1,
+   "Sometimes. But money isn't everything. Stand on your own two feet, do something you enjoy, and you'll be happy.",
+   "有时是。但钱不是一切。要自立，做你喜欢的事，你就会快乐。"
+  ],
+  [
+   0,
+   "You always say that. What about you? Do you like being an engineer?",
+   "你总这么说。那你呢？你喜欢当工程师吗？"
+  ],
+  [
+   1,
+   "Honestly, it changes from day to day. Most days, yes. And when it's tough, I remember it pays the bills.",
+   "说实话，每天不一样。大多数日子是。辛苦的时候，我就想起它能付账单。"
+  ],
+  [
+   0,
+   "Ha! Thanks, Uncle Paul. Maybe I'll visit a school next month.",
+   "哈！谢谢，Paul叔叔。也许下个月我去参观一所学校。"
+  ]
+ ],
+ "pts": [
+  [
+   "Stand on your own two feet.",
+   "要自立。"
+  ],
+  [
+   "money isn't everything",
+   "钱不是一切"
+  ],
+  [
+   "it pays the bills",
+   "它能付账单"
+  ]
+ ],
+ "source": {
+  "no": null,
+  "file": "Claude AI original",
+  "author": "Claude AI",
+  "keywords": [
+   "career",
+   "jobs",
+   "future",
+   "family"
+  ]
+ },
+ "zh_status": "approved",
+ "keys": [
+  [
+   "my last year of high school",
+   "高中最后一年"
+  ],
+  [
+   "Stand on your own two feet.",
+   "要自立。"
+  ],
+  [
+   "money isn't everything",
+   "钱不是一切"
+  ],
+  [
+   "it pays the bills",
+   "它能付账单"
+  ],
+  [
+   "You could be a designer.",
+   "你可以当设计师。"
+  ],
+  [
+   "I never thought about that.",
+   "我从没想过这个。"
+  ]
+ ],
+ "src528": [
+  391,
+  371,
+  323
+ ],
+ "qa_flags": [
+  "woven-528"
+ ]
+}

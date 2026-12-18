@@ -1,0 +1,228 @@
+{
+ "id": "n042",
+ "level": 2,
+ "topic": "T02",
+ "subtopic": "2.5",
+ "format": "conv",
+ "title": "Dealing with Moods and Feelings",
+ "zh": "应对情绪和感受",
+ "names": [
+  "Mary",
+  "Bob"
+ ],
+ "about": "Bob went back from work. He was not in a good mood because of the pressure in work. Mary tried to comfort him. Unfortunately, Mary spilled the salad all over the floor. Now it was Bob’s turn to calm her down.",
+ "tip": "Play once with English hidden. Then role-play in pairs and swap roles.",
+ "lines": [
+  [
+   0,
+   "Hi honey, how was your day?",
+   "嗨，亲爱的，今天过得怎么样？"
+  ],
+  [
+   1,
+   "Oh Mary, it’s just been one of those days",
+   "哦，玛丽，今天就是那种倒霉的日子。"
+  ],
+  [
+   0,
+   "What…",
+   "什么……"
+  ],
+  [
+   1,
+   "…terrible.",
+   "……糟透了。"
+  ],
+  [
+   0,
+   "What's bothering you, honey?",
+   "什么事在困扰你，亲爱的？"
+  ],
+  [
+   1,
+   "Ah, everybody at the office is sick, the work keeps piling up, I'm drowning in it, and I'm getting blamed for it.",
+   "啊，办公室里的人都病了，活儿越积越多，我快被淹没了，还要被怪罪。"
+  ],
+  [
+   0,
+   "Oh, well come on, it can’t be as bad as all that.",
+   "哦，好了，不会像你说的那么糟吧。"
+  ],
+  [
+   1,
+   "Well, it is, yeah. I can't take it anymore. I, I mean it keeps getting worse. I've got to do something about it.",
+   "嗯，就是这样。我再也受不了了。我是说，情况越来越糟。我得想想办法。"
+  ],
+  [
+   0,
+   "Oh. Well, maybe there's another way to look at it. Look at it this way: if you brought in a temp, wouldn't that take some of the pressure off you?",
+   "哦。嗯，也许可以换个角度看。这样想吧：如果你请个临时工，不就能减轻你一些压力了吗？"
+  ],
+  [
+   1,
+   "Yeah, but, well, what's the point of hiring a temp? The people we've got should be able to handle it. No, it's other problems. The workload isn't the problem.",
+   "是啊，可是，唉，请临时工有什么意义？我们现有的人应该能应付。不，问题在别的地方。工作量不是问题。"
+  ],
+  [
+   0,
+   "Well, when we talked about this last week, you thought a temp might help.",
+   "嗯，我们上周谈这件事的时候，你还觉得请个临时工可能有帮助呢。"
+  ],
+  [
+   1,
+   "Ahh, well that was last week. Now, I ... I don’t know, I couldn’t care less.",
+   "啊，那是上周的事了。现在，我……我不知道，我才不在乎呢。"
+  ],
+  [
+   0,
+   "Oh honey. Hey look. Guess what I made you for supper.",
+   "哦，亲爱的。嘿，你看。猜猜我给你做了什么晚饭。"
+  ],
+  [
+   1,
+   "Mm. What is it?",
+   "嗯。是什么？"
+  ],
+  [
+   0,
+   "Roast rack of lamb. How about that?",
+   "烤羊排。怎么样？"
+  ],
+  [
+   1,
+   "Mmm. You’re a sweetheart. Are you trying to distract me?",
+   "嗯。你真贴心。你是想转移我的注意力吗？"
+  ],
+  [
+   0,
+   "Yes, I’m trying to distract you. Now why don’t you sit right down here, and I'll go get dinner and put it on the table.",
+   "是的，我是想转移你的注意力。现在你为什么不坐在这儿，我去拿晚饭放到桌上。"
+  ],
+  [
+   1,
+   "Oh OK. You think all I think about is my stomach.",
+   "哦，好吧。你以为我脑子里只想着吃吗。"
+  ],
+  [
+   0,
+   "That’s right.",
+   "没错。"
+  ],
+  [
+   1,
+   "Mm-hm. (crash)",
+   "嗯哼。（哐当一声）"
+  ],
+  [
+   0,
+   "Oh damn it, now that’s just what I needed!",
+   "哦，该死，这正是我现在需要的！"
+  ],
+  [
+   1,
+   "Mary, what happened? Wha-... take it easy.",
+   "玛丽，怎么了？怎……别急。"
+  ],
+  [
+   0,
+   "Oh! I spilled the salad all over the floor.",
+   "哦！我把沙拉全洒在地板上了。"
+  ],
+  [
+   1,
+   "Oh. Mary, uh... don't worry about it. Cheer up. Look, it's OK. Um, you know, I...",
+   "哦。玛丽，呃……别担心。振作起来。看，没事的。嗯，你知道，我……"
+  ],
+  [
+   0,
+   "It isn’t OK!",
+   "不是没关系！"
+  ],
+  [
+   1,
+   "Well, yeah, I know you went to a lot of trouble, but I didn't really want salad anyway. Um, uh...",
+   "嗯，是的，我知道你费了很大劲，不过我本来也不太想吃沙拉。嗯，呃……"
+  ],
+  [
+   0,
+   "Are you sure?",
+   "你确定吗？"
+  ],
+  [
+   1,
+   "Yeah, yeah, I mean, well just sit down. You know, relax. Uh…it’s OK. Look, we could still, uh, have a pleasant evening at home or something, you know. OK? Don’t worry about it.",
+   "是的，是的，我是说，嗯，你坐下吧。你知道，放松点。呃……没关系的。你看，我们还是可以，呃，在家度过一个愉快的晚上之类的，你知道，好吗？别担心。"
+  ],
+  [
+   0,
+   "OK. I guess things will work out.",
+   "好吧。我想事情会好起来的。"
+  ]
+ ],
+ "pts": [
+  [
+   "I couldn't care less.",
+   "我一点也不在乎。"
+  ],
+  [
+   "one of those days",
+   "倒霉的一天"
+  ],
+  [
+   "piling up",
+   "堆积如山"
+  ]
+ ],
+ "source": {
+  "no": 42,
+  "file": "oral-foe-15.doc",
+  "author": "Leo Jones, C. von Baeyer",
+  "keywords": [
+   "oral English",
+   "dialogue",
+   "mood",
+   "feeling"
+  ]
+ },
+ "zh_status": "approved",
+ "keys": [
+  [
+   "one of those days",
+   "倒霉的一天"
+  ],
+  [
+   "piling up",
+   "堆积如山"
+  ],
+  [
+   "it can't be as bad as all that",
+   "没那么糟吧"
+  ],
+  [
+   "look at it this way",
+   "这样想想"
+  ],
+  [
+   "take some of the pressure off",
+   "减轻一些压力"
+  ],
+  [
+   "what's the point of",
+   "……有什么意义"
+  ],
+  [
+   "I couldn't care less.",
+   "我一点也不在乎。"
+  ]
+ ],
+ "qa_flags": [
+  "dated-modernized",
+  "woven-528"
+ ],
+ "src528": [
+  189,
+  380,
+  318,
+  176
+ ]
+}

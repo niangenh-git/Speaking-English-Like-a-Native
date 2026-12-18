@@ -1,0 +1,155 @@
+{
+ "id": "L3-A4.2-3",
+ "level": 3,
+ "topic": "A04",
+ "subtopic": "A4.2",
+ "format": "discuss",
+ "title": "Explaining Encryption to the Board",
+ "zh": "向董事会讲解加密",
+ "names": [
+  "Dr. Anand",
+  "Judith",
+  "Colin",
+  "Pilar"
+ ],
+ "about": "Dr. Anand, a security lead, briefs the board on why end-to-end encryption slows customer support and what that costs. Judith is the chair, Colin finance, Pilar customer service.",
+ "tip": "Notice the sealed-envelope analogy and the comprehension checks. Practice asking 'Would it help if I put it another way?' when your listener looks puzzled.",
+ "lines": [
+  [
+   0,
+   "Let me start with a picture. Imagine sending a letter in a sealed envelope that only the recipient can open. Not the post office, not even us. That's what end-to-end encryption does for customer messages.",
+   "我先给个图景。想象寄出一封只有收信人能打开的密封信，邮局不能，连我们也不能。这就是端到端加密对客户信息所做的事。"
+  ],
+  [
+   1,
+   "That sounds like exactly what we want. Why is there a debate?",
+   "这听起来正是我们想要的。为什么还有争论？"
+  ],
+  [
+   0,
+   "Because of a side effect. If even we can't open the envelope, then when a customer calls support with a problem, our agents can't see the message to help. It's like a bank that locks a safe so well it can't help you when you forget your own combination.",
+   "因为有个副作用。如果连我们也打不开信封，客户打电话求助时，我们的客服看不到信息，没法帮忙。就像一家银行把保险箱锁得太好，客户忘记密码时银行也帮不了你。"
+  ],
+  [
+   3,
+   "That's a problem for me. Our agents already spend nine minutes per ticket. Would this make it longer?",
+   "这对我是个问题。我们的客服每单已经要九分钟。这会让时间更长吗？"
+  ],
+  [
+   0,
+   "Likely, yes, perhaps by three minutes, because the agent must ask the customer to share the relevant message manually. It's a real cost, and I don't want to hide it.",
+   "很可能，是的，也许多三分钟，因为客服必须请客户手动分享相关信息。这是真实的成本，我不想隐瞒。"
+  ],
+  [
+   2,
+   "What does that cost in dollars?",
+   "那折合多少钱？"
+  ],
+  [
+   0,
+   "With our current volume, roughly a hundred and forty thousand a year in extra agent time. Against that, the average breach in our industry costs several million, and customers increasingly ask about encryption before they sign. We don't want to lock the stable door after the horse has bolted.",
+   "以我们目前的量，每年大约增加十四万美元的客服时间。相比之下，我们行业一次平均数据泄露要花数百万，而客户签约前越来越常询问加密。我们可不想等马跑了才去锁马厩的门，那就为时已晚了。"
+  ],
+  [
+   1,
+   "Let me check I understand. We accept slower support, in exchange for a much lower chance of a catastrophic leak and a stronger sales story. Is that the trade?",
+   "让我确认我理解了。我们接受较慢的客服，换取灾难性泄露的概率大幅降低，以及更强的销售说法。这就是取舍吗？"
+  ],
+  [
+   0,
+   "Precisely. And there's a middle path. We encrypt the sensitive parts, like payment details, but leave routine messages readable to support.",
+   "正是。还有个中间路线。我们加密敏感部分，比如付款信息，但让常规信息对客服可读。"
+  ],
+  [
+   3,
+   "That would protect most of my team's speed. Where do we draw the line between sensitive and routine?",
+   "这样能保住我团队的大部分速度。敏感与常规的界线划在哪里？"
+  ],
+  [
+   0,
+   "A good question, and honestly the hard one. Security is a process, not a product, so I'd suggest a small working group with Pilar's team and legal, to classify the data in thirty days. Would it help if I put an example on a slide?",
+   "好问题，老实说也是难点。安全是一个过程，而不是一件产品，所以我建议与Pilar的团队和法务组成小组，三十天内完成数据分类。如果我把例子做成一张幻灯片，会有帮助吗？"
+  ],
+  [
+   1,
+   "Yes, please. And keep the envelope picture. It's the first time this subject made sense to me.",
+   "好的，请做。还要保留信封这个图。这是我第一次觉得这个话题讲得通。"
+  ],
+  [
+   2,
+   "I'd like the cost line in bold, though.",
+   "不过我想把成本那行加粗。"
+  ],
+  [
+   0,
+   "Understood. Both go on one slide.",
+   "明白，两者放在同一张幻灯片上。"
+  ]
+ ],
+ "pts": [
+  [
+   "a side effect",
+   "副作用",
+   ""
+  ],
+  [
+   "draw the line",
+   "划清界线，设定底线",
+   ""
+  ],
+  [
+   "Three may keep a secret, if two of them are dead.",
+   "三个人能保守秘密，除非其中两个已死",
+   "Benjamin Franklin"
+  ],
+  [
+   "Security is a process, not a product.",
+   "安全是一个过程，而不是一件产品",
+   "Bruce Schneier"
+  ]
+ ],
+ "source": {
+  "no": null,
+  "file": "Claude AI original",
+  "author": "Claude AI",
+  "keywords": [
+   "encryption",
+   "analogy",
+   "privacy",
+   "cost-benefit"
+  ]
+ },
+ "zh_status": "approved",
+ "keys": [
+  [
+   "a side effect",
+   "副作用",
+   ""
+  ],
+  [
+   "a middle path",
+   "折中之道",
+   ""
+  ],
+  [
+   "draw the line",
+   "划清界线，设定底线",
+   ""
+  ],
+  [
+   "lock the stable door after the horse has bolted",
+   "亡羊补牢（为时已晚的补救）",
+   ""
+  ],
+  [
+   "Three may keep a secret, if two of them are dead.",
+   "三个人能保守秘密，除非其中两个已死",
+   "Benjamin Franklin"
+  ],
+  [
+   "Security is a process, not a product.",
+   "安全是一个过程，而不是一件产品",
+   "Bruce Schneier"
+  ]
+ ]
+}

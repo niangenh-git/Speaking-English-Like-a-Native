@@ -1,0 +1,134 @@
+{
+ "id": "L3-A9.3-4",
+ "level": 3,
+ "topic": "A09",
+ "subtopic": "A9.3",
+ "format": "discuss",
+ "title": "Lonelier Online?",
+ "zh": "网络让人更孤独了吗？",
+ "names": [
+  "Coach Elise",
+  "Tariq"
+ ],
+ "about": "In a spontaneity drill, a coach asks Tariq whether social media makes people lonelier, then cuts his time in half and asks for a conclusion in thirty seconds.",
+ "tip": "When time is cut, skip to your stance and implication. Practice a quick landing: 'If I had to put it in one sentence...' Fluency means finishing cleanly, not talking longest.",
+ "lines": [
+  [
+   0,
+   "Tariq, your prompt: 'Social media is making us lonelier.' You have ninety seconds, but I may shorten it. Start whenever.",
+   "Tariq，你的题目：“社交媒体正在让我们更孤独。”你有九十秒，但我可能会缩短。准备好就开始。"
+  ],
+  [
+   1,
+   "Sure. Let me start with something I see every day. On my train, almost everyone is looking down at a phone, and yet I'd guess half of them are texting someone they love. So the picture isn't simple.",
+   "好的。让我从我每天看到的现象说起。在我坐的火车上，几乎每个人都低头看手机，然而我猜其中一半人正在给自己爱的人发消息。所以情况并不简单。"
+  ],
+  [
+   1,
+   "Here's the tension. Research findings are mixed. Some studies link heavy use to loneliness, but it's a chicken-and-egg problem, so it's hard to know the direction. Do lonely people scroll more, or does scrolling make people lonely? Both can be true at once.",
+   "张力在这里。研究结果好坏参半。一些研究把重度使用与孤独联系起来，但这是个先有鸡还是先有蛋的问题，很难判断因果方向。是孤独的人刷得更多，还是刷屏让人孤独？两者可能同时成立。"
+  ],
+  [
+   1,
+   "What seems to matter is how people use it. Passive scrolling, watching other people's perfect weekends, tends to leave people feeling worse. Actively messaging a friend or joining a group usually does the opposite.",
+   "似乎重要的是人们怎么使用。被动刷屏、看别人完美的周末，往往让人感觉更糟。主动给朋友发消息或加入一个小组，通常效果相反。"
+  ],
+  [
+   0,
+   "Halfway there. New constraint: you have thirty seconds left. Land it.",
+   "到一半了。新限制：你只剩三十秒。收尾吧。"
+  ],
+  [
+   1,
+   "Understood. Let me go straight to my stance. I don't think social media makes us lonelier by itself. I think it makes loneliness easier to hide, and easier to feed, depending on how we use it.",
+   "明白。让我直接说我的立场。我不认为社交媒体本身让我们更孤独。我认为它让孤独更容易被掩盖，也更容易被喂养，这取决于我们怎么使用它。"
+  ],
+  [
+   1,
+   "The implication is that the solution isn't deleting every app. It's using them to arrange real meetings. For me, a simple rule works: for every hour I scroll, I send one message to a friend and propose a time to meet.",
+   "这意味着，解决办法不是删除所有应用，而是用它们来安排真实的见面。对我来说，一条简单的规则就行：每刷一小时，我就给一位朋友发一条消息，约个见面的时间。"
+  ],
+  [
+   1,
+   "If I had to put it in one sentence: a phone can be a window or a wall, and which one it is depends on what we do with it.",
+   "如果非要用一句话概括：手机既可以是一扇窗，也可以是一堵墙，是哪一个取决于我们怎么用它。"
+  ],
+  [
+   0,
+   "Right on time. Nice landing. Did cutting the time hurt?",
+   "刚好准时。收得漂亮。时间被缩短有影响吗？"
+  ],
+  [
+   1,
+   "A little. I had to drop a point about teenagers. But I think I preferred to drop it than to rush it.",
+   "有一点。我只好舍弃一个关于青少年的论点。但我觉得与其仓促地讲，不如舍弃它。"
+  ],
+  [
+   0,
+   "That's the right instinct. Brevity is the soul of wit, after all. A clear half-argument beats a rushed full one. Let's do another prompt.",
+   "这个直觉是对的。毕竟，简洁是智慧的灵魂。一个清楚的半截论证，胜过一个仓促的完整论证。我们来下一个题目吧。"
+  ]
+ ],
+ "pts": [
+  [
+   "Land it",
+   "(把话)收尾、漂亮地结束",
+   ""
+  ],
+  [
+   "chicken-and-egg",
+   "先有鸡还是先有蛋(因果难分)",
+   ""
+  ],
+  [
+   "Brevity is the soul of wit",
+   "简洁是智慧的灵魂",
+   "William Shakespeare"
+  ]
+ ],
+ "source": {
+  "no": null,
+  "file": "Claude AI original",
+  "author": "Claude AI",
+  "keywords": [
+   "impromptu",
+   "time limit",
+   "social media",
+   "landing",
+   "stance"
+  ]
+ },
+ "zh_status": "approved",
+ "keys": [
+  [
+   "Land it",
+   "(把话)收尾、漂亮地结束",
+   ""
+  ],
+  [
+   "drop a point",
+   "舍弃一个论点",
+   ""
+  ],
+  [
+   "If I had to put it in one sentence",
+   "如果要用一句话概括",
+   ""
+  ],
+  [
+   "a window or a wall",
+   "是一扇窗还是一堵墙",
+   ""
+  ],
+  [
+   "chicken-and-egg",
+   "先有鸡还是先有蛋(因果难分)",
+   ""
+  ],
+  [
+   "Brevity is the soul of wit",
+   "简洁是智慧的灵魂",
+   "William Shakespeare"
+  ]
+ ]
+}

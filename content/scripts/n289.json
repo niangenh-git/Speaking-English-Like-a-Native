@@ -1,0 +1,102 @@
+{
+ "id": "n289",
+ "level": 3,
+ "topic": "A14",
+ "subtopic": "A14.1",
+ "format": "speech",
+ "title": "President's Message to the Iraqi People",
+ "zh": "总统致伊拉克人民的讲话",
+ "names": [
+  "Speaker"
+ ],
+ "about": "This passage is the transcription of American President George W. Bush's message to the Iraqi people.",
+ "tip": "Read aloud once, then have learners repeat it sentence by sentence. Discuss the occasion and the audience.",
+ "lines": [
+  [
+   0,
+   "The United States and its coalition partners respect the people of Iraq. We are taking unprecedented measures to spare the lives of innocent Iraqi citizens, and are beginning to deliver food, water and medicine to those in need. Our only enemy is Saddam’s brutal regime – and that regime is your enemy as well.",
+   "美国及其联军伙伴尊重伊拉克人民。我们正在采取前所未有的措施，以保护无辜伊拉克平民的生命，并开始向有需要的人运送食物、水和药品。我们唯一的敌人是萨达姆的残暴政权——而这个政权也是你们的敌人。"
+  ],
+  [
+   0,
+   "In the new era that is coming to Iraq, your country will no longer be held captive to the will of a cruel dictator. You will be free to build a better life, instead of building more palaces for Saddam and his sons, free to pursue economic prosperity without the hardship of economic sanctions, free to travel and speak your mind, free to join in the political affairs of Iraq.",
+   "在即将到来的伊拉克新时代，你们的国家将不再被一个残酷独裁者的意志所禁锢。你们将可以自由地建设更美好的生活，而不是为萨达姆和他的儿子们建造更多宫殿；可以自由地追求经济繁荣，而不受经济制裁的困苦；可以自由地旅行、畅所欲言、参与伊拉克的政治事务。"
+  ],
+  [
+   0,
+   "And all the people who make up your country – Kurds, Shi’a, Turkomans, Sunnis, and others – will be free of the terrible persecution that so many have endured.",
+   "组成你们国家的所有人民——库尔德人、什叶派、土库曼人、逊尼派和其他人——都将免于许多人所遭受的可怕迫害。"
+  ]
+ ],
+ "pts": [
+  [
+   "spare the lives of",
+   "饶过……的性命；使……免于死亡",
+   ""
+  ],
+  [
+   "be held captive to the will of",
+   "受制于……的意志",
+   ""
+  ],
+  [
+   "speak one’s mind",
+   "直言不讳；畅所欲言",
+   ""
+  ],
+  [
+   "Give me liberty, or give me death!",
+   "不自由，毋宁死！",
+   "Patrick Henry"
+  ]
+ ],
+ "source": {
+  "no": 289,
+  "file": "bushremarks3.doc",
+  "author": "（未注明）",
+  "keywords": [
+   "listening",
+   "American President",
+   "Bush",
+   "Iraq",
+   "war",
+   "Saddam Hussein"
+  ]
+ },
+ "zh_status": "approved",
+ "credit": "President George W. Bush · March 2003",
+ "keys": [
+  [
+   "spare the lives of",
+   "饶过……的性命；使……免于死亡",
+   ""
+  ],
+  [
+   "be held captive to the will of",
+   "受制于……的意志",
+   ""
+  ],
+  [
+   "speak one’s mind",
+   "直言不讳；畅所欲言",
+   ""
+  ],
+  [
+   "under the yoke of",
+   "在……的枷锁下",
+   ""
+  ],
+  [
+   "Give me liberty, or give me death!",
+   "不自由，毋宁死！",
+   "Patrick Henry"
+  ],
+  [
+   "Man is born free, and everywhere he is in chains.",
+   "人生而自由，却无往不在枷锁之中",
+   "Jean-Jacques Rousseau"
+  ]
+ ],
+ "voice": "m",
+ "para": true
+}

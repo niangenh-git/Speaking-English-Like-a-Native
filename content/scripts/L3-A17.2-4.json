@@ -1,0 +1,139 @@
+{
+ "id": "L3-A17.2-4",
+ "level": 3,
+ "topic": "A17",
+ "subtopic": "A17.2",
+ "format": "discuss",
+ "title": "Fields Without Farmers?",
+ "zh": "没有农民的田野？",
+ "names": [
+  "Host Tomas Reyes",
+  "Lucy Achebe",
+  "Sven Larsson"
+ ],
+ "about": "At an agriculture-technology forum, a host asks a drone-startup CEO and a third-generation grain farmer whether precision farming lives up to its promise.",
+ "tip": "The host asks short, pointed questions and lets the guests answer in stories. Practice answering a pointed question with a brief story and then a lesson.",
+ "lines": [
+  [
+   0,
+   "Welcome, everybody. I'm Tomas Reyes. On my left, Lucy Achebe, CEO of a drone and sensor company. On my right, Sven Larsson, who farms about four thousand acres of wheat and soybeans in Kansas. Let's start simply. Sven, has any of this technology actually made you money?",
+   "欢迎各位。我是托马斯·雷耶斯。我左边是露西·阿切贝，一家无人机与传感器公司的首席执行官。我右边是斯文·拉尔森，他在堪萨斯州经营约四千英亩的小麦和大豆。我们先问个简单的。斯文，这些技术真的让你赚到钱了吗？"
+  ],
+  [
+   2,
+   "Some of it, yes. Let me tell you about one field, forty acres by the creek. For years it underperformed and I couldn't figure out why. A soil sensor showed me the low corner held too much water. I changed the drainage, and that field's yield went up eleven percent.",
+   "有一部分是的。我给你讲讲一块地，小溪边的四十英亩。多年来它收成一直不好，我弄不明白原因。一个土壤传感器显示低洼的那个角落积水太多。我改了排水，那块地的产量提高了百分之十一。"
+  ],
+  [
+   2,
+   "But I also bought a software subscription that told me things I already knew, and it cost eight thousand dollars a year. So it's a mixed bag.",
+   "但我也买过一个软件订阅，告诉我的都是我早就知道的事，一年要花八千美元。所以是好坏参半。"
+  ],
+  [
+   1,
+   "And I'll admit that's a fair criticism of our industry. We sometimes sell dashboards instead of decisions. What Sven's field shows, though, is a bigger shift: farming is moving from averages to specifics. Instead of treating a whole farm the same, you treat each square meter according to what it needs.",
+   "我承认这是对我们行业的公平批评。我们有时候卖的是仪表盘，而不是决策。不过斯文这块地所体现的，是更大的转变：农业正从平均走向具体。不再对整个农场一视同仁，而是根据每平方米的需要来处理。"
+  ],
+  [
+   0,
+   "Lucy, push back for me. Sven says some of your product is noise. What's the hardest truth about your market?",
+   "露西，帮我反驳一下。斯文说你的部分产品是噪音。你的市场里最难面对的真相是什么？"
+  ],
+  [
+   1,
+   "That adoption is slow because trust is slow. A farmer risks an entire year's income on one season. If a tool is wrong once, they're not coming back. We need to prove it over three seasons, not three slides.",
+   "那就是普及慢，因为信任建立得慢。农民是拿一年的全部收入押在一个季节上。如果一个工具错一次，他们就不会再用了。我们需要用三个季节来证明，而不是三张幻灯片。"
+  ],
+  [
+   2,
+   "I'd add that the equipment is built for farms bigger than mine, and for broadband I don't have. Half my fields have no signal. A drone is great, but it doesn't help if the data can't leave the field.",
+   "我补充一点：这些设备是为比我大的农场设计的，还需要我没有的宽带网络。我一半的田里没有信号。无人机很好，但数据传不出田地也没用。"
+  ],
+  [
+   0,
+   "So the real constraint isn't intelligence, it's connection. Let me ask about labor. Is this about replacing people?",
+   "所以真正的限制不是智能，而是连接。让我问一下劳动力的问题。这是为了取代人吗？"
+  ],
+  [
+   1,
+   "Not in the near term. In our customers' operations, labor shortages are the problem. Harvest season, there simply aren't enough drivers. Farmers have to make hay while the sun shines, and the window is short. Technology fills the gap.",
+   "短期内不是。在我们客户的经营中，问题是劳动力短缺。收获季节，根本没有足够的司机。农民必须抓住时机，趁着晴天收割，而这个窗口期很短。技术是在补缺口。"
+  ],
+  [
+   2,
+   "Agreed. But keep in mind that the work becomes lonelier. My grandfather's harvest was a community event. Mine is me, a screen, and a thermos of coffee.",
+   "同意。但要记住，工作会变得更孤独。我祖父那时的收获是一场社区活动。我现在的是我自己、一块屏幕和一保温杯咖啡。"
+  ],
+  [
+   0,
+   "That's a note worth sitting with. One sentence each: what should this audience remember?",
+   "这一点值得细细体会。每人一句话：这些听众应该记住什么？"
+  ],
+  [
+   1,
+   "Build tools that earn trust one season at a time. You reap what you sow.",
+   "打造能一个季节一个季节赢得信任的工具。种瓜得瓜，种豆得豆。"
+  ],
+  [
+   2,
+   "Ask what problem a tool solves before you ask what it can do.",
+   "先问一个工具能解决什么问题，再问它能做什么。"
+  ],
+  [
+   0,
+   "Wise advice on both sides. Thank you.",
+   "双方的建议都很明智。谢谢。"
+  ]
+ ],
+ "pts": [
+  [
+   "a mixed bag",
+   "好坏参半",
+   ""
+  ],
+  [
+   "You reap what you sow",
+   "种瓜得瓜，种豆得豆",
+   ""
+  ],
+  [
+   "a note worth sitting with",
+   "值得细细体会的一点",
+   ""
+  ]
+ ],
+ "source": {
+  "no": null,
+  "file": "Claude AI original",
+  "author": "Claude AI",
+  "keywords": [
+   "agriculture technology",
+   "fireside chat",
+   "realism",
+   "case study"
+  ]
+ },
+ "zh_status": "approved",
+ "keys": [
+  [
+   "a mixed bag",
+   "好坏参半",
+   ""
+  ],
+  [
+   "a note worth sitting with",
+   "值得细细体会的一点",
+   ""
+  ],
+  [
+   "You reap what you sow",
+   "种瓜得瓜，种豆得豆",
+   ""
+  ],
+  [
+   "Make hay while the sun shines",
+   "趁热打铁；抓住时机",
+   ""
+  ]
+ ]
+}

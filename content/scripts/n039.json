@@ -1,0 +1,147 @@
+{
+ "id": "n039",
+ "level": 2,
+ "topic": "T02",
+ "subtopic": "2.4",
+ "format": "conv",
+ "title": "Telling a Story",
+ "zh": "讲故事",
+ "names": [
+  "Anne",
+  "John"
+ ],
+ "about": "Anne was telling John that she got hit by a truck when she was driving her own van. The truck driver was a drunk soldier. He didn’t get hurt but his own truck was somewhat damaged. The policeman soon arrived to handle the case.",
+ "tip": "Play once with English hidden. Then role-play in pairs and swap roles.",
+ "lines": [
+  [
+   0,
+   "Did I ever tell you about the time I got hit by a pickup truck when I was driving my two-ton van?",
+   "我有没有跟你讲过，我开着两吨重的货车时被一辆皮卡撞了的事？"
+  ],
+  [
+   1,
+   "No, you never did. What was that all about?",
+   "没有，你从没讲过。那是怎么回事？"
+  ],
+  [
+   0,
+   "Well, what happened was, I was just outside of San Antonio, and this little pickup was going ninety miles an hour and it hit us right in the back.",
+   "嗯，事情是这样的：我当时刚过圣安东尼奥，有一辆小皮卡以每小时九十英里的速度开过来，一头撞在我们车尾上。"
+  ],
+  [
+   1,
+   "Oh my god.",
+   "天哪。"
+  ],
+  [
+   0,
+   "You can guess what I felt like. I thought it was some little animal or something, and then it dawned on me. It was a drunk soldier in the pickup. [laughs]",
+   "你能猜到我当时什么感觉。我以为是什么小动物之类的，然后我忽然明白了，那是一个醉酒的士兵开着皮卡。（笑）"
+  ],
+  [
+   1,
+   "Really? How about that! Ninety miles an hour? Was he hurt?",
+   "真的吗？真没想到！九十英里每小时？他受伤了吗？"
+  ],
+  [
+   0,
+   "[laughs] No. He wanted to know where he was; he was drunk. He wasn't even hurt. Well, I found out he was on his way to Fort Bliss, anyway, that's what he said, and along came the Texas Rangers. I mean really.",
+   "（笑）没有。他还问我他在哪儿；他喝醉了。他连一点伤都没有。后来我才知道，他是要去布利斯堡，反正他是这么说的，然后德克萨斯骑警来了。我是说真的。"
+  ],
+  [
+   1,
+   "Oh yeah.",
+   "哦，是吗。"
+  ],
+  [
+   0,
+   "You know, they call them Texas Rangers down there. They're not just sort of state police. And he was wearing, like, a twenty-gallon hat, and he had his gun out, and he was wearing cowboy boots. I thought that was the end [laughs], the end of my life. Anyway...",
+   "你知道，在那儿他们叫他们德克萨斯骑警，他们可不只是普通的州警。他戴着一顶像有二十加仑那么大的帽子，枪也拔了出来，还穿着牛仔靴。我当时以为我的末日到了（笑），生命的终点。总之……"
+  ],
+  [
+   1,
+   "Hmm. Scared you, did he?",
+   "嗯。他把你吓坏了，是吧？"
+  ],
+  [
+   0,
+   "He really did. Anyway, as I was saying, he checked us out, and he wanted to know if there was any damage to the van, and I said we just got some water sprayed on us from the radiator of the squished truck that had hit us. And to make a long story short, he just let us go. He said he'd drive the soldier into town, and he wouldn't even book him. He said the soldier had suffered enough, losing his truck.",
+   "他真的把我吓坏了。总之，就像我说的，他检查了我们，然后问货车有没有损坏，我说我们只是被撞我们的那辆被撞扁的卡车散热器喷出的水溅了一身。长话短说，他就让我们走了。他说他会开车把那个士兵送进城，甚至不会给他立案。他说那个士兵丢了卡车，已经够受的了。"
+  ],
+  [
+   1,
+   "Well, imagine that. That was a close call!",
+   "嗯，想想看。好险啊！"
+  ],
+  [
+   0,
+   "Yeah, he was really nice.",
+   "是啊，他人真的很不错。"
+  ]
+ ],
+ "pts": [
+  [
+   "what happened was",
+   "事情是这样的"
+  ],
+  [
+   "It dawned on me",
+   "我忽然明白了"
+  ],
+  [
+   "along came",
+   "这时来了"
+  ],
+  [
+   "to make a long story short",
+   "长话短说"
+  ]
+ ],
+ "source": {
+  "no": 39,
+  "file": "oral-foe-14.doc",
+  "author": "Leo Jones, C. von Baeyer",
+  "keywords": [
+   "oral English",
+   "dialogue",
+   "telling a story",
+   "accident"
+  ]
+ },
+ "zh_status": "approved",
+ "keys": [
+  [
+   "Did I ever tell you about the time",
+   "我有没有跟你说过那次"
+  ],
+  [
+   "What was that all about?",
+   "那是怎么回事？"
+  ],
+  [
+   "what happened was",
+   "事情是这样的"
+  ],
+  [
+   "It dawned on me",
+   "我忽然明白了"
+  ],
+  [
+   "along came",
+   "这时来了"
+  ],
+  [
+   "to make a long story short",
+   "长话短说"
+  ]
+ ],
+ "qa_flags": [
+  "dated-modernized",
+  "woven-528"
+ ],
+ "src528": [
+  223,
+  33,
+  455
+ ]
+}

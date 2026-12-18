@@ -1,0 +1,165 @@
+{
+ "id": "n215",
+ "level": 3,
+ "topic": "A16",
+ "subtopic": "A16.2",
+ "format": "discuss",
+ "title": "Email vs. Phone Calls",
+ "zh": "电子邮件与打电话",
+ "names": [
+  "Zhang",
+  "Lu",
+  "Bob",
+  "Qian",
+  "Wu"
+ ],
+ "about": "A group of students are having a discussion on “Email vs. Phone Calls.” Email is a powerful, convenient tool. However, on the phone you can hear the voices of your parents and friends, and a call is more useful in emergencies.",
+ "tip": "Play once with English hidden. Then role-play in pairs and swap roles.",
+ "lines": [
+  [
+   0,
+   "Let me introduce my friend Lu Jun. She’s a market analyst at Shanghai Online, and she’s leading a research project on online markets. She’d like to hear our views today. Ready to get started? Our topic is “Email vs. Phone Calls.” Okay?",
+   "给大家介绍一下我的朋友陆军。她是上海在线的市场分析师，正在负责一个关于在线市场的研究项目。她想听听我们今天的看法。准备好开始了吗？我们的话题是“电子邮件与打电话”。可以吗？"
+  ],
+  [
+   1,
+   "Quick question first. Is it okay if I take some notes and quote you later in my research?",
+   "先问一下，我可以做些笔记，以后在研究里引用你们的话吗？"
+  ],
+  [
+   2,
+   "That’s fine with me.",
+   "我没问题。"
+  ],
+  [
+   3,
+   "Sure.",
+   "当然。"
+  ],
+  [
+   4,
+   "Okay, I’ll kick things off. I think email is a really powerful tool these days. It lets us get work done fast, and keep in touch for fun, too. It makes life so much simpler. I’d rather email than call, any day.",
+   "好，我先开个头。我觉得电子邮件现在是个非常强大的工具。它让我们能快速处理工作，也能轻松联络、娱乐。它让生活简单多了。让我选，我永远宁愿发邮件也不打电话。"
+  ],
+  [
+   2,
+   "I couldn’t agree more with Wu Ping. I can’t stand playing phone tag, and half the time voicemail is full anyway. Email’s a lifesaver for business, and it’s fun, too. Phone calls are fine, but email is the way to go.",
+   "我完全同意吴平。我受不了打电话你找我我找你，而且语音信箱多半都是满的。电子邮件对工作来说是救星，用起来也有趣。打电话也行，但还是发邮件最好。"
+  ],
+  [
+   3,
+   "Email’s a great tool, but it’s not necessarily the best one. You like hearing your parents’ and friends’ voices. You can tell how they’re doing the second you pick up. And more importantly, in an emergency you have to be able to call someone.",
+   "电子邮件是个很好的工具，但不一定是最好的。你喜欢听到父母和朋友的声音。电话一接通，听声音就知道他们过得怎么样。更重要的是，紧急情况下你得能打电话求助。"
+  ],
+  [
+   4,
+   "Well, you can video chat with your parents and friends. And honestly, you can dodge an awkward moment if you disagree with them. Just send a text.",
+   "嗯，你可以和父母朋友视频聊天。而且说实话，如果意见不合，你还能避开尴尬，发条信息就行了。"
+  ],
+  [
+   2,
+   "Honestly, that’s what I like best. I love my parents, but I don’t need to hear their voices every day. You know how they get when you talk face to face.",
+   "说实话，这正是我最喜欢的地方。我爱我的父母，但我不需要天天听到他们的声音。你知道当面聊天时他们是什么样子。"
+  ],
+  [
+   3,
+   "You guys must be wired differently than I am.",
+   "你们的性格肯定跟我不一样。"
+  ],
+  [
+   4,
+   "I don’t think this has anything to do with personality. Everyone feels embarrassed when confronting parents or friends.",
+   "我不认为这和性格有关。每个人面对父母或朋友时都会感到尴尬。"
+  ],
+  [
+   0,
+   "Let’s get back to the topic: email versus phone calls. What do you think about relying on the phone in emergencies, like Qian Yun said?",
+   "我们回到话题：电子邮件对比打电话。你们怎么看紧急情况下依靠电话，就像钱云说的那样？"
+  ],
+  [
+   2,
+   "Good point. But when something urgent comes up, you can still reach people online. Everybody’s glued to their screens all day, so someone will see your message and help. That works for me, since my Chinese isn’t great. I can totally freeze up on a call in an emergency.",
+   "说得好。但遇到紧急情况，你仍然可以在网上联系别人。大家整天盯着屏幕，总会有人看到你的消息并帮忙。这对我来说挺合适，因为我的中文不太好，紧急情况下打电话我可能会完全卡壳。"
+  ],
+  [
+   3,
+   "Bob, your Chinese is great now! But, of course, talking on the phone can be a bit different.",
+   "鲍勃，你现在中文很棒了！不过，当然，打电话可能有点不一样。"
+  ],
+  [
+   2,
+   "Thanks. My speaking and reading are better. But when native speakers talk fast on the phone, it really throws me.",
+   "谢谢。我的口语和阅读进步了。但是母语者在电话里说得很快时，我真的会被搞懵。"
+  ],
+  [
+   0,
+   "I see your point, Bob. Does anyone agree that email is also useful for emergencies?",
+   "我明白你的意思，鲍勃。有人同意电子邮件在紧急情况下也有用吗？"
+  ],
+  [
+   4,
+   "I agree with Qian Yun. If it’s really urgent, you have to call, like when you need the police. But most of the time, email or a quick text works just as well as a call.",
+   "我同意钱云。如果真的很紧急，你必须打电话，比如需要警察的时候。但大多数时候，电子邮件或发条短信和打电话一样管用。"
+  ],
+  [
+   0,
+   "Same here. To sum up, some of us think email is the best tool, while others think phone calls are more useful in a number of ways. I guess we all agree that online communication will keep growing fast. Okay, that’s all the time we have today.",
+   "我也一样。总结一下，我们有些人认为电子邮件是最好的工具，而另一些人认为打电话在很多方面更有用。我想我们都同意，在线交流还会快速发展。好了，今天的时间就到这里。"
+  ]
+ ],
+ "pts": [
+  [
+   "kick things off",
+   "开始、开个头",
+   ""
+  ],
+  [
+   "play phone tag",
+   "你找我我找你（电话总错过）",
+   ""
+  ],
+  [
+   "wired differently",
+   "天生性格不同",
+   ""
+  ]
+ ],
+ "source": {
+  "no": 215,
+  "file": "oral-bsc-14.doc",
+  "author": "左焕琪",
+  "keywords": [
+   "oral English",
+   "conversation",
+   "telephone",
+   "email",
+   "communication"
+  ]
+ },
+ "zh_status": "approved",
+ "keys": [
+  [
+   "kick things off",
+   "开始、开个头",
+   ""
+  ],
+  [
+   "play phone tag",
+   "你找我我找你（电话总错过）",
+   ""
+  ],
+  [
+   "wired differently",
+   "天生性格不同",
+   ""
+  ],
+  [
+   "is the way to go",
+   "是最佳选择",
+   ""
+  ]
+ ],
+ "qa_flags": [
+  "dated-modernized"
+ ]
+}

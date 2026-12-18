@@ -1,0 +1,146 @@
+{
+ "id": "L2-13.3-1",
+ "level": 2,
+ "topic": "T13",
+ "subtopic": "13.3",
+ "format": "conv",
+ "title": "Listen, Don't Fix",
+ "zh": "倾听,别急着解决",
+ "names": [
+  "Alicia",
+  "Derek"
+ ],
+ "about": "Alicia comes home upset after a hard day, and her husband Derek learns the difference between listening and fixing.",
+ "tip": "Notice how Alicia names what she needs. Practice 'I just need you to...' and 'What I'm hearing is...'.",
+ "lines": [
+  [
+   0,
+   "Hey. You're home early. How was your day?",
+   "嘿。你回来得挺早。今天怎么样?"
+  ],
+  [
+   1,
+   "Terrible. My manager criticized my report in front of the whole team.",
+   "糟透了。我经理当着全组人的面批评了我的报告。"
+  ],
+  [
+   0,
+   "Wow. Your face says it all. Did she say anything to you afterward?",
+   "哇。你的表情说明了一切。她事后对你说什么了吗？"
+  ],
+  [
+   1,
+   "Mm. Not a word. She just walked out of the room, and I felt like crawling under the table. I was already stressed enough.",
+   "嗯。一个字也没说。她就那样走出房间，我真想钻到桌子底下。我本来就够紧张了。"
+  ],
+  [
+   0,
+   "That's awful. Okay, here's what you should do: email her tomorrow and ask for a one-on-one meeting.",
+   "太糟了。好,你应该这样做:明天给她发邮件,约一次单独谈话。"
+  ],
+  [
+   1,
+   "Derek, I didn't ask for a plan. I just need you to listen.",
+   "Derek,我没要你出计划。我只需要你听我说。"
+  ],
+  [
+   0,
+   "Oh. Sorry. I thought you wanted help. When something's wrong, I try to fix it.",
+   "哦。对不起。我以为你想要帮忙。出了问题我就想解决它。"
+  ],
+  [
+   1,
+   "I know, and I love that about you. But right now, I need to feel heard.",
+   "我知道,我喜欢你这一点。但现在我需要感觉到有人在听。"
+  ],
+  [
+   0,
+   "Okay. So what I'm hearing is that you felt embarrassed and a little disrespected. Is that right?",
+   "好。那么我听到的是,你觉得很尴尬,也有点不被尊重。对吗?"
+  ],
+  [
+   1,
+   "Yes! Exactly. It wasn't even the criticism. It was the way she said it.",
+   "对!就是这样。问题甚至不在批评本身,而在她说话的方式。"
+  ],
+  [
+   0,
+   "Hmm. That would bother me too. Do you want to tell me more, or do you want a break?",
+   "嗯。换成我也会不舒服。你想多说一点,还是想先休息?"
+  ],
+  [
+   1,
+   "Let me vent for a few minutes. I'm sick of it. Then maybe we can order pizza and watch something dumb.",
+   "让我发泄几分钟。我受够了。然后也许我们可以点披萨，看点无脑的东西。"
+  ],
+  [
+   0,
+   "Sounds like a plan. I'm all ears.",
+   "听起来不错。我洗耳恭听。"
+  ],
+  [
+   1,
+   "Thank you. See? That wasn't so hard.",
+   "谢谢你。你看,这没那么难吧。"
+  ]
+ ],
+ "pts": [
+  [
+   "I just need you to listen.",
+   "我只需要你倾听。"
+  ],
+  [
+   "I'm all ears.",
+   "我洗耳恭听。"
+  ],
+  [
+   "criticized my report",
+   "批评了我的报告"
+  ]
+ ],
+ "source": {
+  "no": null,
+  "file": "Claude AI original",
+  "author": "Claude AI",
+  "keywords": [
+   "communication",
+   "listening",
+   "couples",
+   "feelings"
+  ]
+ },
+ "zh_status": "approved",
+ "keys": [
+  [
+   "criticized my report",
+   "批评了我的报告"
+  ],
+  [
+   "crawling under the table",
+   "钻到桌子底下"
+  ],
+  [
+   "a one-on-one meeting",
+   "一对一会谈"
+  ],
+  [
+   "I just need you to listen.",
+   "我只需要你倾听。"
+  ],
+  [
+   "feel heard",
+   "感到被倾听"
+  ],
+  [
+   "I'm all ears.",
+   "我洗耳恭听。"
+  ]
+ ],
+ "src528": [
+  161,
+  385
+ ],
+ "qa_flags": [
+  "woven-528"
+ ]
+}

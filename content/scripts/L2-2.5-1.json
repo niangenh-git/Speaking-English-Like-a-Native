@@ -1,0 +1,143 @@
+{
+ "id": "L2-2.5-1",
+ "level": 2,
+ "topic": "T02",
+ "subtopic": "2.5",
+ "format": "conv",
+ "title": "The Cold Soup",
+ "zh": "汤是凉的",
+ "names": [
+  "Mr. Alvarez",
+  "Server"
+ ],
+ "about": "A customer politely complains to a server at a busy diner in Phoenix because his soup arrived cold.",
+ "tip": "Practice complaining without sounding angry: describe the problem calmly, then ask for a solution. Notice how the server apologizes and offers two options.",
+ "lines": [
+  [
+   0,
+   "Excuse me, miss. My soup is cold, I'm afraid.",
+   "打扰一下，小姐。恐怕我的汤是凉的。"
+  ],
+  [
+   1,
+   "Oh no, I'm so sorry about that. Let me take a look. Yeah, it's barely warm. That's totally on us.",
+   "哎呀，真的很抱歉。我看看。是的，几乎不热了。这完全是我们的问题。"
+  ],
+  [
+   0,
+   "I ordered it twenty minutes ago, so I figure it sat at the counter for a while.",
+   "我二十分钟前点的，所以我猜它在出餐口放了好一会儿。"
+  ],
+  [
+   1,
+   "Um, you're probably right. We're short-staffed tonight, which is no excuse, I know. Would you like me to bring a fresh bowl?",
+   "呃，您说得可能没错。今晚我们人手不足，这当然不能当借口，我明白。需要我给您换一碗新的吗？"
+  ],
+  [
+   0,
+   "That would be great. Although my sandwich is almost gone, so I don't want to wait much longer.",
+   "那太好了。不过我的三明治快吃完了，所以我不想再等太久。"
+  ],
+  [
+   1,
+   "Understood. I'll run it back to the kitchen myself and ask them to rush it. Or, if you'd prefer, I can take it off your bill.",
+   "明白。我亲自拿回厨房，让他们加急。或者，如果您愿意，我可以把它从账单里划掉。"
+  ],
+  [
+   0,
+   "Hmm. I'd rather have the hot soup, honestly. It's the whole reason I came in on a cold day.",
+   "嗯，说实话我更想喝热汤。这就是我在大冷天进来的全部原因。"
+  ],
+  [
+   1,
+   "Got it. Give me five minutes. I'll also bring you some fresh bread. It's complimentary for the trouble.",
+   "明白。给我五分钟。我还会给您送些新鲜面包，算是对这次麻烦的补偿，免费赠送。"
+  ],
+  [
+   0,
+   "That's very thoughtful of you. I appreciate it.",
+   "您考虑得真周到。谢谢。"
+  ],
+  [
+   1,
+   "Thank you for being so patient. Not everyone is.",
+   "谢谢您这么有耐心。不是每个人都这样。"
+  ],
+  [
+   0,
+   "Well, I've waited tables myself, so I know how crazy Friday nights can be.",
+   "嗯，我自己也做过服务员，所以我知道周五晚上有多疯狂。"
+  ],
+  [
+   1,
+   "Oh, then you know the struggle! Seriously, though, I'm sorry again. The soup is coming right up.",
+   "哦，那您懂这种辛苦！不过说真的，再次抱歉。汤马上就来。"
+  ],
+  [
+   0,
+   "It's all right. No rush. Well, not too slow!",
+   "没关系。不用急。嗯，也别太慢！"
+  ],
+  [
+   1,
+   "Ha! Message received. Back in a flash.",
+   "哈！明白了。马上回来。"
+  ]
+ ],
+ "pts": [
+  [
+   "you know the struggle",
+   "你懂的，很辛苦"
+  ],
+  [
+   "That's totally on us.",
+   "这完全是我们的责任。"
+  ],
+  [
+   "take it off your bill",
+   "从账单里扣掉"
+  ]
+ ],
+ "source": {
+  "no": null,
+  "file": "Claude AI original",
+  "author": "Claude AI",
+  "keywords": [
+   "complaint",
+   "restaurant",
+   "apology",
+   "service"
+  ]
+ },
+ "zh_status": "approved",
+ "keys": [
+  [
+   "That's totally on us.",
+   "这完全是我们的责任。"
+  ],
+  [
+   "take it off your bill",
+   "从账单里扣掉"
+  ],
+  [
+   "That's very thoughtful of you.",
+   "你真周到。"
+  ],
+  [
+   "you know the struggle",
+   "你懂的，很辛苦"
+  ],
+  [
+   "The soup is coming right up.",
+   "汤马上就来。"
+  ],
+  [
+   "Message received.",
+   "明白了。"
+  ]
+ ],
+ "src528": [],
+ "qa_flags": [
+  "woven-528"
+ ]
+}

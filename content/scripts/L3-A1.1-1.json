@@ -1,0 +1,179 @@
+{
+ "id": "L3-A1.1-1",
+ "level": 3,
+ "topic": "A01",
+ "subtopic": "A1.1",
+ "format": "interview",
+ "title": "Director Interview: Fixing the Warehouse",
+ "zh": "运营总监面试:整顿仓库",
+ "names": [
+  "Sofia Reyes",
+  "Daniel Okafor",
+  "Meredith Cole"
+ ],
+ "about": "Sofia, a finalist for Director of Operations, meets a VP and an HR partner in the last round. They probe her record, her blind spots, and her pay expectations.",
+ "tip": "Notice how Sofia gives numbers first, then the action, then what she learned. Practice the shape of her answers: Situation, Task, Action, Result. Use \"I'd welcome...\" and \"I'd like to understand...\" when you negotiate.",
+ "lines": [
+  [
+   1,
+   "Sofia, thanks for coming back. Let's start with a hard one. Tell us about a time you led through a failure.",
+   "Sofia,谢谢你再次前来。我们从一个难的问题开始。讲讲你在一次失败中带领团队的经历。"
+  ],
+  [
+   0,
+   "Happily. Two years ago, I inherited a distribution center that was missing nearly one in five shipments, and my first rollout of a new scanning system made it worse.",
+   "很乐意。两年前,我接手了一个配送中心,几乎每五批货就有一批延误,而我首次推行的新扫描系统让情况更糟。"
+  ],
+  [
+   2,
+   "What did you do when you realized it was your decision that caused the dip?",
+   "当你意识到是自己的决定造成了下滑,你做了什么?"
+  ],
+  [
+   0,
+   "I owned it publicly. I told the floor supervisors, \"This is on me, and here's the plan.\" Then I paused the rollout, pulled the data, and found we had skipped training for the night shift.",
+   "我公开承担了责任。我对车间主管们说:\"这是我的责任,这是我的计划。\"然后我暂停了推广,调出数据,发现我们漏掉了夜班的培训。"
+  ],
+  [
+   1,
+   "And the result?",
+   "结果如何?"
+  ],
+  [
+   0,
+   "Within six months, late shipments dropped from nineteen percent to four, and we saved roughly 1.2 million dollars in penalties and overtime. More importantly, turnover on the night shift fell by a third.",
+   "六个月内,延误率从百分之十九降到了百分之四,我们节省了大约一百二十万美元的罚金和加班费。更重要的是,夜班的离职率下降了三分之一。"
+  ],
+  [
+   2,
+   "That's strong. Now, where do you still struggle? And please, not \"I work too hard.\"",
+   "很不错。那么你目前在哪方面仍有困难?请不要说\"我工作太拼命\"。"
+  ],
+  [
+   0,
+   "Fair enough. Early in my career, I tended to over-index on speed. I'd decide quickly and bring people along afterward. That cost me trust once, and it became a turning point for how I lead. Now I run a short consult before any big change. It adds two days, but it's saved us weeks of rework.",
+   "说得对。在职业早期,我倾向于过分追求速度。我会很快做决定,事后才让大家跟上。这一次让我失去了信任,也成为我领导方式的转折点。现在在任何重大变动前,我都会先进行简短的征询。这多花两天,却帮我们省下了几周的返工。"
+  ],
+  [
+   1,
+   "I like that. Let's talk scope. This role covers four sites. How do you see the first ninety days?",
+   "我喜欢这个回答。我们谈谈职责范围。这个职位负责四个站点。你怎么看前九十天?"
+  ],
+  [
+   0,
+   "I'd spend the first thirty listening, the next thirty benchmarking, and the last thirty proposing two or three priorities, with metrics I'd be accountable for.",
+   "前三十天我会倾听,接下来三十天做对标,最后三十天提出两三个重点任务,并明确我要负责的指标。"
+  ],
+  [
+   2,
+   "Let's move to compensation. What are you expecting?",
+   "我们谈谈薪酬。你的期望是什么?"
+  ],
+  [
+   0,
+   "I'd like to understand the full package first. Based on the scope and what I've seen for four-site roles, I'm thinking in the range of 210 to 235 thousand base, plus bonus and equity.",
+   "我想先了解完整的薪酬方案。根据职责范围以及我所了解的管理四个站点的职位行情,我考虑的底薪在二十一万到二十三万五千美元之间,另加奖金和股权。"
+  ],
+  [
+   2,
+   "That's a bit above our band. We're closer to 200.",
+   "这比我们的薪酬区间略高。我们更接近二十万。"
+  ],
+  [
+   0,
+   "I understand. I'd welcome a conversation about how we might close that gap, perhaps through a performance bonus tied to the shipment targets we just discussed.",
+   "我理解。我很乐意探讨如何缩小差距,比如把绩效奖金与我们刚谈到的发货目标挂钩。"
+  ],
+  [
+   1,
+   "That's a creative angle. Let's see what we can put together.",
+   "这个思路很有创意。我们看看能怎么安排。"
+  ],
+  [
+   0,
+   "Thank you. Before we wrap up, may I ask what success looks like after year one? I want to be sure we're aiming at the same target.",
+   "谢谢。结束之前,我可以问一下,第一年之后成功是什么样子吗?我想确认我们瞄准的是同一个目标。"
+  ],
+  [
+   1,
+   "Fair question. Late shipments below three percent, and two internal successors ready to step up.",
+   "问得好。延误率低于百分之三,以及两位内部继任者准备好接班。"
+  ],
+  [
+   0,
+   "That's a target I can commit to. Thank you both for your time.",
+   "这是我可以承诺的目标。谢谢你们两位的时间。"
+  ]
+ ],
+ "pts": [
+  [
+   "This is on me",
+   "责任在我;我来担责",
+   ""
+  ],
+  [
+   "over-index on",
+   "过分侧重于;过度偏重",
+   ""
+  ],
+  [
+   "bring people along",
+   "带着大家一起走;让大家跟上",
+   ""
+  ],
+  [
+   "pulled the data",
+   "调出数据(来分析)",
+   ""
+  ]
+ ],
+ "source": {
+  "no": null,
+  "file": "Claude AI original",
+  "author": "Claude AI",
+  "keywords": [
+   "STAR",
+   "quantify impact",
+   "weakness",
+   "compensation"
+  ]
+ },
+ "zh_status": "approved",
+ "keys": [
+  [
+   "This is on me",
+   "责任在我;我来担责",
+   ""
+  ],
+  [
+   "over-index on",
+   "过分侧重于;过度偏重",
+   ""
+  ],
+  [
+   "bring people along",
+   "带着大家一起走;让大家跟上",
+   ""
+  ],
+  [
+   "pulled the data",
+   "调出数据(来分析)",
+   ""
+  ],
+  [
+   "a bit above our band",
+   "略高于我们的薪酬区间",
+   ""
+  ],
+  [
+   "close that gap",
+   "弥合差距",
+   ""
+  ],
+  [
+   "tied to",
+   "与……挂钩",
+   ""
+  ]
+ ]
+}

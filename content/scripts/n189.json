@@ -1,0 +1,222 @@
+{
+ "id": "n189",
+ "level": 2,
+ "topic": "T11",
+ "subtopic": "11.1",
+ "format": "conv",
+ "title": "What Shall We Do This Week-end?",
+ "zh": "这个周末我们做什么？",
+ "names": [
+  "Diana",
+  "Keith",
+  "Bret",
+  "Pam"
+ ],
+ "about": "Two young couples are discussing where to go and what to do next weekend. They are thinking of going away the whole weekend, taking into account things like the distance of the destination, and the availability of the guesthouse and pubs.",
+ "tip": "Play once with English hidden. Then role-play in pairs and swap roles.",
+ "lines": [
+  [
+   0,
+   "If we're going to go away, let's do it properly.",
+   "如果我们要出去玩，就好好地玩一趟。"
+  ],
+  [
+   1,
+   "Yeah, if we're going away, we might as well go at least as far as the New Forest.",
+   "是啊，既然要出去，至少也该去新森林那么远的地方。"
+  ],
+  [
+   2,
+   "Um, where's the New Forest? Sorry, I've no idea.",
+   "呃，新森林在哪儿？抱歉，我完全不知道。"
+  ],
+  [
+   3,
+   "Yeah, where is it exactly?",
+   "对啊，它到底在哪儿？"
+  ],
+  [
+   1,
+   "Uh, it's down in Hampshire, isn't it?",
+   "呃，在汉普郡，对吧？"
+  ],
+  [
+   0,
+   "Yes, down near Bournemouth. And if it's gorgeous weather, we can head down to the sea.",
+   "对，在伯恩茅斯附近。要是天气特别好，我们可以去海边。"
+  ],
+  [
+   3,
+   "Well, the other option is just to pick somewhere on the coast.",
+   "嗯，另一个选择就是直接挑个海边的地方。"
+  ],
+  [
+   0,
+   "Let's find a happy medium. The New Forest seems like a good compromise to me. If it's sunny, we can drive to the coast from there.",
+   "我们找个折衷办法吧。我觉得新森林是个不错的折中。要是天晴，我们可以从那儿开车去海边。"
+  ],
+  [
+   2,
+   "Right. So what's the cheapest way to get there?",
+   "好吧。那去那里最便宜的方式是什么？"
+  ],
+  [
+   1,
+   "I'd say we drive. It's a really easy drive.",
+   "我觉得开车去。路很好开。"
+  ],
+  [
+   2,
+   "Okay, good. How big is it, this New Forest?",
+   "好的。新森林有多大？"
+  ],
+  [
+   1,
+   "Huge. Big enough to walk for four hours without...",
+   "很大。大到你走四个小时都……"
+  ],
+  [
+   0,
+   "...big enough to get lost in!",
+   "……大到可以迷路！"
+  ],
+  [
+   1,
+   "It's pretty wild, too, not like Hatfield Forest. Let's pull it up on Google Maps.",
+   "那里也相当原始，不像哈特菲尔德森林。我们在谷歌地图上查一下吧。"
+  ],
+  [
+   0,
+   "Good idea. Have you got your phone?",
+   "好主意。你带手机了吗？"
+  ],
+  [
+   1,
+   "Yeah, here. Look, it's not far from Bournemouth, so it's not a long drive, either.",
+   "带了，给。你看，离伯恩茅斯不远，所以开车也不会太久。"
+  ],
+  [
+   0,
+   "So how long are we going for? Both days?",
+   "那我们去多久？两天都去吗？"
+  ],
+  [
+   2,
+   "Let's stay the night, at least.",
+   "我们至少住一晚吧。"
+  ],
+  [
+   1,
+   "We could do it in a day, in fact. It all depends on...",
+   "其实一天也能搞定。这得看……"
+  ],
+  [
+   0,
+   "Fair enough, but why not stay overnight?",
+   "有道理，但为什么不住一晚呢？"
+  ],
+  [
+   1,
+   "All right, let's stay over. We'd better see if we can book somewhere at this time of year.",
+   "好吧，那就住一晚。我们最好看看这个时节能不能订到地方。"
+  ],
+  [
+   2,
+   "Can we stay right in the Forest? Are there guesthouses or something?",
+   "我们能住在森林里面吗？有民宿之类的吗？"
+  ],
+  [
+   3,
+   "There are little villages and small hotels.",
+   "有一些小村庄和小旅馆。"
+  ],
+  [
+   0,
+   "I think some of the pubs put people up, too.",
+   "我想有些酒吧也提供住宿。"
+  ],
+  [
+   1,
+   "There's a lovely place called Fordingbridge, with a little pub...",
+   "有个叫福丁布里奇的可爱地方，有一家小酒馆……"
+  ],
+  [
+   3,
+   "Oh, I've heard of that!",
+   "哦，我听说过！"
+  ],
+  [
+   0,
+   "That's right. Yes.",
+   "没错，是的。"
+  ],
+  [
+   1,
+   "...and I stayed there once, in a room right over the river. It actually juts out over the water. We could stay there. I'll look them up online.",
+   "……我以前在那儿住过一次，房间就在河面上方。它其实是凸出到水面上的。我们可以住那里。我上网查一下。"
+  ],
+  [
+   3,
+   "Yes, let's do that.",
+   "好，就这么办。"
+  ]
+ ],
+ "pts": [
+  [
+   "head down to",
+   "前往（南边的）"
+  ],
+  [
+   "a good compromise",
+   "不错的折中办法"
+  ],
+  [
+   "it all depends on",
+   "这全要看……"
+  ]
+ ],
+ "source": {
+  "no": 189,
+  "file": "weekend.doc",
+  "author": "L. G. Alexander et al.",
+  "keywords": [
+   "dialogue",
+   "weekend",
+   "relaxation"
+  ]
+ },
+ "zh_status": "approved",
+ "keys": [
+  [
+   "head down to",
+   "前往（南边的）"
+  ],
+  [
+   "a good compromise",
+   "不错的折中办法"
+  ],
+  [
+   "it all depends on",
+   "这全要看……"
+  ],
+  [
+   "put people up",
+   "留人住宿"
+  ],
+  [
+   "I've no idea",
+   "我完全不知道"
+  ],
+  [
+   "the other option",
+   "另一个选择"
+  ]
+ ],
+ "qa_flags": [
+  "dated-modernized",
+  "woven-528"
+ ],
+ "src528": [
+  356
+ ]
+}

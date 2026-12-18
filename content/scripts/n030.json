@@ -1,0 +1,195 @@
+{
+ "id": "n030",
+ "level": 2,
+ "topic": "T02",
+ "subtopic": "2.1",
+ "format": "conv",
+ "title": "Talking about Yourself, Starting a Conversation, Making a Date",
+ "zh": "谈谈自己、开始交谈、约会",
+ "names": [
+  "John",
+  "Anne"
+ ],
+ "about": "Anne is sitting in a coffee shop when John walks up and starts a conversation. He says he knows Jack, a man Anne works with. After a little small talk, John invites Anne to a movie the next day, and Anne agrees.",
+ "tip": "Play once with English hidden. Then role-play in pairs and swap roles.",
+ "lines": [
+  [
+   0,
+   "Excuse me, is anybody sitting here?",
+   "打扰一下，这儿有人坐吗？"
+  ],
+  [
+   1,
+   "Uh no ... no, here, let me move my purse from the chair.",
+   "呃，没有……没有，来，让我把椅子上的包拿开。"
+  ],
+  [
+   0,
+   "Oh, thank you. Say, haven't I seen you with Jack Davidson?",
+   "哦，谢谢。咦，我是不是见过你和杰克·戴维森在一起？"
+  ],
+  [
+   1,
+   "I work with Jack Davidson. How do you know Jack?",
+   "我和杰克·戴维森一起工作。你怎么认识杰克的？"
+  ],
+  [
+   0,
+   "Oh, Jack and I went to school together. What sort of work do you do?",
+   "哦，杰克和我是同学。你是做什么工作的？"
+  ],
+  [
+   1,
+   "Oh, it's a small world! I work on commercial accounts at the bank with Jack. Um… what do you do?",
+   "哦，世界真小！我和杰克在银行做企业客户。嗯……你是做什么的？"
+  ],
+  [
+   0,
+   "I install fiber internet. I just happen to be working on this street for the last couple of days. I should introduce myself. My name's John Spencer.",
+   "我是装光纤网络的，这几天碰巧在这条街上干活。我该自我介绍一下，我叫约翰·斯宾塞。"
+  ],
+  [
+   1,
+   "Pleased to meet you! I'm Anne Kennedy.",
+   "很高兴认识你！我是安妮·肯尼迪。"
+  ],
+  [
+   0,
+   "Nice to meet you. Do you live around here?",
+   "幸会。你住在这附近吗？"
+  ],
+  [
+   1,
+   "Yeah, I live in the neighborhood. It's really convenient for work.",
+   "是的，我住在附近，上班很方便。"
+  ],
+  [
+   0,
+   "Oh, that sounds nice.",
+   "哦，听起来不错。"
+  ],
+  [
+   0,
+   "Are you doing anything tonight?",
+   "你今晚有什么安排吗？"
+  ],
+  [
+   1,
+   "Oh… uh, I'd love to, but I'm afraid I'm busy tonight.",
+   "哦……呃，我很想去，可惜我恐怕今晚有事。"
+  ],
+  [
+   0,
+   "Well, how about tomorrow? Maybe we could catch a movie.",
+   "那明天怎么样？也许我们可以去看场电影。"
+  ],
+  [
+   1,
+   "Hey, that sounds like a great idea! Um… do you like comedies?",
+   "嘿，这主意听起来不错！嗯……你喜欢喜剧片吗？"
+  ],
+  [
+   0,
+   "Oh, definitely! I like comedies. Uh, let's see, what could we see? How about that new one everybody's talking about? I think it's playing at the multiplex on Main Street.",
+   "哦，当然！我喜欢喜剧。嗯，看看有什么可看的？看大家都在聊的那部新片怎么样？我想在主街的影城上映。"
+  ],
+  [
+   1,
+   "Oh, yeah.",
+   "哦，好啊。"
+  ],
+  [
+   0,
+   "Let me pull up the showtimes. There's one at eight-thirty.",
+   "我查一下场次。有一场八点半的。"
+  ],
+  [
+   1,
+   "That's a great idea.",
+   "这主意太好了。"
+  ],
+  [
+   0,
+   "Well, I guess we should meet about eight, then. Uh, where would be a good place to meet?",
+   "那我们大概八点碰头吧。呃，在哪儿碰头比较好？"
+  ],
+  [
+   1,
+   "There's a clock tower right near the movie theater. We could meet there at about eight. And can I get your number, just in case?",
+   "电影院旁边有座钟楼，我们八点左右在那儿碰头。顺便，能给我你的号码吗，以防万一？"
+  ],
+  [
+   0,
+   "Sure. That sounds good. See you tomorrow, then.",
+   "当然。就这么定。那明天见。"
+  ],
+  [
+   1,
+   "See you then. I can't wait. Bye!",
+   "到时见。我等不及了。再见！"
+  ],
+  [
+   0,
+   "Bye-bye.",
+   "再见。"
+  ]
+ ],
+ "pts": [
+  [
+   "catch a movie",
+   "看场电影"
+  ],
+  [
+   "pull up the showtimes",
+   "查一下放映时间"
+  ],
+  [
+   "is anybody sitting here?",
+   "这儿有人坐吗？"
+  ]
+ ],
+ "source": {
+  "no": 30,
+  "file": "oral-foe-1.doc",
+  "author": "Leo Jones, C. von Baeyer",
+  "keywords": [
+   "oral English",
+   "dialogue",
+   "starting a conversation"
+  ]
+ },
+ "zh_status": "approved",
+ "keys": [
+  [
+   "is anybody sitting here?",
+   "这儿有人坐吗？"
+  ],
+  [
+   "What sort of work do you do?",
+   "你做哪一行？"
+  ],
+  [
+   "Are you doing anything tonight?",
+   "你今晚有安排吗？"
+  ],
+  [
+   "catch a movie",
+   "看场电影"
+  ],
+  [
+   "pull up the showtimes",
+   "查一下放映时间"
+  ],
+  [
+   "can I get your number",
+   "能要你的号码吗"
+  ]
+ ],
+ "qa_flags": [
+  "dated-modernized",
+  "woven-528"
+ ],
+ "src528": [
+  9
+ ]
+}

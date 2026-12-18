@@ -1,0 +1,166 @@
+{
+ "id": "L3-A12.2-5",
+ "level": 3,
+ "topic": "A12",
+ "subtopic": "A12.2",
+ "format": "discuss",
+ "title": "Two Million Dollars Deep",
+ "zh": "已经投入两百万了",
+ "names": [
+  "Nadia",
+  "Grant",
+  "Pooja",
+  "Eli"
+ ],
+ "about": "A startup's leadership team debates whether to continue a struggling product. The CEO argues they must continue because of money already spent, and the head of product tactfully challenges that premise.",
+ "tip": "Notice 'The money's gone either way.' Practice challenging sunk-cost thinking by asking 'If we were starting today, would we choose this?'",
+ "lines": [
+  [
+   0,
+   "I know the numbers are rough, but we've put two million dollars into the scheduling app. If we walk away now, that money was wasted. We have to see it through.",
+   "我知道数字不好看,但我们已经往这个排班应用里投了两百万美元。如果现在放手离开,那笔钱就白花了。我们必须坚持到底。"
+  ],
+  [
+   1,
+   "I understand the instinct, Nadia, and I respect that you feel responsible for the money. May I offer a different way to look at the decision?",
+   "我理解这种本能,Nadia,也尊重你对这笔钱的责任感。我可以提供另一种看待这个决定的角度吗?"
+  ],
+  [
+   0,
+   "Please do.",
+   "请讲。"
+  ],
+  [
+   1,
+   "The two million is gone whether we continue or stop. So it shouldn't be what decides, or we'll throw good money after bad. The real question is: if we were starting today, with what we now know, would we put the next quarter's budget into this product?",
+   "无论继续还是停止,这两百万都已经没了。所以它不该成为决定因素,否则我们只会赔了夫人又折兵,越亏越多。真正的问题是:如果今天重新开始,凭我们现在所知道的,我们会把下个季度的预算投到这个产品上吗?"
+  ],
+  [
+   0,
+   "That feels cold. We've also invested our credibility with the early customers.",
+   "这听起来太冷酷了。我们还对早期客户投入了信誉。"
+  ],
+  [
+   2,
+   "That's a fair point, and it's a real cost of stopping, but it's a future cost, not a past one, so it belongs in the analysis. I'd count it. What I'd ask is how many customers we're talking about.",
+   "这个观点有道理,而且这确实是停止的一项成本,但它是未来的成本,不是过去的,所以应该纳入分析。我会把它算进去。我想问的是这涉及多少客户。"
+  ],
+  [
+   3,
+   "Forty-one paying accounts, about nine thousand a month. Retention is okay but not growing.",
+   "四十一个付费账户,每月大约九千美元。留存还可以,但没有增长。"
+  ],
+  [
+   1,
+   "So the product earns roughly a hundred and eight thousand a year, and it costs us about four hundred thousand to maintain and grow. Nadia, I'm not saying it's hopeless. I'm saying let's compare it with the alternatives fairly.",
+   "所以这个产品每年大约赚十万零八千美元,而维护和发展它要花约四十万。Nadia,我不是说它没希望。我是说让我们公平地和其他选择做比较。"
+  ],
+  [
+   0,
+   "What alternatives? The analytics tool has been waiting for resources, I know that.",
+   "有什么其他选择?我知道分析工具一直在等资源。"
+  ],
+  [
+   1,
+   "Right. The analytics tool had twice the sign-ups in its first month. If we moved two engineers there, the expected return looks higher, though I'll grant it's less certain.",
+   "对。分析工具第一个月的注册量是它的两倍。如果把两名工程师调过去,预期回报看起来更高,不过我承认确定性更低。"
+  ],
+  [
+   2,
+   "There's also a middle path. We keep the scheduling app in maintenance mode, with one engineer, so the forty-one customers aren't abandoned, and move the rest.",
+   "还有个折中办法。我们让排班应用进入维护模式,只留一名工程师,这样那四十一位客户不会被抛弃,其余人员调走。"
+  ],
+  [
+   3,
+   "And the forty-one customers get a written support guarantee, so nobody feels abandoned.",
+   "这四十一位客户会得到书面的支持保证,这样没人会觉得被抛弃。"
+  ],
+  [
+   0,
+   "That I can accept. It feels less like surrender. I'll admit I was holding on because letting go felt like admitting a mistake.",
+   "这个我能接受。它感觉不那么像认输。我承认我之所以抓着不放,是因为放手好像是承认错误。"
+  ],
+  [
+   1,
+   "Well, I'd rather we say that out loud. It isn't a mistake to learn something, or to cut your losses. The mistake would be to keep paying for the lesson twice.",
+   "嗯,说实话,我宁愿我们把这话明说出来。学到东西并不是错误,及时止损也不是。错误在于为同一个教训付两次学费。"
+  ],
+  [
+   3,
+   "Thanks, all. I'll draft the transition plan and have it by Friday.",
+   "谢谢大家。我来起草过渡计划,周五前交。"
+  ]
+ ],
+ "pts": [
+  [
+   "see it through",
+   "坚持做完,贯彻到底",
+   ""
+  ],
+  [
+   "throw good money after bad",
+   "赔了夫人又折兵;追加投入以致越亏越多",
+   ""
+  ],
+  [
+   "cut your losses",
+   "及时止损",
+   ""
+  ],
+  [
+   "Know when to hold 'em, know when to fold 'em.",
+   "懂得何时坚持,何时认输。",
+   "Kenny Rogers, \"The Gambler\""
+  ]
+ ],
+ "source": {
+  "no": null,
+  "file": "Claude AI original",
+  "author": "Claude AI",
+  "keywords": [
+   "sunk cost",
+   "premise",
+   "reframing",
+   "startup",
+   "decision"
+  ]
+ },
+ "zh_status": "approved",
+ "keys": [
+  [
+   "see it through",
+   "坚持做完,贯彻到底",
+   ""
+  ],
+  [
+   "walk away",
+   "放手离开,退出",
+   ""
+  ],
+  [
+   "maintenance mode",
+   "维护模式(只维护不开发)",
+   ""
+  ],
+  [
+   "holding on",
+   "紧抓不放",
+   ""
+  ],
+  [
+   "throw good money after bad",
+   "赔了夫人又折兵;追加投入以致越亏越多",
+   ""
+  ],
+  [
+   "cut your losses",
+   "及时止损",
+   ""
+  ],
+  [
+   "Know when to hold 'em, know when to fold 'em.",
+   "懂得何时坚持,何时认输。",
+   "Kenny Rogers, \"The Gambler\""
+  ]
+ ]
+}

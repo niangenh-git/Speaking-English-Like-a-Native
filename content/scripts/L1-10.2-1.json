@@ -1,0 +1,136 @@
+{
+ "id": "L1-10.2-1",
+ "level": 1,
+ "topic": "T10",
+ "subtopic": "10.2",
+ "format": "conv",
+ "title": "Joining the Gym",
+ "zh": "加入健身房",
+ "names": [
+  "Kyle",
+  "Rachel"
+ ],
+ "about": "Kyle, a first-time visitor, talks to Rachel at the front desk of a gym about joining.",
+ "tip": "Practice questions about prices and times: \"How much is...?\" and \"What time do you open?\"",
+ "lines": [
+  [
+   0,
+   "Hi. I'd like to join the gym. Can you tell me about the prices?",
+   "你好，我想加入健身房，能告诉我价格吗？"
+  ],
+  [
+   1,
+   "Sure! We have a monthly plan for thirty dollars. There's also a yearly plan for three hundred.",
+   "当然！我们有月卡，三十美元。也有年卡，三百美元。"
+  ],
+  [
+   0,
+   "Hmm. I'm new to this, so I'll start with the monthly plan first.",
+   "嗯。我是新手，所以我先从月卡开始。"
+  ],
+  [
+   1,
+   "Good idea. Do you want a tour first?",
+   "好主意。你想先参观一下吗？"
+  ],
+  [
+   0,
+   "Yes, please. What time do you open?",
+   "好的，请带我看看。你们几点开门？"
+  ],
+  [
+   1,
+   "We open at five in the morning and close at ten at night. Come this way. Here are the weights, and over there are the treadmills.",
+   "我们早上五点开门，晚上十点关门。这边请，这里是举重区，那边是跑步机。"
+  ],
+  [
+   0,
+   "It looks big. Is it crowded in the evening?",
+   "看起来很大。晚上人多吗？"
+  ],
+  [
+   1,
+   "A little, after work. Mornings are quiet. Also, your first class is free, so you should take advantage of it. We have yoga and a beginner workout.",
+   "傍晚下班后人有点多。早上很安静。还有，你的第一节课是免费的，你应该好好利用。我们有瑜伽和初级训练课。"
+  ],
+  [
+   0,
+   "That sounds great. I'd like to start tomorrow morning.",
+   "听起来很棒，我想明天早上开始。"
+  ],
+  [
+   1,
+   "Perfect. Let's fill out this form. And bring a water bottle and a towel.",
+   "太好了。我们来填这张表，还要带水瓶和毛巾。"
+  ],
+  [
+   0,
+   "Got it. Thanks, Rachel. I'm a little nervous, but excited.",
+   "知道了。谢谢，Rachel。我有点紧张，不过很期待。"
+  ],
+  [
+   1,
+   "Hang in there, and don't overdo it the first week.",
+   "坚持住，第一周别太拼。"
+  ]
+ ],
+ "pts": [
+  [
+   "I'd like to join the gym.",
+   "我想加入健身房。"
+  ],
+  [
+   "you should take advantage of it",
+   "你应该好好利用"
+  ],
+  [
+   "Do you want a tour first?",
+   "你想先参观一下吗？"
+  ]
+ ],
+ "source": {
+  "no": null,
+  "file": "Claude AI original",
+  "author": "Claude AI",
+  "keywords": [
+   "fitness",
+   "gym",
+   "membership",
+   "beginner"
+  ]
+ },
+ "zh_status": "approved",
+ "keys": [
+  [
+   "I'd like to join the gym.",
+   "我想加入健身房。"
+  ],
+  [
+   "Do you want a tour first?",
+   "你想先参观一下吗？"
+  ],
+  [
+   "Is it crowded in the evening?",
+   "晚上人多吗？"
+  ],
+  [
+   "your first class is free",
+   "你的第一节课免费"
+  ],
+  [
+   "you should take advantage of it",
+   "你应该好好利用"
+  ],
+  [
+   "fill out this form",
+   "填写这张表格"
+  ]
+ ],
+ "src528": [
+  84,
+  492
+ ],
+ "qa_flags": [
+  "woven-528"
+ ]
+}

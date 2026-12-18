@@ -1,0 +1,165 @@
+{
+ "id": "L3-A11.2-2",
+ "level": 3,
+ "topic": "A11",
+ "subtopic": "A11.2",
+ "format": "discuss",
+ "title": "Defending Nuclear Power",
+ "zh": "为核能辩护",
+ "names": [
+  "Fatima",
+  "Colin",
+  "Dr. Brandt"
+ ],
+ "about": "At a climate-policy workshop, Fatima, a committed renewable-energy advocate, argues the strongest case for new nuclear plants as a devil's advocate while Colin tests her.",
+ "tip": "Pay attention to how Fatima separates her own view from the role she's playing. Try the frame 'If I were defending this position, I would say...'",
+ "lines": [
+  [
+   0,
+   "Okay, I've been assigned the other side, so let me be explicit: personally, I want a grid built around wind and solar. But if I were defending nuclear power, here is how I'd put it.",
+   "好,我被分配到了另一方,所以我先说清楚:我个人希望电网以风能和太阳能为核心。但如果我来为核电辩护,我会这样说。"
+  ],
+  [
+   1,
+   "Go on, I'm listening.",
+   "请继续,我在听。"
+  ],
+  [
+   0,
+   "The strongest case isn't that nuclear is cheap or trendy. It's that decarbonizing a whole economy needs firm power, electricity that's there at six on a windless winter evening.",
+   "最有力的论证不是核电便宜或时髦,而是整个经济要实现脱碳,需要稳定的电力,也就是在无风的冬日傍晚六点也在供电的那种电。"
+  ],
+  [
+   1,
+   "Pause there. Isn't that just what gas plants do? Why not keep them with storage and let batteries fill the gap?",
+   "先停一下。那不正是燃气电厂的作用吗?为什么不保留它们,再加上储能,用电池来填补缺口?"
+  ],
+  [
+   0,
+   "Good challenge. A nuclear defender would say batteries handle hours, not weeks. A cold, still stretch in January can last days, and the storage needed would be enormous. Gas then keeps emitting.",
+   "问得好。核电的辩护者会说,电池解决的是几小时的问题,而不是几周。一月里寒冷无风的一段时间可能持续数日,需要的储能规模极其庞大。到那时燃气电厂仍会继续排放。"
+  ],
+  [
+   2,
+   "I'd add the land argument, since supporters raise it often. A nuclear plant produces enormous output from a small footprint, which matters for places with little room or fierce local opposition to transmission lines.",
+   "我再补充土地方面的论点,因为支持者经常提到。核电站占地很小而产能巨大,这对空间有限或本地强烈反对输电线路的地方很重要。"
+  ],
+  [
+   0,
+   "Yes, thanks, Dr. Brandt. That's a point I'd have missed.",
+   "对,谢谢Brandt博士。这个点我可能会漏掉。"
+  ],
+  [
+   1,
+   "Okay, here's my pushback. New plants in this country have run years behind schedule and billions over budget. A responsible defender must face that.",
+   "好,我的反驳是:这个国家的新建核电站一再延期数年,超支数十亿美元。负责任的辩护者必须面对这一点。"
+  ],
+  [
+   0,
+   "Absolutely, and the honest answer is that the record is poor. A nuclear defender would concede that and argue it's a management problem, not a physics problem. Countries that build the same design repeatedly cut costs sharply.",
+   "当然,诚实的回答是纪录确实不好。核电辩护者会承认这点,并主张这是管理问题,而非物理问题。反复建造同一种设计的国家,成本大幅下降。"
+  ],
+  [
+   1,
+   "That's plausible, but it asks us to commit to a fleet before we've shown that. Isn't that a big gamble?",
+   "这有道理,但这要求我们在证明之前就承诺建一整批。这不是一场很大的赌博吗?"
+  ],
+  [
+   0,
+   "It is a gamble, and a defender should say so. The counter is that the alternative also has risks: leaning entirely on technologies that need transmission and storage that don't yet exist at scale.",
+   "确实是赌博,辩护者应当承认。反驳是,另一条路也有风险:完全依赖需要输电和储能的技术,而这些在大规模上尚不存在。"
+  ],
+  [
+   2,
+   "I think what Fatima's done well is state a real trade-off instead of a slogan. As Thomas Sowell said, \"There are no solutions, only trade-offs.\" Fatima, step out of the role. Did you change your mind at all?",
+   "我认为Fatima做得好的地方,是陈述了真正的取舍,而不是口号。正如托马斯·索维尔所说:“没有完美的解决方案,只有取舍。”Fatima,请从角色里出来。你的想法有变化吗?"
+  ],
+  [
+   0,
+   "A little. I still favor renewables first. But I'm now less sure that we can skip firm low-carbon power altogether, and I understand why thoughtful people disagree with me.",
+   "有一点。我仍然优先支持可再生能源。但我现在不那么确定可以完全绕开稳定的低碳电力,而且我理解为什么有思想的人会不同意我。"
+  ],
+  [
+   1,
+   "That's a healthy outcome for an exercise like this. We don't have to change sides, just understand them properly.",
+   "对这样的练习来说,这是个健康的结果。我们不必换阵营,只需要真正理解对方。"
+  ]
+ ],
+ "pts": [
+  [
+   "a big gamble",
+   "一场大赌博",
+   ""
+  ],
+  [
+   "a real trade-off instead of a slogan",
+   "讲出真正的取舍,而不是口号",
+   ""
+  ],
+  [
+   "step out of the role",
+   "跳出所扮演的角色",
+   ""
+  ],
+  [
+   "There are no solutions, only trade-offs.",
+   "没有完美的解决方案,只有取舍。",
+   "Thomas Sowell"
+  ]
+ ],
+ "source": {
+  "no": null,
+  "file": "Claude AI original",
+  "author": "Claude AI",
+  "keywords": [
+   "nuclear power",
+   "steel-man",
+   "devil's advocate",
+   "trade-off",
+   "concede"
+  ]
+ },
+ "zh_status": "approved",
+ "keys": [
+  [
+   "behind schedule",
+   "进度落后",
+   ""
+  ],
+  [
+   "over budget",
+   "超出预算",
+   ""
+  ],
+  [
+   "a big gamble",
+   "一场大赌博",
+   ""
+  ],
+  [
+   "firm power",
+   "稳定可调度的电力",
+   ""
+  ],
+  [
+   "That's a point I'd have missed",
+   "那一点我本来会漏掉",
+   ""
+  ],
+  [
+   "a real trade-off instead of a slogan",
+   "讲出真正的取舍,而不是口号",
+   ""
+  ],
+  [
+   "step out of the role",
+   "跳出所扮演的角色",
+   ""
+  ],
+  [
+   "There are no solutions, only trade-offs.",
+   "没有完美的解决方案,只有取舍。",
+   "Thomas Sowell"
+  ]
+ ]
+}

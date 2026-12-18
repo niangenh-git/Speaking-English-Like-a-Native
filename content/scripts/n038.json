@@ -1,0 +1,238 @@
+{
+ "id": "n038",
+ "level": 2,
+ "topic": "T02",
+ "subtopic": "2.4",
+ "format": "conv",
+ "title": "Talking About the Future",
+ "zh": "谈论未来",
+ "names": [
+  "Anne",
+  "Bob"
+ ],
+ "about": "Bob was telling Anne his intention to have a vacation. He was hoping to go to Mexico in September with Mary. He was also worrying about the increasing cost. If they couldn’t afford it, they would have to stay at home.",
+ "tip": "Play once with English hidden. Then role-play in pairs and swap roles.",
+ "lines": [
+  [
+   0,
+   "Hi! Hi, Bob!",
+   "嗨！嗨，鲍勃！"
+  ],
+  [
+   1,
+   "Hi, hi.",
+   "嗨，嗨。"
+  ],
+  [
+   0,
+   "Hey, when are you going on vacation?",
+   "嘿，你什么时候去度假？"
+  ],
+  [
+   1,
+   "Well, I'm hoping to go in March. I've got three weeks off in March and then another three weeks in September, so I'm hoping to get away at least one of those times.",
+   "嗯，我希望三月去。我三月有三个星期的假，九月还有三个星期，所以我希望这两个时间里至少能出去一次。"
+  ],
+  [
+   0,
+   "Huh. You going to take Mary with you?",
+   "哦。你会带玛丽一起去吗？"
+  ],
+  [
+   1,
+   "Sure.",
+   "当然。"
+  ],
+  [
+   0,
+   "So are you two going away together? Like, a real trip?",
+   "那你们俩会一起出去吗？就是真正的出远门那种？"
+  ],
+  [
+   1,
+   "Yeah, yeah, well ... it's up in the air. March? That's out of my budget. But we're sure hoping to, uh, travel in September.",
+   "是啊，嗯……还悬而未决。三月？那超出我的预算。不过我们真心希望，呃，九月能出去旅行。"
+  ],
+  [
+   0,
+   "Oh, really? Where are you going to go, if you get away?",
+   "哦，真的吗？要是能走成，你们打算去哪儿？"
+  ],
+  [
+   1,
+   "Well, you know, I want to go to Mexico. I've never been there, and I keep hearing all these great things about it. I haven't made up my mind if I'm going to, you know, Acapulco or someplace else, uh... I told Mary, we'll figure it out as we go.",
+   "嗯，你知道，我想去墨西哥。我从没去过，而且我总听到很多关于那里的好话。我还没拿定主意是去，你知道，阿卡普尔科还是别的地方，呃……我跟玛丽说，咱们走一步看一步吧。"
+  ],
+  [
+   0,
+   "Oh god, it's sure to be fantastic, especially if you go in September. You can snag some really cheap flight-and-hotel deals online.",
+   "哦天哪，那儿肯定棒极了，特别是九月去，你能在网上抢到那种很便宜的机票加酒店套餐。"
+  ],
+  [
+   1,
+   "Mm.",
+   "嗯。"
+  ],
+  [
+   0,
+   "It’s really cheap, and it’s",
+   "真的很便宜，而且……"
+  ],
+  [
+   1,
+   "Yeah.",
+   "是啊。"
+  ],
+  [
+   0,
+   "... beautiful down there.",
+   "……那儿的风景很美。"
+  ],
+  [
+   1,
+   "Yeah, yeah, well maybe we could do that, but the costs keep going up, you know, so there's a chance we might not be able to go anywhere; we may just have to...",
+   "是啊，是啊，嗯，也许我们可以那样做，不过费用一直在涨，你知道，所以我们也可能哪儿都去不了；我们也许只能……"
+  ],
+  [
+   0,
+   "Yeah.",
+   "是啊。"
+  ],
+  [
+   1,
+   "…pay the mortgage.",
+   "……还房贷。"
+  ],
+  [
+   0,
+   "[laughs] Well, what would you be doing if you stayed back here?",
+   "（笑）嗯，要是你留在这儿，你会做什么呢？"
+  ],
+  [
+   1,
+   "Mm... I suppose I'd putter around the garden and, uh, fix the doghouse, you know...",
+   "嗯……我想我会在花园里随便忙活一下，呃，修修狗窝，你知道……"
+  ],
+  [
+   0,
+   "[laughs] Honestly, that's not so bad. Sometimes you just have to slow down and enjoy life.",
+   "（笑）说真的，那也不错。有时候你就是得慢下来，享受生活。"
+  ],
+  [
+   1,
+   "I've got to replace the gutters.",
+   "我得换一下排水槽。"
+  ],
+  [
+   0,
+   "Yeah. Supposing you had all the money in the world. Then where would you go?",
+   "是啊。假如你拥有世界上所有的钱，那你会去哪儿？"
+  ],
+  [
+   1,
+   "Me? I'd go to the South Pacific.",
+   "我吗？我会去南太平洋。"
+  ],
+  [
+   0,
+   "Oh god…",
+   "哦天哪……"
+  ],
+  [
+   1,
+   "Yeah.",
+   "是的。"
+  ],
+  [
+   0,
+   "Right ... all right…",
+   "对……好吧……"
+  ],
+  [
+   1,
+   "Where’re you going to go this year?",
+   "你今年打算去哪儿？"
+  ],
+  [
+   0,
+   "Oh, I wouldn’t be surprised if I head down to Las Vegas. If you’re going to run out of money, that’s one place to do it quick!",
+   "哦，要是我去拉斯维加斯，我也不会觉得奇怪。如果你要把钱花光，那儿是最快的地方之一！"
+  ],
+  [
+   1,
+   "Right.",
+   "对。"
+  ],
+  [
+   0,
+   "[laughs]",
+   "（笑）"
+  ]
+ ],
+ "pts": [
+  [
+   "putter around the garden",
+   "在花园里闲逛瞎忙"
+  ],
+  [
+   "I wouldn't be surprised if",
+   "我要是……也不奇怪"
+  ],
+  [
+   "It's up in the air.",
+   "悬而未决；尚无定论。"
+  ]
+ ],
+ "source": {
+  "no": 38,
+  "file": "oral-foe-6.doc",
+  "author": "Leo Jones, C. von Baeyer",
+  "keywords": [
+   "oral English",
+   "dialogue",
+   "vacation",
+   "travel"
+  ]
+ },
+ "zh_status": "approved",
+ "keys": [
+  [
+   "I haven't made up my mind",
+   "我还没拿定主意"
+  ],
+  [
+   "snag some really cheap",
+   "抢到很便宜的"
+  ],
+  [
+   "the costs keep going up",
+   "费用不断上涨"
+  ],
+  [
+   "there's a chance",
+   "有可能"
+  ],
+  [
+   "putter around the garden",
+   "在花园里闲逛瞎忙"
+  ],
+  [
+   "I wouldn't be surprised if",
+   "我要是……也不奇怪"
+  ],
+  [
+   "run out of money",
+   "把钱花光"
+  ],
+  [
+   "It's up in the air.",
+   "悬而未决；尚无定论。"
+  ]
+ ],
+ "src528": [
+  57
+ ],
+ "qa_flags": [
+  "woven-528"
+ ]
+}

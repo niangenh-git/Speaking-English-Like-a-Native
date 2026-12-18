@@ -1,0 +1,174 @@
+{
+ "id": "L3-A13.1-3",
+ "level": 3,
+ "topic": "A13",
+ "subtopic": "A13.1",
+ "format": "interview",
+ "title": "The Layoff Rumor",
+ "zh": "裁员传闻",
+ "names": [
+  "Jordan Wells",
+  "Maya Ortiz"
+ ],
+ "about": "An investigative business journalist asks a software company's vice president about layoff rumors and her pay. The executive stays on message without being evasive.",
+ "tip": "Notice how Maya reframes loaded questions with 'I'd put it differently.' Learn to correct a premise in one sentence, then move to your message.",
+ "lines": [
+  [
+   0,
+   "Ms. Ortiz, sources inside your company tell me eight hundred jobs will be cut next month. Can you confirm that?",
+   "Ortiz女士,贵公司内部消息人士告诉我,下个月将裁员八百人。您能确认吗?"
+  ],
+  [
+   1,
+   "Jordan, I'm not going to comment on rumors or on numbers I can't verify. What I can tell you is that we're making hard decisions to keep the company strong, and any employee affected will hear from us first, not from the press.",
+   "Jordan,我不会评论传闻,也不评论我无法核实的数字。我能告诉你的是,我们正在做艰难的决定,以保持公司的稳健,任何受影响的员工都会先从我们这里得知,而不是从媒体。"
+  ],
+  [
+   0,
+   "That sounds like a yes.",
+   "这听起来像是肯定。"
+  ],
+  [
+   1,
+   "I'd put it differently. It's a commitment, not a confirmation. Our commitment is that people hear it from us first.",
+   "我会换个说法。这是一项承诺,而不是确认。我们的承诺是:员工先从我们这里听到消息。"
+  ],
+  [
+   0,
+   "Last year you promised there would be no layoffs. Were you lying?",
+   "去年您承诺不会裁员。您当时是在撒谎吗?"
+  ],
+  [
+   1,
+   "No, and I'd push back on that word. We said what we believed was true at the time, and market conditions changed. When facts change, honest leaders say so. Today my focus is on treating people fairly.",
+   "不是,我要反驳这个词。我们当时说的是我们相信为真的话,而后来市场条件变了。事实变化时,诚实的领导者会如实说明。今天我关注的是公平对待员工。"
+  ],
+  [
+   0,
+   "But employees describe a culture of fear. How do you respond?",
+   "但员工描述说公司里有一种恐惧的文化。您怎么回应?"
+  ],
+  [
+   1,
+   "Our surveys show eighty-one percent of staff feel comfortable raising concerns, and we're asking for more feedback right now. What matters is that people feel heard, and we're acting on what they tell us. As Roosevelt said, \"The only thing we have to fear is fear itself.\"",
+   "我们的调查显示,81%的员工敢于提出担忧,而且我们现在正在征求更多反馈。重要的是人们感到被倾听,我们也在根据他们所说的采取行动。正如罗斯福所说:“我们唯一需要恐惧的就是恐惧本身。”"
+  ],
+  [
+   0,
+   "Your own compensation rose forty percent last year. How do you justify that while people lose their jobs?",
+   "您自己的薪酬去年上涨了四成。在别人失业的时候,您怎么为此辩解?"
+  ],
+  [
+   1,
+   "I understand why that question feels sharp. I can't speak about my pay in isolation, but I can tell you that executive bonuses are tied to company results, and this year they're being reduced. Leaders should lead by example: the people who lead should carry their share.",
+   "我理解为什么这个问题让人觉得尖锐。我不能孤立地谈我的薪酬,但我可以告诉你,高管奖金与公司业绩挂钩,而今年已被下调。领导者应该以身作则:带头的人应该承担自己的那一份。"
+  ],
+  [
+   0,
+   "So you admit the company is in trouble.",
+   "所以您承认公司有麻烦。"
+  ],
+  [
+   1,
+   "That's not what I said. Facts are stubborn things, and the fact is we're a profitable company in a tough market, and we're investing in the products customers rely on. Being disciplined isn't the same as being in trouble.",
+   "我不是这个意思。事实是顽固的东西,而事实是,我们是在艰难市场中盈利的公司,我们正投资客户所依赖的产品。有纪律不等于陷入麻烦。"
+  ],
+  [
+   0,
+   "What would you say to a worker listening, who's afraid this week?",
+   "对一位正在收听、这周十分害怕的员工,您想说什么?"
+  ],
+  [
+   1,
+   "Two things. You'll hear from us directly, with respect, and with real support, including severance and job-placement help. And the work you've done here matters, whatever happens next.",
+   "两点。你会直接从我们这里得到消息,会得到尊重,并得到切实的支持,包括遣散费和求职协助。无论接下来怎样,你在这里做的工作都有价值。"
+  ],
+  [
+   0,
+   "Can you promise there won't be another round this year?",
+   "您能保证今年不会再有一轮裁员吗?"
+  ],
+  [
+   1,
+   "I won't promise what I can't control. I can promise transparency: we'll share the plan, the timing and the support before anything happens.",
+   "我不会承诺我无法掌控的事。我能承诺的是透明:在任何事情发生之前,我们会公布计划、时间和支持措施。"
+  ],
+  [
+   0,
+   "Ms. Ortiz, thank you for your time.",
+   "Ortiz女士,谢谢您抽出时间。"
+  ],
+  [
+   1,
+   "Thank you. I'd welcome a follow-up when we have formal news.",
+   "谢谢。等有正式消息时,我欢迎您再次采访。"
+  ]
+ ],
+ "pts": [
+  [
+   "lead by example",
+   "以身作则",
+   ""
+  ],
+  [
+   "Facts are stubborn things.",
+   "事实是顽固的东西(不以人的意志为转移)。",
+   "John Adams"
+  ],
+  [
+   "The only thing we have to fear is fear itself.",
+   "我们唯一需要恐惧的就是恐惧本身。",
+   "Franklin D. Roosevelt"
+  ]
+ ],
+ "source": {
+  "no": null,
+  "file": "Claude AI original",
+  "author": "Claude AI",
+  "keywords": [
+   "bridging",
+   "layoffs",
+   "loaded question",
+   "message",
+   "press"
+  ]
+ },
+ "zh_status": "approved",
+ "keys": [
+  [
+   "put it differently",
+   "换个说法",
+   ""
+  ],
+  [
+   "a culture of fear",
+   "恐惧文化(人人自危的氛围)",
+   ""
+  ],
+  [
+   "carry their share",
+   "承担自己那一份",
+   ""
+  ],
+  [
+   "lead by example",
+   "以身作则",
+   ""
+  ],
+  [
+   "Facts are stubborn things.",
+   "事实是顽固的东西(不以人的意志为转移)。",
+   "John Adams"
+  ],
+  [
+   "The only thing we have to fear is fear itself.",
+   "我们唯一需要恐惧的就是恐惧本身。",
+   "Franklin D. Roosevelt"
+  ],
+  [
+   "another round",
+   "又一轮(此处指裁员)",
+   ""
+  ]
+ ]
+}

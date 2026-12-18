@@ -1,0 +1,137 @@
+{
+ "id": "n025",
+ "level": 1,
+ "topic": "T01",
+ "subtopic": "1.6",
+ "format": "conv",
+ "title": "Feeling Bad",
+ "zh": "心情不好",
+ "names": [
+  "A",
+  "B"
+ ],
+ "about": "Bob looks upset because his boss scolded him over a small mistake. His friend tries to cheer him up.",
+ "tip": "Play once with English hidden. Then role-play in pairs and swap roles.",
+ "lines": [
+  [
+   0,
+   "Hey, Bob. You look a little under the weather today.",
+   "嗨，鲍勃。你今天看起来有点不对劲。"
+  ],
+  [
+   1,
+   "I'm hanging in there, but I've been better.",
+   "还撑得住，不过我状态不太好。"
+  ],
+  [
+   0,
+   "Hmm. Why? Is something wrong?",
+   "嗯，怎么了？出什么事了吗？"
+  ],
+  [
+   1,
+   "Well, I got chewed out this morning. My boss lectured me for half an hour. What lousy luck.",
+   "唉，今天早上我被狠狠训了一顿，老板教训了我半个小时。真倒霉。"
+  ],
+  [
+   0,
+   "Easy, easy. Cheer up. That could happen to anybody.",
+   "别急，别急。振作起来。这种事谁都可能碰上。"
+  ],
+  [
+   1,
+   "You see, I've worked like a dog for ten years, and my boss turned on me just because of one little mistake. I've had it with him.",
+   "你知道，我拼命干了十年，老板就因为我犯了一个小错就冲我发火。我受够他了。"
+  ],
+  [
+   0,
+   "Yeah, yeah. It's really not a big deal. Forget it.",
+   "是啊是啊，真的没什么大不了的。忘了它吧。"
+  ],
+  [
+   1,
+   "I just can't.",
+   "我就是忘不了。"
+  ],
+  [
+   0,
+   "Well, it's just one of those things. Maybe your boss was in a bad mood this morning. I'm sure he'll apologize tomorrow. You've done an excellent job for the company. Take it easy. Everything will be fine. Let's grab dinner sometime.",
+   "嗯，这就是难免的事。也许你老板今天早上心情不好。我敢说他明天会向你道歉的。你为公司干得很出色。别往心里去。一切都会好的。找个时间一起吃顿饭吧。"
+  ],
+  [
+   1,
+   "Mm. Okay. Thanks.",
+   "嗯。好的，谢谢。"
+  ],
+  [
+   0,
+   "See you.",
+   "回头见。"
+  ]
+ ],
+ "pts": [
+  [
+   "under the weather",
+   "身体不适，没精神"
+  ],
+  [
+   "I'm hanging in there",
+   "我在硬撑着"
+  ],
+  [
+   "got chewed out",
+   "挨了一顿骂"
+  ],
+  [
+   "I've had it with him.",
+   "我受够他了。"
+  ]
+ ],
+ "source": {
+  "no": 25,
+  "file": "syz51.doc",
+  "author": "（未注明）",
+  "keywords": [
+   "oral English",
+   "dialogue",
+   "personal relationship",
+   "friendship",
+   "reassuring"
+  ]
+ },
+ "zh_status": "approved",
+ "keys": [
+  [
+   "under the weather",
+   "身体不适，没精神"
+  ],
+  [
+   "I'm hanging in there",
+   "我在硬撑着"
+  ],
+  [
+   "got chewed out",
+   "挨了一顿骂"
+  ],
+  [
+   "That could happen to anybody",
+   "谁都可能碰上"
+  ],
+  [
+   "one of those things",
+   "难免的事"
+  ],
+  [
+   "I've had it with him.",
+   "我受够他了。"
+  ]
+ ],
+ "src528": [
+  318,
+  336,
+  156
+ ],
+ "qa_flags": [
+  "woven-528"
+ ]
+}

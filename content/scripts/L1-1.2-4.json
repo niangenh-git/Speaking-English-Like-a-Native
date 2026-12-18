@@ -1,0 +1,147 @@
+{
+ "id": "L1-1.2-4",
+ "level": 1,
+ "topic": "T01",
+ "subtopic": "1.2",
+ "format": "conv",
+ "title": "This Is My Friend",
+ "zh": "这是我的朋友",
+ "names": [
+  "Lily",
+  "Jack",
+  "Omar"
+ ],
+ "about": "At a birthday party, Lily introduces her friend Omar to her brother Jack.",
+ "tip": "Practice the pattern 'This is my friend...' and 'Jack, this is Omar.' Shake hands and look at the person when you say hello.",
+ "lines": [
+  [
+   0,
+   "Jack, come here! I want you to meet someone.",
+   "杰克，过来！我想让你认识一个人。"
+  ],
+  [
+   1,
+   "Sure. Hi. What's up?",
+   "好啊。嗨。怎么了？"
+  ],
+  [
+   0,
+   "Jack, this is my friend Omar. Omar, this is my brother, Jack.",
+   "杰克，这是我的朋友奥马尔。奥马尔，这是我哥哥杰克。"
+  ],
+  [
+   2,
+   "Hi, Jack. It's great to meet you. I've heard so much about you!",
+   "你好，杰克。很高兴见到你。久仰大名！"
+  ],
+  [
+   1,
+   "Uh-oh. All good things, I hope?",
+   "啊哦。希望都是好话？"
+  ],
+  [
+   2,
+   "Of course! She says you're a great cook.",
+   "当然！她说你很会做饭。"
+  ],
+  [
+   0,
+   "Don't be so modest, Jack! It's true.",
+   "别谦虚了，杰克！这是真的。"
+  ],
+  [
+   1,
+   "Ha, okay, okay. Omar, how do you two know each other?",
+   "哈，好啦好啦。奥马尔，你们俩是怎么认识的？"
+  ],
+  [
+   2,
+   "Mm. We work in the same office. Lily sits next to me.",
+   "嗯。我们在同一个办公室工作。莉莉坐在我旁边。"
+  ],
+  [
+   0,
+   "And he always makes me laugh. He's a very funny guy.",
+   "而且他总是逗我笑。他是个很风趣的人。"
+  ],
+  [
+   1,
+   "Good to know. Well, come on. Let's get some cake.",
+   "知道了。好啦，走吧。我们去吃蛋糕。"
+  ],
+  [
+   2,
+   "Sounds great. My mouth is watering already!",
+   "太好了。我已经直流口水了！"
+  ],
+  [
+   0,
+   "Perfect. Follow me, you two.",
+   "太好了。你们俩跟我来。"
+  ]
+ ],
+ "pts": [
+  [
+   "I want you to meet someone.",
+   "我想让你认识一个人。"
+  ],
+  [
+   "All good things, I hope?",
+   "希望都是好话？"
+  ],
+  [
+   "Don't be so modest.",
+   "别谦虚了。"
+  ],
+  [
+   "My mouth is watering.",
+   "我直流口水。"
+  ]
+ ],
+ "source": {
+  "no": null,
+  "file": "Claude AI original",
+  "author": "Claude AI",
+  "keywords": [
+   "introducing friends",
+   "party",
+   "family",
+   "meeting"
+  ]
+ },
+ "zh_status": "approved",
+ "keys": [
+  [
+   "I want you to meet someone.",
+   "我想让你认识一个人。"
+  ],
+  [
+   "All good things, I hope?",
+   "希望都是好话？"
+  ],
+  [
+   "Don't be so modest.",
+   "别谦虚了。"
+  ],
+  [
+   "how do you two know each other?",
+   "你们俩是怎么认识的？"
+  ],
+  [
+   "always makes me laugh",
+   "总是逗我笑"
+  ],
+  [
+   "My mouth is watering.",
+   "我直流口水。"
+  ]
+ ],
+ "src528": [
+  142,
+  299,
+  40
+ ],
+ "qa_flags": [
+  "woven-528"
+ ]
+}

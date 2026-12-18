@@ -1,0 +1,146 @@
+{
+ "id": "L1-11.3-1",
+ "level": 1,
+ "topic": "T11",
+ "subtopic": "11.3",
+ "format": "conv",
+ "title": "Pickup Basketball",
+ "zh": "街头篮球",
+ "names": [
+  "Marcus",
+  "Eli"
+ ],
+ "about": "Two friends meet at a park court, and Marcus invites Eli to join a pickup basketball game.",
+ "tip": "Practice invitations: \"Do you want to play?\" and \"Let's...\" Notice the casual sports talk like \"nice shot.\"",
+ "lines": [
+  [
+   0,
+   "Hey, Eli! Are you here to play?",
+   "嘿，Eli！你是来打球的吗？"
+  ],
+  [
+   1,
+   "Yeah, I just got here. Are you guys short a player?",
+   "对，我刚到。你们是不是缺一个人？"
+  ],
+  [
+   0,
+   "Yes! We have five. Do you want to join us? It's three on three, and we need one more.",
+   "是的！我们有五个人，你要加入吗？三对三，还差一个。"
+  ],
+  [
+   1,
+   "You bet. I haven't played in a while, though. I might be a little rusty, but count me in.",
+   "没问题。不过我好久没打了。我可能有点生疏，但算我一个。"
+  ],
+  [
+   0,
+   "No worries. We're just having fun. You're on my team. Let's start with a short game to eleven.",
+   "没关系，我们就是玩玩。你和我一队，我们先打一场十一分的短局。"
+  ],
+  [
+   1,
+   "Sounds good. Who has the ball?",
+   "好的。谁拿球？"
+  ],
+  [
+   0,
+   "We do. Pass it to me, and I'll try a shot. Oh, nice! Two points.",
+   "我们拿球。传给我，我来投一个。哦，漂亮！两分。"
+  ],
+  [
+   1,
+   "Great shot! Here, take the ball again. I'm open!",
+   "投得好！球再给你。我空位呢！"
+  ],
+  [
+   0,
+   "Nice pass, Eli! That's three to one.",
+   "传得好，Eli！三比一了。"
+  ],
+  [
+   1,
+   "Whoa, he's fast. Watch out on the left!",
+   "哇，他好快。小心左边！"
+  ],
+  [
+   0,
+   "Got him! Good defense. Okay, we're up by two.",
+   "拦住了！防守不错。好，我们领先两分。"
+  ],
+  [
+   1,
+   "Ah, I missed that one.",
+   "啊，那个没投进。"
+  ],
+  [
+   0,
+   "You did your best, anyway!",
+   "不管怎样，你已经尽力了！"
+  ],
+  [
+   1,
+   "This is fun. I should play more often.",
+   "真好玩，我应该多来打球。"
+  ]
+ ],
+ "pts": [
+  [
+   "Are you guys short a player?",
+   "你们少一个人吗？"
+  ],
+  [
+   "I might be a little rusty.",
+   "我可能有点生疏。"
+  ],
+  [
+   "Watch out on the left!",
+   "当心左边！"
+  ]
+ ],
+ "source": {
+  "no": null,
+  "file": "Claude AI original",
+  "author": "Claude AI",
+  "keywords": [
+   "basketball",
+   "sports",
+   "invitation",
+   "friends"
+  ]
+ },
+ "zh_status": "approved",
+ "keys": [
+  [
+   "Are you guys short a player?",
+   "你们少一个人吗？"
+  ],
+  [
+   "we need one more",
+   "我们还差一个人"
+  ],
+  [
+   "I might be a little rusty.",
+   "我可能有点生疏。"
+  ],
+  [
+   "Nice pass, Eli!",
+   "传得好，伊莱！"
+  ],
+  [
+   "Watch out on the left!",
+   "当心左边！"
+  ],
+  [
+   "we're up by two",
+   "我们领先两分"
+  ]
+ ],
+ "src528": [
+  377,
+  400
+ ],
+ "qa_flags": [
+  "woven-528"
+ ]
+}

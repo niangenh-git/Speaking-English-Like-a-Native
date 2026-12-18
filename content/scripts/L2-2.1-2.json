@@ -1,0 +1,145 @@
+{
+ "id": "L2-2.1-2",
+ "level": 2,
+ "topic": "T02",
+ "subtopic": "2.1",
+ "format": "conv",
+ "title": "Lost in the Elevator Silence",
+ "zh": "电梯里的寒暄",
+ "names": [
+  "Priya",
+  "Tom"
+ ],
+ "about": "A new employee and a longtime coworker share an elevator ride up to the eighth floor on a Monday morning.",
+ "tip": "In American offices, a short friendly chat with a near stranger is normal. Try answering with a short reply plus a small extra detail, then ask a follow-up question.",
+ "lines": [
+  [
+   0,
+   "Morning! Is it just me, or does the elevator take forever on Mondays?",
+   "早上好！是我的错觉吗，还是周一电梯总是特别慢？"
+  ],
+  [
+   1,
+   "It's not just you. Everybody and their cousin shows up at nine. I'm Tom, by the way. Accounting.",
+   "不是你的错觉。大家都是九点一起到。对了，我是汤姆，会计部的。"
+  ],
+  [
+   0,
+   "Priya. I just started two weeks ago on the marketing team, so I'm still learning where everything is.",
+   "我是普丽娅。我两周前刚进市场部，所以还在摸清各处在哪儿。"
+  ],
+  [
+   1,
+   "Oh, welcome aboard! How are you liking it so far?",
+   "哦，欢迎加入！到目前为止感觉怎么样？"
+  ],
+  [
+   0,
+   "Mm. It's been great. Everyone's been really nice. I'm just not used to the commute yet. I moved here from Chicago.",
+   "嗯。一切都很好。大家都很友好。只是我还不习惯上下班路程。我是从芝加哥搬来的。"
+  ],
+  [
+   1,
+   "Ah, Chicago, huh? That's a big change. What brought you out here?",
+   "啊，芝加哥啊？变化可不小。你怎么会搬到这儿来的？"
+  ],
+  [
+   0,
+   "My husband got a job offer, and the weather here is a lot milder. I don't miss those winters one bit.",
+   "我丈夫得到一份工作邀请，而且这边的天气温和多了。那样的冬天我一点也不想念。"
+  ],
+  [
+   1,
+   "I'll bet. Did you catch the game last night, by any chance?",
+   "那当然。你昨晚看比赛了吗，碰巧？"
+  ],
+  [
+   0,
+   "Oh, I'm afraid not. I'm not much of a sports person. I was catching up on laundry and sleep.",
+   "哦，恐怕没有。我不太爱看体育。我在补洗衣服和睡觉。"
+  ],
+  [
+   1,
+   "Fair enough. We lost anyway, so you didn't miss much.",
+   "说得也是。反正我们输了，你也没错过什么。"
+  ],
+  [
+   0,
+   "Ha! Well, I'd love some tips on where to eat around here.",
+   "哈！那我想听听这附近哪里好吃。"
+  ],
+  [
+   1,
+   "Sure thing! There's a great taco truck on the corner. I'll show you on Wednesday.",
+   "没问题！街角有一家很棒的墨西哥卷饼餐车。星期三我带你去。"
+  ],
+  [
+   0,
+   "It's a date! Oh, this is my floor. Have a good one, Tom.",
+   "一言为定！哦，到我这层了。再见，汤姆，祝你顺利。"
+  ],
+  [
+   1,
+   "You too, Priya. See you around!",
+   "你也是，普丽娅。回头见！"
+  ]
+ ],
+ "pts": [
+  [
+   "welcome aboard",
+   "欢迎加入"
+  ],
+  [
+   "I'll bet.",
+   "那当然。"
+  ],
+  [
+   "Everybody and their cousin",
+   "所有人都"
+  ]
+ ],
+ "source": {
+  "no": null,
+  "file": "Claude AI original",
+  "author": "Claude AI",
+  "keywords": [
+   "small talk",
+   "coworkers",
+   "Monday",
+   "elevator"
+  ]
+ },
+ "zh_status": "approved",
+ "keys": [
+  [
+   "Everybody and their cousin",
+   "所有人都"
+  ],
+  [
+   "welcome aboard",
+   "欢迎加入"
+  ],
+  [
+   "That's a big change.",
+   "这变化可不小。"
+  ],
+  [
+   "What brought you out here?",
+   "什么风把你吹到这儿来了？"
+  ],
+  [
+   "I'll bet.",
+   "那当然。"
+  ],
+  [
+   "I'm not much of a sports person.",
+   "我不太爱运动赛事。"
+  ]
+ ],
+ "src528": [
+  229
+ ],
+ "qa_flags": [
+  "woven-528"
+ ]
+}

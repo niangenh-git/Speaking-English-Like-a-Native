@@ -1,0 +1,177 @@
+{
+ "id": "n119",
+ "level": 2,
+ "topic": "T07",
+ "subtopic": "7.1",
+ "format": "conv",
+ "title": "A Job Interview",
+ "zh": "求职面试",
+ "names": [
+  "F",
+  "M"
+ ],
+ "about": "A job interview between an interviewer and an applicant about to graduate. He wants a full-time job in his field, architecture, and asks about salary and benefits.",
+ "tip": "Play once with English hidden. Then role-play in pairs and swap roles.",
+ "lines": [
+  [
+   0,
+   "Come on in, have a seat. Uh, let's see, you're Mr. White, right?",
+   "请进，请坐。呃，我看看，您是怀特先生，对吗？"
+  ],
+  [
+   1,
+   "Yes, John White.",
+   "是的，约翰·怀特。"
+  ],
+  [
+   0,
+   "And you're looking for a job?",
+   "您在找工作？"
+  ],
+  [
+   1,
+   "Yes, I am. I'm graduating this coming June. I'm majoring in architecture.",
+   "是的。我今年六月毕业。我主修建筑学。"
+  ],
+  [
+   0,
+   "Mm. I see. Have you done any work in the field yet?",
+   "嗯。这样啊。你在这个领域已经做过什么工作了吗？"
+  ],
+  [
+   1,
+   "Not yet. We did some project work in class, though.",
+   "还没有。不过我们在课堂上做过一些项目。"
+  ],
+  [
+   0,
+   "Are you looking for part-time or full-time work?",
+   "您想找兼职还是全职？"
+  ],
+  [
+   1,
+   "Full-time, ideally.",
+   "最好是全职。"
+  ],
+  [
+   0,
+   "Okay. And what are your salary expectations?",
+   "好。那您的薪资期望是多少？"
+  ],
+  [
+   1,
+   "Um, from what I've seen online, a starting salary would be around $62,000 a year.",
+   "嗯，根据我在网上看到的，起薪大概是每年62,000美元。"
+  ],
+  [
+   0,
+   "Here you'd start at $58,000 for the first year. Think of it as a training period. Then it goes up to $65,000, and after that, raises depend on your performance.",
+   "在这里，您第一年起薪58,000美元，算是培训期。然后涨到65,000美元，之后加薪取决于您的工作表现。"
+  ],
+  [
+   1,
+   "Okay, I understand. What about other benefits, like vacation?",
+   "好的，我明白了。那其他福利呢，比如休假？"
+  ],
+  [
+   0,
+   "That's all in this benefits packet. You can take it home and look it over. By the way, who's your reference?",
+   "这些都在这份福利手册里。您可以带回家看看。顺便问一下，您的推荐人是谁？"
+  ],
+  [
+   1,
+   "Dr. Brooks, one of my professors. Is it okay if I email you the rest of my application materials?",
+   "我的教授布鲁克斯博士。我把其余申请材料用电子邮件发给您可以吗？"
+  ],
+  [
+   0,
+   "That'd be fine. Once Mr. Hyman, my boss, has gone through all the applications, he'll make the final call.",
+   "可以。等我的老板海曼先生看完所有申请，他会做最后决定。"
+  ],
+  [
+   1,
+   "What do you think my chances are of getting the job?",
+   "您觉得我得到这份工作的机会有多大？"
+  ],
+  [
+   0,
+   "Hmm, I honestly can't predict that. I'm talking to three people today and four tomorrow, and we're hiring two.",
+   "嗯，我真没法预测。我今天要见三个人，明天要见四个人，而我们要招两个。"
+  ],
+  [
+   1,
+   "I really hope I get it. I guess I'll just go home and wait to hear back.",
+   "我真的希望能得到这份工作。我想我只能回家等消息了。"
+  ],
+  [
+   0,
+   "You'll hear from us within a couple of weeks. Good luck, and thanks for coming in today.",
+   "两周内我们会通知您。祝您好运，谢谢您今天过来。"
+  ],
+  [
+   1,
+   "Thank you. Wish me luck!",
+   "谢谢您。祝我好运吧！"
+  ]
+ ],
+ "pts": [
+  [
+   "salary expectations",
+   "期望薪资"
+  ],
+  [
+   "Think of it as",
+   "就当作是"
+  ],
+  [
+   "look it over",
+   "仔细看一遍"
+  ],
+  [
+   "the final call",
+   "最终决定"
+  ]
+ ],
+ "source": {
+  "no": 119,
+  "file": "jobint.doc",
+  "author": "严诚忠、戚元方 编著",
+  "keywords": [
+   "giving information",
+   "dialogue",
+   "job"
+  ]
+ },
+ "zh_status": "approved",
+ "keys": [
+  [
+   "salary expectations",
+   "期望薪资"
+  ],
+  [
+   "Think of it as",
+   "就当作是"
+  ],
+  [
+   "look it over",
+   "仔细看一遍"
+  ],
+  [
+   "the final call",
+   "最终决定"
+  ],
+  [
+   "my chances are of getting the job",
+   "我获得这份工作的机会"
+  ],
+  [
+   "hear back",
+   "收到回复"
+  ]
+ ],
+ "qa_flags": [
+  "dated-modernized",
+  "woven-528"
+ ],
+ "src528": []
+}

@@ -1,0 +1,132 @@
+{
+ "id": "n219",
+ "level": 2,
+ "topic": "T13",
+ "subtopic": "13.1",
+ "format": "conv",
+ "title": "Family Life? Today and Yesterday",
+ "zh": "家庭生活：今与昔",
+ "names": [
+  "Maria",
+  "Margaret"
+ ],
+ "about": "In England, family life has changed a lot. Families used to be much larger, and women had to stay at home and bring up their children. But now women have more freedom of choice and are more independent.",
+ "tip": "Play once with English hidden. Then role-play in pairs and swap roles.",
+ "lines": [
+  [
+   0,
+   "I guess family life in England has changed a lot over the last fifty years too, hasn't it?",
+   "我猜英国的家庭生活在过去五十年里也变化很大，是吧？"
+  ],
+  [
+   1,
+   "Oh, yes, hugely. Families used to be much bigger. My grandmother was one of fourteen kids! Hardly anyone nowadays wants that many children.",
+   "哦，是的，变化特别大。以前的家庭要大得多。我祖母是十四个孩子中的一个！现在几乎没人想要那么多孩子。"
+  ],
+  [
+   0,
+   "Hmm. I guess that's why so few women took up careers outside the home back then. They were too busy bringing up their families.",
+   "嗯。我想这就是为什么那时很少有女人在家庭之外从事职业。她们忙着养育孩子，根本没时间。"
+  ],
+  [
+   1,
+   "Mm. True, but most well-to-do families had servants to do the housework, and even nannies to look after the children.",
+   "嗯。没错，不过大多数富裕人家都有佣人做家务，甚至有保姆带孩子。"
+  ],
+  [
+   0,
+   "Would you have liked to live back then, Margaret?",
+   "玛格丽特，你愿意生活在那个年代吗？"
+  ],
+  [
+   1,
+   "Not really! Women weren't nearly as free as they are today. They often had to marry men they didn't like, and they depended on their parents or their husbands for money. We're much better off now, don't you think?",
+   "不太愿意！那时的女人远没有现在自由。她们常常不得不嫁给自己不喜欢的男人，经济上还要靠父母或丈夫。我们现在好多了，你不觉得吗？"
+  ],
+  [
+   0,
+   "Well, there's no simple answer. We do have more freedom of choice and we're more independent, but, you know, some arranged marriages worked out really well. And courtship had something rather charming about it in those days.",
+   "嗯，这没有简单的答案。我们确实有更多的选择自由，也更独立，不过，你知道，有些包办婚姻其实很美满。而且那时候的求爱有一种相当迷人的味道。"
+  ],
+  [
+   1,
+   "Really? Like what?",
+   "真的吗？比如什么？"
+  ],
+  [
+   0,
+   "Well, asking a girl's father for permission to marry her, for example.",
+   "嗯，比如向姑娘的父亲请求许可，才能娶她。"
+  ],
+  [
+   1,
+   "And what if he said no? \"Over my dead body!\" No, thanks! I think family life is much more pleasant today because it's freer and more relaxed. At least we can marry whoever we like and get a job if we want to.",
+   "那他要是不同意呢？一句“休想！”？算了吧！我觉得今天的家庭生活愉快多了，因为更自由、更轻松。至少我们可以嫁给自己喜欢的人，想工作就能去工作。"
+  ],
+  [
+   0,
+   "I agree completely about the freedom. But I still think family life back then must have felt very warm and secure.",
+   "关于自由，我完全赞同。不过我仍然觉得，以前的家庭生活一定让人感觉很温暖、很有安全感。"
+  ]
+ ],
+ "pts": [
+  [
+   "well-to-do",
+   "富裕的"
+  ],
+  [
+   "much better off",
+   "生活好得多"
+  ],
+  [
+   "Over my dead body!",
+   "休想！"
+  ]
+ ],
+ "source": {
+  "no": 219,
+  "file": "oral-syt-17.doc",
+  "author": "J. F. de Freitas",
+  "keywords": [
+   "oral English",
+   "dialogue",
+   "family",
+   "marriage",
+   "women",
+   "housework"
+  ]
+ },
+ "zh_status": "approved",
+ "keys": [
+  [
+   "bringing up their families",
+   "养育孩子"
+  ],
+  [
+   "well-to-do",
+   "富裕的"
+  ],
+  [
+   "much better off",
+   "生活好得多"
+  ],
+  [
+   "worked out really well",
+   "结果很好、很成功"
+  ],
+  [
+   "arranged marriages",
+   "包办婚姻"
+  ],
+  [
+   "Over my dead body!",
+   "休想！"
+  ]
+ ],
+ "src528": [
+  76
+ ],
+ "qa_flags": [
+  "woven-528"
+ ]
+}

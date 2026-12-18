@@ -1,0 +1,127 @@
+{
+ "id": "n055",
+ "level": 1,
+ "topic": "T04",
+ "subtopic": "4.1",
+ "format": "conv",
+ "title": "Window-shopping",
+ "zh": "逛街看橱窗",
+ "names": [
+  "Bob",
+  "Angela"
+ ],
+ "about": "Bob and Angela are window-shopping and plan to buy things in next week's sale. Then they check their bank balance and find they have less money than they hoped.",
+ "tip": "Play once with English hidden. Then role-play in pairs and swap roles.",
+ "lines": [
+  [
+   0,
+   "Look at that, Angela. True-Value is having a sale next week. Soundbars for 72.64 pounds. I'm going to get one. We can save at least twenty pounds. A penny saved is a penny earned!",
+   "看那个，安吉拉。True-Value下周大促销。条形音响72.64英镑。我要买一个。我们至少能省二十英镑。省一分就是赚一分！"
+  ],
+  [
+   1,
+   "Yes, and look at the washing machines. They're going for 98.95, so we'd save twenty-two pounds. A washing machine is more important than a soundbar.",
+   "是啊，还有洗衣机，你看。卖98.95英镑，这样我们能省二十二英镑。洗衣机比条形音响重要。"
+  ],
+  [
+   0,
+   "By the way, Angela, do you know how much money we've got? About two hundred pounds, I hope.",
+   "对了，安吉拉，你知道我们有多少钱吗？我希望大约有两百英镑。"
+  ],
+  [
+   1,
+   "Hang on, let me check the banking app. I've been putting this off. Oh, dear.",
+   "等一下，我看看银行的手机应用。我一直拖着没看。哎呀。"
+  ],
+  [
+   0,
+   "What's the matter?",
+   "怎么了？"
+  ],
+  [
+   1,
+   "We haven't got two hundred pounds, I'm afraid.",
+   "恐怕我们没有两百英镑。"
+  ],
+  [
+   0,
+   "Well, come on. How much have we got?",
+   "哎，快说。我们到底有多少？"
+  ],
+  [
+   1,
+   "Only 150 pounds 16 pence. That's not a lot.",
+   "只有150英镑16便士。不算多。"
+  ],
+  [
+   0,
+   "Well, it's better than nothing. Let's get the washing machine first.",
+   "嗯，总比什么都没有强。我们先买洗衣机吧。"
+  ]
+ ],
+ "pts": [
+  [
+   "going for",
+   "售价为"
+  ],
+  [
+   "Hang on",
+   "等一下"
+  ],
+  [
+   "I've been putting this off",
+   "我一直拖着没做"
+  ],
+  [
+   "It's better than nothing.",
+   "总比什么都没有强。"
+  ]
+ ],
+ "source": {
+  "no": 55,
+  "file": "syz37.doc",
+  "author": "（未注明）",
+  "keywords": [
+   "oral English",
+   "dialogue",
+   "sale",
+   "window-shopping",
+   "shopping"
+  ]
+ },
+ "zh_status": "approved",
+ "keys": [
+  [
+   "is having a sale",
+   "正在打折"
+  ],
+  [
+   "save at least",
+   "至少能省"
+  ],
+  [
+   "going for",
+   "售价为"
+  ],
+  [
+   "Hang on",
+   "等一下"
+  ],
+  [
+   "I've been putting this off",
+   "我一直拖着没做"
+  ],
+  [
+   "It's better than nothing.",
+   "总比什么都没有强。"
+  ]
+ ],
+ "qa_flags": [
+  "dated-modernized",
+  "woven-528"
+ ],
+ "src528": [
+  227,
+  50
+ ]
+}

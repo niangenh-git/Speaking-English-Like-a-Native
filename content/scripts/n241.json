@@ -1,0 +1,223 @@
+{
+ "id": "n241",
+ "level": 2,
+ "topic": "T14",
+ "subtopic": "14.1",
+ "format": "conv",
+ "title": "Mid-autumn Festival in China and Thanksgiving in America",
+ "zh": "中国的中秋节和美国的感恩节",
+ "names": [
+  "Qian",
+  "Beth",
+  "Chris",
+  "Chen",
+  "Tim"
+ ],
+ "about": "Beth and Chris enter the lounge of the Students’ club, where two Chinese students, Qian Yun and Chen Ning, are chatting. They get to know each other and start to talk about holidays: Thanksgiving in America and Mid-autumn Festival in China.",
+ "tip": "Play once with English hidden. Then role-play in pairs and swap roles.",
+ "lines": [
+  [
+   0,
+   "Hi, Beth. How are you?",
+   "嗨，贝丝。你好吗？"
+  ],
+  [
+   1,
+   "Hi, Qian Yun. Pretty good. And you?",
+   "嗨，钱云。挺好的。你呢？"
+  ],
+  [
+   0,
+   "Good, thanks.",
+   "挺好，谢谢。"
+  ],
+  [
+   2,
+   "I don't think we've met. I'm Chris Robinson.",
+   "我想我们没见过。我是克里斯·鲁滨逊。"
+  ],
+  [
+   0,
+   "Hi, I'm Qian Yun.",
+   "你好，我是钱云。"
+  ],
+  [
+   3,
+   "I'm Chen Ning. Qian Yun and I are in the same department.",
+   "我是陈宁。我和钱云在同一个系。"
+  ],
+  [
+   2,
+   "Nice to meet you both.",
+   "很高兴认识你们两位。"
+  ],
+  [
+   0,
+   "Nice to meet you, too.",
+   "我也很高兴认识你。"
+  ],
+  [
+   1,
+   "We're waiting for Tim so we can go to the Thanksgiving dinner at the Consulate tonight.",
+   "我们在等蒂姆，好一起去参加今晚领事馆的感恩节晚宴。"
+  ],
+  [
+   0,
+   "Oh, I almost forgot it's Thanksgiving today. Happy Thanksgiving!",
+   "哦，我差点忘了今天是感恩节。感恩节快乐！"
+  ],
+  [
+   1,
+   "Same to you!",
+   "你也是！"
+  ],
+  [
+   3,
+   "I've heard a lot about Christmas, but I know very little about Thanksgiving, except that it's on the fourth Thursday in November.",
+   "圣诞节我听说了很多，但对感恩节所知甚少，只知道它在十一月的第四个星期四。"
+  ],
+  [
+   0,
+   "How do you celebrate Thanksgiving in America?",
+   "你们在美国是怎么过感恩节的？"
+  ],
+  [
+   1,
+   "There are parades, sports events and other stuff over the Thanksgiving weekend. My parents live in New York, so we often watch the Macy's parade. It's great fun to watch characters from movies and books march down the street with marching bands.",
+   "感恩节周末有游行、体育赛事和其他活动。我父母住在纽约，所以我们常看梅西百货的游行。看电影和书里的人物伴着乐队沿街游行，特别有意思。"
+  ],
+  [
+   2,
+   "Well, to me, Thanksgiving is just a time to get together with family and friends.",
+   "嗯，对我来说，感恩节就是和家人朋友聚在一起的时候。"
+  ],
+  [
+   3,
+   "That's like our Mid-Autumn Festival, when families get together for a reunion.",
+   "这跟我们的中秋节很像，一家人团聚的时候。"
+  ],
+  [
+   2,
+   "Mm. I think so. The Mid-Autumn Festival was originally a harvest festival, wasn't it?",
+   "嗯。我也这么觉得。中秋节最初是丰收节，对吧？"
+  ],
+  [
+   0,
+   "Yes, it was.",
+   "是的。"
+  ],
+  [
+   1,
+   "So was Thanksgiving. By the way, we eat turkey at Thanksgiving dinner, but I haven't noticed any special food at the Mid-Autumn Festival feast.",
+   "感恩节也是。对了，我们感恩节晚餐吃火鸡，但中秋节的宴席上我没注意到有什么特别的食物。"
+  ],
+  [
+   3,
+   "That's because there's no specific dish for the feast. The traditional symbol of the festival is the moon cake. Have you tried one?",
+   "因为这顿饭没有特定的菜。这个节日传统的象征是月饼。你尝过吗？"
+  ],
+  [
+   1,
+   "Oh, yeah. They're really sweet.",
+   "哦，尝过。特别甜。"
+  ],
+  [
+   0,
+   "Some of them are way too sweet. I'm not crazy about them. But I do like the ones with meat in them. (Tim walks into the club.)",
+   "有些甜得过头了。我不是特别喜欢。不过我喜欢带肉馅的。（蒂姆走进俱乐部。）"
+  ],
+  [
+   4,
+   "Hi, everybody. Sorry I'm late. The movie didn't end until 5:30.",
+   "大家好。抱歉我迟到了。电影到五点半才结束。"
+  ],
+  [
+   1,
+   "That's okay. Have you met Qian Yun and Chen Ning?",
+   "没事。你见过钱云和陈宁吗？"
+  ],
+  [
+   4,
+   "I think so. We met at the international students' party. What a coincidence! How's it going?",
+   "我想见过。我们在国际学生聚会上见过。真巧！你们好吗？"
+  ],
+  [
+   0,
+   "Pretty good, thanks.",
+   "挺好的，谢谢。"
+  ],
+  [
+   1,
+   "Listen, we've got to get going. We should stay in contact. Add me on WeChat!",
+   "听着，我们得走了。我们保持联系吧。加我微信吧！"
+  ],
+  [
+   0,
+   "Sure. See you later.",
+   "好的。回头见。"
+  ]
+ ],
+ "pts": [
+  [
+   "I almost forgot",
+   "我差点忘了"
+  ],
+  [
+   "I’m not crazy about",
+   "我不是特别喜欢"
+  ],
+  [
+   "Same to you!",
+   "你也一样！"
+  ]
+ ],
+ "source": {
+  "no": 241,
+  "file": "oral-bsc-1.doc",
+  "author": "左焕琪",
+  "keywords": [
+   "oral English",
+   "conversation",
+   "holiday",
+   "festival",
+   "Thanksgiving",
+   "Mid-autumn"
+  ]
+ },
+ "zh_status": "approved",
+ "keys": [
+  [
+   "Same to you!",
+   "你也一样！"
+  ],
+  [
+   "I almost forgot",
+   "我差点忘了"
+  ],
+  [
+   "way too sweet",
+   "甜得过头"
+  ],
+  [
+   "I’m not crazy about",
+   "我不是特别喜欢"
+  ],
+  [
+   "we’ve got to get going",
+   "我们得走了"
+  ],
+  [
+   "in the same department",
+   "在同一个系／部门"
+  ],
+  [
+   "Add me on WeChat",
+   "加我微信"
+  ]
+ ],
+ "qa_flags": [
+  "dated-modernized",
+  "woven-528"
+ ],
+ "src528": []
+}

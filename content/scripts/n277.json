@@ -1,0 +1,108 @@
+{
+ "id": "n277",
+ "level": 3,
+ "topic": "A08",
+ "subtopic": "A8.1",
+ "format": "speech",
+ "title": "An Installation Speech",
+ "zh": "就职演说",
+ "names": [
+  "Speaker"
+ ],
+ "about": "This is a speech delivered by someone upon being elected to an office. The speaker extends thanks to and calls for assistance from the organization members, and outlines two major goals he intends to achieve for the coming year.",
+ "tip": "Read aloud once, then have learners repeat it sentence by sentence. Discuss the occasion and the audience.",
+ "lines": [
+  [
+   0,
+   "I wish to express my sincere thanks for choosing to bestow an honor upon me this evening. Our association is well known in the community not only for its active membership, but also for the many acts by its members in and for our community.",
+   "我要对你们今晚选择授予我这份荣誉表示衷心的感谢。我们的协会在社区中闻名，不仅因为活跃的会员，还因为其成员为我们的社区、在我们的社区所做的许多善举。"
+  ],
+  [
+   0,
+   "It is a privilege to have been elected to its highest office. This organization – and we are all proud of it – achieved many milestones during the past year. It comforts me to know that I will have the full support and cooperation from our now past president, Stephen Rowley, as I begin my new term.",
+   "能够当选其最高职位，是我的荣幸。这个组织——我们都为之自豪——在过去一年里取得了许多里程碑式的成就。在我开始新任期时，知道我将得到现已卸任的会长斯蒂芬·罗利的全力支持与合作，我感到欣慰。"
+  ],
+  [
+   0,
+   "Shortly, I will be calling upon you for your assistance – to head committees, become committee members, and to fulfill other important duties. I know your response will be as generous as it always has been. This organization, as any organization, is only as effective as the involvement of its members. We have one of the largest memberships of any organization in the state.",
+   "不久，我将请你们协助——领导委员会、成为委员会成员，以及履行其他重要职责。我知道你们的回应将一如既往地慷慨。这个组织，和任何组织一样，其效力取决于成员的参与。我们拥有全州规模最大的会员队伍之一。"
+  ],
+  [
+   0,
+   "And we have a record that speaks for itself, full of accomplishments. The two major goals I have established for the coming year are to increase our membership and to become more involved in our community. A high-priority item on our agenda will be the establishment of a special fund-raising committee to help us further meet special community needs.",
+   "而且我们有目共睹的成绩，硕果累累。我为来年确立的两大目标是扩大会员数量，以及更多地参与社区事务。我们议程上的一个优先事项，将是成立一个特别筹款委员会，帮助我们进一步满足社区的特殊需要。"
+  ],
+  [
+   0,
+   "This will be a year of commitment, challenge, and participation. I will furnish that commitment. I will accept that challenge. I now ask for your participation. Again, I thank you for giving me a vote of confidence and the opportunity to serve you.",
+   "这将是承诺、挑战和参与的一年。我将提供这份承诺。我将接受这个挑战。现在我请求你们的参与。再次感谢你们对我投下信任一票，以及让我有机会为你们服务。"
+  ]
+ ],
+ "pts": [
+  [
+   "bestow an honor upon",
+   "授予荣誉",
+   ""
+  ],
+  [
+   "a record that speaks for itself",
+   "有目共睹的成绩",
+   ""
+  ],
+  [
+   "a vote of confidence",
+   "信任投票；表示信任",
+   ""
+  ],
+  [
+   "Ask not what your country can do for you; ask what you can do for your country.",
+   "不要问国家能为你做什么，而要问你能为国家做什么",
+   "John F. Kennedy"
+  ]
+ ],
+ "source": {
+  "no": 277,
+  "file": "install.doc",
+  "author": "Albert J. Vasile & Harold K. Mintz",
+  "keywords": [
+   "speeches on special occasions",
+   "speech",
+   "installation speech"
+  ]
+ },
+ "zh_status": "approved",
+ "keys": [
+  [
+   "bestow an honor upon",
+   "授予荣誉",
+   ""
+  ],
+  [
+   "a record that speaks for itself",
+   "有目共睹的成绩",
+   ""
+  ],
+  [
+   "a vote of confidence",
+   "信任投票；表示信任",
+   ""
+  ],
+  [
+   "call upon someone for assistance",
+   "请求某人协助",
+   ""
+  ],
+  [
+   "milestone",
+   "里程碑；重大事件",
+   ""
+  ],
+  [
+   "Ask not what your country can do for you; ask what you can do for your country.",
+   "不要问国家能为你做什么，而要问你能为国家做什么",
+   "John F. Kennedy"
+  ]
+ ],
+ "voice": "m",
+ "para": true
+}

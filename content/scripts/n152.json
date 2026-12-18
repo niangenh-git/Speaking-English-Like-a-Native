@@ -1,0 +1,113 @@
+{
+ "id": "n152",
+ "level": 1,
+ "topic": "T09",
+ "subtopic": "9.1",
+ "format": "conv",
+ "title": "Should Students Have an Allowance?",
+ "zh": "学生该有生活补贴吗？",
+ "names": [
+  "Alan",
+  "Betty"
+ ],
+ "about": "Alan thinks the government should give all students a weekly allowance. But Betty suggests an interest-free loan is better, and Alan agrees it's a good idea.",
+ "tip": "Play once with English hidden. Then role-play in pairs and swap roles.",
+ "lines": [
+  [
+   0,
+   "I think the government should give all students a weekly allowance.",
+   "我认为政府应该给所有学生每周发一笔生活补贴。"
+  ],
+  [
+   1,
+   "I'm not sure I agree. Let’s face it, some people would want to stay students forever!",
+   "我不太确定我同意。说实话，有些人会想永远当学生！"
+  ],
+  [
+   0,
+   "Oh, I don't think so. I'm just keeping my head above water, so I only mean enough to live on.",
+   "哦，我不这么认为。我只是勉强维持生计，所以我说的只是刚够生活的钱。"
+  ],
+  [
+   1,
+   "Hmm, I don't think it's a great idea. It'd be better for the government to give students an interest-free loan. That's what they do in Sweden.",
+   "嗯，我觉得这不是个好主意。政府给学生发无息贷款会更好。瑞典就是这么做的。"
+  ],
+  [
+   0,
+   "Well, I hadn't thought of that. That's another way to look at it. But how long would they have to pay it back?",
+   "嗯，我倒没想到这一点。那是另一种看法。不过他们要还多久？"
+  ],
+  [
+   1,
+   "Ten years, I think.",
+   "我想是十年。"
+  ],
+  [
+   0,
+   "I agree. That sounds like quite a good idea, actually.",
+   "我同意。其实这听起来是个不错的主意。"
+  ]
+ ],
+ "pts": [
+  [
+   "I'm not sure I agree",
+   "我不太同意"
+  ],
+  [
+   "weekly allowance",
+   "每周津贴"
+  ],
+  [
+   "I don't think it's a great idea",
+   "我觉得这主意不太好"
+  ]
+ ],
+ "source": {
+  "no": 152,
+  "file": "wage.doc",
+  "author": "齐伟钧 主编",
+  "keywords": [
+   "giving opinions",
+   "dialogue",
+   "college life",
+   "allowance",
+   "loan"
+  ]
+ },
+ "zh_status": "approved",
+ "keys": [
+  [
+   "I'm not sure I agree",
+   "我不太同意"
+  ],
+  [
+   "weekly allowance",
+   "每周津贴"
+  ],
+  [
+   "I don't think it's a great idea",
+   "我觉得这主意不太好"
+  ],
+  [
+   "It'd be better for",
+   "对……来说更好的是"
+  ],
+  [
+   "interest-free loan",
+   "无息贷款"
+  ],
+  [
+   "another way to look at it",
+   "另一种看法"
+  ]
+ ],
+ "qa_flags": [
+  "dated-modernized",
+  "woven-528"
+ ],
+ "src528": [
+  425,
+  329
+ ]
+}

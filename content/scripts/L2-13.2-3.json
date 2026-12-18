@@ -1,0 +1,135 @@
+{
+ "id": "L2-13.2-3",
+ "level": 2,
+ "topic": "T13",
+ "subtopic": "13.2",
+ "format": "discuss",
+ "title": "Is Living Together First Smart?",
+ "zh": "婚前同居明智吗?",
+ "names": [
+  "Moderator",
+  "Rachel",
+  "Omar",
+  "Linda"
+ ],
+ "about": "Three friends join a podcast episode in Portland to debate whether couples should live together before marriage.",
+ "tip": "Practice giving an opinion with a reason, then agreeing or disagreeing politely. Try 'In my experience...'.",
+ "lines": [
+  [
+   0,
+   "Welcome back to the show. Today's question: should couples live together before they get married? Rachel, you first.",
+   "欢迎回到节目。今天的问题:情侣婚前应该同居吗?Rachel,你先说。"
+  ],
+  [
+   1,
+   "Um, I say yes. In my experience, you learn a lot about a person when you share a bathroom. Some habits you just can't see on dates.",
+   "呃，我说可以。根据我的经验，和一个人共用浴室时你能了解他很多。有些习惯约会时根本看不出来。"
+  ],
+  [
+   2,
+   "Hmm. I get that, but I'm old-school. My parents moved in together after the wedding, and they've been happy for forty years.",
+   "嗯。我明白，但我比较老派。我父母婚后才住到一起，他们幸福了四十年。"
+  ],
+  [
+   3,
+   "Hmm, I can see both sides. I'm somewhere in the middle. Living together can be a good test, but honestly, it's also easy to just drift into marriage because it's convenient.",
+   "嗯，两边我都能理解。我在中间。同居可以是个好的考验，但说实话，也容易因为方便就糊里糊涂走进婚姻。"
+  ],
+  [
+   1,
+   "Mm. That's a fair point, Linda. But isn't it better to find out about money problems before you sign a marriage license?",
+   "嗯。这点说得对，琳达。但在签结婚证之前先了解金钱问题不是更好吗？"
+  ],
+  [
+   2,
+   "Maybe, but you can talk about money without sharing an apartment. It's about honesty, not about the address.",
+   "也许吧,但不住在一起也能谈钱。关键是坦诚,而不是住在哪儿。"
+  ],
+  [
+   3,
+   "True. Though I'll admit, rent is so high these days that many couples move in together just to save money.",
+   "没错。不过我得承认,现在房租太贵,很多情侣搬到一起只是为了省钱。"
+  ],
+  [
+   0,
+   "So is it love or the landlord that brings couples together?",
+   "那么是爱情还是房东让情侣走到一起?"
+  ],
+  [
+   1,
+   "Ha! Both, honestly. But I still think a trial run does more good than harm.",
+   "哈!说实话两者都有。但我仍然认为试住一段时间利大于弊。"
+  ],
+  [
+   2,
+   "I respect that. For me, commitment comes first. That's not negotiable. The rest can wait.",
+   "我尊重这点。对我来说，承诺最重要。这没得商量。其他的可以等。"
+  ],
+  [
+   3,
+   "I think we all agree on one thing: talk openly before you decide.",
+   "我想有一点我们都同意:做决定前要坦率沟通。"
+  ],
+  [
+   0,
+   "Wise words. We'll be right back after the break.",
+   "说得有智慧。休息之后我们马上回来。"
+  ]
+ ],
+ "pts": [
+  [
+   "share a bathroom",
+   "共用浴室"
+  ],
+  [
+   "somewhere in the middle",
+   "在中间立场"
+  ],
+  [
+   "drift into marriage",
+   "不知不觉走进婚姻"
+  ]
+ ],
+ "source": {
+  "no": null,
+  "file": "Claude AI original",
+  "author": "Claude AI",
+  "keywords": [
+   "cohabitation",
+   "marriage",
+   "debate",
+   "opinions"
+  ]
+ },
+ "zh_status": "approved",
+ "keys": [
+  [
+   "share a bathroom",
+   "共用浴室"
+  ],
+  [
+   "somewhere in the middle",
+   "在中间立场"
+  ],
+  [
+   "drift into marriage",
+   "不知不觉走进婚姻"
+  ],
+  [
+   "marriage license",
+   "结婚证"
+  ],
+  [
+   "a trial run",
+   "试运行"
+  ],
+  [
+   "commitment comes first",
+   "承诺最重要"
+  ]
+ ],
+ "src528": [],
+ "qa_flags": [
+  "woven-528"
+ ]
+}

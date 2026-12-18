@@ -1,0 +1,135 @@
+{
+ "id": "L1-7.2-2",
+ "level": 1,
+ "topic": "T07",
+ "subtopic": "7.2",
+ "format": "conv",
+ "title": "Coffee Break",
+ "zh": "咖啡时间",
+ "names": [
+  "Jack",
+  "Nina"
+ ],
+ "about": "Two coworkers meet at the office coffee machine on Monday morning.",
+ "tip": "Read it aloud with a friendly voice. \"How was your weekend?\" is the most common office opener in the U.S.",
+ "lines": [
+  [
+   0,
+   "Good morning, Nina! How was your weekend?",
+   "早上好，Nina！周末过得怎么样？"
+  ],
+  [
+   1,
+   "Hi, Jack. It was nice. I went hiking with my sister. How about you?",
+   "嗨，Jack。挺好的。我和姐姐去爬山了。你呢？"
+  ],
+  [
+   0,
+   "Um, pretty quiet. I just stayed home and watched movies.",
+   "嗯，挺安静的。我就待在家里看电影。"
+  ],
+  [
+   1,
+   "Ah, that sounds relaxing. Do you want some coffee? I'm making a fresh pot.",
+   "啊，听起来很放松。你要咖啡吗？我正在煮一壶新的。"
+  ],
+  [
+   0,
+   "Yes, please. I need it. I'm still half asleep.",
+   "好的，麻烦了。我太需要了，我还没睡醒呢。"
+  ],
+  [
+   1,
+   "Same here. Monday is always hard. I'm sick of it. Do you take milk?",
+   "我也是。星期一总是很难熬。我受够了。你加牛奶吗？"
+  ],
+  [
+   0,
+   "Sometimes. Today, just a little. No sugar. Thanks.",
+   "有时候加。今天就加一点。不加糖。谢谢。"
+  ],
+  [
+   1,
+   "Here you go. By the way, are you coming to the team lunch on Wednesday?",
+   "给你。对了，周三的团队午餐你来吗？"
+  ],
+  [
+   0,
+   "Yes, I am. Where are we going?",
+   "来，我去。我们去哪儿吃？"
+  ],
+  [
+   1,
+   "The Thai place around the corner. Their noodles are great.",
+   "拐角那家泰国餐厅，他们的面条很好吃。"
+  ],
+  [
+   0,
+   "Perfect. I love Thai food. We should hang out sometime, outside work too. See you at the meeting at nine?",
+   "太好了。我爱吃泰国菜。找个时间一起玩玩吧，不在公司也行。九点开会见？"
+  ],
+  [
+   1,
+   "See you there. Have a good day, Jack!",
+   "到时见。祝你今天愉快，Jack！"
+  ]
+ ],
+ "pts": [
+  [
+   "How was your weekend?",
+   "周末过得怎么样？"
+  ],
+  [
+   "Monday is always hard.",
+   "星期一总是很难熬。"
+  ],
+  [
+   "I'm sick of it.",
+   "我受够了。"
+  ]
+ ],
+ "source": {
+  "no": null,
+  "file": "Claude AI original",
+  "author": "Claude AI",
+  "keywords": [
+   "office",
+   "small talk",
+   "coffee",
+   "weekend"
+  ]
+ },
+ "zh_status": "approved",
+ "keys": [
+  [
+   "How was your weekend?",
+   "周末过得怎么样？"
+  ],
+  [
+   "went hiking",
+   "去远足"
+  ],
+  [
+   "Monday is always hard.",
+   "星期一总是很难熬。"
+  ],
+  [
+   "I'm sick of it.",
+   "我受够了。"
+  ],
+  [
+   "Here you go.",
+   "给你。"
+  ],
+  [
+   "around the corner",
+   "就在拐角处"
+  ]
+ ],
+ "src528": [
+  385
+ ],
+ "qa_flags": [
+  "woven-528"
+ ]
+}

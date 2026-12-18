@@ -1,0 +1,150 @@
+{
+ "id": "n191",
+ "level": 1,
+ "topic": "T11",
+ "subtopic": "11.2",
+ "format": "conv",
+ "title": "After the Show",
+ "zh": "看完演出之后",
+ "names": [
+  "Host",
+  "Guest"
+ ],
+ "about": "A host takes a guest to the theater and asks for their opinion afterward. In the first scene the guest loved the show and answers warmly. In the second the guest didn't enjoy it, but responds with polite, vague answers.",
+ "tip": "Read aloud once, then have learners repeat it sentence by sentence. Discuss the occasion and the audience.",
+ "lines": [
+  [
+   0,
+   "(Scene 1: The guest loved the show and answers warmly.)",
+   "（场景一：客人很喜欢这场演出，热情地回答。）"
+  ],
+  [
+   0,
+   "So, what did you think of the show?",
+   "那么，你觉得这场演出怎么样？"
+  ],
+  [
+   1,
+   "Honestly, I loved it! I was totally blown away.",
+   "说实话，我太喜欢了！我完全被震撼到了。"
+  ],
+  [
+   0,
+   "What about the lead? Wasn't he great?",
+   "男主角怎么样？他是不是很棒？"
+  ],
+  [
+   1,
+   "He was incredible. He totally stole the show.",
+   "他太棒了。整场演出的风头都被他抢走了。"
+  ],
+  [
+   0,
+   "So you enjoyed it overall?",
+   "那你总体上很喜欢？"
+  ],
+  [
+   1,
+   "Oh, absolutely! I got a big kick out of it. Thanks so much for inviting me.",
+   "哦，当然！我觉得特别过瘾。非常感谢你邀请我。"
+  ],
+  [
+   0,
+   "Anytime. I’m glad you enjoyed it.",
+   "随时欢迎。你喜欢我就高兴。"
+  ],
+  [
+   0,
+   "(Scene 2: The guest didn't enjoy the show, but is too polite to say so.)",
+   "（场景二：客人一点也不喜欢这场演出，但出于礼貌没有说出真实想法。）"
+  ],
+  [
+   0,
+   "So, what did you think of the show?",
+   "那么，你觉得这场演出怎么样？"
+  ],
+  [
+   1,
+   "Hmm... it was, um, interesting.",
+   "嗯……挺、呃、有意思的。"
+  ],
+  [
+   0,
+   "What about the lead?",
+   "男主角怎么样？"
+  ],
+  [
+   1,
+   "He was... something else, that's for sure.",
+   "他嘛……真是与众不同，这点可以肯定。"
+  ],
+  [
+   0,
+   "So did you enjoy it overall?",
+   "那你总体上喜欢吗？"
+  ],
+  [
+   1,
+   "Yeah, yeah, it was nice. Thanks for having me!",
+   "嗯嗯，挺好的。谢谢你邀请我！"
+  ]
+ ],
+ "pts": [
+  [
+   "blown away",
+   "惊叹不已"
+  ],
+  [
+   "stole the show",
+   "抢尽风头"
+  ],
+  [
+   "Oh, absolutely",
+   "当然，绝对是"
+  ]
+ ],
+ "source": {
+  "no": 191,
+  "file": "show.doc",
+  "author": "L. G. Alexander et al.",
+  "keywords": [
+   "giving opinions",
+   "dialogue",
+   "performance"
+  ]
+ },
+ "zh_status": "approved",
+ "keys": [
+  [
+   "blown away",
+   "惊叹不已"
+  ],
+  [
+   "stole the show",
+   "抢尽风头"
+  ],
+  [
+   "Oh, absolutely",
+   "当然，绝对是"
+  ],
+  [
+   "what did you think of",
+   "你觉得……怎么样"
+  ],
+  [
+   "did you enjoy it overall",
+   "你整体上喜欢吗"
+  ],
+  [
+   "Thanks so much for inviting me",
+   "非常感谢你邀请我"
+  ]
+ ],
+ "qa_flags": [
+  "dated-modernized",
+  "woven-528"
+ ],
+ "src528": [
+  314
+ ]
+}

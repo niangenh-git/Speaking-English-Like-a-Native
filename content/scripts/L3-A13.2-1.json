@@ -1,0 +1,149 @@
+{
+ "id": "L3-A13.2-1",
+ "level": 3,
+ "topic": "A13",
+ "subtopic": "A13.2",
+ "format": "interview",
+ "title": "What a Flood Taught Me",
+ "zh": "一场洪水教给我的事",
+ "names": [
+  "Host Theo Marsh",
+  "Dr. Ines Calloway"
+ ],
+ "about": "On a long-form podcast, a flood-resilience engineer tells the host about a small town that rebuilt after a river flood, and draws broader lessons about how cities should plan for water.",
+ "tip": "Notice how Dr. Calloway moves from one story to a general principle, and politely corrects the host's simplification. Practice 'That's close, but let me complicate it a little.'",
+ "lines": [
+  [
+   0,
+   "Welcome back to the show. My guest today is Dr. Ines Calloway, who designs flood defenses. Ines, I'll start with the obvious: so the answer to floods is bigger walls, right?",
+   "欢迎回到节目。今天的嘉宾是设计防洪设施的Ines Calloway博士。Ines,我先问个显而易见的问题:应对洪水的答案就是建更高的墙,对吗?"
+  ],
+  [
+   1,
+   "That's close, but let me complicate it a little. Walls are part of it. But let me tell you about a town called Millbrook, because it changed how I think.",
+   "这很接近,但让我把它说得复杂一点。墙是一部分。不过我给你讲讲一个叫Millbrook的小镇,它改变了我的想法。"
+  ],
+  [
+   0,
+   "Millbrook. Tell me about it.",
+   "Millbrook。给我讲讲。"
+  ],
+  [
+   1,
+   "In the spring flood of 2019, Millbrook's levee held, and the town was proud. Then the water came over the top at one low point, and because the levee was so good, the water had nowhere to go. It sat for eleven days. The wall that saved them also trapped them.",
+   "2019年春天的洪水中,Millbrook的堤坝挺住了,小镇很自豪。然后水从一处低点漫了过去,而正因为堤坝太好,水无处可去。积水停留了十一天。保护了他们的墙,也困住了他们。"
+  ],
+  [
+   0,
+   "That's counterintuitive. So the lesson is that walls are bad?",
+   "这有违直觉。所以教训是墙不好?"
+  ],
+  [
+   1,
+   "Not quite, and I'd push back on that. The lesson is about systems. A wall protects against a design flood, but you also need to ask what happens when it's exceeded. Engineers say a good system should fail gracefully.",
+   "不完全是,我要反驳。教训是关于系统的。墙能抵御设计洪水,但你还需要问超出设计时会发生什么。工程师说,好的系统应该优雅地失效。"
+  ],
+  [
+   0,
+   "Failing gracefully. What did Millbrook do?",
+   "优雅地失效。Millbrook怎么做的?"
+  ],
+  [
+   1,
+   "They lowered a section of the levee on purpose, next to a park, so any overflow would spill there first and drain back to the river. They also moved the elementary school's boiler from the basement to the second floor. Small, unglamorous decisions.",
+   "他们有意降低了公园旁的一段堤坝,这样任何溢流都会先流到那里,再排回河里。他们还把小学的锅炉从地下室搬到了二楼。都是些不起眼的小决定。"
+  ],
+  [
+   0,
+   "And that's the macro insight?",
+   "这就是宏观层面的启示吗?"
+  ],
+  [
+   1,
+   "It is. Resilience isn't strength; it's flexibility. It is better to bend than to break: a system that bends survives what a system that only resists will not. I'd say that about power grids, supply chains, even personal finances.",
+   "是的。韧性不是强大,而是灵活。宁弯不折:会弯曲的系统能熬过只会抵抗的系统所熬不过的情况。我会把这话用在电网、供应链,甚至个人理财上。"
+  ],
+  [
+   0,
+   "That's a big claim. Are you sure that applies to everything?",
+   "这是个大胆的论断。你确定它适用于所有事情吗?"
+  ],
+  [
+   1,
+   "Honestly, no, and I want to be careful. I know floods. I'm less sure about finance, and I'd hold the analogy loosely. It's a way of thinking, not a law.",
+   "说实话,不确定,我想谨慎些。我了解洪水。对金融我就不那么有把握了,我对这个类比不会看得太死。它是一种思维方式,不是定律。"
+  ],
+  [
+   0,
+   "I appreciate the honesty. What do you still get wrong?",
+   "我欣赏这种诚实。你至今还有什么没弄对?"
+  ],
+  [
+   1,
+   "Plenty. I underestimated how much residents' trust matters. A perfect design fails if people don't believe the warnings and don't leave. In Millbrook the sirens worked, but half the town ignored them, because an earlier false alarm had taught them to.",
+   "很多。我低估了居民信任的重要性。如果人们不相信警报、不撤离,再完美的设计也会失败。在Millbrook,警报器是正常的,但一半的居民无视它,因为之前的一次误报让他们养成了这种习惯。"
+  ],
+  [
+   0,
+   "So engineering is also a human problem.",
+   "所以工程也是人的问题。"
+  ],
+  [
+   1,
+   "Always. Concrete is the easy part.",
+   "永远如此。混凝土是最容易的部分。"
+  ]
+ ],
+ "pts": [
+  [
+   "fail gracefully",
+   "优雅地失效(出问题时损害可控)",
+   ""
+  ],
+  [
+   "It is better to bend than to break.",
+   "宁弯不折;能屈能伸方能保全。",
+   ""
+  ],
+  [
+   "counterintuitive",
+   "违反直觉的",
+   ""
+  ]
+ ],
+ "source": {
+  "no": null,
+  "file": "Claude AI original",
+  "author": "Claude AI",
+  "keywords": [
+   "storytelling",
+   "flood",
+   "resilience",
+   "intellectual humility",
+   "podcast"
+  ]
+ },
+ "zh_status": "approved",
+ "keys": [
+  [
+   "counterintuitive",
+   "违反直觉的",
+   ""
+  ],
+  [
+   "fail gracefully",
+   "优雅地失效(出问题时损害可控)",
+   ""
+  ],
+  [
+   "hold the analogy loosely",
+   "对这个类比不要看得太死",
+   ""
+  ],
+  [
+   "It is better to bend than to break.",
+   "宁弯不折;能屈能伸方能保全。",
+   ""
+  ]
+ ]
+}

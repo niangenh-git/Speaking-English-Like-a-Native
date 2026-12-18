@@ -1,0 +1,159 @@
+{
+ "id": "L3-A15.3-3",
+ "level": 3,
+ "topic": "A15",
+ "subtopic": "A15.3",
+ "format": "discuss",
+ "title": "Picture Books in Two Languages",
+ "zh": "双语绘本与词汇增长",
+ "names": [
+  "Grace Lim",
+  "Attendee One",
+  "Attendee Two"
+ ],
+ "about": "At an education research conference, Grace Lim presents a poster on bilingual picture-book reading and vocabulary growth in young children, then answers questions from two attendees who stop by.",
+ "tip": "A good poster talk answers 'So what?' in the first thirty seconds. Notice how Grace states the contribution before the evidence, then pivots between questioners quickly.",
+ "lines": [
+  [
+   1,
+   "Hi there. I'm Hannah from a literacy nonprofit. What did you find?",
+   "你好。我是一家读写能力非营利机构的 Hannah。你发现了什么？"
+  ],
+  [
+   0,
+   "Hi, Hannah. Short version: when parents read picture books in both the home language and English, children learn English words just as fast, and they keep more of the home language.",
+   "你好，Hannah。简单版本：当父母用家庭语言和英语两种语言读绘本时，孩子学英语单词的速度一样快，而且保留了更多家庭语言。"
+  ],
+  [
+   0,
+   "If you look at the top-left panel, we followed ninety-six four-year-olds for a year. The two lines on the first graph show English vocabulary, and they almost overlap. The bilingual-reading group is not behind.",
+   "请看左上方的展板，我们对九十六名四岁儿童追踪了一年。第一张图上的两条线表示英语词汇量，几乎重合。双语阅读组并没有落后。"
+  ],
+  [
+   0,
+   "Now move to the bar chart on the right. This is home-language vocabulary. The bilingual group scored about twenty points higher, which is the gap that matters for families worried about losing their first language. As Goethe said, he who knows no foreign languages knows nothing of his own.",
+   "现在请看右边的柱状图。这是家庭语言词汇。双语组的得分高出大约二十分，这个差距对担心孩子失去母语的家庭很重要。正如歌德所说，不懂外语者，对母语也一无所知。"
+  ],
+  [
+   1,
+   "Interesting. Were the families volunteers?",
+   "有意思。这些家庭是自愿参加的吗？"
+  ],
+  [
+   0,
+   "Yes, and that's a caveat. Volunteer families may be more engaged to begin with, so I'd read these results as promising, not final.",
+   "是的，这是一个需要说明的地方。自愿参加的家庭可能本来就更积极，所以我把这些结果看作有前景，而不是最终结论。"
+  ],
+  [
+   2,
+   "Sorry to jump in. Which languages were involved?",
+   "抱歉打断一下。涉及哪些语言？"
+  ],
+  [
+   0,
+   "No problem. Spanish, Mandarin and Arabic, with about thirty children each. Which brings me to the panel at the bottom: the pattern was similar across all three.",
+   "没关系。西班牙语、普通话和阿拉伯语，各约三十名儿童。这就引到了底部的展板：三种语言的模式相似。"
+  ],
+  [
+   2,
+   "How long did the parents read each day?",
+   "父母每天读多长时间？"
+  ],
+  [
+   0,
+   "About ten minutes. We asked for a small, realistic habit, not a heroic one. Little strokes fell great oaks, after all.",
+   "大约十分钟。我们要求的是一个小而现实的习惯，而不是英雄式的付出。毕竟，小斧多砍，大树也倒。"
+  ],
+  [
+   1,
+   "What would you tell a parent who doesn't speak English well?",
+   "你会对不太会说英语的家长说什么？"
+  ],
+  [
+   0,
+   "Read in the language you're most comfortable with. Children learn from warm, expressive reading, not from perfect pronunciation. Monkey see, monkey do. In my data, the parents' enthusiasm predicted word growth better than their English level did. I put that sentence in bold on the handout.",
+   "用你最自在的语言读。孩子从温暖、富有表现力的朗读中学习，而不是从完美的发音中学习。有样学样嘛。在我的数据中，父母的热情比他们的英语水平更能预测词汇增长。我把这句话用粗体写在了讲义上。"
+  ],
+  [
+   2,
+   "Do the children actually enjoy it? Mine hates sitting still.",
+   "孩子们真的喜欢吗？我家的孩子坐不住。"
+  ],
+  [
+   0,
+   "Many don't at first. Our best tip was to let the child choose the book and to point at pictures rather than force a full reading. When it feels like play, the vocabulary tends to follow.",
+   "很多孩子起初并不喜欢。我们最好的建议是让孩子选书，指着图画讲，而不是强迫完整朗读。当它像游戏一样时，词汇往往随之而来。"
+  ],
+  [
+   1,
+   "Do you have a handout for teachers?",
+   "你有给教师的讲义吗？"
+  ],
+  [
+   0,
+   "I do. The one-page summary is in the pocket under the poster, with a book list in all three languages. Please take two.",
+   "有。一页的摘要放在海报下面的口袋里，附有三种语言的书单。请多拿两份。"
+  ],
+  [
+   1,
+   "Wonderful, thank you. This is exactly what our families ask about.",
+   "太好了，谢谢。这正是我们的家庭常问的问题。"
+  ],
+  [
+   0,
+   "My pleasure. Thanks so much for stopping by.",
+   "不客气。非常感谢你们驻足。"
+  ]
+ ],
+ "pts": [
+  [
+   "Little strokes fell great oaks.",
+   "小斧多砍,大树也倒(点滴积累成大事)",
+   ""
+  ],
+  [
+   "He who knows no foreign languages knows nothing of his own.",
+   "不懂外语者,对母语也一无所知",
+   "Johann Wolfgang von Goethe"
+  ],
+  [
+   "promising, not final",
+   "有前景但尚非定论",
+   ""
+  ]
+ ],
+ "source": {
+  "no": null,
+  "file": "Claude AI original",
+  "author": "Claude AI",
+  "keywords": [
+   "poster",
+   "bilingual",
+   "visual signposting",
+   "Q&A"
+  ]
+ },
+ "zh_status": "approved",
+ "keys": [
+  [
+   "promising, not final",
+   "有前景但尚非定论",
+   ""
+  ],
+  [
+   "Monkey see, monkey do.",
+   "有样学样(孩子模仿大人)",
+   ""
+  ],
+  [
+   "Little strokes fell great oaks.",
+   "小斧多砍,大树也倒(点滴积累成大事)",
+   ""
+  ],
+  [
+   "He who knows no foreign languages knows nothing of his own.",
+   "不懂外语者,对母语也一无所知",
+   "Johann Wolfgang von Goethe"
+  ]
+ ]
+}

@@ -1,0 +1,144 @@
+{
+ "id": "n209",
+ "level": 2,
+ "topic": "T12",
+ "subtopic": "12.1",
+ "format": "conv",
+ "title": "What Newspaper Do You Read?",
+ "zh": "你读哪份报纸？",
+ "names": [
+  "Shala",
+  "Peter"
+ ],
+ "about": "Shala asks Peter which British paper she should read. Peter explains which ones are serious and which are more gossipy, and suggests news sites and weekend papers.",
+ "tip": "Play once with English hidden. Then role-play in pairs and swap roles.",
+ "lines": [
+  [
+   0,
+   "You know, Peter, I’ve been in England for nearly six months and I still don’t know which paper or news site to follow. What do you recommend?",
+   "你知道吗，彼得，我来英国快六个月了，还是不知道该看哪份报纸或哪个新闻网站。你推荐哪个？"
+  ],
+  [
+   1,
+   "Well, I read The Guardian on my phone, I get The Times at the weekend, and I skim BBC News for fun.",
+   "嗯，我在手机上看《卫报》，周末买《泰晤士报》，还会随便翻翻BBC新闻图个乐子。"
+  ],
+  [
+   0,
+   "Doesn’t that take up a lot of your time?",
+   "这不会占用你很多时间吗？"
+  ],
+  [
+   1,
+   "Not really. I only read the bits that interest me. Truth is, nobody has time to read everything.",
+   "不会，我只读我感兴趣的部分。说真的，没人有时间什么都读。"
+  ],
+  [
+   0,
+   "Like what?",
+   "比如什么？"
+  ],
+  [
+   1,
+   "The headlines, the main stories, world news and the culture section. Sometimes I do the crossword. I like the science stories, too.",
+   "头条、主要报道、国际新闻和文化版。有时我做填字游戏。我也喜欢读科学报道。"
+  ],
+  [
+   0,
+   "Hmm. I’ve looked at The Times, but it’s a bit highbrow for me, and there’s a paywall. What would suit me?",
+   "嗯。我看过《泰晤士报》，不过我觉得对我来说有点太高雅了，而且还要付费才能看。什么适合我？"
+  ],
+  [
+   1,
+   "Well, it’s a matter of what you want. The Guardian and The Times are more serious, I suppose. If you want something more sensational and gossipy, there’s the Daily Mail or The Sun. You have to read between the lines with those.",
+   "嗯，这取决于你想要什么。我想《卫报》和《泰晤士报》比较严肃。如果你想要更耸人听闻、更多八卦的，就有《每日邮报》或《太阳报》。看那些得读出弦外之音。"
+  ],
+  [
+   0,
+   "Do you follow your local news as well?",
+   "你也关注本地新闻吗？"
+  ],
+  [
+   1,
+   "Sometimes. Our local paper has a site and a Facebook page. It’s handy if you’re looking for a flat or a job, or want to see what’s on.",
+   "有时会。我们本地报纸有网站和脸书主页。如果你在找住处或工作，或想知道有什么活动，挺方便的。"
+  ],
+  [
+   0,
+   "What about the Sunday papers? Which would you recommend?",
+   "星期天的报纸呢？你推荐哪份？"
+  ],
+  [
+   1,
+   "Again, it’s a matter of taste. There’s The Sunday Times and The Observer if you want something highbrow, as you’d call it, or the Mail on Sunday if you want light entertainment and celebrity gossip.",
+   "这又是个口味问题。如果你想要“高雅”的，像你说的那样，有《星期日泰晤士报》和《观察家报》；如果想要轻松的娱乐和名人八卦，就看《星期日邮报》。"
+  ],
+  [
+   0,
+   "Um, is there nothing in between, something middlebrow?",
+   "呃，这两者之间没有折中的吗，比如“中等雅俗”的？"
+  ],
+  [
+   1,
+   "Try the i. It’s short, it’s cheap, and it gives you the main stories.",
+   "试试《i报》。篇幅短，价格便宜，主要新闻都有。"
+  ],
+  [
+   0,
+   "Thanks, I will. Maybe I’ll sign up for a free trial first.",
+   "谢谢，我会的。也许我先注册个免费试用。"
+  ]
+ ],
+ "pts": [
+  [
+   "skim",
+   "略读、快速浏览"
+  ],
+  [
+   "take up a lot of your time",
+   "占用你很多时间"
+  ],
+  [
+   "sensational and gossipy",
+   "耸人听闻又爱八卦的"
+  ]
+ ],
+ "source": {
+  "no": 209,
+  "file": "oral-syt-7.doc",
+  "author": "J. F. de Freitas",
+  "keywords": [
+   "oral English",
+   "dialogue",
+   "media",
+   "asking for information",
+   "local newspaper"
+  ]
+ },
+ "zh_status": "approved",
+ "keys": [
+  [
+   "skim",
+   "略读、快速浏览"
+  ],
+  [
+   "take up a lot of your time",
+   "占用你很多时间"
+  ],
+  [
+   "sensational and gossipy",
+   "耸人听闻又爱八卦的"
+  ],
+  [
+   "sign up for a free trial",
+   "注册免费试用"
+  ]
+ ],
+ "qa_flags": [
+  "rewritten",
+  "woven-528"
+ ],
+ "src528": [
+  457
+ ]
+}

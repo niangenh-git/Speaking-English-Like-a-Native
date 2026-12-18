@@ -1,0 +1,139 @@
+{
+ "id": "n255",
+ "level": 3,
+ "topic": "A10",
+ "subtopic": "A10.1",
+ "format": "discuss",
+ "title": "A Panel Discussion",
+ "zh": "小组讨论",
+ "names": [
+  "Host",
+  "Mr. Brown",
+  "Ms. Carter",
+  "David",
+  "Edward",
+  "Linda"
+ ],
+ "about": "Five panelists give their opinions on the right to own a handgun. They discuss gun deaths and accidents at home, but opinions differ on whether people should have the right to own a handgun.",
+ "tip": "Play once with English hidden. Then role-play in pairs and swap roles.",
+ "lines": [
+  [
+   0,
+   "Handguns always spark a lot of debate in this country, so I’d like to hear your opinions. Mr. Brown, let’s start with you. What do you think?",
+   "手枪问题在这个国家总是引起很多争论，所以我想听听各位的看法。布朗先生，我们从您开始。您怎么想？"
+  ],
+  [
+   1,
+   "Well, as far as I’m concerned, the law needs to change. Do you know that tens of thousands of people a year are shot and killed in this country? It’s insane. Handguns should be outlawed, period.",
+   "嗯，就我而言，法律需要修改。你知道这个国家每年有数万人被枪击身亡吗？这太疯狂了。手枪就该被取缔，没得商量。"
+  ],
+  [
+   0,
+   "I see you want to jump in, Ms. Carter.",
+   "我看您想插话，卡特女士。"
+  ],
+  [
+   2,
+   "Yes, I think people have a right to defend themselves. The Second Amendment says it plainly: “the right of the people to keep and bear Arms, shall not be infringed.” I mean, there are so many dangerous people out there. It’s a very violent country, and there’d probably be just as many killings even if we didn’t have handguns.",
+   "是的，我认为人们有自卫的权利。《第二修正案》说得很清楚：“人民持有和携带武器的权利不得侵犯。”我的意思是，外面有太多危险的人。这是个非常暴力的国家，即使没有手枪，大概也会有同样多的凶杀。"
+  ],
+  [
+   0,
+   "What about you, David?",
+   "大卫，你呢？"
+  ],
+  [
+   3,
+   "I really can’t agree with Ms. Carter. Why should people have to defend themselves? That’s what we’ve got the police for. If you ask me, violence only breeds more violence. Live by the sword, die by the sword. We put guns in people’s hands, and the death toll keeps climbing.",
+   "我真的不能同意卡特女士。人们为什么非得自卫？这就是我们要警察的原因。依我看，暴力只会滋生更多暴力。以剑为生者，死于剑下。我们把枪交到人们手里，死亡人数就不断攀升。"
+  ],
+  [
+   0,
+   "And you, Edward?",
+   "爱德华，你呢？"
+  ],
+  [
+   4,
+   "Well, I agree with her. People have a right to protect themselves. If someone breaks into your house – and that happens all the time – you never know what he’s planning to do once he’s inside. That’s when you need a gun.",
+   "嗯，我同意她。人们有权保护自己。如果有人闯进你家——这种事一直在发生——你永远不知道他进来后打算干什么。那时你就需要一把枪。"
+  ],
+  [
+   0,
+   "Linda, you haven’t said anything yet.",
+   "琳达，你还什么都没说呢。"
+  ],
+  [
+   5,
+   "Here’s the thing: thousands of accidental shootings happen in homes every year. It’s not the burglars who get hurt. It’s mothers, fathers, and kids. You really should check the facts. Then maybe you’d change your mind.",
+   "问题是这样的：每年在家里发生的意外枪击有数千起。受伤的不是小偷，而是母亲、父亲和孩子。你真的应该查查事实。也许那样你就会改变想法。"
+  ]
+ ],
+ "pts": [
+  [
+   "jump in",
+   "插话、加入讨论",
+   ""
+  ],
+  [
+   "death toll",
+   "死亡人数",
+   ""
+  ],
+  [
+   "Violence only breeds more violence.",
+   "暴力只会滋生更多暴力。",
+   ""
+  ],
+  [
+   "the right of the people to keep and bear Arms, shall not be infringed",
+   "人民持有和携带武器的权利不得侵犯。",
+   "U.S. Constitution, Second Amendment"
+  ]
+ ],
+ "source": {
+  "no": 255,
+  "file": "panel.doc",
+  "author": "严诚忠、朱妙南 编",
+  "keywords": [
+   "giving opinions",
+   "panel discussion",
+   "handgun"
+  ]
+ },
+ "zh_status": "approved",
+ "keys": [
+  [
+   "jump in",
+   "插话、加入讨论",
+   ""
+  ],
+  [
+   "death toll",
+   "死亡人数",
+   ""
+  ],
+  [
+   "Violence only breeds more violence.",
+   "暴力只会滋生更多暴力。",
+   ""
+  ],
+  [
+   "Here’s the thing:",
+   "问题是这样的：",
+   ""
+  ],
+  [
+   "the right of the people to keep and bear Arms, shall not be infringed",
+   "人民持有和携带武器的权利不得侵犯。",
+   "U.S. Constitution, Second Amendment"
+  ],
+  [
+   "Live by the sword, die by the sword.",
+   "以剑为生者，死于剑下。",
+   ""
+  ]
+ ],
+ "qa_flags": [
+  "dated-modernized"
+ ]
+}

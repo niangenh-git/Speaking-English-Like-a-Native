@@ -1,0 +1,171 @@
+{
+ "id": "L3-A12.2-1",
+ "level": 3,
+ "topic": "A12",
+ "subtopic": "A12.2",
+ "format": "discuss",
+ "title": "Did the New Logo Work?",
+ "zh": "新标志真的有效吗?",
+ "names": [
+  "Colleen",
+  "Raj",
+  "Beth",
+  "Hugo"
+ ],
+ "about": "At a retail company's monthly review, a manager claims that a rebrand caused a sales jump. An analyst diplomatically questions the causal claim and reframes the question.",
+ "tip": "Notice how Raj never says 'you're wrong.' He says 'I wonder if...' and 'What would we expect to see if...?' Borrow these softeners to challenge a claim politely.",
+ "lines": [
+  [
+   0,
+   "Great news to start us off. We launched the new logo in March, and sales are up eleven percent since. I think we can call the rebrand a clear success.",
+   "开场先说个好消息。我们三月推出了新标志,此后销售额增长了11%。我认为可以说这次品牌更新明显成功了。"
+  ],
+  [
+   1,
+   "That's an encouraging number, Colleen, and congratulations to the design team. Can I raise one thing about how we're framing it?",
+   "这个数字很令人鼓舞,Colleen,祝贺设计团队。我能就我们如何表述这一点提个问题吗?"
+  ],
+  [
+   0,
+   "Of course. Go ahead.",
+   "当然,请说。"
+  ],
+  [
+   1,
+   "I wonder if we've assumed that because the sales rise came after the logo, the logo caused it. That's the old trap of post hoc ergo propter hoc. It may well have. But a lot changed in March. Spring promotions began, and the weather warmed up.",
+   "我在想,我们是不是认定了既然销售增长在标志之后出现,标志就是原因,也就是“此后即因此”的老陷阱。很可能是这样。但三月有很多变化。春季促销开始了,天气也变暖了。"
+  ],
+  [
+   2,
+   "He has a point. Last year we also grew nine percent in the same stretch, with the old logo.",
+   "他说得有道理。去年同期我们也增长了9%,当时还是旧标志。"
+  ],
+  [
+   0,
+   "Hmm. But eleven is more than nine. Doesn't that show the logo added something?",
+   "嗯。但11大于9。这不是说明标志起了一些作用吗?"
+  ],
+  [
+   1,
+   "Possibly, and I'd like that to be true. The question I'd ask is: what would we expect to see if the logo were driving the lift? Maybe stronger gains among new customers, who see the brand fresh, rather than loyal ones.",
+   "可能是的,我也希望如此。我会问的问题是:如果是标志带来了增长,我们应该看到什么?也许新顾客的增幅更大,因为他们是第一次接触品牌,而不是老顾客。"
+  ],
+  [
+   0,
+   "Good idea. Hugo, can you check that?",
+   "好主意。Hugo,你能查一下吗?"
+  ],
+  [
+   3,
+   "I can check that. Give me a few minutes. New-customer orders are up fourteen percent, returning customers about nine. So there's some signal.",
+   "这个我可以查。给我几分钟。新顾客订单增长14%,回头客约9%。所以有些信号。"
+  ],
+  [
+   1,
+   "That's genuinely useful, Hugo. So a more accurate claim might be that the logo may account for roughly two points of the lift, with the rest probably seasonal.",
+   "这确实有用,Hugo。所以更准确的说法可能是:标志也许贡献了大约两个百分点,其余多半是季节性的。"
+  ],
+  [
+   0,
+   "I'll accept that, though I'm a little deflated. Two points isn't nothing, but it's not eleven.",
+   "我接受这个说法,不过有点泄气。两个点不是没有,但也不是十一个点。"
+  ],
+  [
+   2,
+   "I'd suggest reframing the win. Not 'the rebrand drove eleven percent,' but 'the rebrand brought in new customers faster than we typically see.' That's true, and it's still good news.",
+   "我建议换个角度表述成果。不说“品牌更新带来了11%”,而说“品牌更新吸引新顾客的速度比往常更快”。这是真实的,而且仍然是好消息。"
+  ],
+  [
+   3,
+   "I can build that slide, with the new-versus-returning split so the claim is precise.",
+   "这张幻灯片我来做,并加上新顾客与回头客的拆分,让表述更精确。"
+  ],
+  [
+   1,
+   "Yes, that's much cleaner. I like that. It's the same result with a more defensible frame, and nobody will poke holes in it later.",
+   "是的,这样清楚多了。我喜欢。结果相同,但表述更站得住脚,以后没人能挑出毛病。"
+  ],
+  [
+   0,
+   "Thanks, Raj, that was a constructive discussion. Fine. Let's update the slide, and Hugo, please run the same comparison for the stores that haven't rolled out the new signage yet. That'll be our control.",
+   "谢谢你,Raj,这是一场有建设性的讨论。好吧。我们更新这张幻灯片,Hugo,请对还没换新招牌的门店做同样的比较。那将是我们的对照组。"
+  ]
+ ],
+ "pts": [
+  [
+   "isn't nothing",
+   "不算没有;还是有点价值",
+   ""
+  ],
+  [
+   "reframing the win",
+   "重新定义这次成功",
+   ""
+  ],
+  [
+   "poke holes in",
+   "挑出漏洞",
+   ""
+  ],
+  [
+   "Post hoc ergo propter hoc",
+   "此后即因此(拉丁语:谬把先后当因果)",
+   ""
+  ]
+ ],
+ "source": {
+  "no": null,
+  "file": "Claude AI original",
+  "author": "Claude AI",
+  "keywords": [
+   "post hoc",
+   "reframing",
+   "premise",
+   "correlation",
+   "diplomacy"
+  ]
+ },
+ "zh_status": "approved",
+ "keys": [
+  [
+   "raise one thing",
+   "提一点想法",
+   ""
+  ],
+  [
+   "He has a point.",
+   "他说得有道理。",
+   ""
+  ],
+  [
+   "a little deflated",
+   "有点泄气",
+   ""
+  ],
+  [
+   "isn't nothing",
+   "不算没有;还是有点价值",
+   ""
+  ],
+  [
+   "reframing the win",
+   "重新定义这次成功",
+   ""
+  ],
+  [
+   "poke holes in",
+   "挑出漏洞",
+   ""
+  ],
+  [
+   "some signal",
+   "有一些有用的信号",
+   ""
+  ],
+  [
+   "Post hoc ergo propter hoc",
+   "此后即因此(拉丁语:谬把先后当因果)",
+   ""
+  ]
+ ]
+}

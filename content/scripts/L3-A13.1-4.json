@@ -1,0 +1,150 @@
+{
+ "id": "L3-A13.1-4",
+ "level": 3,
+ "topic": "A13",
+ "subtopic": "A13.1",
+ "format": "interview",
+ "title": "Food Bank Fifteen Seconds",
+ "zh": "食物银行的十五秒",
+ "names": [
+  "Hana Briggs",
+  "Gloria Nash",
+  "Producer Lee"
+ ],
+ "about": "Before a live morning-show segment, a producer coaches a food bank director for a fifteen-second answer, then the host interviews her on air about falling donations and a rival charity's claims.",
+ "tip": "Notice how the director practices a compact message before going live. Rehearse your own fifteen-second answer: one fact, one feeling, one request.",
+ "lines": [
+  [
+   2,
+   "Gloria, we go live in two minutes. Remember, the host may interrupt. Try to land your main point in fifteen seconds. What is it?",
+   "Gloria,两分钟后直播。记住,主持人可能会打断。尽量在十五秒内说出你的要点。是什么?"
+  ],
+  [
+   1,
+   "One in five families in our county can't afford groceries, donations are down thirty percent, and a ten-dollar gift feeds a family for a day. Is that too long?",
+   "我们县每五个家庭就有一个买不起食品,捐款下降了三成,十美元就能让一家人吃一天。这样是不是太长了?"
+  ],
+  [
+   2,
+   "It's close. Cut the middle. Fact, then the ask. Okay, we're on.",
+   "差不多。去掉中间那句。先事实,再请求。好,开始了。"
+  ],
+  [
+   0,
+   "Welcome back. Joining me is Gloria Nash of the County Food Bank. Gloria, donations are down. Is your food bank in trouble?",
+   "欢迎回来。和我一起的是县食物银行的Gloria Nash。Gloria,捐款在下降。你们的食物银行有麻烦了吗?"
+  ],
+  [
+   1,
+   "Hana, we're managing, but the need is growing faster than the giving. One in five families here can't afford groceries, and a ten-dollar gift feeds a family for a day.",
+   "Hana,我们还撑得住,但需求增长比捐赠快。这里每五个家庭就有一个买不起食品,十美元就能让一家人吃一天。"
+  ],
+  [
+   0,
+   "Critics say your food bank wastes a lot of what it collects. A rival charity claims you throw away tons of food.",
+   "批评者说你们浪费了大量收到的食物。一家竞争的慈善机构声称你们扔掉了成吨的食物。"
+  ],
+  [
+   1,
+   "I can't speak to what other groups claim, but here's what I know: last year we distributed ninety-six percent of everything we received, and the rest was food that was unsafe to eat. Safety comes first.",
+   "我不能评论其他组织的说法,但我所知道的是:去年我们发放了收到物资的96%,其余是不安全、不能食用的食物。安全第一。"
+  ],
+  [
+   0,
+   "Some people say folks should just get jobs rather than rely on a food bank.",
+   "有些人说,人们应该去找工作,而不是依赖食物银行。"
+  ],
+  [
+   1,
+   "I'd gently correct that. Most of the families we serve have someone working, often two jobs. Rent and medical bills simply leave too little for groceries. What they need from us is a bridge, and that's what we provide.",
+   "我想委婉地纠正一下。我们服务的大多数家庭都有人在工作,常常是两份工。房租和医疗账单让买食品的钱所剩无几。他们需要我们提供的是一座桥梁,这正是我们在做的。"
+  ],
+  [
+   0,
+   "Will you have to turn people away this winter?",
+   "今年冬天你们会不得不拒绝人们吗?"
+  ],
+  [
+   1,
+   "I don't want to predict the worst. What I can say is that with community help, we won't have to, and every gift matters.",
+   "我不想预测最坏的情况。我能说的是,有了社区的帮助,我们不必这样,而且每一份捐赠都有意义。"
+  ],
+  [
+   0,
+   "Some say donations are down because people feel squeezed by prices. Do you blame them?",
+   "有人说捐款减少是因为人们被物价压得喘不过气。您责怪他们吗?"
+  ],
+  [
+   1,
+   "Never. People are stretched thin too, which is why I say no act of kindness, no matter how small, is ever wasted. Every neighbor who gives is helping a neighbor.",
+   "绝不。大家也都捉襟见肘,所以我才说,再小的善举也不会白费。每一位出手的邻居都在帮助另一位邻居。"
+  ],
+  [
+   0,
+   "We have about fifteen seconds left. What should viewers do?",
+   "我们还剩大约十五秒。观众应该做什么?"
+  ],
+  [
+   1,
+   "Go to countyfoodbank dot org, give ten dollars, or bring canned protein, tuna or beans, to any fire station this Saturday. Small gifts add up to full tables.",
+   "访问 countyfoodbank 网站,捐十美元,或本周六把罐装蛋白质食品,比如金枪鱼或豆子,送到任何一个消防站。小小的捐赠汇成满桌的饭菜。"
+  ],
+  [
+   0,
+   "Gloria Nash, thank you so much.",
+   "Gloria Nash,非常感谢。"
+  ]
+ ],
+ "pts": [
+  [
+   "stretched thin",
+   "捉襟见肘,资源/精力吃紧",
+   ""
+  ],
+  [
+   "No act of kindness, no matter how small, is ever wasted.",
+   "再小的善举也不会白费。",
+   "Aesop"
+  ],
+  [
+   "land your main point",
+   "把核心观点讲到位",
+   ""
+  ]
+ ],
+ "source": {
+  "no": null,
+  "file": "Claude AI original",
+  "author": "Claude AI",
+  "keywords": [
+   "soundbite",
+   "fifteen seconds",
+   "bridging",
+   "charity",
+   "live interview"
+  ]
+ },
+ "zh_status": "approved",
+ "keys": [
+  [
+   "land your main point",
+   "把核心观点讲到位",
+   ""
+  ],
+  [
+   "turn people away",
+   "把人拒之门外",
+   ""
+  ],
+  [
+   "stretched thin",
+   "捉襟见肘,资源/精力吃紧",
+   ""
+  ],
+  [
+   "No act of kindness, no matter how small, is ever wasted.",
+   "再小的善举也不会白费。",
+   "Aesop"
+  ]
+ ]
+}

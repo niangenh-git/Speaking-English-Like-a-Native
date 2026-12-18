@@ -1,0 +1,154 @@
+{
+ "id": "L3-A15.3-4",
+ "level": 3,
+ "topic": "A15",
+ "subtopic": "A15.3",
+ "format": "discuss",
+ "title": "Teaching a Camera to Spot Cracks",
+ "zh": "让摄像头识别桥梁裂缝",
+ "names": [
+  "Ravi Menon",
+  "Judge",
+  "Student"
+ ],
+ "about": "At a university research showcase, Ravi Menon gives a three-minute lightning talk on using drone images to find cracks in bridges. A judge and a student ask rapid follow-up questions.",
+ "tip": "Distill your project to one number and one picture. Notice how Ravi says the key number twice and turns every question into a short, direct answer.",
+ "lines": [
+  [
+   0,
+   "Good morning. Every bridge in this country must be inspected, and today that means a person hanging from a rope. My project asks: can a drone and an algorithm find cracks faster, and just as safely?",
+   "早上好。这个国家的每座桥都必须接受检查，而今天这意味着一个人吊在绳子上。我的项目提问：无人机加算法能否更快地发现裂缝，同样安全？"
+  ],
+  [
+   0,
+   "Let me show you the core result. On the left of this slide is a drone photo of a concrete beam. On the right is what my model sees. The red line is a crack it found, and the yellow line is one the human inspector marked.",
+   "让我展示核心结果。这张幻灯片左边是一张混凝土梁的无人机照片，右边是我的模型看到的。红线是它发现的裂缝，黄线是人工检查员标出的。"
+  ],
+  [
+   0,
+   "If you look at where the lines overlap, you can see that the model catches ninety-four percent of the cracks the inspector found. Ninety-four percent. And in six more places it was able to flag a crack that humans missed on the first pass.",
+   "如果你看线条重合的地方，就会发现模型找到了检查员发现的裂缝的百分之九十四。百分之九十四。而且在另外六处，它还能标记出人工第一遍漏掉的裂缝。"
+  ],
+  [
+   0,
+   "Now the caution. Those six may include false alarms. So the model doesn't replace the inspector. It tells the inspector where to look first, which cuts the rope-work time by roughly half in our tests.",
+   "现在说一点谨慎之处。那六条可能包含误报。所以模型不是取代检查员，而是告诉检查员先看哪里，在我们的测试中把绳索作业时间大约减少了一半。"
+  ],
+  [
+   0,
+   "My takeaway in one line: this is a triage tool, not a verdict machine. I'd love questions.",
+   "我的一句话结论：这是分诊工具，而不是裁决机器。欢迎提问。"
+  ],
+  [
+   1,
+   "Thank you. What kinds of cracks does it miss?",
+   "谢谢。它漏掉哪些类型的裂缝？"
+  ],
+  [
+   0,
+   "Very fine hairline cracks under bad lighting. That's the next improvement.",
+   "光线不好时非常细的发丝裂缝。这是下一步要改进的地方。"
+  ],
+  [
+   1,
+   "Was it tested on bridges it had never seen?",
+   "它在从未见过的桥上测试过吗？"
+  ],
+  [
+   0,
+   "Yes. Eight bridges were held out entirely. The ninety-four percent comes from those.",
+   "测试过。有八座桥完全留作测试。百分之九十四就来自这些桥。"
+  ],
+  [
+   2,
+   "Does weather affect the drones?",
+   "天气会影响无人机吗？"
+  ],
+  [
+   0,
+   "Wind and rain, absolutely. We only flew in light wind. In a real deployment, the schedule would have to flex.",
+   "风和雨，当然会。我们只在微风时飞行。在实际部署中，时间表必须灵活调整。"
+  ],
+  [
+   2,
+   "Is it safe for the public if the drone flies over traffic?",
+   "无人机飞过车流上方对公众安全吗？"
+  ],
+  [
+   0,
+   "We never fly over live lanes. Flights happen during planned closures or along the underside of the bridge, and we follow the aviation authority's rules. Safety was a design constraint from the first day, not an afterthought, because one incident would end the project.",
+   "我们从不在通车车道上方飞行。飞行安排在计划封闭期间或沿桥梁底部进行，并遵守航空管理部门的规定。安全从第一天起就是设计约束，而不是事后补救，因为一次事故就会终结这个项目。"
+  ],
+  [
+   1,
+   "Last one. Who pays for this?",
+   "最后一个问题。谁来出钱？"
+  ],
+  [
+   0,
+   "Good question. Our estimate says it should pay for itself in two inspection cycles, mostly through reduced lane closures. The cost slide is the last one, if you'd like to check my math.",
+   "好问题。我们的估算表明，两个检查周期后应该就能自己回本，主要来自减少车道封闭。成本幻灯片是最后一张，如果你想核对我的计算。"
+  ],
+  [
+   1,
+   "Thank you, Ravi. That was exactly three minutes.",
+   "谢谢你，Ravi。正好三分钟。"
+  ]
+ ],
+ "pts": [
+  [
+   "held out",
+   "(数据)留出不用于训练;留作测试",
+   ""
+  ],
+  [
+   "an afterthought",
+   "事后才想到的事;次要考虑",
+   ""
+  ],
+  [
+   "pay for itself",
+   "(投入)能自己回本",
+   ""
+  ]
+ ],
+ "source": {
+  "no": null,
+  "file": "Claude AI original",
+  "author": "Claude AI",
+  "keywords": [
+   "lightning talk",
+   "drone",
+   "takeaway",
+   "rapid Q&A"
+  ]
+ },
+ "zh_status": "approved",
+ "keys": [
+  [
+   "flag (a crack)",
+   "标记出;提醒注意",
+   ""
+  ],
+  [
+   "a triage tool, not a verdict machine",
+   "分诊工具,而非下判决的机器(先筛查,再由人判断)",
+   ""
+  ],
+  [
+   "held out",
+   "(数据)留出不用于训练;留作测试",
+   ""
+  ],
+  [
+   "an afterthought",
+   "事后才想到的事;次要考虑",
+   ""
+  ],
+  [
+   "pay for itself",
+   "(投入)能自己回本",
+   ""
+  ]
+ ]
+}

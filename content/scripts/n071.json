@@ -1,0 +1,220 @@
+{
+ "id": "n071",
+ "level": 2,
+ "topic": "T04",
+ "subtopic": "4.3",
+ "format": "conv",
+ "title": "Food in Thailand, Italy and Egypt",
+ "zh": "泰国、意大利和埃及的食物",
+ "names": [
+  "A",
+  "B"
+ ],
+ "about": "Two people are talking about food in different countries. They have been to Thailand, Italy and Egypt and they are now describing the diet in these countries.",
+ "tip": "Play once with English hidden. Then role-play in pairs and swap roles.",
+ "lines": [
+  [
+   0,
+   "So, how did you enjoy the food in Thailand?",
+   "那么，你喜欢泰国的食物吗？"
+  ],
+  [
+   1,
+   "It was great. Spicy and hot, but really delicious.",
+   "太棒了。又辣又烫，但真的很好吃。"
+  ],
+  [
+   0,
+   "What kind of things do people eat there?",
+   "那里的人们吃些什么？"
+  ],
+  [
+   1,
+   "Well, they eat a lot of curries.",
+   "嗯，他们吃很多咖喱。"
+  ],
+  [
+   0,
+   "Oh? I love curries.",
+   "哦？我喜欢咖喱。"
+  ],
+  [
+   1,
+   "But Thai curries can be really hot, so you have to be careful. They also eat a lot of meat, especially beef, chicken, and pork.",
+   "不过泰国咖喱可能非常辣，所以你得小心。他们还吃很多肉，尤其是牛肉、鸡肉和猪肉。"
+  ],
+  [
+   0,
+   "Do they eat a lot of turkey or lamb?",
+   "他们吃很多火鸡肉或羊肉吗？"
+  ],
+  [
+   1,
+   "Mm. No, not much.",
+   "嗯。不，不太多。"
+  ],
+  [
+   0,
+   "What about bread?",
+   "面包呢？"
+  ],
+  [
+   1,
+   "No, they don’t eat much bread. But they eat a lot of rice.",
+   "不，他们不怎么吃面包。但他们吃很多米饭。"
+  ],
+  [
+   0,
+   "How did you enjoy living in Italy?",
+   "你喜欢住在意大利吗？"
+  ],
+  [
+   1,
+   "I loved it, especially the food.",
+   "我爱极了，尤其是食物。"
+  ],
+  [
+   0,
+   "What kinds of things do people eat there?",
+   "那里的人们吃些什么？"
+  ],
+  [
+   1,
+   "Well, they eat a lot of pasta, of course. In some places people have pasta with every meal.",
+   "嗯，当然吃很多意大利面。在有些地方，人们每顿饭都吃意大利面。"
+  ],
+  [
+   0,
+   "Really? How about that! I'd eat it every day.",
+   "真的？真没想到！我天天吃都行。"
+  ],
+  [
+   1,
+   "They also eat a lot of cheese and salads.",
+   "他们还吃很多奶酪和沙拉。"
+  ],
+  [
+   0,
+   "What about meat?",
+   "肉呢？"
+  ],
+  [
+   1,
+   "Um, veal is one of their favorite meats. They don't eat as much chicken and beef as Americans do.",
+   "嗯，小牛肉是他们最爱的肉类之一。他们吃的鸡肉和牛肉不像美国人那么多。"
+  ],
+  [
+   0,
+   "Do they like to drink a lot of tea and coffee?",
+   "他们喜欢喝很多茶和咖啡吗？"
+  ],
+  [
+   1,
+   "Italians don’t think very much of tea. But they love coffee. Their coffee is terrific, much stronger than the coffee we drink.",
+   "意大利人不怎么看重茶。但他们爱咖啡。他们的咖啡太棒了，比我们喝的浓得多。"
+  ],
+  [
+   0,
+   "Hmm. So tell me about Egypt. I guess the food is very different there?",
+   "嗯。那说说埃及吧。我猜那里的食物很不一样？"
+  ],
+  [
+   1,
+   "Yes, it is. It’s very interesting though.",
+   "是的，很不一样。不过非常有意思。"
+  ],
+  [
+   0,
+   "What kind of things do people eat?",
+   "人们吃什么？"
+  ],
+  [
+   1,
+   "Well, lots of rice and bread. Uh, potatoes less often.",
+   "嗯，大量的米饭和面包。呃，土豆吃得少一些。"
+  ],
+  [
+   0,
+   "What about meat?",
+   "肉呢？"
+  ],
+  [
+   1,
+   "They love meat. But they prefer lamb and chicken, and they use the best spices. The food is very tasty. They don't eat much beef, and of course they never eat pork because most of the population are Muslims.",
+   "他们爱吃肉，但更喜欢羊肉和鸡肉，而且用的香料是最好的。食物非常美味。他们不太吃牛肉，当然也从不吃猪肉，因为大多数人口是穆斯林。"
+  ],
+  [
+   0,
+   "Oh, I've heard they drink a lot of tea.",
+   "哦，我听说他们喝很多茶。"
+  ],
+  [
+   1,
+   "Yes, they do! Lots of mint tea and coffee. And the coffee is very strong.",
+   "是的！有很多薄荷茶和咖啡。而且咖啡很浓。"
+  ],
+  [
+   0,
+   "Well, three very different tables! I'd love to try all three.",
+   "嗯，三张风格迥异的餐桌！我三个都想尝尝。"
+  ]
+ ],
+ "pts": [
+  [
+   "have pasta with every meal",
+   "每餐都吃意面"
+  ],
+  [
+   "How did you enjoy",
+   "你觉得……怎么样"
+  ],
+  [
+   "you have to be careful",
+   "你得小心"
+  ]
+ ],
+ "source": {
+  "no": 71,
+  "file": "oral-pls-14.doc",
+  "author": "何福胜",
+  "keywords": [
+   "speaking",
+   "dialogue",
+   "food",
+   "diet"
+  ]
+ },
+ "zh_status": "approved",
+ "keys": [
+  [
+   "How did you enjoy",
+   "你觉得……怎么样"
+  ],
+  [
+   "you have to be careful",
+   "你得小心"
+  ],
+  [
+   "one of their favorite",
+   "他们最爱的……之一"
+  ],
+  [
+   "have pasta with every meal",
+   "每餐都吃意面"
+  ],
+  [
+   "don't think very much of",
+   "不太看重"
+  ],
+  [
+   "most of the population",
+   "大部分人口"
+  ]
+ ],
+ "src528": [
+  455
+ ],
+ "qa_flags": [
+  "woven-528"
+ ]
+}

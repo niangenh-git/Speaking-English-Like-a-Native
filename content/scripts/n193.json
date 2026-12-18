@@ -1,0 +1,152 @@
+{
+ "id": "n193",
+ "level": 1,
+ "topic": "T11",
+ "subtopic": "11.2",
+ "format": "conv",
+ "title": "Buying Tickets",
+ "zh": "买票",
+ "names": [
+  "Clerk",
+  "Henry"
+ ],
+ "about": "Henry phones the box office to get tickets for Romeo and Juliet. The clerk first asks which performance he wants, because one of them is sold out, and then sends e-tickets to his email.",
+ "tip": "Play once with English hidden. Then role-play in pairs and swap roles.",
+ "lines": [
+  [
+   0,
+   "Cambridge Theatre box office, how can I help you?",
+   "剑桥剧院售票处，请问有什么可以帮您？"
+  ],
+  [
+   1,
+   "Um, Hi, do you have any tickets for Romeo and Juliet this Saturday evening?",
+   "呃，你好，这周六晚上的《罗密欧与朱丽叶》还有票吗？"
+  ],
+  [
+   0,
+   "Which show? The five o'clock or the eight-thirty?",
+   "哪一场？五点的还是八点半的？"
+  ],
+  [
+   1,
+   "The eight-thirty, please.",
+   "八点半的，谢谢。"
+  ],
+  [
+   0,
+   "Sorry, that one's sold out. It’s selling like hot cakes.",
+   "抱歉，那场已经售罄了。卖得非常火爆。"
+  ],
+  [
+   1,
+   "Oh, no. What about the five o'clock show?",
+   "哦，不。那五点那场呢？"
+  ],
+  [
+   0,
+   "Yes, we've got tickets at £25, £35 and £45.",
+   "有的，我们有25英镑、35英镑和45英镑的票。"
+  ],
+  [
+   1,
+   "I'd like two tickets at £25, please.",
+   "我想要两张25英镑的票。"
+  ],
+  [
+   0,
+   "Sure. That's two tickets at £25 for Saturday's five o'clock show. Can I get a name, please?",
+   "好的。周六五点场，两张25英镑的票。请问姓名？"
+  ],
+  [
+   1,
+   "Bishop. Henry Bishop.",
+   "毕晓普。亨利·毕晓普。"
+  ],
+  [
+   0,
+   "Thanks. And an email address? We'll send your e-tickets there.",
+   "谢谢。还有电子邮箱吗？我们会把电子票发到那里。"
+  ],
+  [
+   1,
+   "Sure. It's henrybishop at gmail dot com.",
+   "好的。是henrybishop@gmail.com。"
+  ],
+  [
+   0,
+   "Perfect. You'll get a confirmation in a few minutes. Just show the QR code on your phone at the door.",
+   "好的。几分钟内您会收到确认邮件。到时在门口出示手机上的二维码就行。"
+  ],
+  [
+   1,
+   "Great, that works for me! Thanks a lot. Bye!",
+   "太好了，这对我正合适！多谢。再见！"
+  ]
+ ],
+ "pts": [
+  [
+   "sold out",
+   "售罄"
+  ],
+  [
+   "Do you have any tickets for",
+   "你们有……的票吗"
+  ],
+  [
+   "I'd like two tickets",
+   "我想要两张票"
+  ],
+  [
+   "It’s selling like hot cakes",
+   "卖得非常火爆"
+  ]
+ ],
+ "source": {
+  "no": 193,
+  "file": "oral-ltt-1.doc",
+  "author": "（未注明）",
+  "keywords": [
+   "oral English",
+   "dialogue",
+   "ticket",
+   "theatre",
+   "box office",
+   "reservation"
+  ]
+ },
+ "zh_status": "approved",
+ "keys": [
+  [
+   "sold out",
+   "售罄"
+  ],
+  [
+   "Do you have any tickets for",
+   "你们有……的票吗"
+  ],
+  [
+   "I'd like two tickets",
+   "我想要两张票"
+  ],
+  [
+   "Can I get a name",
+   "请问怎么称呼"
+  ],
+  [
+   "You'll get a confirmation",
+   "你会收到确认信息"
+  ],
+  [
+   "It’s selling like hot cakes",
+   "卖得非常火爆"
+  ]
+ ],
+ "qa_flags": [
+  "dated-modernized",
+  "woven-528"
+ ],
+ "src528": [
+  360
+ ]
+}

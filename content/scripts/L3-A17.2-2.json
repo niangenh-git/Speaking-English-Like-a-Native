@@ -1,0 +1,139 @@
+{
+ "id": "L3-A17.2-2",
+ "level": 3,
+ "topic": "A17",
+ "subtopic": "A17.2",
+ "format": "discuss",
+ "title": "Clinics on the Screen",
+ "zh": "屏幕上的诊所",
+ "names": [
+  "Host Marcus Bell",
+  "Dr. Priya Raman",
+  "Helen Okoye"
+ ],
+ "about": "At a health-technology summit, a moderator talks with a telehealth founder and a hospital operations chief about what virtual care has really changed.",
+ "tip": "Practice the host's transition moves: 'Let me bring in...', 'Before we move on...', 'Here's what I keep wondering...'. They keep a fireside chat flowing like real conversation.",
+ "lines": [
+  [
+   0,
+   "Good afternoon, everyone. I'm Marcus Bell. With me are Dr. Priya Raman, who founded a virtual-care company, and Helen Okoye, who runs operations at a large hospital system. Priya, let's begin with a bold claim I keep hearing: the doctor's office is dead. Respond.",
+   "大家下午好，我是马库斯·贝尔。和我在一起的有普丽娅·拉曼博士，她创办了一家远程医疗公司；还有海伦·奥科耶，她负责一个大型医院系统的运营。普丽娅，先从一个我总听到的大胆说法开始：医生诊室已死。请回应。"
+  ],
+  [
+   1,
+   "I'd say it's alive and kicking, just renovated. Let me give you a small example. A patient in rural Montana, a three-hour drive from a dermatologist, sends a photo and gets a plan within a day. That's one story. But multiply it across millions of patients and you see the real shift: geography is no longer the main barrier to care.",
+   "我会说它还好好地活着，只是翻新了。给你举个小例子。蒙大拿乡下的一位患者，离皮肤科医生有三小时车程，她发一张照片，一天内就得到了方案。这只是一个故事。但乘以几百万名患者，你就能看到真正的转变：地理距离不再是获得医疗服务的主要障碍。"
+  ],
+  [
+   0,
+   "Helen, you've seen the other side of that, haven't you? The hospital that gets the patient when the screen isn't enough.",
+   "海伦，你看到的是另一面，对吧？也就是屏幕不够用时，接手患者的那家医院。"
+  ],
+  [
+   2,
+   "I have. And I want to be fair: virtual visits have been a gift for follow-ups and mental health. In our system, no-show rates dropped from eighteen percent to eleven. That's real. But the numbers don't capture the visits that turned into emergency room trips because the problem needed hands, not a camera.",
+   "是的。我想公平地说：虚拟问诊对复诊和心理健康是个福音。在我们的系统里，爽约率从百分之十八降到了十一。这是实实在在的。但这些数字没有体现那些因为问题需要亲手检查、而不是靠摄像头，最后变成急诊就诊的情况。"
+  ],
+  [
+   1,
+   "That's a legitimate concern, and I won't brush it off. Part of our job is deciding what should never be done by video. We've built triage rules for that, and about one in eight virtual visits gets redirected to in-person care.",
+   "这是正当的担忧，我不会敷衍过去。我们工作的一部分就是判断哪些事绝不该通过视频来做。为此我们制定了分诊规则，大约八分之一的虚拟问诊会被转为到院就诊。"
+  ],
+  [
+   0,
+   "Before we move on, let me press on the business side. Priya, are these companies actually profitable, or is this a venture capital story?",
+   "在继续之前，我想追问一下商业层面。普丽娅，这些公司真的盈利吗？还是只是个风险投资的故事？"
+  ],
+  [
+   1,
+   "Mixed. A few are profitable. Many aren't. The pandemic pulled years of adoption into months, and then demand settled. What survives is the part that's genuinely useful and paid for by insurers.",
+   "情况不一。少数公司盈利，很多没有。疫情把好几年的普及压缩到了几个月，然后需求回落了。留下来的，是真正有用并且由保险公司付费的那部分。"
+  ],
+  [
+   2,
+   "And from the hospital side, here's what I keep wondering. If every health system builds its own app, patients will have eight logins and no continuity. The macro question isn't technology. It's whether our records can talk to each other.",
+   "而从医院这边看，我一直在想：如果每个医疗系统都做自己的应用，患者就会有八个账号却没有连续性。宏观的问题不在技术，而在我们的病历能不能互通。"
+  ],
+  [
+   0,
+   "Let me bring that to a final question. Helen, one prediction for five years from now. Priya, same.",
+   "让我据此提最后一个问题。海伦，对五年后做一个预测。普丽娅，也一样。"
+  ],
+  [
+   2,
+   "Hybrid becomes boring, and boring is good. Nobody will say 'virtual care'. They'll just say 'care'.",
+   "混合模式变得平淡无奇，而平淡是好事。没人会再说“远程医疗”，他们只会说“医疗”。"
+  ],
+  [
+   1,
+   "I'll agree with that, and add: the winners will be the ones who make the human part, the nurse, the doctor, the follow-up call, easier to reach, not easier to replace. Sir William Osler said it best: the good physician treats the disease; the great physician treats the patient who has the disease.",
+   "我同意，并补充一句：赢家将是那些让人的部分更容易被找到，而不是更容易被取代的公司，比如护士、医生和随访电话。威廉·奥斯勒爵士说得最好：良医治病，大医治人。"
+  ],
+  [
+   0,
+   "A fitting place to stop. Thank you both.",
+   "这是个恰当的收尾。谢谢二位。"
+  ]
+ ],
+ "pts": [
+  [
+   "brush (it) off",
+   "对……不以为意;轻易打发",
+   ""
+  ],
+  [
+   "press on",
+   "就……继续追问",
+   ""
+  ],
+  [
+   "The good physician treats the disease; the great physician treats the patient who has the disease.",
+   "良医治病,大医治人",
+   "Sir William Osler"
+  ]
+ ],
+ "source": {
+  "no": null,
+  "file": "Claude AI original",
+  "author": "Claude AI",
+  "keywords": [
+   "telehealth",
+   "fireside chat",
+   "transitions",
+   "hype"
+  ]
+ },
+ "zh_status": "approved",
+ "keys": [
+  [
+   "brush (it) off",
+   "对……不以为意;轻易打发",
+   ""
+  ],
+  [
+   "press on",
+   "就……继续追问",
+   ""
+  ],
+  [
+   "the other side of that",
+   "事情的另一面(flip side)",
+   ""
+  ],
+  [
+   "A fitting place to stop.",
+   "在此结束正合适",
+   ""
+  ],
+  [
+   "alive and kicking",
+   "仍然活跃;好好的",
+   ""
+  ],
+  [
+   "The good physician treats the disease; the great physician treats the patient who has the disease.",
+   "良医治病,大医治人",
+   "Sir William Osler"
+  ]
+ ]
+}

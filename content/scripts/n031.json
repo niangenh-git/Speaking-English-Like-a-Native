@@ -1,0 +1,180 @@
+{
+ "id": "n031",
+ "level": 2,
+ "topic": "T02",
+ "subtopic": "2.2",
+ "format": "conv",
+ "title": "Asking for Information",
+ "zh": "询问信息",
+ "names": [
+  "Sue",
+  "Anne"
+ ],
+ "about": "Sue asked Anne where to buy art supplies. After telling her the place, Anne could not help asking whether Sue was taking up painting. Sue said she just asked for her nephew.",
+ "tip": "Play once with English hidden. Then role-play in pairs and swap roles.",
+ "lines": [
+  [
+   0,
+   "Hi, Anne!",
+   "嗨，安妮！"
+  ],
+  [
+   1,
+   "Oh hi, Sue!",
+   "哦，嗨，苏！"
+  ],
+  [
+   0,
+   "Uh listen, I was wondering if you could help me. Do you happen to know where there’s a good place to buy art supplies?",
+   "嗯，听着，不知道你能不能帮我个忙。你知道哪里有好的美术用品店吗？"
+  ],
+  [
+   1,
+   "I’m not really sure. Hey, let me think for a minute. Oh yeah, there’s that new place, Mixed Media, you know, it’s down on Main Street?",
+   "我不太确定。嘿，让我想一想。哦，对了，有一家新店，叫“混合媒介”，你知道的，就在主街上？"
+  ],
+  [
+   0,
+   "Mm, I don't know that store. Where exactly on Main Street?",
+   "嗯，我不知道那家店。具体在主街哪里？"
+  ],
+  [
+   1,
+   "Well, you know where the new vegetarian restaurant is? It's right up a block.",
+   "你知道新开的那家素食餐厅吧？就在往前一个街区。"
+  ],
+  [
+   0,
+   "Oh yes, I know where you mean now.",
+   "哦，对，我现在知道你说的地方了。"
+  ],
+  [
+   1,
+   "Hey, I hope you don’t mind my asking, but are you taking up painting?",
+   "嘿，希望你别介意我问一句，你是在学画画吗？"
+  ],
+  [
+   0,
+   "Are you kidding? I can't paint! I'm just asking for my sister's son. He's really into it.",
+   "（笑）开什么玩笑？我可不会画画！我是替我姐姐的儿子问的。他特别着迷。"
+  ],
+  [
+   1,
+   "Oh, I see. That reminds me, are you still into photography?",
+   "哦，我明白了。这倒提醒了我，你还在玩摄影吗？"
+  ],
+  [
+   0,
+   "Yeah, that’s the one thing I really enjoy.",
+   "是啊，这是我唯一真正喜欢的事。"
+  ],
+  [
+   1,
+   "Wow, that's impressive. Hey, listen. This may sound like a dumb question, but can you get good pictures with just a phone?",
+   "哇，真厉害。嘿，听着，这个问题可能有点傻，不过光用手机能拍出好照片吗？"
+  ],
+  [
+   0,
+   "No, no, that's actually a very interesting question. Well, sometimes yes, sometimes no. Phones are great for everyday shots, but for low light or fast action, a real camera does better.",
+   "不不，这其实是个很有意思的问题。嗯，有时行，有时不行。日常拍摄手机很不错，但低光或高速动作场景，还是专业相机更好。"
+  ],
+  [
+   1,
+   "Oh, and listen, there's something else I was wondering about, like, should you edit all your own photos?",
+   "哦，还有，我还想问一件事，比如，是不是所有照片都该自己后期？"
+  ],
+  [
+   0,
+   "Oh no! You don't have to. Apps do a lot of it, and you can get good prints if you send them out.",
+   "哦不用！不必自己来。手机应用能做很多，送出去冲印也能得到不错的照片。"
+  ],
+  [
+   1,
+   "No kidding! Could you tell me a bit more about it? Like, if I wanted to start editing seriously, what would I need? What kind of software?",
+   "真的吗！能多告诉我一点吗？比如，如果我想认真学后期，需要什么？要什么软件？"
+  ],
+  [
+   0,
+   "Oh, well, you'd need a decent laptop and an editing program, but doing it yourself only pays off if you're shooting a lot.",
+   "哦，你需要一台像样的笔记本电脑和一款修图软件，不过自己修只有在拍得很多时才划算。"
+  ],
+  [
+   1,
+   "Oh, I see. Can I ask if you're making any money at it?",
+   "哦，我明白了。我能问问你靠这个赚钱吗？"
+  ],
+  [
+   0,
+   "Well, I can't give you an exact figure, but I'm making enough, and, well, it's tax season, so that's something I'd rather not talk about.",
+   "嗯，具体数字我说不准，不过我赚得够用了，而且现在是报税季，所以我不太想谈这个。"
+  ],
+  [
+   1,
+   "I totally understand. Well, I'd better get going. Talk to you later!",
+   "我完全理解。好了，我该走了。回头聊！"
+  ],
+  [
+   0,
+   "Bye!",
+   "再见！"
+  ]
+ ],
+ "pts": [
+  [
+   "really into it",
+   "很迷这个"
+  ],
+  [
+   "pays off",
+   "值得，有回报"
+  ],
+  [
+   "I was wondering if you could help me",
+   "不知你能不能帮我"
+  ]
+ ],
+ "source": {
+  "no": 31,
+  "file": "oral-foe-2.doc",
+  "author": "Leo Jones, C. von Baeyer",
+  "keywords": [
+   "oral English",
+   "dialogue",
+   "asking for information"
+  ]
+ },
+ "zh_status": "approved",
+ "keys": [
+  [
+   "I was wondering if you could help me",
+   "不知你能不能帮我"
+  ],
+  [
+   "taking up painting",
+   "开始学画画"
+  ],
+  [
+   "really into it",
+   "很迷这个"
+  ],
+  [
+   "This may sound like a dumb question",
+   "这问题可能有点傻"
+  ],
+  [
+   "pays off",
+   "值得，有回报"
+  ],
+  [
+   "something I'd rather not talk about",
+   "我不太想谈的事"
+  ]
+ ],
+ "qa_flags": [
+  "dated-modernized",
+  "woven-528"
+ ],
+ "src528": [
+  202
+ ]
+}

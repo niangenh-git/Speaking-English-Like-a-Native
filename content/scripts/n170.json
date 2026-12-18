@@ -1,0 +1,175 @@
+{
+ "id": "n170",
+ "level": 1,
+ "topic": "T10",
+ "subtopic": "10.2",
+ "format": "conv",
+ "title": "The Reasons for Americans Being Overweight",
+ "zh": "美国人超重的原因",
+ "names": [
+  "Yume",
+  "Mike"
+ ],
+ "about": "Yume, a Japanese student, asked Mike why 40% of Americans were overweight. Mike suggested some reasons, including climate, diet and lack of exercises.",
+ "tip": "Play once with English hidden. Then role-play in pairs and swap roles.",
+ "lines": [
+  [
+   0,
+   "Mike, why are so many Americans overweight?",
+   "迈克，为什么这么多美国人超重？"
+  ],
+  [
+   1,
+   "Good question, Yume. You'd think that with the fitness craze here, there wouldn't be so many overweight people.",
+   "问得好，由美。你会以为，美国这么流行健身，不该有这么多超重的人。"
+  ],
+  [
+   0,
+   "Just how many are we talking about?",
+   "到底有多少人？"
+  ],
+  [
+   1,
+   "About 40% of American adults are obese. And interestingly, one study found that lower-income groups have more overweight people than higher-income families.",
+   "大约40%的美国成年人属于肥胖。有意思的是，有项研究发现，低收入群体中超重的人比高收入家庭更多。"
+  ],
+  [
+   0,
+   "Did the study find any other factors like that?",
+   "研究还发现了别的类似因素吗？"
+  ],
+  [
+   1,
+   "Yeah. It also said that the hotter the climate, the lower the obesity rate.",
+   "有。研究还说，气候越热，肥胖率越低。"
+  ],
+  [
+   0,
+   "I can see why. When it's hot out, you usually don't feel like eating much.",
+   "我明白为什么。天热的时候，通常不太想吃东西。"
+  ],
+  [
+   1,
+   "Is that why people in Japan are generally slimmer than Americans?",
+   "这就是日本人通常比美国人瘦的原因吗？"
+  ],
+  [
+   0,
+   "Well, partly, but our diet also has a lot less fat and oil than American food. And Americans eat a lot more meat than we do.",
+   "嗯，部分是，但我们的饮食脂肪和油也比美国食物少得多。而且美国人吃的肉比我们多得多。"
+  ],
+  [
+   1,
+   "Yeah, you're right. Honestly, we eat more sugar and junk food, too. But there's one more reason.",
+   "是啊，没错。说实话，我们糖和垃圾食品也吃得更多。不过还有一个原因。"
+  ],
+  [
+   0,
+   "What's that?",
+   "是什么？"
+  ],
+  [
+   1,
+   "Hardly anybody gets any exercise anymore, not even kids. People spend hours every day glued to their phones, binge-watching shows or playing video games.",
+   "现在几乎没人锻炼了，连孩子也不运动。人们每天花好几个小时盯着手机、刷剧或者打游戏。"
+  ],
+  [
+   0,
+   "Wow! No wonder you Americans are so heavy. You don't get enough exercise. Hey, Mike, aren't you getting a little thick around the waist?",
+   "哇！难怪你们美国人这么胖，运动得不够。对了，迈克，你腰上是不是有点肉了？"
+  ],
+  [
+   1,
+   "Yeah, I guess so.",
+   "是啊，我想是吧。"
+  ],
+  [
+   0,
+   "You really need to watch what you eat and get some exercise.",
+   "你真的得注意饮食，多运动运动。"
+  ],
+  [
+   1,
+   "Uh, hey, I don't feel up to it. I went on a diet once and lost ten pounds.",
+   "呃，嘿，我没这个精力。我节食过一次，瘦了十磅。"
+  ],
+  [
+   0,
+   "So what happened?",
+   "那后来呢？"
+  ],
+  [
+   1,
+   "I quit, and gained it all back, plus five more.",
+   "我放弃了，结果全胖回来了，还多了五磅。"
+  ]
+ ],
+ "pts": [
+  [
+   "glued to their phones",
+   "离不开手机"
+  ],
+  [
+   "binge-watching",
+   "一口气狂追剧"
+  ],
+  [
+   "thick around the waist",
+   "腰变粗了"
+  ],
+  [
+   "watch what you eat",
+   "注意饮食"
+  ]
+ ],
+ "source": {
+  "no": 170,
+  "file": "syz13.doc",
+  "author": "（未注明）",
+  "keywords": [
+   "oral English",
+   "giving information",
+   "dialogue",
+   "health",
+   "overweight",
+   "fitness",
+   "diet",
+   "exercise"
+  ]
+ },
+ "zh_status": "approved",
+ "keys": [
+  [
+   "glued to their phones",
+   "离不开手机"
+  ],
+  [
+   "binge-watching",
+   "一口气狂追剧"
+  ],
+  [
+   "thick around the waist",
+   "腰变粗了"
+  ],
+  [
+   "watch what you eat",
+   "注意饮食"
+  ],
+  [
+   "don't feel like eating",
+   "不想吃东西"
+  ],
+  [
+   "gained it all back",
+   "全胖了回来"
+  ]
+ ],
+ "qa_flags": [
+  "dated-modernized",
+  "woven-528"
+ ],
+ "src528": [
+  382,
+  192
+ ]
+}

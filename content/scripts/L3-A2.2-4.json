@@ -1,0 +1,160 @@
+{
+ "id": "L3-A2.2-4",
+ "level": 3,
+ "topic": "A02",
+ "subtopic": "A2.2",
+ "format": "discuss",
+ "title": "Entering the Brazilian Market",
+ "zh": "进军巴西市场",
+ "names": [
+  "Mateo",
+  "Susan",
+  "Dev",
+  "Claire"
+ ],
+ "about": "Mateo proposes expanding a language-learning app to Brazil in a meeting with the finance chief Susan, the marketing head Dev, and the legal counsel Claire.",
+ "tip": "Notice the 'preemptive concession': Mateo names the biggest weakness before anyone else does. Try beginning your next presentation with 'The obvious objection is...'",
+ "lines": [
+  [
+   0,
+   "Thanks, all. Brazil has two hundred million people and the largest English-learning market in Latin America. Before I go further, let me name the obvious objection myself: we don't speak the language of the market, and our brand is unknown there.",
+   "谢谢各位。巴西有两亿人口，是拉美最大的英语学习市场。在继续之前，我先自己说出显而易见的反对意见：我们不懂当地的语言和市场，品牌也没有知名度。"
+  ],
+  [
+   1,
+   "Well, you've saved me the trouble. So how do you plan to overcome that?",
+   "嗯，你省了我开口。那你打算怎么克服？"
+  ],
+  [
+   0,
+   "By not going alone. We partner with a local university for content and credibility, and we pay them a revenue share instead of a fee, so their incentives match ours.",
+   "不单打独斗。我们与当地一所大学合作，提供内容和公信力，并用收入分成而不是固定费用，让他们的利益与我们一致。"
+  ],
+  [
+   2,
+   "My worry is acquisition cost. Our cost per user in Mexico was nine dollars. Why would Brazil be any better?",
+   "我担心的是获客成本。我们在墨西哥的每位用户成本是九美元。巴西为什么会更好？"
+  ],
+  [
+   0,
+   "It might not be, Dev, and I've modeled it at ten dollars to be safe. At ten, the payback period is fourteen months. At nine, eleven. Both are inside our twenty-four-month limit.",
+   "可能不会，Dev，我为了稳妥按十美元建模。十美元的话回收期是十四个月，九美元是十一个月。两者都在我们二十四个月的上限之内。"
+  ],
+  [
+   1,
+   "What about currency? The real has swung wildly.",
+   "汇率呢？雷亚尔波动很大。"
+  ],
+  [
+   0,
+   "You're right to ask. Revenue comes in reais and costs go out partly in dollars. I'd propose we hedge the exposure, but only half of it, which costs about two percent but caps the damage if the currency drops by a quarter.",
+   "问得对。收入是雷亚尔，成本部分是美元。我建议对冲风险敞口，但只对冲一半，成本约百分之二，但能在货币贬值四分之一时限制损失。"
+  ],
+  [
+   3,
+   "There's also data law. Brazil's privacy rules are strict, and I'd want us to store user data locally.",
+   "还有数据法。巴西的隐私规定很严，我希望我们把用户数据存放在本地。"
+  ],
+  [
+   0,
+   "Agreed, Claire. That adds about eighty thousand to setup, and it's in the budget I'm showing you. I'd rather pay for compliance now than a fine later.",
+   "同意，Claire。这会增加大约八万美元的启动成本，已包含在我给你们看的预算里。我宁愿现在为合规花钱，也不愿以后交罚款。"
+  ],
+  [
+   2,
+   "Don't count your chickens before they hatch. All of this still assumes people will pay. Brazilians are used to free apps.",
+   "鸡蛋未孵出，别先数小鸡。这一切仍假设人们愿意付费。巴西人习惯用免费应用。"
+  ],
+  [
+   0,
+   "That's the toughest point. So here's my proposal: launch free with ads, convert to a paid tier after four months, and measure at ninety days. If fewer than three percent upgrade, we stop spending.",
+   "这是最棘手的一点。所以我的提议是：先免费加广告上线，四个月后推出付费层，九十天时检测。如果升级率低于百分之三，我们就停止投入。"
+  ],
+  [
+   1,
+   "A small bet with an exit. That's the first version of this idea I could support.",
+   "小额下注，留有退路。这是我第一次能支持这个想法的版本。"
+  ],
+  [
+   3,
+   "Please also add a clause about local hiring. If we use a Brazilian partner, the authorities may expect some local employment commitments.",
+   "还请增加一条本地雇佣条款。如果我们用巴西合作伙伴，当局可能期望一些本地就业承诺。"
+  ],
+  [
+   2,
+   "And I'd like marketing to pick the first three cities, based on where the university's alumni are strongest. It keeps the launch focused.",
+   "我希望市场部来选前三个城市，依据是大学校友最强的地方。这样能让上线更聚焦。"
+  ],
+  [
+   0,
+   "Thank you, Susan. I'll bring a revised plan with those gates built in next week.",
+   "谢谢，Susan。下周我会带来内置这些关卡的修订方案。"
+  ]
+ ],
+ "pts": [
+  [
+   "hedge the exposure",
+   "对冲风险敞口",
+   ""
+  ],
+  [
+   "so their incentives match ours",
+   "使他们的利益与我们一致",
+   ""
+  ],
+  [
+   "a small bet with an exit",
+   "一次可以随时退出的小额下注",
+   ""
+  ]
+ ],
+ "source": {
+  "no": null,
+  "file": "Claude AI original",
+  "author": "Claude AI",
+  "keywords": [
+   "market entry",
+   "concession",
+   "risk",
+   "gates"
+  ]
+ },
+ "zh_status": "approved",
+ "keys": [
+  [
+   "payback period",
+   "投资回收期",
+   ""
+  ],
+  [
+   "hedge the exposure",
+   "对冲风险敞口",
+   ""
+  ],
+  [
+   "so their incentives match ours",
+   "使他们的利益与我们一致",
+   ""
+  ],
+  [
+   "you've saved me the trouble",
+   "你替我省了麻烦",
+   ""
+  ],
+  [
+   "I'd rather pay for compliance now than a fine later",
+   "我宁愿现在付合规费用，也不要以后挨罚款",
+   ""
+  ],
+  [
+   "a small bet with an exit",
+   "一次可以随时退出的小额下注",
+   ""
+  ],
+  [
+   "Don't count your chickens before they hatch.",
+   "鸡蛋未孵出，别先数小鸡（勿过早乐观）。",
+   ""
+  ]
+ ]
+}

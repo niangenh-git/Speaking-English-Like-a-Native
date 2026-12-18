@@ -1,0 +1,114 @@
+{
+ "id": "n078",
+ "level": 3,
+ "topic": "A12",
+ "subtopic": "A12.1",
+ "format": "speech",
+ "title": "To Spend What You Have Earned or to Overdraw",
+ "zh": "花掉赚来的钱，还是透支？",
+ "names": [
+  "Speaker"
+ ],
+ "about": "We should spend what we have rather than overdraw by way of loaning from a bank.",
+ "tip": "Read aloud once, then have learners repeat it sentence by sentence. Discuss the occasion and the audience.",
+ "lines": [
+  [
+   0,
+   "Some people would like to put aside some money regularly or at most spend what they have earned. While others would like to borrow from the bank, i.e. use tomorrow's money. I am on the side of the former kind of people. As Shakespeare said, neither a borrower nor a lender be. Thrift is a traditional Chinese virtue. Also it is absolutely necessary that you should put aside some money regularly for a rainy day.",
+   "有些人愿意定期存一些钱，或者最多只花自己挣的钱。而另一些人则愿意向银行贷款，也就是花明天的钱。我站在前一类人这边。正如莎士比亚所说，不要借钱，也不要借钱给人。节俭是中国的传统美德。而且，定期存一些钱以备不时之需也是绝对必要的。"
+  ],
+  [
+   0,
+   "Some goods are costly and you can hardly buy them with one month’s salary, let alone with one year’s income. For example, if you want to buy a car, you'll have to accumulate your monthly income for years to have enough money to buy it.",
+   "有些商品很贵，你用一个月的工资几乎买不起，更不用说一年的收入了。比如，如果你想买辆车，你得把每月的收入积攒好几年，才有足够的钱买它。"
+  ],
+  [
+   0,
+   "If you want to buy a house, you’ll have to amass your monthly income for ten years or more to get enough money for it. If you don’t save money little by little, how will you be able to buy such costly things? Remember Franklin's warning: beware of little expenses; a small leak will sink a great ship. Some people would prefer to borrow money from the bank to get the car or house immediately and then they pay back the loan as well as the interest month by month, year by year.",
+   "如果你想买房子，你得把每月的收入积累十年或更长时间，才有足够的钱买它。如果你不一点一点地存钱，你怎么能买得起这些昂贵的东西呢？记住富兰克林的警告：小心小额开销，小漏洞也能沉大船。有些人更愿意向银行贷款，马上买到车或房子，然后一个月一个月、一年一年地还贷款和利息。"
+  ],
+  [
+   0,
+   "In that case you can enjoy your life earlier but at the same time you’ll have a financial as well as psychological burden which will probably cause you anxiety and even insomnia. When the price of the car or the house is drastically reduced several years later, you have spent your principal and furthermore you'll have to repay the interest.",
+   "这样你可以更早地享受生活，但同时你会有经济上和心理上的负担，这很可能导致你焦虑甚至失眠。当几年后车或房子的价格大幅下降时，你已经花掉了本金，而且还得还利息。"
+  ],
+  [
+   0,
+   "If you hadn’t bought the car or the house by loaning from the bank, you could buy the bargain with part of your savings and you could keep your head above water. Most families have got a child or children, and parents will have to pay for their education, which is also an important expenditure.",
+   "如果你没有向银行贷款买车或买房，你就可以用一部分积蓄买到这个便宜货，保持经济宽裕。大多数家庭有一个或几个孩子，父母得为他们的教育付费，这也是一项重要的开支。"
+  ],
+  [
+   0,
+   "If you don’t save money little by little, how can you afford to pay for your children’s education. If you depend on bank loans for everything, how will you be able to pay off all the debts? If you don't save money regularly, how will you be able to deal with an emergency?",
+   "如果你不一点一点地存钱，你怎么负担得起孩子的教育费用？如果你什么都依赖银行贷款，你怎么还清所有的债务？如果你不定期存钱，你怎么应付紧急情况？"
+  ],
+  [
+   0,
+   "For example, when you or your family member gets seriously ill, or meets with an accident, which will cost you a big sum of money, how are you going to deal with it? You can hardly afford to pay for it unless you have got an insurance which is also a kind of savings.",
+   "比如，当你或家人得了重病或遇到事故，需要花一大笔钱，你怎么应对？除非你有保险，否则你几乎负担不起，而保险也是一种储蓄。"
+  ],
+  [
+   0,
+   "If you don’t save money and even overdraw at the bank, you’ll end up as a rather pitiful old man. At that time you can never borrow money from the bank because you are old. The bank will refuse to lend you any.",
+   "如果你不存钱，甚至还向银行透支，你最后会成为一个相当可怜的老人。那时你绝对贷不到款了，因为你老了。银行会拒绝贷款。"
+  ]
+ ],
+ "pts": [
+  [
+   "keep your head above water",
+   "勉强维持、不至于负债没顶",
+   ""
+  ],
+  [
+   "Neither a borrower nor a lender be",
+   "不要借钱,也不要借钱给人",
+   "William Shakespeare"
+  ],
+  [
+   "let alone",
+   "更不用说、遑论",
+   ""
+  ]
+ ],
+ "source": {
+  "no": 78,
+  "file": "spend.doc",
+  "author": "严诚忠、戚元方 编著",
+  "keywords": [
+   "giving opinions",
+   "speech",
+   "loan"
+  ]
+ },
+ "zh_status": "approved",
+ "keys": [
+  [
+   "let alone",
+   "更不用说、遑论",
+   ""
+  ],
+  [
+   "keep your head above water",
+   "勉强维持、不至于负债没顶",
+   ""
+  ],
+  [
+   "pay off",
+   "还清(债务)",
+   ""
+  ],
+  [
+   "Neither a borrower nor a lender be",
+   "不要借钱,也不要借钱给人",
+   "William Shakespeare"
+  ],
+  [
+   "Beware of little expenses; a small leak will sink a great ship",
+   "小心小额开销,小漏洞也能沉大船",
+   "Benjamin Franklin"
+  ]
+ ],
+ "voice": "m",
+ "voice_note": "speaker unspecified; guess m",
+ "para": true
+}

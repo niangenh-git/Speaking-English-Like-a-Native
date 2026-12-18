@@ -1,0 +1,157 @@
+{
+ "id": "L3-A12.2-2",
+ "level": 3,
+ "topic": "A12",
+ "subtopic": "A12.2",
+ "format": "discuss",
+ "title": "Art or Teachers, Not Both?",
+ "zh": "要艺术课还是要老师?",
+ "names": [
+  "Mr. Okonkwo",
+  "Diane",
+  "Frank",
+  "Leah",
+  "Sergio"
+ ],
+ "about": "A school board member presents a budget shortfall as an either-or choice between art classes and teacher positions. A colleague and the superintendent calmly widen the options.",
+ "tip": "Notice 'Is it possible that there are other options?' Practice naming a false dichotomy politely: 'I'm not sure those are the only two paths.'",
+ "lines": [
+  [
+   0,
+   "Colleagues, we have a four hundred thousand dollar gap. As I see it, we cut the art and music program, or we lay off six teachers. There's really no third option.",
+   "各位同事,我们有四十万美元的缺口。依我看,要么砍掉美术和音乐项目,要么裁掉六名教师。真的没有第三种选择。"
+  ],
+  [
+   1,
+   "Thank you for laying it out so plainly, Mr. Okonkwo. May I check the premise first? I'm not sure those are the only two paths.",
+   "谢谢您如此清楚地说明,Okonkwo先生。我能先核对一下前提吗?我不确定这是仅有的两条路。"
+  ],
+  [
+   0,
+   "Well, I've looked at the numbers, and nothing else is big enough.",
+   "我看过数字,别的都不够大。"
+  ],
+  [
+   1,
+   "Understood. But I'd ask: is it possible the gap can be closed with several smaller moves, rather than one large one? Last year we closed a similar gap by delaying a bus purchase and renegotiating a vendor contract.",
+   "明白。但我想问:缺口是否有可能用几项较小的措施来弥补,而不是一项大的?去年我们类似的缺口,是通过推迟购买校车和重新谈判供应商合同来弥补的。"
+  ],
+  [
+   2,
+   "I can speak to that. The district has eighty thousand in unspent grant money that expires in June, and another sixty in energy savings from the new boilers. That's a hundred and forty before we touch anyone's job.",
+   "这个我可以说明。学区有八万美元即将在六月到期的未用补助金,还有新锅炉带来的六万美元节能收益。在动任何人的工作之前,就有十四万了。"
+  ],
+  [
+   0,
+   "That helps, but you'd still be a quarter million short. So it comes back to the same choice.",
+   "这有帮助,但还差二十五万。所以还是回到那个选择。"
+  ],
+  [
+   3,
+   "If I may, Mr. Okonkwo, I'm not sure it does. There's more than one way to skin a cat. Between the cut options, there are partial ones: a hiring freeze through attrition, since four teachers retire this year, and shared art teachers between two schools.",
+   "如果可以的话,Okonkwo先生,我不确定是这样。达到目的不止一种办法。在两个极端之间还有部分方案:通过自然减员实行冻结招聘,因为今年有四位老师退休,还有两所学校共用美术老师。"
+  ],
+  [
+   0,
+   "Retirements. Hm, I hadn't thought to factor in retirements.",
+   "退休。嗯,我没有想到要把退休计算在内。"
+  ],
+  [
+   3,
+   "And the shared art teacher model works well in two districts near us. I've visited one of them.",
+   "共用美术老师的模式在我们附近两个学区运作良好。我去参观过其中一个。"
+  ],
+  [
+   1,
+   "And may I say, I understand why the either-or framing feels natural. It can feel like Hobson's choice. It's clear, and it forces a decision. My concern is that it forces the decision before we've explored the alternatives.",
+   "而且我想说,我理解为什么非此即彼的说法显得自然。它可能让人觉得是别无选择的“选择”。它清楚,而且迫使人做决定。我的担心是它在我们探索替代方案之前就逼着做决定了。"
+  ],
+  [
+   4,
+   "As superintendent, I'd add that art isn't a luxury in the data. Students in arts programs show better attendance. Cutting it could reduce enrollment, which cuts funding, which makes the gap bigger.",
+   "作为学监,我补充一点:从数据看,艺术并非奢侈品。参加艺术项目的学生出勤率更高。砍掉它可能导致入学人数下降,从而减少拨款,让缺口更大。"
+  ],
+  [
+   0,
+   "That's a fair point. I'll admit I was treating the choice as fixed. Let me rephrase: how do we close the gap while protecting both?",
+   "这个观点说得对。我承认我把选择当成了固定的。我换种说法:怎样在保护两者的同时弥补缺口?"
+  ],
+  [
+   1,
+   "That's a much better question. I'd propose we ask the finance office for three scenarios with mixed measures and bring them to the next meeting.",
+   "这是个好得多的问题。我建议请财务办公室提供三套混合措施的方案,下次会议上再讨论。"
+  ],
+  [
+   2,
+   "I can have them in ten days.",
+   "我十天内可以做好。"
+  ],
+  [
+   0,
+   "Then let's do that. Thank you, everyone. I'm glad we didn't vote tonight.",
+   "那就这么办。谢谢大家。很高兴我们今晚没有表决。"
+  ]
+ ],
+ "pts": [
+  [
+   "lay off",
+   "裁员;让(员工)下岗",
+   ""
+  ],
+  [
+   "hiring freeze",
+   "冻结招聘(常靠自然减员)",
+   ""
+  ],
+  [
+   "Hobson's choice",
+   "别无选择的\"选择\";要么接受要么拉倒",
+   ""
+  ],
+  [
+   "more than one way to skin a cat",
+   "达到目的不止一种办法",
+   ""
+  ]
+ ],
+ "source": {
+  "no": null,
+  "file": "Claude AI original",
+  "author": "Claude AI",
+  "keywords": [
+   "false dichotomy",
+   "budget",
+   "reframing",
+   "premise check",
+   "diplomacy"
+  ]
+ },
+ "zh_status": "approved",
+ "keys": [
+  [
+   "lay off",
+   "裁员;让(员工)下岗",
+   ""
+  ],
+  [
+   "factor in",
+   "把……考虑进去,计入",
+   ""
+  ],
+  [
+   "hiring freeze",
+   "冻结招聘(常靠自然减员)",
+   ""
+  ],
+  [
+   "Hobson's choice",
+   "别无选择的\"选择\";要么接受要么拉倒",
+   ""
+  ],
+  [
+   "more than one way to skin a cat",
+   "达到目的不止一种办法",
+   ""
+  ]
+ ]
+}

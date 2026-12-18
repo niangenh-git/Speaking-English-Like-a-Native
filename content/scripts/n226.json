@@ -1,0 +1,310 @@
+{
+ "id": "n226",
+ "level": 2,
+ "topic": "T13",
+ "subtopic": "13.2",
+ "format": "conv",
+ "title": "At Perfect Match, a Dating Agency",
+ "zh": "在完美伴侣婚介所",
+ "names": [
+  "Agent",
+  "Man",
+  "Woman"
+ ],
+ "about": "A man comes to a matchmaking agency to find a partner and describes what he wants. At nearly the same time, a woman comes in looking for someone, too. The agent introduces them, and both are shocked to see each other. Then they realize they really are perfect for each other.",
+ "tip": "Play once with English hidden. Then role-play in pairs and swap roles.",
+ "lines": [
+  [
+   0,
+   "Good morning. Can I help you?",
+   "早上好。有什么可以帮您的吗？"
+  ],
+  [
+   1,
+   "Hi, yes. I'm looking for my perfect match. I've had it with dating apps, to be honest.",
+   "你好，是的。我想找到我的完美伴侣。说实话，我已经受够了约会软件。"
+  ],
+  [
+   0,
+   "You're not the first person to tell me that! Okay, could you just answer a few questions?",
+   "你不是第一个这么说的人！好的，您能回答几个问题吗？"
+  ],
+  [
+   1,
+   "Of course!",
+   "当然！"
+  ],
+  [
+   0,
+   "First of all, what age range are you looking for?",
+   "首先，您想找多大年龄段的？"
+  ],
+  [
+   1,
+   "Um, thirty-five, give or take. Not over forty, anyway.",
+   "嗯，三十五岁左右吧。反正不要超过四十。"
+  ],
+  [
+   0,
+   "Okay. And what about build?",
+   "好的。那身材呢？"
+  ],
+  [
+   1,
+   "What do you mean?",
+   "什么意思？"
+  ],
+  [
+   0,
+   "Well, would you like someone very slim, or someone a bit more curvy?",
+   "就是说，您想找很苗条的，还是稍微丰满一点的？"
+  ],
+  [
+   1,
+   "Ah, I see what you mean. I'm not that fussy, actually.",
+   "啊，我明白了。其实我没那么挑剔。"
+  ],
+  [
+   0,
+   "And height?",
+   "身高呢？"
+  ],
+  [
+   1,
+   "Hmm, not too tall.",
+   "嗯，不要太高。"
+  ],
+  [
+   0,
+   "So, medium height?",
+   "那就是中等身高？"
+  ],
+  [
+   1,
+   "Yeah, and long hair.",
+   "对，还要长头发。"
+  ],
+  [
+   0,
+   "Any particular color?",
+   "有特别要求颜色吗？"
+  ],
+  [
+   1,
+   "Nope. As long as it's long, I don't care what color it is.",
+   "没有。只要是长发就行，什么颜色我不在乎。"
+  ],
+  [
+   0,
+   "Great. Anything else at all?",
+   "好的。还有别的要求吗？"
+  ],
+  [
+   1,
+   "Well, obviously, I'd like someone good-looking.",
+   "嗯，那当然，我希望对方长得好看。"
+  ],
+  [
+   0,
+   "We'll see what we can do. Could you fill out this form in the next room? I'll come and get you in a bit. (The woman walks in.)",
+   "我们看看能怎么办。您能到隔壁房间填一下这张表吗？我过一会儿去叫您。（女士走进来。）"
+  ],
+  [
+   2,
+   "Hi. Is this Perfect Match?",
+   "你好。这里是完美伴侣婚介所吗？"
+  ],
+  [
+   0,
+   "That's right.",
+   "没错。"
+  ],
+  [
+   2,
+   "I'm interested in meeting someone new. I'm honestly sick of swiping.",
+   "我想认识新的人。说真的，我已经滑够了。"
+  ],
+  [
+   0,
+   "Well, you've definitely come to the right place. What kind of person are you looking for?",
+   "嗯，您绝对来对地方了。您想找什么样的人？"
+  ],
+  [
+   2,
+   "Oh, someone tall, dark and handsome.",
+   "哦，高个子、黑头发、英俊的。"
+  ],
+  [
+   0,
+   "I see. And what age?",
+   "明白了。年龄呢？"
+  ],
+  [
+   2,
+   "Uh, late thirties, I guess.",
+   "呃，大概三十七八岁吧。"
+  ],
+  [
+   0,
+   "Well, I might have just the person for you. Do you mind if I ask how old you are?",
+   "嗯，我也许正好有合适的人选。方便问一下您多大了吗？"
+  ],
+  [
+   2,
+   "Thirty-six.",
+   "三十六岁。"
+  ],
+  [
+   0,
+   "Perfect. Could you wait here a second? (The woman looks puzzled. The agent goes to fetch the man.)",
+   "太好了。您能在这儿稍等一下吗？（女士一脸困惑。中介去把男士带来。）"
+  ],
+  [
+   0,
+   "This doesn't usually happen this fast, but I think I've found just the right person for you.",
+   "这么快的情况不常有，不过我想我给您找到了最合适的人。"
+  ],
+  [
+   1,
+   "Oh, no!",
+   "哦，不会吧！"
+  ],
+  [
+   2,
+   "Not you!",
+   "怎么是你！"
+  ],
+  [
+   1,
+   "What are you doing here?",
+   "你在这儿干什么？"
+  ],
+  [
+   2,
+   "I think I should be asking you that.",
+   "我觉得该我问你才对。"
+  ],
+  [
+   1,
+   "Well, I just wanted to... (The agent cuts in.)",
+   "嗯，我只是想……（中介插话。）"
+  ],
+  [
+   0,
+   "Sorry, but what's going on here?",
+   "不好意思，这是怎么回事？"
+  ],
+  [
+   2,
+   "That's my husband.",
+   "那是我丈夫。"
+  ],
+  [
+   1,
+   "And that's my wife.",
+   "那是我妻子。"
+  ],
+  [
+   0,
+   "Husband and wife? Is this some kind of joke? Well, you two are made for each other, from what you've both told me. (Pause.)",
+   "夫妻？这是开玩笑吧？嗯，从你们两位告诉我的情况来看，你们俩简直是天生一对。（停顿。）"
+  ],
+  [
+   1,
+   "Mm. Yeah... I see what you mean.",
+   "嗯。是啊……我明白您的意思了。"
+  ],
+  [
+   2,
+   "I guess it's true. You're exactly what I'm looking for.",
+   "我想这是真的。你正是我要找的人。"
+  ],
+  [
+   1,
+   "Oh, honey. I give you my word, I'll never let you go again. Why did we ever split up?",
+   "哦，亲爱的。我向你保证，再也不会放你走了。我们当初为什么要分手？"
+  ],
+  [
+   2,
+   "I don't know, but it's not too late, is it?",
+   "我不知道，不过现在也不晚，对吧？"
+  ],
+  [
+   1,
+   "No. (They hug.)",
+   "对。（他们拥抱。）"
+  ],
+  [
+   0,
+   "Ahem. Excuse me? (Both: Sorry?) That'll be twenty-five pounds, please!",
+   "咳咳，打扰一下？（两人：什么？）一共二十五英镑，谢谢！"
+  ]
+ ],
+ "pts": [
+  [
+   "I’ve had it with",
+   "我受够了"
+  ],
+  [
+   "give or take",
+   "大概、上下"
+  ],
+  [
+   "made for each other",
+   "天生一对"
+  ]
+ ],
+ "source": {
+  "no": 226,
+  "file": "oral-ltt-9.doc",
+  "author": "（未注明）",
+  "keywords": [
+   "oral English",
+   "conversation",
+   "dating agency",
+   "partner"
+  ]
+ },
+ "zh_status": "approved",
+ "keys": [
+  [
+   "I’ve had it with",
+   "我受够了"
+  ],
+  [
+   "give or take",
+   "大概、上下"
+  ],
+  [
+   "come to the right place",
+   "来对地方了"
+  ],
+  [
+   "tall, dark and handsome",
+   "高大、黑发、英俊"
+  ],
+  [
+   "made for each other",
+   "天生一对"
+  ],
+  [
+   "split up",
+   "分手"
+  ],
+  [
+   "fill out",
+   "填写"
+  ],
+  [
+   "in a bit",
+   "过一会儿"
+  ]
+ ],
+ "qa_flags": [
+  "rewritten",
+  "woven-528"
+ ],
+ "src528": [
+  136
+ ]
+}

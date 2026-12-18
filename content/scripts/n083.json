@@ -1,0 +1,221 @@
+{
+ "id": "n083",
+ "level": 2,
+ "topic": "T05",
+ "subtopic": "5.1",
+ "format": "conv",
+ "title": "Showing around the house",
+ "zh": "带人参观房子",
+ "names": [
+  "Estate Agent",
+  "Mrs. Hunt"
+ ],
+ "about": "An estate agent is showing Mrs. Hunt around the house she wants to buy: hall, bedrooms, kitchen, garden, bathroom, etc. On the whole, Mrs. Hunt is satisfied with the house except for the central heating, wallpaper and the stairs.",
+ "tip": "Play once with English hidden. Then role-play in pairs and swap roles.",
+ "lines": [
+  [
+   0,
+   "Well, here we are, Mrs. Hunt. If I can just find the key, we can go inside. There we are. Nice little entrance hall, with plenty of room for coats.",
+   "好了，到了，亨特太太。如果我能找到钥匙，我们就可以进去了。好了。漂亮的小门厅，有足够的地方挂外套。"
+  ],
+  [
+   1,
+   "Mm, this is a nice, big room.",
+   "嗯，这个房间很不错，很大。"
+  ],
+  [
+   0,
+   "Yes, lovely big windows. Very light and airy.",
+   "是的，漂亮的大窗户。非常明亮通风。"
+  ],
+  [
+   1,
+   "No central heating?",
+   "没有集中供暖？"
+  ],
+  [
+   0,
+   "No, not at this price. Mind you, lots of people like a real fire in a room like this.",
+   "没有，这个价钱没有。不过，很多人喜欢在这样的房间里生真火。"
+  ],
+  [
+   1,
+   "Makes a lot of dust though, a real fire.",
+   "真火会有很多灰尘。"
+  ],
+  [
+   0,
+   "Well, it would be very easy to install central heating. It’s an east-facing room, too. Gets all the morning sun. And through here is another big room. This one faces west, so you’ve always got a big window facing the sun.",
+   "嗯，装集中供暖很容易。这个房间还朝东。能照到整个上午的阳光。从这里过去是另一个大房间。这个朝西，所以你总有一扇大窗户对着太阳。"
+  ],
+  [
+   1,
+   "Hmm. It’s awfully dark in here at the moment. I don’t like that wallpaper",
+   "嗯。这里现在暗得很。我不喜欢那墙纸。"
+  ],
+  [
+   0,
+   "Well, you can always paint over it. Though it would be a pity, I think.",
+   "嗯，你总可以在上面刷漆。不过我觉得那会很可惜。"
+  ],
+  [
+   1,
+   "What’s through here?",
+   "这边通向哪里？"
+  ],
+  [
+   0,
+   "This brings us back into the hall, and opposite is the kitchen.",
+   "这边回到门厅，对面是厨房。"
+  ],
+  [
+   1,
+   "Mm...the kitchen’s not bad.",
+   "嗯……厨房还不错。"
+  ],
+  [
+   0,
+   "Built-in cupboards, plenty of outlets, a modern sink unit, nice big windows, and it looks onto the garden.",
+   "有嵌入式橱柜、很多电源插座、现代化的水槽、漂亮的大窗户，还朝着花园。"
+  ],
+  [
+   1,
+   "Not much of a garden, is it? All lawn like that. I like a few flowers myself",
+   "花园不怎么样，是吧？全是草坪。我自己喜欢有些花。"
+  ],
+  [
+   0,
+   "Keen on gardening, are you?",
+   "你喜欢园艺，是吗？"
+  ],
+  [
+   1,
+   "Well, my husband used to be, but he’s got a bad leg now, so he can’t walk about much or do things like he used to.",
+   "嗯，我丈夫以前喜欢，但他现在腿不好，不能到处走动，也不能做以前那样的事了。"
+  ],
+  [
+   0,
+   "Well, you don’t want a garden which needs a lot of digging, then. A couple of climbing roses up that wall and you’d have no end of color.",
+   "嗯，那你们就不想要需要大量挖土的花园了。那面墙上种几株攀缘玫瑰，你就会有数不尽的色彩。"
+  ],
+  [
+   1,
+   "Not bad at all. I quite like the kitchen. What’s in here? Ah, the dining-room.",
+   "一点都不差。我挺喜欢这个厨房。这里面是什么？啊，餐厅。"
+  ],
+  [
+   0,
+   "Very handy right next door to the kitchen. A bit smaller than the other two reception rooms, but a nice room. And right next to the bus stop.",
+   "紧挨着厨房，非常方便。比另外两个客厅小一点，但是个不错的房间。而且就在公共汽车站旁边。"
+  ],
+  [
+   1,
+   "Hmm. Awfully noisy though, isn’t it?",
+   "嗯。不过太吵了，不是吗？"
+  ],
+  [
+   0,
+   "If you lived here, you’d hardly notice it. And it’s so convenient for everything: buses, shops, doctor Very important if your husband can’t get about. If you put in double glazing you’d hardly notice the noise. Shall we take a look upstairs?",
+   "如果你住在这里，几乎不会注意到。而且对什么都非常方便：公共汽车、商店、医生。如果你丈夫不能出行的话，这非常重要。如果你装上双层玻璃，你几乎不会注意到噪音。我们去楼上看看好吗？"
+  ],
+  [
+   1,
+   "Yes, all right. Lead the way. My word, these are steep stairs. I don't think my husband could manage these. We'd have to fit a stair lift.",
+   "好的，行。带路吧。天哪，这楼梯好陡。我想我丈夫上不来。我们得装一部楼梯升降椅。"
+  ],
+  [
+   0,
+   "Perhaps he could have a bedroom downstairs, if you liked the house? There are plenty of rooms.",
+   "如果您喜欢这房子，也许他可以住楼下的卧室？有很多房间。"
+  ],
+  [
+   1,
+   "The bathroom’s up here though, isn’t it? Now, that's impressive. I do like that All the dark-blue tiles, and the blue bath and everything. And the thick, white carpet. That does go with the house, doesn’t it?",
+   "不过浴室在楼上，是吗？嗯，这个真让人印象深刻。我真喜欢这里。深蓝色的瓷砖、蓝色的浴缸，还有一切。还有厚厚的白地毯。它是随房子一起的吧？"
+  ],
+  [
+   0,
+   "Yes, Mrs. Hunt. All the carpets and curtains are included.",
+   "是的，亨特太太。所有的地毯和窗帘都包括在内。"
+  ],
+  [
+   1,
+   "Because otherwise it's going to be out of our price range. We can only really afford $560,000 altogether. It's so expensive to move these days.",
+   "因为否则就超出我们的价格范围了。我们总共只能负担五十六万美元。现在搬家太贵了。"
+  ],
+  [
+   0,
+   "That's fair for this area, Mrs. Hunt, though you can always bargain for a better price. I'll talk to the owners this afternoon, I give you my word.",
+   "对这一带来说算公道，亨特太太，不过您总可以讨价还价争取更低的价格。我今天下午就去和业主谈，我向您保证。"
+  ]
+ ],
+ "pts": [
+  [
+   "Mind you",
+   "不过话说回来"
+  ],
+  [
+   "out of our price range",
+   "超出我们的价位"
+  ],
+  [
+   "Well, here we are.",
+   "好了，到了。"
+  ]
+ ],
+ "source": {
+  "no": 83,
+  "file": "oral-pls-02.doc",
+  "author": "何福胜",
+  "keywords": [
+   "speaking",
+   "dialogue",
+   "estate agent",
+   "house",
+   "rent"
+  ]
+ },
+ "zh_status": "approved",
+ "keys": [
+  [
+   "Well, here we are.",
+   "好了，到了。"
+  ],
+  [
+   "light and airy",
+   "明亮通风"
+  ],
+  [
+   "Mind you",
+   "不过话说回来"
+  ],
+  [
+   "you can always paint over it",
+   "你总可以把它重新粉刷"
+  ],
+  [
+   "Not much of a garden",
+   "算不上什么花园"
+  ],
+  [
+   "Keen on gardening",
+   "热衷园艺"
+  ],
+  [
+   "out of our price range",
+   "超出我们的价位"
+  ],
+  [
+   "bargain for a better price",
+   "讨价还价争取更低的价格"
+  ]
+ ],
+ "qa_flags": [
+  "dated-modernized",
+  "woven-528"
+ ],
+ "src528": [
+  481,
+  136
+ ]
+}

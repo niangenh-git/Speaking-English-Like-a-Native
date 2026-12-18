@@ -1,0 +1,148 @@
+{
+ "id": "n154",
+ "level": 2,
+ "topic": "T09",
+ "subtopic": "9.2",
+ "format": "conv",
+ "title": "Comparing American Educational System with the English One",
+ "zh": "美国与英国教育制度比较",
+ "names": [
+  "John James",
+  "Peter Davies"
+ ],
+ "about": "John James and Peter Davies compare the American and English education systems. John thinks the American one is better because its wider range of subjects makes students more flexible when they have to adapt.",
+ "tip": "Play once with English hidden. Then role-play in pairs and swap roles.",
+ "lines": [
+  [
+   0,
+   "... I think the American system is much better.",
+   "……我认为美国的制度要好得多。"
+  ],
+  [
+   1,
+   "Hmm. In what way?",
+   "嗯。在哪方面？"
+  ],
+  [
+   0,
+   "Well, for your first degree you've got to study a fairly wide range of subjects, and you can choose them yourself, within certain limits.",
+   "嗯，你读第一个学位时要学相当广泛的科目，而且在一定限度内可以自己选择。"
+  ],
+  [
+   1,
+   "I follow you, but doesn't that mean that American students with a first degree don't have the depth of knowledge they should have?",
+   "我明白你的意思，不过这难道不意味着，拿到第一个学位的美国学生缺乏应有的知识深度吗？"
+  ],
+  [
+   0,
+   "Should have for what?",
+   "应有？为了什么应有？"
+  ],
+  [
+   1,
+   "Well, they often aren't accepted for postgraduate work in England with just a first degree.",
+   "嗯，他们只有第一个学位，常常无法被英国的研究生课程录取。"
+  ],
+  [
+   0,
+   "Maybe not, but I don't really think that's important. They come out with a pretty good general knowledge across a wide area. After all, when you think about a lot of the stuff English students have to study, what good is it to them afterwards? Frankly, the majority of British students never use 90 percent of what they studied at university.",
+   "也许不是，但我觉得这并不重要。他们毕业时在广泛领域有相当不错的通识。毕竟，想想英国学生要学的那么多东西，之后对他们有什么用？坦白说，大多数英国学生从来没用过大学里学的百分之九十的内容。"
+  ],
+  [
+   1,
+   "That may be true of some arts subjects, but what about the sciences?",
+   "有些文科科目可能是这样，但理科呢？"
+  ],
+  [
+   0,
+   "Even there, a lot of what they do at university is so academic and abstruse that they'll never be able to put it to any practical use. I'm sure they'd benefit far more from on-the-job experience. And if they've had a broader course of study, they've got two advantages.",
+   "即便是理科，他们在大学里学的很多东西也过于学术和艰深，永远派不上实际用场。我相信他们从工作中积累的经验会受益多得多。而且如果他们学的范围更广，就有两个优势。"
+  ],
+  [
+   1,
+   "Mm. How do you mean?",
+   "嗯。你是什么意思？"
+  ],
+  [
+   0,
+   "First of all, they will have a better understanding of the world in general, so they will be more flexible in their jobs, and then if things do go wrong they will be able to switch jobs easily.",
+   "首先，他们对世界总体上有更好的理解，所以在工作中会更灵活，如果事情真的不顺，他们也能轻松换工作。"
+  ],
+  [
+   1,
+   "Maybe, but I think you're still underestimating the amount of pure learning that you need these days, particularly in technical and scientific areas. I mean even at school these days, children have to learn far more things than we did when we were at school.",
+   "也许吧，但我认为你仍然低估了如今所需要的纯粹学习量，尤其是在技术和科学领域。我是说，现在就连在学校，孩子们要学的东西也比我们当年多得多。"
+  ],
+  [
+   0,
+   "All the more reason not to concentrate on so few things at such an early age. Things are changing so rapidly these days that we have to change with them. It’s a dog-eat-dog world out there. When we were younger, there was a pretty good chance we'd be able to stay in the profession we'd chosen until we retired. But now people have got to be ready to change jobs and learn new skills as technology moves ahead. Take the office, for example. How many offices still work the way they did twenty years ago?",
+   "这更是理由，不该这么早就把精力集中在这么少的几样东西上。如今事物变化这么快，我们必须跟着变。这是个弱肉强食的社会。我们年轻的时候，很有可能一直干自己选的那一行直到退休。但现在人们必须做好换工作、学习新技能的准备，因为技术在不断进步。就拿办公室来说吧，现在还有多少办公室像二十年前那样运作？"
+  ]
+ ],
+ "pts": [
+  [
+   "a dog-eat-dog world",
+   "弱肉强食的社会"
+  ],
+  [
+   "what good is it",
+   "有什么用"
+  ],
+  [
+   "put it to any practical use",
+   "派上实际用场"
+  ]
+ ],
+ "source": {
+  "no": 154,
+  "file": "syz59.doc",
+  "author": "（未注明）",
+  "keywords": [
+   "oral English",
+   "dialogue",
+   "education system",
+   "education， learning， career"
+  ]
+ },
+ "zh_status": "approved",
+ "keys": [
+  [
+   "what good is it",
+   "有什么用"
+  ],
+  [
+   "put it to any practical use",
+   "派上实际用场"
+  ],
+  [
+   "on-the-job experience",
+   "工作中积累的经验"
+  ],
+  [
+   "All the more reason",
+   "这更是理由"
+  ],
+  [
+   "go wrong",
+   "出问题"
+  ],
+  [
+   "within certain limits",
+   "在一定限度内"
+  ],
+  [
+   "a pretty good chance",
+   "很有可能"
+  ],
+  [
+   "a dog-eat-dog world",
+   "弱肉强食的社会"
+  ]
+ ],
+ "src528": [
+  419
+ ],
+ "qa_flags": [
+  "woven-528"
+ ]
+}

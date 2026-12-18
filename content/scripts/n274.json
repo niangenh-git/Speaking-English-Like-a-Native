@@ -1,0 +1,108 @@
+{
+ "id": "n274",
+ "level": 3,
+ "topic": "A08",
+ "subtopic": "A8.1",
+ "format": "speech",
+ "title": "A Speech to Nominate a Candidate",
+ "zh": "提名候选人的演讲",
+ "names": [
+  "Speaker"
+ ],
+ "about": "This is a speech to nominate a candidate. It lists the responsibilities the office bears and introduces the candidate’s qualities which have made him the right choice for the office.",
+ "tip": "Read aloud once, then have learners repeat it sentence by sentence. Discuss the occasion and the audience.",
+ "lines": [
+  [
+   0,
+   "I am very proud to place in nomination for president of our alumni association the name of one of our most active members, Mr. Andrew Aloisi. We all know the demanding responsibilities that this office bears… leadership qualities, the talent to select chairmen of important committees, the ability to look ahead, the gift to motivate and certainly the love of his alma mater.",
+   "我非常自豪地提名我们最活跃的成员之一安德鲁·阿洛伊西先生，出任我们校友会会长。我们都知道这个职位要承担的繁重职责……领导素质，挑选重要委员会主席的才能，高瞻远瞩的能力，激励他人的天赋，当然还有对母校的热爱。"
+  ],
+  [
+   0,
+   "Mr. Aloisi possesses all these attributes and more. During the last few years he has “answered the call” many times from this organization, and with distinction. As chairman of the membership committee, he was responsible for significantly increasing our active rolls. As program director, he brought many new and interesting events to this organization.",
+   "阿洛伊西先生具备所有这些品质，甚至更多。过去几年里，他多次“应召而来”，为这个组织服务，并且表现出色。作为会员委员会主席，他使我们的活跃会员名册大幅增加。作为活动主管，他为这个组织带来了许多新鲜有趣的活动。"
+  ],
+  [
+   0,
+   "Last year he was chairman of the Fund Raising Committee, and our coffers were swelled by the most successful year enjoyed by our association. He has also served with credit on our travel committee. Mr. Aloisi is a successful businessman and, at the request of this association, has generously made himself available many, many times to talk and meet with recent graduates and help them in launching their careers.",
+   "去年他担任筹款委员会主席，我们的金库因我们协会有史以来最成功的一年而充盈。他还在我们的旅行委员会里出色地服务过。阿洛伊西先生是一位成功的商人，应本协会的要求，他慷慨地多次抽出时间与应届毕业生交谈会面，帮助他们开启职业生涯。"
+  ],
+  [
+   0,
+   "He is an executive with understanding and compassion and that special talent of being able to get things done. Those of us who have had the good fortune of working with Andrew know only too well his executive ability and devotion to his duties. This coming year we will be celebrating our 100th anniversary.",
+   "他是一位富有理解和同情心的管理者，并且具有把事情办成的特殊才能。我们当中有幸与安德鲁共事的人，对他的管理能力和对职责的奉献再清楚不过了。来年我们将庆祝建校一百周年。"
+  ],
+  [
+   0,
+   "It is a special occasion that promises to attract renowned educators and political leaders from all parts of the world. This special time warrants special leadership, and in Andrew we have the right man for the job. With that in mind I take great pleasure in placing in nomination for the office of president of our alumni association… Mr. Andrew Aloisi.",
+   "这是一个特殊的场合，预计会吸引来自世界各地的著名教育家和政界领袖。这个特殊的时刻需要特殊的领导，而安德鲁正是适合这份工作的人。带着这样的想法，我非常高兴地提名安德鲁·阿洛伊西先生出任我们校友会会长。"
+  ]
+ ],
+ "pts": [
+  [
+   "place in nomination",
+   "提名（某人）",
+   ""
+  ],
+  [
+   "answer the call",
+   "应召而来；响应号召",
+   ""
+  ],
+  [
+   "with distinction",
+   "成绩优异；出色地",
+   ""
+  ],
+  [
+   "Uneasy lies the head that wears a crown.",
+   "戴王冠者难安枕（位高责重）",
+   "William Shakespeare"
+  ]
+ ],
+ "source": {
+  "no": 274,
+  "file": "nominacad.doc",
+  "author": "Albert J. Vasile & Harold K. Mintz",
+  "keywords": [
+   "speeches on special occasions",
+   "speech",
+   "nominate a candidate"
+  ]
+ },
+ "zh_status": "approved",
+ "keys": [
+  [
+   "place in nomination",
+   "提名（某人）",
+   ""
+  ],
+  [
+   "answer the call",
+   "应召而来；响应号召",
+   ""
+  ],
+  [
+   "with distinction",
+   "成绩优异；出色地",
+   ""
+  ],
+  [
+   "swell the coffers",
+   "充实金库；增加资金",
+   ""
+  ],
+  [
+   "the right man for the job",
+   "适合这份工作的人",
+   ""
+  ],
+  [
+   "Uneasy lies the head that wears a crown.",
+   "戴王冠者难安枕（位高责重）",
+   "William Shakespeare"
+  ]
+ ],
+ "voice": "m",
+ "para": true
+}

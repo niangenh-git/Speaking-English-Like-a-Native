@@ -1,0 +1,176 @@
+{
+ "id": "n117",
+ "level": 1,
+ "topic": "T07",
+ "subtopic": "7.1",
+ "format": "conv",
+ "title": "A Job Interview",
+ "zh": "求职面试",
+ "names": [
+  "A",
+  "B"
+ ],
+ "about": "A job interview between an interviewer at a company and a young woman who has applied for a position there. She is asked about her education and work experience.",
+ "tip": "Play once with English hidden. Then role-play in pairs and swap roles.",
+ "lines": [
+  [
+   0,
+   "I wonder if you'd mind telling me your full name, Ms. Norcross?",
+   "诺克罗斯女士，请问您能告诉我您的全名吗？"
+  ],
+  [
+   1,
+   "Helen Ann Norcross.",
+   "海伦·安·诺克罗斯。"
+  ],
+  [
+   0,
+   "How do you spell Norcross?",
+   "Norcross怎么拼？"
+  ],
+  [
+   1,
+   "N-O-R-C-R-O-S-S.",
+   "N-O-R-C-R-O-S-S，就这样拼。"
+  ],
+  [
+   0,
+   "Thanks. Now, let me see. Um, I won't take much time. You were an English major, weren't you?",
+   "谢谢。那么，我想想。嗯，我不会占用太多时间。你是英语专业的，对吗？"
+  ],
+  [
+   1,
+   "Yes, that's right. I graduated from San Francisco State University.",
+   "是的，没错。我毕业于旧金山州立大学。"
+  ],
+  [
+   0,
+   "And when was that?",
+   "那是什么时候？"
+  ],
+  [
+   1,
+   "Uh, in 2022.",
+   "呃，2022年。"
+  ],
+  [
+   0,
+   "So you've been out of school for about four years.",
+   "那您毕业大约四年了。"
+  ],
+  [
+   1,
+   "Right.",
+   "对。"
+  ],
+  [
+   0,
+   "And could you tell me what kind of office experience you’ve had?",
+   "您能告诉我您有过什么样的办公室工作经验吗？"
+  ],
+  [
+   1,
+   "Well, I'm working for an airline right now, in their San Francisco office.",
+   "嗯，我现在在一家航空公司的旧金山办事处工作。"
+  ],
+  [
+   0,
+   "And what do you do there exactly?",
+   "您在那儿具体做什么？"
+  ],
+  [
+   1,
+   "I'm in sales. I handle ticket bookings and customer calls. Some days it's a madhouse. I'm up to my ears in work.",
+   "我做销售。我负责处理订票和客户来电。有些日子这里乱成一团。我忙得不可开交。"
+  ],
+  [
+   0,
+   "I see. And how long have you been with them?",
+   "明白了。您在那里工作多久了？"
+  ],
+  [
+   1,
+   "For three years.",
+   "三年。"
+  ],
+  [
+   0,
+   "And would you mind telling me your current salary?",
+   "您介意告诉我目前的薪水吗？"
+  ],
+  [
+   1,
+   "I'm making about $4,500 a month right now.",
+   "我现在每月大约挣4,500美元。"
+  ],
+  [
+   0,
+   "Four-five. Mm-hmm. Okay. Well, you've seen the job description for the position, right?",
+   "四千五。嗯哼。好的。那么，您看过这个职位的职责说明了，对吧？"
+  ]
+ ],
+ "pts": [
+  [
+   "English major",
+   "英语专业学生"
+  ],
+  [
+   "graduated from",
+   "毕业于"
+  ],
+  [
+   "I'm making about",
+   "我大约挣"
+  ],
+  [
+   "job description",
+   "职位描述"
+  ]
+ ],
+ "source": {
+  "no": 117,
+  "file": "jobinterv.doc",
+  "author": "严诚忠、朱妙南 编",
+  "keywords": [
+   "asking for and giving information",
+   "dialogue",
+   "job interview"
+  ]
+ },
+ "zh_status": "approved",
+ "keys": [
+  [
+   "I wonder if you'd mind telling me",
+   "不知您能否告诉我"
+  ],
+  [
+   "English major",
+   "英语专业学生"
+  ],
+  [
+   "graduated from",
+   "毕业于"
+  ],
+  [
+   "would you mind telling me",
+   "你能否告诉我"
+  ],
+  [
+   "I'm making about",
+   "我大约挣"
+  ],
+  [
+   "job description",
+   "职位描述"
+  ]
+ ],
+ "qa_flags": [
+  "dated-modernized",
+  "woven-528"
+ ],
+ "src528": [
+  98,
+  268,
+  94
+ ]
+}

@@ -1,0 +1,148 @@
+{
+ "id": "L1-17.2-5",
+ "level": 1,
+ "topic": "T17",
+ "subtopic": "17.2",
+ "format": "conv",
+ "title": "My First Day at Work",
+ "zh": "我上班的第一天",
+ "names": [
+  "Ana",
+  "Kyle"
+ ],
+ "about": "Ana tells her friend Kyle about her first day at a new job.",
+ "tip": "Practice saying \"I was nervous\" and \"I felt happy\" with other feelings. Use short sentences to tell your own story.",
+ "lines": [
+  [
+   0,
+   "Kyle, I started my new job today!",
+   "Kyle,我今天开始新工作了!"
+  ],
+  [
+   1,
+   "Congratulations! How was it?",
+   "恭喜!怎么样?"
+  ],
+  [
+   0,
+   "Good, but I was very nervous at first.",
+   "不错,但一开始我很紧张。"
+  ],
+  [
+   1,
+   "Everybody is nervous on the first day. It happens to everyone.",
+   "第一天大家都紧张。每个人都会这样。"
+  ],
+  [
+   0,
+   "Well, I got lost in the building. I walked into the wrong office.",
+   "嗯，我在大楼里迷路了。我走错了办公室。"
+  ],
+  [
+   1,
+   "Oh no. What did the people say?",
+   "哎呀。那里的人说什么了?"
+  ],
+  [
+   0,
+   "They laughed and said, \"Welcome! You're on the wrong floor.\"",
+   "他们笑着说:\"欢迎!你走错楼层了。\""
+  ],
+  [
+   1,
+   "Hmm. That's kind of nice, actually.",
+   "嗯。其实还挺友好的。"
+  ],
+  [
+   0,
+   "Yes. Then my boss showed me my desk.",
+   "是的。然后我的老板带我看了我的办公桌。"
+  ],
+  [
+   1,
+   "Did you meet your team?",
+   "你见到你的团队了吗?"
+  ],
+  [
+   0,
+   "I did. At lunch, they asked me to join them.",
+   "见到了。午饭时,他们邀请我一起吃。"
+  ],
+  [
+   1,
+   "Great! They clearly like you, so give yourself some credit. It was a good day.",
+   "太好了！他们明显喜欢你，对自己有点信心吧。这一天很不错。"
+  ],
+  [
+   0,
+   "It was. I'm tired, but I'm happy.",
+   "是的。我很累,但很开心。"
+  ],
+  [
+   1,
+   "Go home and rest. Tomorrow will be easier.",
+   "回家休息吧。明天会轻松些。"
+  ],
+  [
+   0,
+   "I hope so. I'm still learning everyone's names. I'm trying hard. Thanks for listening, Kyle.",
+   "希望如此。我还在记大家的名字。我在努力。谢谢你听我说，凯尔。"
+  ]
+ ],
+ "pts": [
+  [
+   "got lost",
+   "迷路了"
+  ],
+  [
+   "Thanks for listening.",
+   "谢谢你听我说。"
+  ],
+  [
+   "Everybody is nervous on the first day.",
+   "第一天大家都紧张。"
+  ]
+ ],
+ "source": {
+  "no": null,
+  "file": "Claude AI original",
+  "author": "Claude AI",
+  "keywords": [
+   "first day",
+   "job",
+   "nervous",
+   "past tense"
+  ]
+ },
+ "zh_status": "approved",
+ "keys": [
+  [
+   "Everybody is nervous on the first day.",
+   "第一天大家都紧张。"
+  ],
+  [
+   "nervous at first",
+   "起初很紧张"
+  ],
+  [
+   "got lost",
+   "迷路了"
+  ],
+  [
+   "on the wrong floor",
+   "在错的楼层"
+  ],
+  [
+   "showed me my desk",
+   "带我看我的办公桌"
+  ],
+  [
+   "Thanks for listening.",
+   "谢谢你听我说。"
+  ]
+ ],
+ "src528": [],
+ "qa_flags": [
+  "woven-528"
+ ]
+}

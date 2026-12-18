@@ -1,0 +1,139 @@
+{
+ "id": "L3-A9.3-1",
+ "level": 3,
+ "topic": "A09",
+ "subtopic": "A9.3",
+ "format": "discuss",
+ "title": "Is the Office Obsolete?",
+ "zh": "办公室过时了吗？",
+ "names": [
+  "Coach Renee",
+  "Omar"
+ ],
+ "about": "In a speaking workshop, a coach gives Omar an unexpected topic, then adds a surprise constraint at the one-minute mark. Omar answers without notes.",
+ "tip": "Study Omar's scaffold: Observation, Tension, Stance, Implication. When the coach changes the rules, notice how he bridges with 'Let me turn that around.' Practice the bridge aloud.",
+ "lines": [
+  [
+   0,
+   "Okay, Omar, your topic, no preparation: 'The office is obsolete.' You have two minutes. Go.",
+   "好，Omar，你的题目，不做准备：“办公室已经过时了。”你有两分钟。开始。"
+  ],
+  [
+   1,
+   "Well, that's an interesting claim. Let me start with what I've actually observed. Since 2020, my own company went from five days in the office to two, and honestly, most of us were fine.",
+   "嗯，这是个有意思的说法。让我先从我实际观察到的说起。自从2020年以来，我们公司从每周五天在办公室减到两天，说实话，我们大多数人都适应得不错。"
+  ],
+  [
+   1,
+   "That raises a crucial distinction, though. Is the office obsolete as a place for individual tasks, or as a place for building relationships? Those are two very different questions.",
+   "不过，这引出了一个关键的区别。办公室作为完成个人任务的场所是否过时，还是作为建立关系的场所是否过时？这是两个截然不同的问题。"
+  ],
+  [
+   1,
+   "For focused solo work, I'd say, yes, mostly obsolete. A quiet kitchen table beats an open-plan floor with forty people on calls. But there's a tension here, because the things that don't show up on a calendar, like a quick question over coffee, tend to vanish when everyone's remote.",
+   "对于需要专注的个人工作，我会说，是的，基本上过时了。一张安静的餐桌胜过有四十个人在打电话的开放式办公区。但这里有一种张力，因为日程上看不到的东西，比如喝咖啡时的一个小问题，在人人远程时往往就消失了。"
+  ],
+  [
+   0,
+   "Sixty seconds. New constraint: finish by arguing as a manager of a brand-new junior employee.",
+   "一分钟到了。新的限制：用一位刚入职的初级员工的管理者的立场把话说完。"
+  ],
+  [
+   1,
+   "All right, let me turn that around. If I'm managing someone in their first month, my stance changes completely. A new hire learns by overhearing. They watch how a senior colleague handles a difficult call. You can't download that from a video meeting.",
+   "好的，让我把角度转一下。如果我管理的是一个入职第一个月的人，我的立场就完全改变了。新人是靠旁听来学习的。他们观察资深同事如何处理一通棘手的电话。这是没法从视频会议里下载的。"
+  ],
+  [
+   1,
+   "So my position is, the office isn't obsolete, but its purpose has changed. As Churchill said, we shape our buildings; thereafter they shape us. The office used to be where work happens. Now it should be where we teach, where we celebrate, and where we solve the messy problems together.",
+   "所以我的立场是，办公室没有过时，但它的目的变了。正如丘吉尔所说，我们塑造建筑，然后建筑塑造我们。办公室过去是工作发生的地方，现在应该是我们教学、庆祝，以及一起解决棘手问题的地方。"
+  ],
+  [
+   1,
+   "The implication is practical. Companies should stop measuring attendance and start designing the days people do come in. If I'm commuting forty minutes, give me a reason: a workshop, a mentor, a team lunch, not just a desk and a screen.",
+   "这个结论是很实际的。公司应该停止衡量出勤，而是开始设计员工到场的那些日子。如果我要通勤四十分钟，给我一个理由：一次工作坊，一位导师，一顿团队午餐，而不只是一张桌子和一块屏幕。"
+  ],
+  [
+   1,
+   "And for new hires specifically, I'd even say the office is more important now than before, precisely because everything else has gone remote. That's what I'd tell my own boss on Monday.",
+   "而且特别是对新员工来说，我甚至认为办公室现在比以前更重要，恰恰因为其他一切都转到远程了。这就是我周一会对我自己老板说的话。"
+  ],
+  [
+   0,
+   "Time. Good recovery on the switch. What helped you most?",
+   "时间到。切换时恢复得不错。什么对你帮助最大？"
+  ],
+  [
+   1,
+   "Honestly, having a frame. When you panic, you reach for the next sentence. When you have a structure, you just reach for the next step: what I saw, what's the tension, where I stand, and what follows.",
+   "老实说，是有一个框架。人慌了的时候，会去抓下一句话。有了结构，你只需要去抓下一步：我看到了什么，张力在哪里，我站在哪一边，以及由此会怎样。"
+  ],
+  [
+   0,
+   "Exactly. You had to think on your feet, and notice how you used the filler phrase to buy time without sounding lost. That's a skill, not a crutch.",
+   "没错。你得随机应变，而且你还注意到了，你用过渡语为自己争取时间，又不显得迷茫。这是一种技巧，而不是拐杖。"
+  ]
+ ],
+ "pts": [
+  [
+   "turn that around",
+   "换个角度来说、把这个反过来看",
+   ""
+  ],
+  [
+   "think on your feet",
+   "随机应变、临场反应",
+   ""
+  ],
+  [
+   "We shape our buildings; thereafter they shape us",
+   "我们塑造建筑,然后建筑塑造我们",
+   "Winston Churchill"
+  ]
+ ],
+ "source": {
+  "no": null,
+  "file": "Claude AI original",
+  "author": "Claude AI",
+  "keywords": [
+   "impromptu",
+   "structure",
+   "remote work",
+   "fillers",
+   "recovery"
+  ]
+ },
+ "zh_status": "approved",
+ "keys": [
+  [
+   "turn that around",
+   "换个角度来说、把这个反过来看",
+   ""
+  ],
+  [
+   "there's a tension here",
+   "这里存在矛盾/张力",
+   ""
+  ],
+  [
+   "raises a crucial distinction",
+   "引出一个关键区分",
+   ""
+  ],
+  [
+   "precisely because",
+   "正是因为",
+   ""
+  ],
+  [
+   "think on your feet",
+   "随机应变、临场反应",
+   ""
+  ],
+  [
+   "We shape our buildings; thereafter they shape us",
+   "我们塑造建筑,然后建筑塑造我们",
+   "Winston Churchill"
+  ]
+ ]
+}

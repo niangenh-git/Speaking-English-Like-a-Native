@@ -1,0 +1,150 @@
+{
+ "id": "L3-A17.1-3",
+ "level": 3,
+ "topic": "A17",
+ "subtopic": "A17.1",
+ "format": "discuss",
+ "title": "Pricing Carbon Across Borders",
+ "zh": "跨境碳定价",
+ "names": [
+  "Prof. Haddad",
+  "Chair Adeyemi",
+  "Dr. Kowalski",
+  "Ms. Chen"
+ ],
+ "about": "Prof. Haddad presents a paper on carbon border adjustments at an economics symposium, and she handles a two-part question and a vaguely worded objection.",
+ "tip": "Practice giving a numbered preview and a numbered recap. In the Q&A, answer multi-part questions with 'Taking your first point...' and 'On your second point...'.",
+ "lines": [
+  [
+   1,
+   "Welcome back, everyone. Professor Layla Haddad will now present her paper on border carbon adjustments. Professor, the floor is yours.",
+   "欢迎回来，各位。莱拉·哈达德教授现在将介绍她关于边境碳调节的论文。教授，请。"
+  ],
+  [
+   0,
+   "Thank you, Chair. My talk has four sections. I will begin with a brief background, then describe our model, then present three findings, and finally discuss implications for developing economies.",
+   "谢谢主席。我的报告分为四个部分：先是简要背景，然后描述我们的模型，接着是三项发现，最后讨论对发展中经济体的影响。"
+  ],
+  [
+   0,
+   "Let me start with the background. A border carbon adjustment is a charge on imported goods, based on the emissions released when they were produced. The goal is to prevent companies from moving production to countries with weaker climate rules.",
+   "先说背景。边境碳调节是对进口商品征收的一种费用，依据的是商品生产过程中排放的温室气体。目的是防止企业把生产转移到气候规定较宽松的国家。"
+  ],
+  [
+   0,
+   "Moving on to the model. We simulate trade between twelve regions over twenty years, and we vary the carbon price from twenty to one hundred dollars per ton. Please note that these are simulations, not predictions.",
+   "接下来是模型。我们模拟了十二个地区二十年的贸易，并让碳价在每吨二十到一百美元之间变化。请注意，这些是模拟，不是预测。"
+  ],
+  [
+   0,
+   "Now I come to the findings. Finding one: emissions shifted abroad fall by about a third. Finding two: steel and cement exporters lose the most revenue. Finding three: the effect depends strongly on how fast exporters can clean up their factories.",
+   "现在谈发现。发现一：向海外转移的排放量下降约三分之一。发现二：钢铁和水泥出口国损失的收入最多。发现三：影响在很大程度上取决于出口国改造工厂、降低排放的速度。"
+  ],
+  [
+   0,
+   "To conclude, poorer exporters face a real cost, and policy design matters. If revenue is shared with those countries to support cleaner technology, the harm is much smaller, and, as President Kennedy said, a rising tide lifts all boats. Thank you. I welcome your questions.",
+   "最后，较贫穷的出口国面临实实在在的成本，政策设计很关键。如果把收入与这些国家分享，用于支持清洁技术，损害会小得多，正如肯尼迪总统所说，水涨船高，整体繁荣惠及众人。谢谢，欢迎提问。"
+  ],
+  [
+   2,
+   "Thank you, Professor. Marek Kowalski, Warsaw. I have a question in two parts. Which sectors did you include in the model? And is the carbon price you assumed realistic for the next decade?",
+   "谢谢教授。我是华沙的马雷克·科瓦尔斯基。我的问题分两部分。模型包含了哪些行业？还有，您假设的碳价对未来十年来说现实吗？"
+  ],
+  [
+   0,
+   "Thank you. Taking your first point, the model covers five sectors: steel, cement, aluminum, fertilizer, and electricity. On your second point, the range of twenty to one hundred dollars was chosen to cover current prices in Europe at the lower end and several published forecasts at the upper end.",
+   "谢谢。先说您的第一点：模型涵盖五个行业，即钢铁、水泥、铝、化肥和电力。关于第二点，二十到一百美元这一区间，下限对应欧洲目前的价格，上限对应若干已发表的预测。"
+  ],
+  [
+   3,
+   "Hello, I am Lin Chen, from Shanghai. Your conclusion, I think many colleagues in my country would find it a little, how to say, not so easy to accept. The assumptions, they seem to come from one point of view.",
+   "您好，我是上海的陈琳。您的结论，我想我国许多同行可能会觉得，怎么说呢，不那么容易接受。那些假设似乎出自单一的视角。"
+  ],
+  [
+   0,
+   "Thank you for raising this. If I understand you correctly, you are saying that our assumptions reflect the perspective of importing countries. Have I understood you?",
+   "谢谢您提出这一点。如果我理解得对，您是说我们的假设反映的是进口国的视角。我理解对了吗？"
+  ],
+  [
+   3,
+   "Yes. For example, the assumption about how quickly factories can be modernized.",
+   "对。比如关于工厂能多快完成现代化改造的假设。"
+  ],
+  [
+   0,
+   "That is a valid criticism. We used data from firms in only three exporting countries. I would welcome collaboration to test faster and slower scenarios with data from your region.",
+   "这个批评有道理。我们只用了三个出口国的企业数据。我欢迎合作，用贵地区的数据来检验更快和更慢的情景。"
+  ],
+  [
+   3,
+   "I would be glad to share our datasets. After all, what's good for the goose is good for the gander.",
+   "我很乐意分享我们的数据集。毕竟，对一方适用的规则，对另一方也应适用。"
+  ],
+  [
+   1,
+   "Excellent. That seems a good place to stop. Thank you, Professor Haddad.",
+   "太好了，这是个很好的收尾点。谢谢哈达德教授。"
+  ]
+ ],
+ "pts": [
+  [
+   "the floor is yours",
+   "现在请您发言",
+   ""
+  ],
+  [
+   "a valid criticism",
+   "有道理的批评",
+   ""
+  ],
+  [
+   "A rising tide lifts all boats.",
+   "水涨船高;整体繁荣惠及众人",
+   "John F. Kennedy"
+  ]
+ ],
+ "source": {
+  "no": null,
+  "file": "Claude AI original",
+  "author": "Claude AI",
+  "keywords": [
+   "border carbon",
+   "signposting",
+   "multi-part questions",
+   "economics"
+  ]
+ },
+ "zh_status": "approved",
+ "keys": [
+  [
+   "the floor is yours",
+   "现在请您发言",
+   ""
+  ],
+  [
+   "Taking your first point,...",
+   "就您的第一点而言……",
+   ""
+  ],
+  [
+   "a valid criticism",
+   "有道理的批评",
+   ""
+  ],
+  [
+   "That seems a good place to stop.",
+   "我们就在此打住吧",
+   ""
+  ],
+  [
+   "What's good for the goose is good for the gander.",
+   "对一方适用的规则,对另一方也应适用",
+   ""
+  ],
+  [
+   "A rising tide lifts all boats.",
+   "水涨船高;整体繁荣惠及众人",
+   "John F. Kennedy"
+  ]
+ ]
+}

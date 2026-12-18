@@ -1,0 +1,126 @@
+{
+ "id": "n026",
+ "level": 1,
+ "topic": "T01",
+ "subtopic": "1.6",
+ "format": "conv",
+ "title": "Girlfriend Leaving",
+ "zh": "女朋友要离开了",
+ "names": [
+  "Bill",
+  "Phil"
+ ],
+ "about": "Phil is telling Bill that his girlfriend may want to break up with him, so he’s upset. Bill tries to comfort Phil, saying Phil has a lot of good qualities and shouldn’t worry about finding a new girlfriend.",
+ "tip": "Play once with English hidden. Then role-play in pairs and swap roles.",
+ "lines": [
+  [
+   0,
+   "Hey Phil, why are you looking so depressed? What's wrong with you?",
+   "嘿，菲尔，你怎么这么沮丧？出什么事了？"
+  ],
+  [
+   1,
+   "Well, my girlfriend's been giving me the cold shoulder lately. She barely texts me back.",
+   "嗯，我女朋友最近对我很冷淡，几乎不回我消息。"
+  ],
+  [
+   0,
+   "Do you think that maybe she's trying to tell you something?",
+   "你觉得她是不是想暗示你什么？"
+  ],
+  [
+   1,
+   "Mm. Yeah, I'm afraid she wants to break up.",
+   "嗯，是啊，我怕她想分手。"
+  ],
+  [
+   0,
+   "Hmm, I see. Well, time will tell, Phil. Don't worry about it. There are lots of fish in the sea, you know.",
+   "嗯，我明白了。时间会证明一切的，菲尔。别担心。你知道，天涯何处无芳草。"
+  ],
+  [
+   1,
+   "I guess so, but I'm not very self-confident. Beggars can't be choosy, as I always say.",
+   "我想是吧，可我不太自信。我常说，乞丐没有挑选的余地。"
+  ],
+  [
+   0,
+   "Don't sell yourself short. You're young, bright, hard-working and you've got a lot going for you. Every dog has his day, and you'll find another girlfriend in no time.",
+   "别小看自己。你年轻、聪明、勤奋，优点多着呢。人人都有得意的时候，你很快就会找到新女朋友的。"
+  ],
+  [
+   1,
+   "Thanks, Bill. I feel a lot better now that I've talked to you.",
+   "谢谢你，比尔。跟你聊过之后我好多了。"
+  ],
+  [
+   0,
+   "Sure, anytime. I'm on your side. I'm always glad to lend a helping hand.",
+   "别客气，随时都行。我支持你。我一向乐于伸出援手。"
+  ]
+ ],
+ "pts": [
+  [
+   "giving me the cold shoulder",
+   "对我冷淡"
+  ],
+  [
+   "lots of fish in the sea",
+   "天涯何处无芳草"
+  ],
+  [
+   "Don't sell yourself short.",
+   "别小看自己。"
+  ],
+  [
+   "Every dog has his day.",
+   "人人都有得意的时候。"
+  ]
+ ],
+ "source": {
+  "no": 26,
+  "file": "girlfrien.doc",
+  "author": "齐伟钧 主编",
+  "keywords": [
+   "describing feelings",
+   "dialogue",
+   "depressed"
+  ]
+ },
+ "zh_status": "approved",
+ "keys": [
+  [
+   "giving me the cold shoulder",
+   "对我冷淡"
+  ],
+  [
+   "lots of fish in the sea",
+   "天涯何处无芳草"
+  ],
+  [
+   "you've got a lot going for you",
+   "你有很多优势"
+  ],
+  [
+   "Don't sell yourself short.",
+   "别小看自己。"
+  ],
+  [
+   "Every dog has his day.",
+   "人人都有得意的时候。"
+  ],
+  [
+   "Time will tell.",
+   "时间会证明一切。"
+  ]
+ ],
+ "src528": [
+  185,
+  300,
+  391,
+  82
+ ],
+ "qa_flags": [
+  "woven-528"
+ ]
+}

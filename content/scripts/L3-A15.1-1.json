@@ -1,0 +1,144 @@
+{
+ "id": "L3-A15.1-1",
+ "level": 3,
+ "topic": "A15",
+ "subtopic": "A15.1",
+ "format": "discuss",
+ "title": "Defending the Bike-Share Study",
+ "zh": "为共享单车研究答辩",
+ "names": [
+  "Priya Nair",
+  "Dr. Okafor",
+  "Dr. Lindqvist"
+ ],
+ "about": "Priya Nair is defending her master's thesis in urban planning on who actually uses a city's bike-share system. Dr. Okafor chairs the committee, and Dr. Lindqvist is the external reader.",
+ "tip": "Practice the pattern 'The gap I set out to address was...' and then answer each challenge in three steps: concede the fair point, explain your choice, state what the evidence still supports.",
+ "lines": [
+  [
+   0,
+   "Thank you, Dr. Okafor. My thesis asks a simple question: who is the city's bike-share system really serving? Existing studies count trips, but almost none ask which neighborhoods those trips come from.",
+   "谢谢您，Okafor 博士。我的论文提出一个简单的问题：这座城市的共享单车系统究竟在服务谁？现有研究统计骑行次数，但几乎没有人追问这些骑行来自哪些社区。"
+  ],
+  [
+   1,
+   "Thank you, Priya. That gap is clear. Let's start with method. Why did you rely on app data rather than a household survey?",
+   "谢谢你，Priya。这个研究空白很清楚。我们先谈方法。你为什么依靠应用数据，而不是家庭问卷调查？"
+  ],
+  [
+   0,
+   "Two reasons. First, the app data covers eighteen months and over two million trips, which a survey could never match. Second, a survey would have introduced self-report bias, since people tend to overstate how often they ride.",
+   "有两个原因。第一，应用数据涵盖十八个月、两百多万次骑行，问卷根本做不到。第二，问卷会带来自我报告偏差，因为人们往往会夸大自己骑车的频率。"
+  ],
+  [
+   2,
+   "I'd like to press on that. App users skew younger and wealthier, don't they? Doesn't that undermine your claim about equity?",
+   "我想就此追问。应用用户偏年轻、偏富裕，不是吗？这难道不会动摇你关于公平性的结论吗？"
+  ],
+  [
+   0,
+   "That's a fair challenge, and I want to be precise about it. You're right that the sample over-represents smartphone owners. However, the system requires the app to unlock a bike, so every trip in my data is, by definition, a trip taken.",
+   "这个质疑很公平，我想说得准确一些。您说得对，样本中智能手机用户占比偏高。不过，这个系统必须用应用才能解锁单车，所以我数据中的每一次骑行，按定义都是真实发生的骑行。"
+  ],
+  [
+   2,
+   "But the people who never download the app remain invisible.",
+   "但那些从不下载应用的人仍然是看不见的。"
+  ],
+  [
+   0,
+   "Exactly, and I flag that in Chapter Five. What I can claim is narrower: among those who can use the system, access varies sharply by neighborhood. What I cannot claim is anything about non-users.",
+   "没错，我在第五章已经指出了这一点。我能主张的范围更窄：在能够使用该系统的人当中，各社区的使用机会差异很大。至于非用户，我无法下任何结论。"
+  ],
+  [
+   1,
+   "I appreciate that distinction. Now, your key finding is that low-income neighborhoods have fewer docking stations. Could it be that the causation runs the other way? Perhaps stations were placed where demand already existed.",
+   "我欣赏这个区分。现在谈你的核心发现：低收入社区的停靠站更少。会不会是因果关系正好是反向的？也许站点是设在原本就有需求的地方。"
+  ],
+  [
+   0,
+   "That's a plausible alternative interpretation. To test it, I compared station placement against the city's original planning documents from before launch. Placement tracked job density, not household income, which suggests the pattern isn't simply demand-driven.",
+   "这是一种合理的替代解释。为了检验它，我把站点位置与启动前的城市规划文件做了对比。站点位置与就业密度相关，而不是与家庭收入相关，这说明这种格局并非单纯由需求决定。"
+  ],
+  [
+   2,
+   "Though job density and income are correlated, so that's not a clean separation.",
+   "不过就业密度和收入本身是相关的，所以这并不是干净利落的区分。"
+  ],
+  [
+   0,
+   "Agreed. I used a regression with both variables, and income still carried a modest independent effect. I'd describe the result as suggestive rather than conclusive.",
+   "同意。我用两个变量做了回归，收入仍有一个较小的独立效应。我会把这个结果描述为具有提示性，而不是定论。"
+  ],
+  [
+   1,
+   "I think that's a defensible way to put it. What would you do with another year of funding?",
+   "我认为这样表述是站得住脚的。如果再有一年经费，你会怎么做？"
+  ],
+  [
+   0,
+   "I'd pair the trip data with short intercept surveys at bus stops, so I could hear from people outside the app's reach. That would test whether my equity findings hold beyond this sample.",
+   "我会把骑行数据与公交站点的简短拦截式问卷结合起来，这样就能听到应用覆盖范围之外的人的声音。这能检验我的公平性结论在这个样本之外是否依然成立。"
+  ],
+  [
+   2,
+   "That seems like a sensible next step. I have no further questions.",
+   "这是个合理的下一步。我没有其他问题了。"
+  ],
+  [
+   1,
+   "Thank you, Priya. We'll ask you to step out while the committee deliberates.",
+   "谢谢你，Priya。委员会评议期间，请你先回避一下。"
+  ]
+ ],
+ "pts": [
+  [
+   "undermine your claim",
+   "削弱你的论点",
+   ""
+  ],
+  [
+   "skew younger and wealthier",
+   "偏向更年轻、更富裕的人群",
+   ""
+  ],
+  [
+   "by definition",
+   "按定义,本来就是如此",
+   ""
+  ]
+ ],
+ "source": {
+  "no": null,
+  "file": "Claude AI original",
+  "author": "Claude AI",
+  "keywords": [
+   "thesis defense",
+   "sample bias",
+   "limitations",
+   "causation"
+  ]
+ },
+ "zh_status": "approved",
+ "keys": [
+  [
+   "skew younger and wealthier",
+   "偏向更年轻、更富裕的人群",
+   ""
+  ],
+  [
+   "undermine your claim",
+   "削弱你的论点",
+   ""
+  ],
+  [
+   "by definition",
+   "按定义,本来就是如此",
+   ""
+  ],
+  [
+   "the causation runs the other way",
+   "因果关系是反向的",
+   ""
+  ]
+ ]
+}

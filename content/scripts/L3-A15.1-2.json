@@ -1,0 +1,170 @@
+{
+ "id": "L3-A15.1-2",
+ "level": 3,
+ "topic": "A15",
+ "subtopic": "A15.1",
+ "format": "discuss",
+ "title": "Defending Peer Tutoring Results",
+ "zh": "为同伴辅导成果答辩",
+ "names": [
+  "Marcus Webb",
+  "Prof. Hale",
+  "Dr. Tran",
+  "Dr. Alvarez"
+ ],
+ "about": "Marcus Webb defends his education capstone on a peer-tutoring program at a community college. Three faculty members question his methods and his claims.",
+ "tip": "Notice how Marcus names the limitation before the committee does. Try this move: 'I should be upfront that...' It shows control and protects your credibility.",
+ "lines": [
+  [
+   0,
+   "Good afternoon, everyone. Community college students often fail gateway math courses, and the research on tutoring mostly comes from four-year universities. My capstone addresses that gap.",
+   "大家下午好。社区大学的学生常常在基础数学课上挂科，而关于辅导的研究大多来自四年制大学。我的毕业项目正是要填补这个空白。"
+  ],
+  [
+   1,
+   "Welcome, Marcus. Please walk us through your design, then we'll open it for questions.",
+   "欢迎你，Marcus。请先介绍你的研究设计，然后我们再提问。"
+  ],
+  [
+   0,
+   "I used a quasi-experimental design. Two hundred and twelve students in Algebra I either used the peer-tutoring center or didn't, and I compared final grades using a model to control for prior GPA and attendance.",
+   "我采用了准实验设计。两百一十二名代数一的学生，有的使用了同伴辅导中心，有的没有，我用模型控制了先前绩点和出勤率，再比较期末成绩。"
+  ],
+  [
+   2,
+   "Why not randomly assign students? Wouldn't that have been stronger?",
+   "为什么不随机分组？那不是更有说服力吗？"
+  ],
+  [
+   0,
+   "It would have been stronger, and I should be upfront that this is the main limitation. But the college wouldn't deny tutoring to students who asked for it, and I agreed that was ethically right. So I chose the most rigorous design that was actually permissible. The perfect is the enemy of the good, as they say.",
+   "确实会更有说服力，我也要坦率地说，这是主要的局限。但学校不愿意拒绝主动求助的学生，我也认为那样做在伦理上是对的。所以我选择了在实际允许范围内最严谨的设计。常言道，追求完美往往妨碍做到够好。"
+  ],
+  [
+   2,
+   "But then self-selection is a serious problem. Motivated students seek tutoring.",
+   "但这样自我选择就是一个严重问题。有积极性的学生才会去找辅导。"
+  ],
+  [
+   0,
+   "Absolutely, and that's why I measured motivation indirectly, using early-semester homework completion. When I added it to the model, the tutoring effect shrank from half a letter grade to about a third. It didn't disappear, though.",
+   "完全同意，所以我间接衡量了学习积极性，用的是学期初的作业完成率。把它加入模型后，辅导的效应从半个字母等级缩小到大约三分之一，但并没有消失。"
+  ],
+  [
+   3,
+   "So how confident are you in the remaining effect?",
+   "那么你对剩下的效应有多大把握？"
+  ],
+  [
+   0,
+   "Moderately confident. I'd say the data are consistent with a real benefit, but I can't rule out that some unmeasured trait, such as work schedules, explains part of it.",
+   "有中等程度的把握。我会说数据与确实存在的益处是一致的，但我不能排除某些未测量的特征，比如工作时间安排，解释了其中一部分。"
+  ],
+  [
+   1,
+   "Let me ask about generalizability. You studied one campus in one semester. What can we say about other colleges?",
+   "我想问一下推广性。你只研究了一所学校的一个学期。对其他学校我们能说什么？"
+  ],
+  [
+   0,
+   "Very little with certainty. What I can offer is a detailed picture of one program and a design that other campuses could replicate. I deliberately avoided claiming a national pattern.",
+   "能确定的很少。我能提供的是对一个项目的详细描述，以及其他学校可以复制的研究设计。我特意避免宣称存在全国性的规律。"
+  ],
+  [
+   3,
+   "I noticed you didn't interview any tutors. Was that an oversight?",
+   "我注意到你没有访谈任何辅导员。那是疏忽吗？"
+  ],
+  [
+   0,
+   "It was a scoping decision, but in hindsight, tutors' perspectives would have enriched the explanation of why it works. That's the first thing I'd add in a follow-up study.",
+   "那是范围上的取舍，但回头看，辅导员的视角会让关于辅导为何有效的解释更丰富。这是后续研究中我首先要补充的内容。"
+  ],
+  [
+   3,
+   "One more thing. Your outcome is the final grade. Did you consider whether tutored students simply earned higher grades without learning more?",
+   "还有一点。你的结果变量是期末成绩。你有没有考虑过，受辅导的学生是不是只是分数更高，而并没有学到更多？"
+  ],
+  [
+   0,
+   "I did, and that's a legitimate worry. To check, I looked at the common departmental final exam, which is graded blind by a separate team. The tutoring effect on that exam was smaller but still positive, so I report both figures side by side.",
+   "我考虑过，这是个合理的担忧。为了检验，我查看了全系统一的期末考试，由另一组人匿名阅卷。辅导对这场考试的效应较小，但仍然为正，所以我把两个数字并列报告。"
+  ],
+  [
+   2,
+   "Fair enough. I'm satisfied with that answer.",
+   "说得有理。这个回答我满意。"
+  ],
+  [
+   1,
+   "Thank you, Marcus. Please give us a few minutes to confer.",
+   "谢谢你，Marcus。请给我们几分钟商议一下。"
+  ]
+ ],
+ "pts": [
+  [
+   "side by side",
+   "并排；并列",
+   ""
+  ],
+  [
+   "a few minutes to confer",
+   "几分钟商议一下",
+   ""
+  ],
+  [
+   "control for",
+   "(统计上)控制变量",
+   ""
+  ],
+  [
+   "The perfect is the enemy of the good.",
+   "追求完美往往妨碍做到够好。",
+   "Voltaire"
+  ]
+ ],
+ "source": {
+  "no": null,
+  "file": "Claude AI original",
+  "author": "Claude AI",
+  "keywords": [
+   "capstone",
+   "quasi-experiment",
+   "self-selection",
+   "limitations"
+  ]
+ },
+ "zh_status": "approved",
+ "keys": [
+  [
+   "control for",
+   "(统计上)控制变量",
+   ""
+  ],
+  [
+   "The perfect is the enemy of the good.",
+   "追求完美往往妨碍做到够好。",
+   "Voltaire"
+  ],
+  [
+   "side by side",
+   "并排；并列",
+   ""
+  ],
+  [
+   "a few minutes to confer",
+   "几分钟商议一下",
+   ""
+  ],
+  [
+   "the main limitation",
+   "主要局限",
+   ""
+  ],
+  [
+   "a follow-up study",
+   "后续研究",
+   ""
+  ]
+ ]
+}

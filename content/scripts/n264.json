@@ -1,0 +1,109 @@
+{
+ "id": "n264",
+ "level": 3,
+ "topic": "A07",
+ "subtopic": "A7.1",
+ "format": "speech",
+ "title": "Use Our Natural Resources Wisely",
+ "zh": "明智地利用我们的自然资源",
+ "names": [
+  "Speaker"
+ ],
+ "about": "The environment on the earth is a closed system. Its natural resources come from the nature’s recycling, but the planet is being seriously polluted by all sorts of wastes from the humans. We must learn to use the earth’s resources wisely.",
+ "tip": "Read aloud once, then have learners repeat it sentence by sentence. Discuss the occasion and the audience.",
+ "lines": [
+  [
+   0,
+   "In a way, all of us are on a spaceship – Spaceship Earth. We move around the sun at 18 miles per second and never stop. On our spaceship, we have 6 billion people and a limited supply of air, water and land. These supplies have to be used carefully because we can’t buy new air, water or land from anywhere else. The environment on our planet is a closed system.",
+   "从某种意义上说，我们所有人都在一艘宇宙飞船上——“地球太空船”。我们以每秒18英里的速度围绕太阳运行，从不停歇。在我们的飞船上，有60亿人，而空气、水和土地的供应是有限的。这些供应必须谨慎使用，因为我们无法从别处购买新的空气、水或土地。我们星球上的环境是一个封闭系统。"
+  ],
+  [
+   0,
+   "Nothing new is ever added. Nature recycles its resources. Water, for example, evaporates and rises as visible drops to form clouds. The same water returns to the earth as rain and snow. The rain that falls today is actually the same water that fell 70 million years ago.",
+   "从来没有新东西被加进来。大自然循环利用它的资源。例如，水蒸发后上升，形成肉眼可见的水滴，组成云。同样的水以雨和雪的形式回到地球。今天下的雨，其实就是7000万年前落下的同一批水。"
+  ],
+  [
+   0,
+   "Today, the earth is in trouble. Factories pour dirty water into our rivers, many fish die and water becomes unhealthy for people to drink. Cars and factories put poisons into the air and cause plants, animals and people to get sick. People throw bottles and paper out of their car windows and the roadside becomes covered with all sorts of waste.",
+   "今天，地球陷入了困境。工厂把脏水排进我们的河流，许多鱼死亡，水变得不适合人饮用。汽车和工厂向空气中排放毒物，使植物、动物和人生病。人们把瓶子和纸扔出车窗，路边被各种垃圾覆盖。"
+  ],
+  [
+   0,
+   "Over the years people have changed the environment and we have pollution. To continue to survive, we must learn how to use the earth resources wisely. We have to change our habits and stop dropping such enormous amounts of industrial waste into the water and air. After all, don’t foul your own nest.",
+   "多年来，人们改变了环境，于是出现了污染。为了继续生存，我们必须学会明智地利用地球的资源。我们必须改变我们的习惯，停止向水和空气中倾倒如此大量的工业废物。毕竟，别污染自己的窝。"
+  ],
+  [
+   0,
+   "We must cooperate with nature and learn better ways to use, not abuse our environment. Waste not, want not.",
+   "我们必须与自然合作，学会更好地利用而不是滥用我们的环境。不浪费就不会缺乏。"
+  ]
+ ],
+ "pts": [
+  [
+   "use, not abuse",
+   "善用而非滥用",
+   ""
+  ],
+  [
+   "a closed system",
+   "封闭系统",
+   ""
+  ],
+  [
+   "Waste not, want not.",
+   "不浪费就不会缺乏。",
+   ""
+  ],
+  [
+   "Spaceship Earth",
+   "“地球太空船”",
+   "Buckminster Fuller"
+  ]
+ ],
+ "source": {
+  "no": 264,
+  "file": "resources.doc",
+  "author": "严诚忠、戚元方 编著",
+  "keywords": [
+   "describing a phenomenon",
+   "speech",
+   "natural resources"
+  ]
+ },
+ "zh_status": "approved",
+ "keys": [
+  [
+   "pour into",
+   "倾倒入",
+   ""
+  ],
+  [
+   "use, not abuse",
+   "善用而非滥用",
+   ""
+  ],
+  [
+   "a closed system",
+   "封闭系统",
+   ""
+  ],
+  [
+   "Waste not, want not.",
+   "不浪费就不会缺乏。",
+   ""
+  ],
+  [
+   "Don’t foul your own nest.",
+   "别污染自己的窝（不要破坏自己的家园）。",
+   ""
+  ],
+  [
+   "Spaceship Earth",
+   "“地球太空船”",
+   "Buckminster Fuller"
+  ]
+ ],
+ "voice": "m",
+ "voice_note": "uncertain: speaker unnamed; guessed male",
+ "para": true
+}

@@ -1,0 +1,93 @@
+{
+ "id": "L2-17.2-2",
+ "level": 2,
+ "topic": "T17",
+ "subtopic": "17.2",
+ "format": "talk",
+ "title": "The Day I Missed My Flight",
+ "zh": "我错过航班的那天",
+ "names": [
+  "Marcus"
+ ],
+ "about": "Marcus, a friendly storyteller, shares a true-to-life travel mishap with a small group at a community meetup.",
+ "tip": "Notice the story structure: setup, problem, turning point, and ending with a lesson. Try to tell one of your own stories in the same four steps.",
+ "lines": [
+  [
+   0,
+   "Let me tell you about the dumbest thing I ever did at an airport. A few years ago, I was flying from Chicago to Denver for a friend's wedding. I got to the airport early, which is rare for me. I had two hours to spare, so I figured I'd grab a burrito and relax by the gate.",
+   "让我给你们讲讲我在机场干过的最蠢的事。几年前,我要从芝加哥飞去丹佛参加朋友的婚礼。我很早就到了机场,这对我来说很少见。我有两个小时的空余,所以我想先买个卷饼,在登机口旁休息。"
+  ],
+  [
+   0,
+   "Well, I found a quiet corner, ate my burrito, and opened my laptop to finish some work. You can probably guess where this is going. I got so absorbed in my email that I lost track of time. When I finally looked up, the board said \"Departed.\" My plane was literally pulling away from the gate.",
+   "我找了个安静的角落,吃完卷饼,打开电脑想把工作做完。你们大概能猜到接下来怎么样了。我太专注于邮件,忘了时间。等我终于抬头,显示屏上写着\"已起飞\"。我的飞机真的正从登机口开走。"
+  ],
+  [
+   0,
+   "I ran to the desk, out of breath, and begged the agent for help. She looked at me kindly and said, \"Sir, did you hear the announcements?\" I had my headphones in the whole time. The next flight was six hours later, and it cost me a hundred and fifty dollars to change my ticket. I made it to the wedding, but just barely. I walked in during the vows. I was lucky to make it at all. It still bugs me when I think about it.",
+   "我跑到柜台，上气不接下气，求工作人员帮忙。她友善地看着我说：“先生，您没听到广播吗？”我整个时间都戴着耳机。下一班飞机是六小时后，改签花了我一百五十美元。我赶上了婚礼，但差一点就没赶上。我是在宣誓的时候走进去的。我能赶上已经是万幸。一想到这事我还是很懊恼。"
+  ],
+  [
+   0,
+   "So, the lesson? Now I set an alarm for boarding time, just to be on the safe side, and I always take my headphones off at the gate. Sometimes the simplest rules are the hardest to follow.",
+   "那么教训是什么？现在我会为登机时间设闹钟，以防万一，而且在登机口一定摘下耳机。有时候最简单的规则反而最难遵守。"
+  ]
+ ],
+ "pts": [
+  [
+   "You can probably guess where this is going",
+   "你大概猜得到后面怎么了"
+  ],
+  [
+   "lost track of time",
+   "忘了时间"
+  ],
+  [
+   "dumbest thing I ever did",
+   "我干过的最蠢的事"
+  ]
+ ],
+ "source": {
+  "no": null,
+  "file": "Claude AI original",
+  "author": "Claude AI",
+  "keywords": [
+   "airport",
+   "mistake",
+   "storytelling",
+   "lesson learned"
+  ]
+ },
+ "zh_status": "approved",
+ "keys": [
+  [
+   "dumbest thing I ever did",
+   "我干过的最蠢的事"
+  ],
+  [
+   "You can probably guess where this is going",
+   "你大概猜得到后面怎么了"
+  ],
+  [
+   "got so absorbed in",
+   "太专注于……"
+  ],
+  [
+   "lost track of time",
+   "忘了时间"
+  ],
+  [
+   "pulling away from the gate",
+   "正从登机口开走"
+  ],
+  [
+   "out of breath",
+   "上气不接下气"
+  ]
+ ],
+ "para": true,
+ "src528": [],
+ "qa_flags": [
+  "woven-528"
+ ]
+}

@@ -1,0 +1,166 @@
+{
+ "id": "L3-A18.4-1",
+ "level": 3,
+ "topic": "A18",
+ "subtopic": "A18.4",
+ "format": "discuss",
+ "title": "Breach Notification and Small Business",
+ "zh": "数据泄露通报法案与小企业",
+ "names": [
+  "Chair Morales",
+  "Ms. Okafor",
+  "Senator Lindqvist",
+  "Mr. Brennan"
+ ],
+ "about": "A state commerce committee hears testimony on a bill requiring businesses to notify customers within 72 hours of a data breach. Ms. Okafor represents small retailers.",
+ "tip": "Notice how the witness concedes the bill's goal before raising costs. Practice the pattern 'The intent is sound; the concern is the mechanism.'",
+ "lines": [
+  [
+   0,
+   "Thank you, Ms. Okafor. The committee has your written statement. You have five minutes for oral remarks, and then members will have questions.",
+   "谢谢你，Okafor女士。委员会已收到你的书面声明。你有五分钟做口头陈述，之后委员们会提问。"
+  ],
+  [
+   1,
+   "Thank you, Madam Chair. I'll be direct. My members support the goal of this bill. Consumers deserve prompt notice when their information is exposed. The intent is sound; our concern is the mechanism.",
+   "谢谢主席女士。我直说吧。我的会员支持这项法案的目标。消费者在信息泄露时理应及时得到通知。立法意图是合理的，我们担心的是实施机制。"
+  ],
+  [
+   1,
+   "Section 4 sets a seventy-two-hour deadline, but it doesn't define when the clock starts. Is it at discovery, or at confirmation? For a shop with three employees and an outsourced IT vendor, that ambiguity is not trivial.",
+   "第四条规定了七十二小时的期限，却没有界定从何时起算。是从发现开始，还是从确认开始？对于一家只有三名员工、IT外包的小店来说，这种含糊并非小事。"
+  ],
+  [
+   2,
+   "If I may, Ms. Okafor, wouldn't a shorter clock simply align incentives? A firm that must report quickly has every reason to invest in detection.",
+   "Okafor女士，请允许我问一句，较短的时限不正是在让激励机制保持一致吗？必须迅速通报的企业，自然有充分理由投资于检测系统。"
+  ],
+  [
+   1,
+   "In principle, yes, Senator. In practice, a large retailer can absorb that investment. A small one cannot, so the likelier response is to underreport, or to avoid collecting data at all, which may hurt the customers the bill is meant to protect.",
+   "原则上是的，参议员。但实际上，大型零售商能够承担这笔投入，小企业不能，所以更可能的反应是少报瞒报，或者干脆不再收集数据，这反而可能伤害法案本想保护的客户。"
+  ],
+  [
+   3,
+   "Let me press on that. Do you have evidence of firms actually behaving that way, or is it a projection?",
+   "我想就此追问一下。你有证据表明企业确实会这样做，还是只是一种推测？"
+  ],
+  [
+   1,
+   "It's partly a projection, Mr. Brennan, and I'll say so plainly. But there is a precedent. After a similar law took effect in another state, a survey of independent merchants found that roughly a third reduced the customer information they retained.",
+   "这部分是推测，Brennan先生，我坦率承认。不过有先例。另一个州类似的法律生效后，一项针对独立商户的调查发现，大约三分之一的商家减少了留存的客户信息。"
+  ],
+  [
+   0,
+   "And the compliance cost? Your statement mentions an average of eleven thousand dollars per firm. How was that figure derived?",
+   "那合规成本呢？你的声明提到每家企业平均一万一千美元。这个数字是怎么得出来的？"
+  ],
+  [
+   1,
+   "That comes from vendor quotes for forensic review, legal counsel and mailed notices, averaged across forty members. It's a rough estimate, and I'd welcome the Fiscal Office's independent analysis.",
+   "这是根据取证审查、法律顾问和邮寄通知的供应商报价，在四十家会员之间取平均得出的。这只是粗略估算，我欢迎财政办公室做独立分析。"
+  ],
+  [
+   2,
+   "Suppose we added a safe harbor for firms that meet a baseline security standard. Would that address your concern?",
+   "假设我们为达到基本安全标准的企业增设一个安全港条款，能解决你的顾虑吗？"
+  ],
+  [
+   1,
+   "It would help considerably, provided the standard is specific and tiered by size. Otherwise, you've merely shifted the uncertainty from the notice clause to the safe-harbor clause.",
+   "会有很大帮助，前提是标准具体，并且按企业规模分级。否则，你只是把不确定性从通知条款转移到了安全港条款上。"
+  ],
+  [
+   3,
+   "There's also the question of who bears the residual risk. If a small firm is breached and can't pay, the consumer is left holding the bag.",
+   "还有一个问题，就是剩余风险由谁承担。如果小企业遭遇泄露又无力赔付，最后吃亏的是消费者。"
+  ],
+  [
+   1,
+   "Exactly, and that's a distributional point worth stressing. A flat penalty falls hardest on the firms least able to prevent harm, while the largest firms treat it as a cost of doing business.",
+   "没错，这个分配问题值得强调。统一的罚款对最没有能力防范损害的企业打击最重，而最大的企业却把它当作经营成本。"
+  ],
+  [
+   0,
+   "Would you support a phased effective date, say eighteen months for firms under fifty employees?",
+   "你是否支持分阶段生效，比如员工少于五十人的企业给予十八个月的过渡期？"
+  ],
+  [
+   1,
+   "We would, Madam Chair, along with a technical assistance program funded from penalties collected. That would tie enforcement revenue back to compliance.",
+   "我们支持，主席女士，同时建议设立技术援助项目，资金来自所收缴的罚款。这样执法收入就和合规工作挂上钩了。"
+  ],
+  [
+   0,
+   "Noted. Thank you, Ms. Okafor. The committee will take your amendments under advisement. We'll hear next from the Attorney General's office.",
+   "记下了。谢谢你，Okafor女士。委员会会认真考虑你的修正建议。接下来请检察长办公室作证。"
+  ]
+ ],
+ "pts": [
+  [
+   "holding the bag",
+   "当替罪羊；承担损失",
+   ""
+  ],
+  [
+   "a cost of doing business",
+   "经营成本（可忽略的代价）",
+   ""
+  ],
+  [
+   "take your amendments under advisement",
+   "对你的修正案予以考虑",
+   ""
+  ]
+ ],
+ "source": {
+  "no": null,
+  "file": "Claude AI original",
+  "author": "Claude AI",
+  "keywords": [
+   "testimony",
+   "compliance costs",
+   "incentives",
+   "safe harbor",
+   "unintended consequences"
+  ]
+ },
+ "zh_status": "approved",
+ "keys": [
+  [
+   "align incentives",
+   "使激励一致",
+   ""
+  ],
+  [
+   "Let me press on that",
+   "让我就此追问",
+   ""
+  ],
+  [
+   "safe harbor",
+   "安全港（免责条款）",
+   ""
+  ],
+  [
+   "holding the bag",
+   "当替罪羊；承担损失",
+   ""
+  ],
+  [
+   "a cost of doing business",
+   "经营成本（可忽略的代价）",
+   ""
+  ],
+  [
+   "take your amendments under advisement",
+   "对你的修正案予以考虑",
+   ""
+  ],
+  [
+   "fall hardest on",
+   "对……打击最大",
+   ""
+  ]
+ ]
+}

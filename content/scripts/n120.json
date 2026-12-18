@@ -1,0 +1,168 @@
+{
+ "id": "n120",
+ "level": 2,
+ "topic": "T07",
+ "subtopic": "7.1",
+ "format": "interview",
+ "title": "Advice about Job Interviews",
+ "zh": "关于求职面试的建议",
+ "names": [
+  "Clara",
+  "Sue"
+ ],
+ "about": "Clara phones her old friend Sue to ask for advice about job interviews, and learns that Sue has just lost her job.",
+ "tip": "Play once with English hidden. Then role-play in pairs and swap roles. Notice the phone-call openers and fillers.",
+ "lines": [
+  [
+   0,
+   "Come on, pick up... Sue, hey! Finally. Your phone's been going straight to voicemail all morning.",
+   "快接啊……休，嘿！终于接了。你的手机一上午都直接转语音信箱。"
+  ],
+  [
+   1,
+   "Who's this? I don't recognize the number.",
+   "谁啊？这个号码我不认识。"
+  ],
+  [
+   0,
+   "It's Clara. Clara Fulkson. Don't tell me you've forgotten me!",
+   "是克拉拉。克拉拉·富尔克森。别告诉我你把我忘了！"
+  ],
+  [
+   1,
+   "Clara! Of course not! Oh my gosh, how are you? It's been, what, two years since we last talked?",
+   "克拉拉！当然没忘！天哪，你好吗？我们上次聊天是不是有两年了？"
+  ],
+  [
+   0,
+   "At least. Nothing too exciting going on with me. That's partly why I'm calling. I need some advice.",
+   "至少两年了。我这边没什么特别的事。这也是我打电话的原因之一。我需要你给点建议。"
+  ],
+  [
+   1,
+   "Advice? Ha! You picked a great time to ask. I just got laid off.",
+   "建议？哈！你问得真是时候。我刚被裁员了。"
+  ],
+  [
+   0,
+   "Wait, what? Sue, you're the most successful woman I know!",
+   "等等，什么？休，你是我认识的最成功的女人！"
+  ],
+  [
+   1,
+   "Maybe that's why. Anyway, enough about me. You said you needed advice.",
+   "也许正因如此吧。算了，别说我了。你说你需要建议。"
+  ],
+  [
+   0,
+   "I do. It's about job interviews. Have you done a lot of them?",
+   "是的。关于面试的事。你面试过很多次吗？"
+  ],
+  [
+   1,
+   "Way too many, honestly.",
+   "说实话，多得过头了。"
+  ],
+  [
+   0,
+   "So what kind of questions do they usually ask?",
+   "那他们通常会问什么样的问题？"
+  ],
+  [
+   1,
+   "Hmm. Let me think. The first ten are almost always the same. I call them the why's, how's, and where's.",
+   "嗯。我想想。前十个问题几乎总是一样的。我管它们叫“为什么”“怎么”和“哪里”。"
+  ],
+  [
+   0,
+   "Hang on, Sue, my battery's about to die. Let me plug in my phone. Okay, I'm back. Say that again?",
+   "等一下，休，我手机快没电了。我去插上充电器。好了，我回来了。你再说一遍？"
+  ],
+  [
+   1,
+   "It's pretty boring, but here goes. They always ask why you want to leave your current job, why you're interested in this one, and how you'd get to work. Then it's how long you plan to stay, where you live, where you went to school, what you make now, and what you're hoping to make.",
+   "挺无聊的，不过听好了。他们总会问你为什么想离开现在的工作，为什么对这份工作感兴趣，以及你怎么去上班。然后是你打算干多久、住在哪里、在哪儿上的学、现在挣多少、期望挣多少。"
+  ],
+  [
+   0,
+   "Wow, okay. Let me write that down.",
+   "哇，好的。我得记下来。"
+  ],
+  [
+   1,
+   "Oh, and some of them will still ask if you're married, even though they're not supposed to.",
+   "哦，还有，有些人还是会问你结没结婚，尽管他们不该问。"
+  ],
+  [
+   0,
+   "Seriously? Sue, you're a lifesaver. And come to me if you're in any difficulty. You'll land on your feet. I'll text you my questions later. Let's grab coffee soon. Thanks so much!",
+   "真的吗？苏，你真是帮了我大忙。有困难就来找我。你一定能东山再起的。我晚些时候把问题发给你。改天一起喝杯咖啡吧。多谢了！"
+  ]
+ ],
+ "pts": [
+  [
+   "Don't tell me",
+   "别告诉我"
+  ],
+  [
+   "got laid off",
+   "被裁员了"
+  ],
+  [
+   "enough about me",
+   "不说我了"
+  ],
+  [
+   "here goes",
+   "那就开始吧"
+  ]
+ ],
+ "source": {
+  "no": 120,
+  "file": "syz14.doc",
+  "author": "（未注明）",
+  "keywords": [
+   "oral English",
+   "asking for advice",
+   "dialogue",
+   "telephone conversation",
+   "advice",
+   "interview",
+   "job"
+  ]
+ },
+ "zh_status": "approved",
+ "keys": [
+  [
+   "going straight to voicemail",
+   "直接转到语音信箱"
+  ],
+  [
+   "Don't tell me",
+   "别告诉我"
+  ],
+  [
+   "I need some advice",
+   "我需要点建议"
+  ],
+  [
+   "got laid off",
+   "被裁员了"
+  ],
+  [
+   "enough about me",
+   "不说我了"
+  ],
+  [
+   "here goes",
+   "那就开始吧"
+  ]
+ ],
+ "qa_flags": [
+  "rewritten",
+  "woven-528"
+ ],
+ "src528": [
+  151
+ ]
+}

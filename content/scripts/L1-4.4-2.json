@@ -1,0 +1,142 @@
+{
+ "id": "L1-4.4-2",
+ "level": 1,
+ "topic": "T04",
+ "subtopic": "4.4",
+ "format": "conv",
+ "title": "Changing Some Money",
+ "zh": "换钱",
+ "names": [
+  "Ana",
+  "Teller"
+ ],
+ "about": "A traveler goes to a bank counter to change dollars into pesos before a trip.",
+ "tip": "Practice saying amounts out loud, like two hundred dollars and seventeen pesos. Numbers and money are used all the time.",
+ "lines": [
+  [
+   0,
+   "Hi. I'd like to change some money, please.",
+   "你好。我想换点钱。"
+  ],
+  [
+   1,
+   "Sure. What currency do you need?",
+   "好的。你需要什么货币？"
+  ],
+  [
+   0,
+   "Mexican pesos. I'm going on vacation next week.",
+   "墨西哥比索。我下周去度假。"
+  ],
+  [
+   1,
+   "How much would you like to change?",
+   "你想换多少？"
+  ],
+  [
+   0,
+   "Two hundred dollars. What's the rate today?",
+   "两百美元。今天的汇率是多少？"
+  ],
+  [
+   1,
+   "It's seventeen pesos to the dollar. So you'll get three thousand four hundred pesos. Do you have your ID with you?",
+   "一美元换十七比索。所以你会得到三千四百比索。你带身份证件了吗？"
+  ],
+  [
+   0,
+   "Yes, I have my passport. Here it is.",
+   "带了，我有护照。给你。"
+  ],
+  [
+   1,
+   "Thank you. I'm working on it. One moment, please.",
+   "谢谢。我正在处理。请稍等。"
+  ],
+  [
+   0,
+   "Um, is there a fee?",
+   "呃，要手续费吗？"
+  ],
+  [
+   1,
+   "Well, it depends. For this amount, it's a five-dollar fee. Is that okay?",
+   "这得看情况。这个金额的话，手续费是五美元。可以吗？"
+  ],
+  [
+   0,
+   "That's fine. Can I have small bills, please? They're easier to use.",
+   "可以。请给我小面额的钞票好吗？更好用。"
+  ],
+  [
+   1,
+   "Of course. Here you go. Please count it.",
+   "当然。给你。请点一下。"
+  ],
+  [
+   0,
+   "Thank you. Everything looks right. By the way, how late are you open?",
+   "谢谢。一切都没问题。对了，你们营业到多晚？"
+  ]
+ ],
+ "pts": [
+  [
+   "change some money",
+   "换一些钱"
+  ],
+  [
+   "Is there a fee?",
+   "要手续费吗？"
+  ],
+  [
+   "I'm working on it.",
+   "我正在处理。"
+  ]
+ ],
+ "source": {
+  "no": null,
+  "file": "Claude AI original",
+  "author": "Claude AI",
+  "keywords": [
+   "exchange money",
+   "bank",
+   "cash",
+   "rate"
+  ]
+ },
+ "zh_status": "approved",
+ "keys": [
+  [
+   "change some money",
+   "换一些钱"
+  ],
+  [
+   "What's the rate today?",
+   "今天汇率是多少？"
+  ],
+  [
+   "seventeen pesos to the dollar",
+   "一美元兑十七比索"
+  ],
+  [
+   "Do you have your ID with you?",
+   "你带身份证件了吗？"
+  ],
+  [
+   "Is there a fee?",
+   "要手续费吗？"
+  ],
+  [
+   "I'm working on it.",
+   "我正在处理。"
+  ]
+ ],
+ "src528": [
+  301,
+  61,
+  215
+ ],
+ "qa_flags": [
+  "woven-528"
+ ]
+}

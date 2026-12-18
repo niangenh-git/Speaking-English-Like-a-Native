@@ -1,0 +1,154 @@
+{
+ "id": "n016",
+ "level": 1,
+ "topic": "T01",
+ "subtopic": "1.4",
+ "format": "conv",
+ "title": "Offering A Lift",
+ "zh": "提议送一程",
+ "names": [
+  "Russell",
+  "Sandy"
+ ],
+ "about": "Sandy called Russel telling him the car broke down on the way and she couldn't arrive on time for the show. Russel offered to pick her up once Sandy's car was towed to the station.",
+ "tip": "Play once with English hidden. Then role-play in pairs and swap roles.",
+ "lines": [
+  [
+   0,
+   "Hey, Sandy! What's up?",
+   "嘿，桑迪！怎么了？"
+  ],
+  [
+   1,
+   "Hi, Russ. Uh, look, we're having a bit of trouble with the car, so it looks like we won't be able to make it tonight. I'm really sorry.",
+   "嗨，拉斯。呃，听着，我们的车出了点麻烦，看来今晚赶不到了。真的很抱歉。"
+  ],
+  [
+   0,
+   "Oh, really? What happened?",
+   "哦，是吗？怎么了？"
+  ],
+  [
+   1,
+   "Well, it broke down on the freeway. We just had it fixed last week, and it died on us again.",
+   "车在高速上抛锚了。上周刚修过，又趴窝了。"
+  ],
+  [
+   0,
+   "Oh, no. I'm sorry to hear that. Want me to come get you?",
+   "哎呀，真遗憾。要我去接你吗？"
+  ],
+  [
+   1,
+   "Well, actually, we're stuck out here, and I had to walk a mile to a gas station to get help.",
+   "嗯，其实我们困在这儿了，我得走一英里到加油站求助。"
+  ],
+  [
+   0,
+   "In this terrible weather?",
+   "这种鬼天气？"
+  ],
+  [
+   1,
+   "Yeah, I'm soaking wet, I can tell you that!",
+   "是啊，我浑身都湿透了，我跟你说！"
+  ],
+  [
+   0,
+   "Look, don't panic. Why don't I come pick you guys up once they tow the car to the shop? Drop me a pin so I know where you are.",
+   "听着，别慌。等他们把车拖到修理厂，我就去接你们好吗？发个定位给我，我好知道你们在哪儿。"
+  ],
+  [
+   1,
+   "Okay. It's the gas station right at the entrance to the freeway. I'll send it now.",
+   "好的，就是高速入口那个加油站。我现在发给你。"
+  ],
+  [
+   0,
+   "Ah, got it. I know exactly where that is. Leave it to me. I'll be right there. We might still be able to catch the late show.",
+   "啊，收到。我知道那个地方。交给我吧，马上到。说不定还能赶上晚场。"
+  ],
+  [
+   1,
+   "Okay, great. Sorry about the inconvenience. I'll make it up to you.",
+   "好的，太好了。给你添麻烦了。我会补偿你的。"
+  ],
+  [
+   0,
+   "Think nothing of it. See you in a bit.",
+   "别放在心上。一会儿见。"
+  ],
+  [
+   1,
+   "Thanks. See you.",
+   "谢谢，一会儿见。"
+  ]
+ ],
+ "pts": [
+  [
+   "broke down",
+   "（车）抛锚了"
+  ],
+  [
+   "died on us",
+   "（车）坏在半路了"
+  ],
+  [
+   "soaking wet",
+   "浑身湿透"
+  ],
+  [
+   "I'll make it up to you.",
+   "我会补偿你的。"
+  ]
+ ],
+ "source": {
+  "no": 16,
+  "file": "syz40.doc",
+  "author": "（未注明）",
+  "keywords": [
+   "oral English",
+   "dialogue",
+   "apologizing",
+   "trouble",
+   "offer"
+  ]
+ },
+ "zh_status": "approved",
+ "keys": [
+  [
+   "won't be able to make it",
+   "来不了"
+  ],
+  [
+   "broke down",
+   "（车）抛锚了"
+  ],
+  [
+   "died on us",
+   "（车）坏在半路了"
+  ],
+  [
+   "Want me to come get you?",
+   "要我去接你吗？"
+  ],
+  [
+   "soaking wet",
+   "浑身湿透"
+  ],
+  [
+   "I'll make it up to you.",
+   "我会补偿你的。"
+  ]
+ ],
+ "qa_flags": [
+  "dated-modernized",
+  "woven-528"
+ ],
+ "src528": [
+  311,
+  51,
+  126,
+  138
+ ]
+}

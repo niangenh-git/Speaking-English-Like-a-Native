@@ -1,0 +1,159 @@
+{
+ "id": "n032",
+ "level": 2,
+ "topic": "T02",
+ "subtopic": "2.2",
+ "format": "conv",
+ "title": "Offering to Do Something, Asking for Permission, Giving Reasons",
+ "zh": "主动提供帮助、请求许可、说明理由",
+ "names": [
+  "John",
+  "Anne"
+ ],
+ "about": "John was invited to have dinner at Anne’s home. Anne was an excellent cook and John enjoyed his meal very much. Useful ways of offering to do something, asking for permission and giving reasons could be found in this dialogue.",
+ "tip": "Play once with English hidden. Then role-play in pairs and swap roles.",
+ "lines": [
+  [
+   0,
+   "Oh Anne, that was a wonderful dinner. That’s the best meal I’ve had in a long time.",
+   "哦，安妮，那顿晚餐太棒了。这是我很久以来吃得最好的一顿饭。"
+  ],
+  [
+   1,
+   "Oh thank you! Thank you very much.",
+   "哦，谢谢！非常感谢。"
+  ],
+  [
+   0,
+   "Can I give you a hand with the dishes?",
+   "要我帮你洗碗吗？"
+  ],
+  [
+   1,
+   "Uh-uh, don't bother. I'll do them myself later. Hey, would you like me to make some coffee?",
+   "不用不用，别麻烦了，我待会儿自己洗。嘿，要我煮点咖啡吗？"
+  ],
+  [
+   0,
+   "Uh, thanks a lot. I'd love some. Uh, would you mind if I took my jacket off? It's pretty warm in here.",
+   "呃，太谢谢了，我想来点。呃，我可以把外套脱掉吗？这里挺热的。"
+  ],
+  [
+   1,
+   "Why, not at all. Here, let me hang it up for you.",
+   "当然不介意。来，我帮你挂起来。"
+  ],
+  [
+   0,
+   "Aw, thanks very much… Oh, Anne, I, I didn't realize you were such a good cook.",
+   "哦，多谢……哦，安妮，我真没想到你厨艺这么好。"
+  ],
+  [
+   1,
+   "[laughs] Actually, I’ve only just learned how, you know. It’s because I’ve been taking these courses.",
+   "（笑）其实我也是刚学会的，你知道，是因为我一直在上这些课。"
+  ],
+  [
+   0,
+   "Why, I can’t cook at all, can’t even boil an egg.",
+   "哎呀，我什么都不会做，连煮鸡蛋都不会。"
+  ],
+  [
+   1,
+   "No kidding. Well, you know, if you want to, you could take a couple of classes over at Sheridan College and learn how to do it, too.",
+   "不会吧。其实，你要是愿意的话，也可以去谢里登学院上几节课，学学怎么做饭。"
+  ],
+  [
+   0,
+   "Aw, thanks a lot, but I’m pretty busy these days.",
+   "哦，多谢，不过我这些天挺忙的。"
+  ],
+  [
+   1,
+   "[laughs]",
+   "（笑）"
+  ],
+  [
+   0,
+   "Oh, one more thing. Uh, I hate to trouble you, but I wonder if I could possibly use your Wi-Fi. My phone has no signal in here.",
+   "哦，还有一件事。呃，真不想麻烦你，不知道能不能用一下你家的Wi-Fi，我手机在这儿没信号。"
+  ],
+  [
+   1,
+   "Oh, I'm sorry, but it's down. The router's acting up again. Is it really important?",
+   "哦，抱歉，网络断了，路由器又出毛病了。很重要吗？"
+  ],
+  [
+   0,
+   "Well, you see, I have to text my foreman about tomorrow's work schedule. Uh, would you mind if I just stepped outside for a few minutes? I'll call him from the porch.",
+   "是这样，我得给工头发消息问问明天的工作安排。呃，我出去几分钟你介意吗？我在门廊给他打个电话。"
+  ],
+  [
+   1,
+   "Go right ahead. Stay as long as you need, and just don't get lost.",
+   "请便，尽管去。需要多久都行，别迷路就行。"
+  ],
+  [
+   0,
+   "OK. I’ll be right back.",
+   "好的。我马上回来。"
+  ]
+ ],
+ "pts": [
+  [
+   "can't even boil an egg",
+   "连煮个蛋都不会"
+  ],
+  [
+   "acting up",
+   "出毛病，不听话"
+  ],
+  [
+   "don't bother",
+   "不用麻烦了"
+  ]
+ ],
+ "source": {
+  "no": 32,
+  "file": "oral-foe-7.doc",
+  "author": "Leo Jones, C. von Baeyer",
+  "keywords": [
+   "dialogue",
+   "offering help",
+   "permission",
+   "giving reasons"
+  ]
+ },
+ "zh_status": "approved",
+ "keys": [
+  [
+   "don't bother",
+   "不用麻烦了"
+  ],
+  [
+   "would you like me to",
+   "要不要我……"
+  ],
+  [
+   "would you mind if I",
+   "你介意我……吗"
+  ],
+  [
+   "I didn't realize",
+   "我没想到"
+  ],
+  [
+   "can't even boil an egg",
+   "连煮个蛋都不会"
+  ],
+  [
+   "acting up",
+   "出毛病，不听话"
+  ]
+ ],
+ "qa_flags": [
+  "dated-modernized",
+  "woven-528"
+ ],
+ "src528": []
+}

@@ -1,0 +1,150 @@
+{
+ "id": "L3-A18.3-1",
+ "level": 3,
+ "topic": "A18",
+ "subtopic": "A18.3",
+ "format": "discuss",
+ "title": "A Small Drop in Blood Pressure",
+ "zh": "血压的小幅下降",
+ "names": [
+  "Dr. Hassan",
+  "Dr. Whitaker",
+  "Nurse Manager Lopez",
+  "Dr. Chen"
+ ],
+ "about": "At a hospital grand rounds, Dr. Hassan presents a hypothetical trial of a new blood-pressure drug. Colleagues ask whether a statistically significant result is clinically meaningful.",
+ "tip": "This is an educational case with invented numbers, not medical advice. Practice saying relative and absolute risk in plain words, then add an ethical caveat.",
+ "lines": [
+  [
+   0,
+   "Thank you, everyone. Today's case is a trial of a new antihypertensive in eight thousand adults, followed for three years. I'll cover the main result, what it means for patients, and the questions it leaves open. The numbers are for teaching and are not guidance for any patient.",
+   "谢谢大家。今天的案例是一项新型降压药的试验，纳入八千名成人，随访三年。我会讲主要结果、对患者的意义，以及它留下的问题。这些数字用于教学，不构成对任何患者的指导。"
+  ],
+  [
+   0,
+   "The headline: average systolic pressure was lower by two-point-one millimeters of mercury in the treatment group, with a p-value of point oh oh three. That's statistically significant. But with eight thousand people, even tiny effects can reach significance.",
+   "结论是：治疗组平均收缩压低二点一毫米汞柱，p 值为零点零零三。这在统计学上有显著性。但有八千人，即使很小的效应也能达到显著。"
+  ],
+  [
+   1,
+   "So is two millimeters clinically important? Most of us would say a drop below five is hardly noticeable for a patient.",
+   "那么两毫米有临床意义吗？我们多数人会说，低于五毫米的下降对患者来说几乎察觉不到。"
+  ],
+  [
+   0,
+   "That's the right question. Statistical significance tells us the difference is unlikely to be due to chance. It doesn't tell us the difference matters to the patient in front of us. For that, we look at outcomes people feel, such as stroke and heart attack.",
+   "这是个正确的问题。统计显著性告诉我们差异不太可能由偶然造成，但不能告诉我们这个差异对眼前的患者是否重要。要判断这个，我们看人们能感受到的结局，比如中风和心肌梗死。"
+  ],
+  [
+   0,
+   "Strokes occurred in two-point-four percent of the control group and one-point-eight percent of the treatment group. In relative terms, that's a twenty-five percent reduction, which sounds impressive.",
+   "对照组中风发生率为百分之二点四，治疗组为一点八。相对来说，这是下降了百分之二十五，听起来很可观。"
+  ],
+  [
+   0,
+   "In absolute terms, it's six in one thousand people over three years. Put another way, about one hundred seventy patients would need treatment for three years to prevent one stroke.",
+   "而绝对来说，是三年内每一千人少六例。换个说法，大约需要一百七十名患者治疗三年，才能预防一例中风。"
+  ],
+  [
+   2,
+   "That's helpful. I'd rather give patients the second framing. People hear 'twenty-five percent' and think a quarter of them will be spared.",
+   "这很有帮助。我更愿意向患者用第二种说法。人们听到“百分之二十五”，就以为四分之一的人会幸免。"
+  ],
+  [
+   0,
+   "Exactly, and that's a communication ethic, not just a statistical one. Both numbers are true, but presenting only the relative figure can mislead.",
+   "没错，这是沟通的伦理，而不只是统计问题。两个数字都是真的，但只呈现相对数字可能会误导。"
+  ],
+  [
+   3,
+   "What about harms? Did the drug cause problems?",
+   "那危害呢？这种药有造成问题吗？"
+  ],
+  [
+   0,
+   "Dizziness led to falls in one-point-two percent of treated patients versus point-eight percent of controls. Small numbers, and the confidence interval for that difference includes zero, so I can't say the drug causes falls. But in older patients, I'd want to watch this closely.",
+   "头晕导致跌倒的情况，治疗组为百分之一点二，对照组为零点八。数字很小，而且这个差异的置信区间包含零，所以我不能说这种药会导致跌倒。但在老年患者中，我会想密切关注这一点。"
+  ],
+  [
+   1,
+   "And who was in the trial? Our patients are older and sicker.",
+   "那试验里是哪些人？我们的患者更年长、病情更重。"
+  ],
+  [
+   0,
+   "Good point. The average age was fifty-eight, and people with kidney disease were excluded. So the results may not apply to many of your patients. That's a limit to generalizability, and we shouldn't hide it.",
+   "说得好。平均年龄五十八岁，肾病患者被排除在外。所以结果可能不适用于你们的许多患者。这是外推性的局限，我们不该回避。"
+  ],
+  [
+   2,
+   "What would you tell a patient who asks, 'Should I switch?'",
+   "如果患者问“我该换药吗？”，你会怎么说？"
+  ],
+  [
+   0,
+   "I'd say the benefit is real but small, that it's uncertain for people like them, and that the decision is theirs, together with their doctor. I wouldn't push a switch based on this trial alone.",
+   "我会说，益处是真实的但很小，对像他们这样的人还不确定，并且决定应由他们与医生共同做出。我不会仅凭这项试验就推动换药。"
+  ],
+  [
+   1,
+   "A balanced summary. Thank you.",
+   "一个平衡的总结。谢谢。"
+  ]
+ ],
+ "pts": [
+  [
+   "due to chance",
+   "出于偶然",
+   ""
+  ],
+  [
+   "in absolute terms",
+   "就绝对值而言",
+   ""
+  ],
+  [
+   "statistically significant",
+   "具有统计学意义",
+   ""
+  ]
+ ],
+ "source": {
+  "no": null,
+  "file": "Claude AI original",
+  "author": "Claude AI",
+  "keywords": [
+   "clinical significance",
+   "risk ratio",
+   "NNT",
+   "ethics"
+  ]
+ },
+ "zh_status": "approved",
+ "keys": [
+  [
+   "statistically significant",
+   "具有统计学意义",
+   ""
+  ],
+  [
+   "reach significance",
+   "达到显著性",
+   ""
+  ],
+  [
+   "due to chance",
+   "出于偶然",
+   ""
+  ],
+  [
+   "in absolute terms",
+   "就绝对值而言",
+   ""
+  ],
+  [
+   "Put another way",
+   "换句话说",
+   ""
+  ]
+ ]
+}

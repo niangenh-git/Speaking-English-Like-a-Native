@@ -1,0 +1,104 @@
+{
+ "id": "n224-new",
+ "level": 3,
+ "topic": "A12",
+ "subtopic": "A12.1",
+ "format": "speech",
+ "title": "Why Are Families Getting Smaller?",
+ "zh": "为什么家庭越来越小？",
+ "names": [
+  "Speaker"
+ ],
+ "about": "The speaker explains why many young people today are having fewer children, what that means for society, and what kind of support could really help families.",
+ "tip": "Read aloud once, then have learners repeat it sentence by sentence. Discuss the occasion and the audience.",
+ "lines": [
+  [
+   0,
+   "Good morning, everyone. Today I'd like to talk about something that affects almost every family: how many children people choose to have. Not long ago, the conversation was about limits. Today, in many countries, including China, Japan and South Korea, it is about falling birth rates.",
+   "大家早上好。今天我想谈谈一个几乎影响每个家庭的话题：人们选择生几个孩子。不久前，人们讨论的是限制生育。如今，在包括中国、日本和韩国在内的许多国家，讨论的是出生率下降。"
+  ],
+  [
+   0,
+   "Why are so many young people having fewer children, or none at all? I think the answer is simple. It comes down to money, time and confidence. First, the cost of living. Housing, childcare and education are expensive in big cities, and many young couples feel they simply can't afford a bigger family.",
+   "为什么这么多年轻人少生孩子，甚至不生？我认为答案很简单：归根结底是金钱、时间和信心。第一，生活成本。大城市的住房、育儿和教育费用高昂，许多年轻夫妇觉得自己根本养不起更大的家庭。"
+  ],
+  [
+   0,
+   "Second, work and time. Long hours and a constant stream of messages after work leave little energy for parenting. Many people are also marrying later, and building a career comes first. Third, confidence in the future. Young people ask themselves, \"Will I have a stable job? Can I give my child a good life?\" If the answer is uncertain, they put off the decision.",
+   "第二，工作和时间。漫长的工时加上下班后不断的工作消息，让人没有多少精力带孩子。很多人也结婚更晚，把事业放在首位。第三，对未来的信心。年轻人会问自己：“我的工作稳定吗？我能给孩子好的生活吗？”如果答案不确定，他们就会推迟决定。"
+  ],
+  [
+   0,
+   "Why does this matter? Because a country with fewer babies ends up with fewer workers and more retirees, and a smaller group of young people has to look after a growing number of older ones. Some governments have tried cash bonuses, longer parental leave and cheaper childcare. These help, but they are not magic. Families don't make such a big decision just because of a one-time payment.",
+   "这为什么重要？因为婴儿减少的国家，劳动者会减少而退休者会增加，数量较少的年轻人要照顾越来越多的老人。一些政府尝试过现金补贴、更长的育儿假和更便宜的托育服务。这些措施有帮助，但并非灵丹妙药。家庭不会仅仅因为一笔一次性补贴就做出这样重大的决定。"
+  ],
+  [
+   0,
+   "What would really help? I'd suggest three things. One, make childcare affordable and easy to find. Two, protect parents at work, so that having a baby doesn't hurt a woman's career, and so that fathers can take leave too. Three, make housing and schooling less of a financial burden.",
+   "什么才真正有帮助？我想提三点建议。第一，让托育服务既负担得起又容易找到。第二，在职场上保护父母，让生孩子不会损害女性的事业，也让父亲能休假。第三，减轻住房和教育的经济负担。"
+  ],
+  [
+   0,
+   "At the same time, we should respect personal choice. Some people want three children, some want one, and some want none. A good policy supports families. It doesn't pressure them. Raising a child is hard work, and as the old saying goes, it takes a village. If society shares the load, more people will feel ready to start a family.",
+   "同时，我们应该尊重个人选择。有人想要三个孩子，有人想要一个，有人一个也不想要。好的政策是支持家庭，而不是给家庭施压。养育孩子很辛苦，正如古话所说，养育一个孩子需要整个村庄的力量。如果社会共同分担，就会有更多人觉得自己准备好组建家庭。"
+  ],
+  [
+   0,
+   "In the end, nobody can plan everything. As Robert Burns wrote, the best-laid plans of mice and men often go awry. But where there's a will, there's a way, and with the right support, families can thrive. Thank you for listening.",
+   "最后，没有人能把一切都规划好。正如罗伯特·彭斯所写，老鼠和人最周密的计划也常常落空。但有志者事竟成，只要有恰当的支持，家庭就能兴旺。谢谢大家的聆听。"
+  ]
+ ],
+ "keys": [
+  [
+   "no magic wand (not magic)",
+   "没有灵丹妙药",
+   "idiom"
+  ],
+  [
+   "share the load",
+   "分担重担",
+   "idiom"
+  ],
+  [
+   "cost of living",
+   "生活成本",
+   ""
+  ],
+  [
+   "take leave",
+   "休假",
+   ""
+  ]
+ ],
+ "pts": [
+  [
+   "take leave",
+   "休假",
+   ""
+  ],
+  [
+   "share the load",
+   "分担重担",
+   "idiom"
+  ],
+  [
+   "cost of living",
+   "生活成本",
+   ""
+  ]
+ ],
+ "voice": "f",
+ "source": {
+  "no": null,
+  "file": "Claude AI original",
+  "author": "Claude AI",
+  "keywords": [
+   "giving opinions",
+   "speech",
+   "birth rate",
+   "family"
+  ]
+ },
+ "zh_status": "approved",
+ "para": true
+}

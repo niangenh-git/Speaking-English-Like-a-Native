@@ -1,0 +1,138 @@
+{
+ "id": "L1-10.3-1",
+ "level": 1,
+ "topic": "T10",
+ "subtopic": "10.3",
+ "format": "conv",
+ "title": "I Want to Quit Smoking",
+ "zh": "我想戒烟",
+ "names": [
+  "Ken",
+  "Sara"
+ ],
+ "about": "Ken tells his friend Sara that he wants to quit smoking, and she offers support.",
+ "tip": "Notice how Sara encourages Ken with short, kind sentences. Practice \"I want to...\" and \"Why don't you...?\"",
+ "lines": [
+  [
+   0,
+   "Sara, I need to tell you something. I want to quit smoking.",
+   "Sara，我要告诉你一件事。我想戒烟。"
+  ],
+  [
+   1,
+   "Really? That's great news, Ken! What made you decide?",
+   "真的吗？这是好消息，Ken！什么让你下了决心？"
+  ],
+  [
+   0,
+   "I cough every morning, and I'm sick of it. And it costs a lot of money.",
+   "我每天早上都咳嗽，我受够了。而且还很花钱。"
+  ],
+  [
+   1,
+   "How many do you smoke a day?",
+   "你一天抽多少？"
+  ],
+  [
+   0,
+   "About ten. I used to smoke twenty, so it's better.",
+   "大约十根。我以前抽二十根，所以已经好些了。"
+  ],
+  [
+   1,
+   "That's a good start. Why don't you set a quit date? Pick a day and stop completely.",
+   "这是个好开始。你为什么不定个戒烟日？选一天，彻底停下来。"
+  ],
+  [
+   0,
+   "I'm afraid I'll fail. I tried last year. I hope it turns out all right this time.",
+   "我怕自己会失败。我去年试过。希望这次结果一切顺利。"
+  ],
+  [
+   1,
+   "Many people try more than once. Hang in there. What do you do when you want a cigarette?",
+   "很多人都不止试一次。坚持住。你想抽烟的时候会怎么做？"
+  ],
+  [
+   0,
+   "Um, I step outside and light one. Maybe I need something else to do.",
+   "嗯，我走到外面点一根。也许我需要找点别的事做。"
+  ],
+  [
+   1,
+   "Try chewing gum, or take a walk with me. I walk every evening.",
+   "试试嚼口香糖，或者和我一起散步，我每天晚上都散步。"
+  ],
+  [
+   0,
+   "That would help. Thank you for not judging me.",
+   "那会有帮助的。谢谢你没有评判我。"
+  ],
+  [
+   1,
+   "Of course. I'm proud of you. God helps those who help themselves. We'll do this together, one day at a time.",
+   "当然。我为你骄傲。天助自助者。我们一起努力，一天一天来。"
+  ]
+ ],
+ "pts": [
+  [
+   "one day at a time",
+   "一天一天来"
+  ],
+  [
+   "I want to quit smoking.",
+   "我想戒烟。"
+  ],
+  [
+   "set a quit date",
+   "定一个戒烟日"
+  ]
+ ],
+ "source": {
+  "no": null,
+  "file": "Claude AI original",
+  "author": "Claude AI",
+  "keywords": [
+   "smoking",
+   "quitting",
+   "support",
+   "health habits"
+  ]
+ },
+ "zh_status": "approved",
+ "keys": [
+  [
+   "I want to quit smoking.",
+   "我想戒烟。"
+  ],
+  [
+   "set a quit date",
+   "定一个戒烟日"
+  ],
+  [
+   "I'm afraid I'll fail.",
+   "我怕自己会失败。"
+  ],
+  [
+   "Many people try more than once.",
+   "很多人都不止试一次。"
+  ],
+  [
+   "one day at a time",
+   "一天一天来"
+  ],
+  [
+   "I'm proud of you.",
+   "我为你骄傲。"
+  ]
+ ],
+ "src528": [
+  385,
+  148,
+  492,
+  321
+ ],
+ "qa_flags": [
+  "woven-528"
+ ]
+}

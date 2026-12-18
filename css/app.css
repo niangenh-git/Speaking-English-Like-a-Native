@@ -216,3 +216,50 @@ dialog#helpDlg::backdrop{background:rgba(10,20,30,.45)}
 #helpDlg .small{font-size:.8rem;color:var(--muted)}
 #helpDlg a{color:var(--accent)}
 .dlgclose{position:sticky;top:0;float:right}
+
+.chip.draft{background:#fff4d6;color:#7a5200;border-color:#e8cf8a}
+.proofbar{background:#eef6ff;border:1px solid #b9d4f2;border-radius:12px;padding:8px 12px;margin:10px 0;font-size:.9rem;display:flex;flex-wrap:wrap;gap:6px 10px;align-items:center}
+.proofbar small{flex-basis:100%;color:var(--muted)}
+.editor{margin-top:8px;display:grid;gap:6px}
+.editor label{display:grid;gap:2px;font-size:.8rem;color:var(--muted)}
+.editor textarea{font:inherit;padding:6px 8px;border:1px solid var(--line);border-radius:8px;width:100%;box-sizing:border-box}
+
+.lessons{display:flex;flex-wrap:wrap;gap:6px;align-items:center;padding:6px 0}.lessons .lcount{font-size:.9rem;color:var(--muted,#555);margin-right:4px}.lbtn{border:1px solid var(--line);background:var(--bg);border-radius:999px;padding:5px 12px;font-size:.88rem;min-height:34px;text-align:left}.lbtn[aria-pressed="true"]{background:var(--accent);color:var(--accent-ink);font-weight:700}
+
+.credit{margin:.2rem 0 .1rem;font-weight:600;font-style:italic;color:var(--muted,#5a6470)}
+
+.lines .grp{list-style:none;margin:1.1rem 0 .3rem;padding:.3rem .6rem;font-weight:700;border-left:4px solid var(--accent,#305496);background:rgba(48,84,150,.08);border-radius:4px}
+.lines.passage .who{display:none}
+.lines.passage .line{display:flex;gap:.8rem;align-items:flex-end;padding:.7rem 0;border-bottom:1px solid rgba(128,128,128,.2)}
+.lines.passage .line>div:nth-child(2){flex:1}
+.lines.passage .en{font-size:1.08rem;line-height:1.65;margin:0}
+.lines.passage .acts{flex-direction:column;justify-content:flex-end}
+.qsrc{color:var(--muted,#5a6470);font-size:.9em}
+
+.tcard.last,.scard.last,.lbtn.last{box-shadow:0 0 0 2px #e3a008 inset;position:relative}
+.tcard.last::after,.scard.last::after,.lbtn.last::after{content:"Last visit";position:absolute;top:-9px;right:10px;font-size:.68rem;font-weight:700;color:#fff;background:#d97706;border-radius:8px;padding:0 7px;line-height:1.35}
+
+/* Welcome-back card (v17.1) */
+.resume{position:relative;overflow:hidden;display:flex;flex-wrap:wrap;gap:10px 16px;align-items:center;margin:10px 0 12px;padding:12px 16px 12px 18px;border-radius:14px;color:#fff;background:linear-gradient(110deg,var(--g1),var(--g2));box-shadow:0 4px 14px rgba(23,64,122,.28);animation:rIn .5s ease-out both}
+.resume::before{content:"";position:absolute;left:0;top:0;bottom:0;width:7px;background:linear-gradient(#FFB74D,#E8710A)}
+.resume::after{content:"";position:absolute;right:-30px;top:-40px;width:150px;height:150px;border-radius:50%;background:rgba(255,255,255,.09);pointer-events:none}
+.resume .rwave{font-size:2rem;line-height:1;z-index:1;animation:rWave 1.6s ease-in-out 2}
+.resume .rtxt{flex:1 1 300px;z-index:1;min-width:0}
+.resume .rhi{font-family:var(--f-head);font-size:1.3rem;font-weight:800;margin:0;letter-spacing:.2px}
+.resume .rhi small{font-weight:600;font-size:.82rem;opacity:.85;margin-left:8px}
+.resume .rpath{display:flex;flex-wrap:wrap;gap:4px 6px;align-items:center;margin-top:5px;font-size:.84rem}
+.resume .rpath span{background:rgba(255,255,255,.18);border-radius:999px;padding:1px 10px}
+.resume .rpath span.les{background:#FFF3E0;color:#8A4300;font-weight:700}
+.resume .rpath i{font-style:normal;opacity:.7}
+.resume .btn{z-index:1;min-height:40px;font-weight:700}
+.resume .btn.primary{background:#FF9A1F;border-color:#FF9A1F;color:#2A1600;padding:6px 22px;font-size:1rem;box-shadow:0 2px 6px rgba(0,0,0,.25)}
+.resume .btn.primary:hover{background:#FFB04A}
+.resume .btn:not(.primary){background:rgba(255,255,255,.14);border-color:rgba(255,255,255,.45);color:#fff}
+.resume .btn:not(.primary):hover{background:rgba(255,255,255,.26)}
+.tcard.last,.scard.last,.lbtn.last{box-shadow:0 0 0 2px #e3a008 inset;position:relative}
+@keyframes rIn{from{opacity:0;transform:translateY(-8px)}to{opacity:1;transform:none}}
+@keyframes rWave{0%,100%{transform:rotate(0)}25%{transform:rotate(18deg)}75%{transform:rotate(-12deg)}}
+@media (prefers-reduced-motion:reduce){.resume,.resume .rwave{animation:none}}
+
+.orig{display:flex;flex-wrap:wrap;gap:8px 12px;align-items:center;margin:8px 0;padding:8px 12px;border-radius:10px;background:var(--accent-soft);border:1px solid var(--line)}
+.orig b{font-size:.9rem}.orig audio{flex:1 1 260px;max-width:100%;height:36px}

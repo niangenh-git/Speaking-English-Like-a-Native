@@ -1,0 +1,128 @@
+{
+ "id": "n007",
+ "level": 1,
+ "topic": "T01",
+ "subtopic": "1.3",
+ "format": "conv",
+ "title": "Declining an Offer",
+ "zh": "拒绝邀约",
+ "names": [
+  "Don",
+  "Tom"
+ ],
+ "about": "Don calls Tom to invite him to go bowling. But Tom has a chemistry exam on Monday and a book report due on Tuesday, so he says no politely.",
+ "tip": "Play once with English hidden. Then role-play in pairs and swap roles.",
+ "lines": [
+  [
+   0,
+   "Hey, Tom? It's Don. How's it going?",
+   "嗨，汤姆？我是唐。最近怎么样？"
+  ],
+  [
+   1,
+   "Oh, hey, Don. Pretty good. How've you been?",
+   "哦，嗨，唐。挺好的。你呢？"
+  ],
+  [
+   0,
+   "Listen, Jerry and I are going bowling tomorrow night. I know you like bowling, so how about coming with us?",
+   "听着，我和杰瑞明晚要去打保龄球。我知道你喜欢，要不要一起来？"
+  ],
+  [
+   1,
+   "Um, it sounds like fun, but I'm up to my ears in work right now. I've got a chemistry exam on Monday, and I get exam jitters.",
+   "嗯，听起来不错，不过我现在忙得不可开交，周一还有化学考试，而且我一考试就紧张。"
+  ],
+  [
+   0,
+   "Oh, come on, Tom. It'll be fun. It'll help you relax, and you'll study better afterward.",
+   "哎呀，来嘛，汤姆。会很好玩的，能帮你放松，之后学习效率更高。"
+  ],
+  [
+   1,
+   "I really can't. I wish I could. I've also got a book report due on Tuesday for American lit, and I'm kind of freaking out about it. I wouldn't enjoy it much anyway. But thanks for thinking of me.",
+   "我真的去不了。我也想去。我美国文学还有篇读书报告周二要交，我有点慌。去了也玩不痛快。不过谢谢你想着我。"
+  ],
+  [
+   0,
+   "No worries. Let's play it by ear. Maybe next time. Good luck!",
+   "没关系。见机行事吧。下次吧。祝你好运！"
+  ],
+  [
+   1,
+   "Thanks. Talk to you later.",
+   "谢谢。回头聊。"
+  ],
+  [
+   0,
+   "Bye.",
+   "再见。"
+  ]
+ ],
+ "pts": [
+  [
+   "freaking out",
+   "很紧张／慌了"
+  ],
+  [
+   "No worries",
+   "没关系"
+  ],
+  [
+   "I'm up to my ears in work.",
+   "我忙得不可开交。"
+  ],
+  [
+   "Let's play it by ear.",
+   "见机行事。"
+  ]
+ ],
+ "source": {
+  "no": 7,
+  "file": "syz41.doc",
+  "author": "（未注明）",
+  "keywords": [
+   "oral English",
+   "dialogue",
+   "invitation",
+   "students"
+  ]
+ },
+ "zh_status": "approved",
+ "keys": [
+  [
+   "freaking out",
+   "很紧张／慌了"
+  ],
+  [
+   "thanks for thinking of me",
+   "谢谢你想着我"
+  ],
+  [
+   "No worries",
+   "没关系"
+  ],
+  [
+   "I'm up to my ears in work.",
+   "我忙得不可开交。"
+  ],
+  [
+   "Let's play it by ear.",
+   "见机行事。"
+  ],
+  [
+   "I get exam jitters.",
+   "我一考试就紧张。"
+  ]
+ ],
+ "qa_flags": [
+  "dated-modernized",
+  "woven-528"
+ ],
+ "src528": [
+  94,
+  127,
+  83,
+  349
+ ]
+}

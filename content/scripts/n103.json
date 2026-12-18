@@ -1,0 +1,177 @@
+{
+ "id": "n103",
+ "level": 2,
+ "topic": "T06",
+ "subtopic": "6.3",
+ "format": "conv",
+ "title": "Air Transport and Travel by Train",
+ "zh": "航空运输与火车旅行",
+ "names": [
+  "Qian",
+  "Beth",
+  "Zhang",
+  "Bob"
+ ],
+ "about": "Bob, Zhang, Beth and Qian are comparing different ways of traveling. Travel by train is less expensive, much safer, but rather slow. Travel by air is much faster but more expensive, and plane crash is devastating. Travel by car is more convenient, but it is dangerous, too.",
+ "tip": "Play once with English hidden. Then role-play in pairs and swap roles.",
+ "lines": [
+  [
+   0,
+   "Do you like to travel by air or by train, Beth?",
+   "贝丝，你喜欢坐飞机还是坐火车旅行？"
+  ],
+  [
+   1,
+   "When I was in the U.S., I hardly ever took the train. If it was a long trip, I had to fly. But if it was short, I'd just drive.",
+   "我在美国时，几乎不坐火车。如果是长途，我就得坐飞机。但如果是短途，我就直接开车去。"
+  ],
+  [
+   2,
+   "I see what you mean. Driving is more convenient than taking a train. All you need to do is to fill up the tank and off you go.",
+   "我明白你的意思。开车比坐火车方便。你只需要加满油箱就可以出发了。"
+  ],
+  [
+   1,
+   "Right. And it’s less expensive. But some people who live in the suburbs commute by train to avoid the traffic.",
+   "没错。而且更便宜。不过有些住在郊区的人乘火车通勤，以避开交通拥堵。"
+  ],
+  [
+   0,
+   "Hmm. Travel by train is less expensive than by air, I suppose.",
+   "嗯。我想坐火车旅行比坐飞机便宜。"
+  ],
+  [
+   1,
+   "Actually, that isn't so. With airlines competing with one another, fares are lower than they used to be. In the off-season, a flight can even be cheaper than a train ticket.",
+   "其实不是这样。由于航空公司之间互相竞争，机票比以前便宜了。在淡季，坐飞机甚至可能比火车票还便宜。"
+  ],
+  [
+   0,
+   "It’s hard to believe that. Are you sure?",
+   "这很难相信。你确定吗？"
+  ],
+  [
+   1,
+   "I’m positive.",
+   "我很肯定。"
+  ],
+  [
+   0,
+   "Um, think about it: running an airport costs more than running a train station, a plane costs way more than a train, and maintaining a plane is a lot more expensive too.",
+   "呃，想想看：运营机场比运营火车站成本高，飞机比火车贵得多，维护飞机也贵得多。"
+  ],
+  [
+   2,
+   "That’s true in theory. But in practice, since there are so many more passengers now, the cost per ticket can be low. Don't forget a Boeing 747 can carry several hundred people.",
+   "理论上是这样。但实际上，现在乘客多得多，每张票的成本可以很低。别忘了一架波音747可以载几百人。"
+  ],
+  [
+   3,
+   "And airlines make a lot of their profit from international routes.",
+   "而且航空公司的大部分利润来自国际航线。"
+  ],
+  [
+   1,
+   "But I like traveling by train in China, especially the high-speed trains. You can see the countryside all the way, and it's comfortable and not too expensive. But the regular trains are slow, so you need plenty of time.",
+   "但我喜欢在中国坐火车旅行，尤其是高铁。一路上可以看到乡村风光，既舒适又不太贵。不过普通列车比较慢，所以你得有足够的时间。"
+  ],
+  [
+   2,
+   "That's right. The regular trains in China can be really slow. Once I missed the express and had to take an ordinary train. It was so slow that I was late for an important meeting. It’s a madhouse on those trains anyway!",
+   "没错。中国的普通列车可能慢得要命。有一次我错过了快车，只好坐普通列车。慢得我开一个重要的会都迟到了。那些列车上本来就乱成一团！"
+  ],
+  [
+   0,
+   "But at least you don't have to worry about serious accidents. A plane crash is really devastating, though. It seems to me there have been more plane accidents in recent years.",
+   "但至少你不用担心严重事故。不过，空难真的是毁灭性的。我觉得近年来飞机事故变多了。"
+  ],
+  [
+   1,
+   "Compared with the numerous flights around the world every day, the number of plane accidents may not be large. Just look at car accidents. A lot more people are killed in car accidents than in airplane crashes. There are also train accidents, but people do not seem to pay much attention to them.",
+   "与世界各地每天无数的航班相比，飞机事故的数量可能并不多。只看车祸就知道了。死于车祸的人比死于飞机失事的多得多。也有火车事故，但人们似乎不太注意。"
+  ],
+  [
+   2,
+   "That’s what I was thinking. But of course, an airplane crash kills a larger number of people than any car or train accidents. We seem to remember those disasters forever.",
+   "这正是我在想的。不过当然，一次飞机失事比任何汽车或火车事故死的人都多。我们似乎永远记得那些灾难。"
+  ],
+  [
+   0,
+   "Well, I hear most plane accidents are down to human error. After all, flying is a lot more complicated than driving on the ground, isn't it?",
+   "嗯，我听说大多数飞机事故都是人为失误造成的。毕竟，飞行比在地面上开车复杂得多，不是吗？"
+  ],
+  [
+   1,
+   "It sure is. But with the development of modern technology, hopefully, most of the technical problems can be detected before the plane takes off.",
+   "确实如此。不过随着现代技术的发展，希望大多数技术问题在飞机起飞前就能被发现。"
+  ]
+ ],
+ "pts": [
+  [
+   "a madhouse",
+   "乱成一团"
+  ],
+  [
+   "fill up the tank",
+   "把油箱加满"
+  ],
+  [
+   "off you go",
+   "出发上路"
+  ]
+ ],
+ "source": {
+  "no": 103,
+  "file": "oral-bsc-11.doc",
+  "author": "左焕琪",
+  "keywords": [
+   "oral English",
+   "conversation",
+   "travel",
+   "plane",
+   "train"
+  ]
+ },
+ "zh_status": "approved",
+ "keys": [
+  [
+   "fill up the tank",
+   "把油箱加满"
+  ],
+  [
+   "off you go",
+   "出发上路"
+  ],
+  [
+   "commute by train",
+   "乘火车通勤"
+  ],
+  [
+   "in the off-season",
+   "在淡季"
+  ],
+  [
+   "I'm positive",
+   "我很肯定"
+  ],
+  [
+   "in theory",
+   "理论上"
+  ],
+  [
+   "in practice",
+   "实际上"
+  ],
+  [
+   "a madhouse",
+   "乱成一团"
+  ]
+ ],
+ "qa_flags": [
+  "dated-modernized",
+  "woven-528"
+ ],
+ "src528": [
+  268
+ ]
+}

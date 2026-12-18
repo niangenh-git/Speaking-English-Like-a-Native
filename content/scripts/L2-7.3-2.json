@@ -1,0 +1,148 @@
+{
+ "id": "L2-7.3-2",
+ "level": 2,
+ "topic": "T07",
+ "subtopic": "7.3",
+ "format": "conv",
+ "title": "Coffee With a Mentor",
+ "zh": "向前辈请教",
+ "names": [
+  "Carlos",
+  "Dr. Weiss"
+ ],
+ "about": "Carlos, a nurse thinking about moving into hospital administration, has coffee with an experienced mentor, Dr. Weiss.",
+ "tip": "Listen for how Carlos asks open questions (\"What would you do in my shoes?\") and how Dr. Weiss gives advice without ordering. Try giving advice using \"If I were you, I'd...\"",
+ "lines": [
+  [
+   0,
+   "Thanks for making time, Dr. Weiss. I know you're swamped.",
+   "谢谢您抽空见我，Weiss医生，我知道您很忙。"
+  ],
+  [
+   1,
+   "Please, call me Anne. I always have time for this. So, you're thinking about a change?",
+   "别客气，叫我Anne就好。这种事我总有时间。所以你在考虑转行？"
+  ],
+  [
+   0,
+   "Um, I am, kind of. After nine years on the floor, the pace goes on day in and day out, and I'm wearing out. My back hurts, and the night shifts are getting to me.",
+   "嗯，算是吧。在病房干了九年，这种节奏日夜不停，我快撑不住了。我的背很疼，夜班也让我吃不消。"
+  ],
+  [
+   1,
+   "That's very common. Nursing takes a toll. Come to me if you're in any difficulty. What are you drawn to instead?",
+   "这很常见。护理工作很耗人。有困难就来找我。你更向往什么呢？"
+  ],
+  [
+   0,
+   "Administration, maybe. I've been running our unit's scheduling, and I actually enjoy it. But I'd miss patients.",
+   "也许是行政管理。我一直在负责科室排班，其实挺喜欢的。但我会想念病人。"
+  ],
+  [
+   1,
+   "Mm. Fair. Have you thought about a middle path? Some people move into nurse management and still spend time with patients.",
+   "嗯。可以理解。你想过折中的路吗？有些人转做护士长，仍然会接触病人。"
+  ],
+  [
+   0,
+   "I hadn't, actually. Would I need more schooling?",
+   "其实我没想过。我需要再进修吗？"
+  ],
+  [
+   1,
+   "Probably a master's degree, eventually. But many hospitals will help pay for it. You'd want to ask HR about tuition support.",
+   "最终可能需要硕士学位，但很多医院会帮忙出学费，你应该问问人力资源部有没有学费补助。"
+  ],
+  [
+   0,
+   "That's useful. What would you do in my shoes? Jump right in, or test the waters first?",
+   "很有用。如果您是我，会怎么做？直接投入，还是先试试水？"
+  ],
+  [
+   1,
+   "If I were in your shoes, I would test the waters. Ask to shadow a nurse manager for a few weeks. You'll learn fast whether you like the day-to-day.",
+   "如果我是你，我会先试试水。申请跟着护士长见习几周。你很快就会知道自己喜不喜欢日常工作。"
+  ],
+  [
+   0,
+   "That makes sense. It's less risky than quitting and hoping for the best.",
+   "有道理，这比辞职然后碰运气风险小。"
+  ],
+  [
+   1,
+   "Exactly. And give yourself more credit. You've got the clinical background that managers need.",
+   "没错。而且要对自己有信心。你拥有管理者所需要的临床背景。"
+  ],
+  [
+   0,
+   "Thank you. That really helps. I'll talk to my supervisor tomorrow.",
+   "谢谢，帮助很大。我明天就去找我的主管谈。"
+  ],
+  [
+   1,
+   "Keep me posted. I'll keep my ears open for any nurse manager openings, too. I'd love to hear how it goes.",
+   "随时告诉我进展。我也会留意有没有护士长职位的空缺。我很想听听结果如何。"
+  ]
+ ],
+ "pts": [
+  [
+   "test the waters",
+   "试试水"
+  ],
+  [
+   "takes a toll",
+   "很消耗人"
+  ],
+  [
+   "What are you drawn to instead?",
+   "你更向往做点什么？"
+  ]
+ ],
+ "source": {
+  "no": null,
+  "file": "Claude AI original",
+  "author": "Claude AI",
+  "keywords": [
+   "career change",
+   "mentor",
+   "advice",
+   "decision"
+  ]
+ },
+ "zh_status": "approved",
+ "keys": [
+  [
+   "takes a toll",
+   "很消耗人"
+  ],
+  [
+   "What are you drawn to instead?",
+   "你更向往做点什么？"
+  ],
+  [
+   "test the waters",
+   "试试水"
+  ],
+  [
+   "What would you do in my shoes?",
+   "如果是你会怎么做？"
+  ],
+  [
+   "Keep me posted.",
+   "随时告诉我进展。"
+  ],
+  [
+   "hoping for the best",
+   "寄希望于好运"
+  ]
+ ],
+ "src528": [
+  74,
+  66,
+  264,
+  151
+ ],
+ "qa_flags": [
+  "woven-528"
+ ]
+}

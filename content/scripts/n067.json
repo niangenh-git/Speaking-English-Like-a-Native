@@ -1,0 +1,159 @@
+{
+ "id": "n067",
+ "level": 1,
+ "topic": "T04",
+ "subtopic": "4.3",
+ "format": "conv",
+ "title": "How to Prepare Food",
+ "zh": "如何准备食物",
+ "names": [
+  "A",
+  "B"
+ ],
+ "about": "The steps for making a kind of delicious chicken dish are described by a woman to her friend in the kitchen.",
+ "tip": "Play once with English hidden. Then role-play in pairs and swap roles.",
+ "lines": [
+  [
+   0,
+   "Penny, that chicken was delicious. Please tell me how you make it.",
+   "彭妮，那道鸡肉太好吃了。请告诉我你是怎么做的。"
+  ],
+  [
+   1,
+   "Oh, it's very easy. You need about six pieces of chicken for two people. First, roll each piece of chicken in a little flour.",
+   "哦，很简单。两个人大约要六块鸡肉。首先，把每块鸡肉在少许面粉里滚一滚。"
+  ],
+  [
+   0,
+   "Just ordinary flour?",
+   "就用普通面粉吗？"
+  ],
+  [
+   1,
+   "Well, I usually use seasoned flour, just to give it a little extra flavor.",
+   "嗯，我通常用调过味的面粉，只是为了多增添一点风味。"
+  ],
+  [
+   0,
+   "All right. And then what do you do?",
+   "好的。然后呢？"
+  ],
+  [
+   1,
+   "OK. Then you heat a little oil in a frying pan. You’ll need about half a cup.",
+   "好。然后在平底锅里加热一点油。大约需要半杯。"
+  ],
+  [
+   0,
+   "Mm-hm. I see.",
+   "嗯哼。我明白了。"
+  ],
+  [
+   1,
+   "And then you fry the chicken in the oil for a couple of minutes until it’s nice and brown all over.",
+   "然后把鸡肉放在油里煎几分钟，直到全部煎成漂亮的褐色。"
+  ],
+  [
+   0,
+   "Just two or three minutes?",
+   "只要两三分钟吗？"
+  ],
+  [
+   1,
+   "That’s right. Now you take your vegetables – you’ll need celery, carrots, and onion, and some mushrooms – and you chop them up. And the next step is to add them to the chicken. And after you’ve done that, you add the spices. I like to put in some parsley, dill, tarragon, and a bit of salt and pepper. Just a pinch of each will do.",
+   "没错。现在把蔬菜拿来——需要芹菜、胡萝卜、洋葱和一些蘑菇——切碎。下一步是把它们加到鸡肉里。做完这些以后，再加香料。我喜欢放一些欧芹、莳萝、龙蒿，还有一点盐和胡椒。每样放一小撮就够了。"
+  ],
+  [
+   0,
+   "Let me go through that again. After you brown the chicken, you chop up the vegetables, put them in the frying pan, and then add the spices.",
+   "让我再捋一遍。把鸡肉煎成褐色后，把蔬菜切碎，放进平底锅，然后加香料。"
+  ],
+  [
+   1,
+   "Right. Now you cook the vegetables and the chicken for another five minutes. And then you’re ready to add your wine. Pour it over the chicken together with about a cup of water.",
+   "对。现在把蔬菜和鸡肉再煮五分钟。然后就可以加酒了。把酒和大约一杯水一起浇在鸡肉上。"
+  ],
+  [
+   0,
+   "That’s enough liquid?",
+   "这些汤汁够吗？"
+  ],
+  [
+   1,
+   "Oh, yes, that’s plenty. Then put a lid on the frying pan and cook the chicken for another 30 or 40 minutes on a very low heat.",
+   "哦，够了，足够了。然后在平底锅上盖上盖子，用极小的火再煮三四十分钟。"
+  ],
+  [
+   0,
+   "Oh, it sounds easy. I'm getting hungry just hearing it. I'll give it a shot next weekend.",
+   "哦，听起来很简单。光听着我都饿了。我下周末试试。"
+  ],
+  [
+   1,
+   "Good! And don't worry if it isn't perfect the first time. Practice makes perfect!",
+   "好！第一次做得不完美也别担心。熟能生巧！"
+  ]
+ ],
+ "pts": [
+  [
+   "nice and brown",
+   "煎得金黄"
+  ],
+  [
+   "a pinch of",
+   "一小撮"
+  ],
+  [
+   "put a lid on",
+   "盖上盖子"
+  ],
+  [
+   "I'll give it a shot.",
+   "我来试一试。"
+  ]
+ ],
+ "source": {
+  "no": 67,
+  "file": "prepfood.doc",
+  "author": "严诚忠、朱妙南 编",
+  "keywords": [
+   "asking for and giving information",
+   "dialogue",
+   "prepare food"
+  ]
+ },
+ "zh_status": "approved",
+ "keys": [
+  [
+   "roll each piece of chicken in",
+   "把每块鸡肉裹上"
+  ],
+  [
+   "give it a little extra flavor",
+   "增添一点风味"
+  ],
+  [
+   "nice and brown",
+   "煎得金黄"
+  ],
+  [
+   "a pinch of",
+   "一小撮"
+  ],
+  [
+   "put a lid on",
+   "盖上盖子"
+  ],
+  [
+   "I'll give it a shot.",
+   "我来试一试。"
+  ]
+ ],
+ "src528": [
+  429,
+  444
+ ],
+ "qa_flags": [
+  "woven-528"
+ ]
+}

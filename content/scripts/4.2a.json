@@ -1,24 +1,103 @@
 {
-  "id": "4.2a",
-  "level": 1,
-  "title": "I'm Sorry I'm Late",
-  "zh": "抱歉我迟到了",
-  "names": ["Mia","Ben"],
-  "about": "Mia apologizes for being late, then politely mentions a noisy table.",
-  "tip": "Show the pattern: apology + reason + offer. Compare a polite complaint with a rude one.",
-  "lines": [
-    [0,"I'm so sorry I'm late.","真抱歉我迟到了。"],
-    [1,"It's okay. What happened?","没关系。怎么回事？"],
-    [0,"The traffic was awful. I should have left earlier.","路上堵得厉害。我应该早点出门。"],
-    [1,"Don't worry about it. We've only just started.","别放在心上。我们才刚开始。"],
-    [0,"Thanks. By the way, it's very noisy in here.","谢谢。顺便说一下，这里很吵。"],
-    [1,"I know. Shall we move to another table?","是啊。我们换张桌子好吗？"],
-    [0,"Good idea.","好主意。"]
+ "id": "4.2a",
+ "level": 2,
+ "topic": "T02",
+ "subtopic": "2.5",
+ "format": "conv",
+ "title": "I'm Sorry I'm Late",
+ "zh": "抱歉我迟到了",
+ "names": [
+  "Mia",
+  "Ben"
+ ],
+ "about": "Mia apologizes for being late, then politely mentions a noisy table.",
+ "tip": "Show the pattern: apology + reason + offer. Compare a polite complaint with a rude one.",
+ "lines": [
+  [
+   0,
+   "I apologize for being late. I hope I didn't keep you waiting.",
+   "我为迟到道歉。希望我没让你久等。"
   ],
-  "pts": [
-    ["I'm so sorry I'm late.","真抱歉我迟到了。"],
-    ["Don't worry about it.","别放在心上。"],
-    ["It's very noisy in here.","这里很吵。"],
-    ["Shall we move to another table?","我们换张桌子好吗？"]
+  [
+   1,
+   "Oh, it's okay. It's no big deal. What happened?",
+   "哦，没关系。没什么大不了的。怎么了？"
+  ],
+  [
+   0,
+   "Well, the traffic was awful. I should have left earlier.",
+   "嗯，路上堵得厉害。我应该早点出门的。"
+  ],
+  [
+   1,
+   "Don't worry about it. We've only just started.",
+   "别担心。我们才刚开始。"
+  ],
+  [
+   0,
+   "Thanks. I just don't know what to say. By the way, it's very noisy in here.",
+   "谢谢。我真不知道该说什么。顺便说一句，这里很吵。"
+  ],
+  [
+   1,
+   "Mm, I know. Shall we move to another table?",
+   "嗯，我知道。我们换张桌子好吗？"
+  ],
+  [
+   0,
+   "Good idea. Lead the way.",
+   "好主意。你带路吧。"
   ]
+ ],
+ "pts": [
+  [
+   "keep you waiting",
+   "让你久等"
+  ],
+  [
+   "no big deal",
+   "没什么大不了"
+  ],
+  [
+   "Lead the way.",
+   "你带路吧。"
+  ],
+  [
+   "We've only just started.",
+   "我们才刚开始。"
+  ]
+ ],
+ "keys": [
+  [
+   "I should have left earlier.",
+   "我应该早点出门的。"
+  ],
+  [
+   "Shall we move to another table?",
+   "我们换张桌子好吗？"
+  ],
+  [
+   "We've only just started.",
+   "我们才刚开始。"
+  ],
+  [
+   "keep you waiting",
+   "让你久等"
+  ],
+  [
+   "no big deal",
+   "没什么大不了"
+  ],
+  [
+   "Lead the way.",
+   "你带路吧。"
+  ]
+ ],
+ "zh_status": "approved",
+ "src528": [
+  220
+ ],
+ "qa_flags": [
+  "woven-528"
+ ]
 }

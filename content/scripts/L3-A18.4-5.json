@@ -1,0 +1,146 @@
+{
+ "id": "L3-A18.4-5",
+ "level": 3,
+ "topic": "A18",
+ "subtopic": "A18.4",
+ "format": "discuss",
+ "title": "The Tax Credit Cliff",
+ "zh": "税收抵免的“悬崖”",
+ "names": [
+  "Chair Abernathy",
+  "Professor Lund",
+  "Mr. Castillo",
+  "Representative Shah"
+ ],
+ "about": "A tax committee reviews an electric-vehicle credit that disappears above an income limit. Professor Lund testifies on incentives and who actually benefits.",
+ "tip": "Notice how Professor Lund names the problem, gives an example, then quantifies it. Use that three-step structure in your own testimony.",
+ "lines": [
+  [
+   0,
+   "Professor Lund, the floor is yours. Please focus on the income threshold in Section 2.",
+   "Lund教授，请发言。请重点谈谈第二条中的收入门槛。"
+  ],
+  [
+   1,
+   "Thank you, Chairman Abernathy. My testimony concerns what economists call a cliff effect. The credit is worth seven thousand five hundred dollars, but it vanishes entirely at an income of one hundred fifty thousand. A dollar of additional earnings can therefore cost a household seven thousand dollars.",
+   "谢谢Abernathy主席。我的证词涉及经济学家所说的悬崖效应。该抵免额度为七千五百美元，但在收入达到十五万美元时会完全消失。因此多赚一美元，一个家庭可能损失七千美元。"
+  ],
+  [
+   1,
+   "Consider a couple earning one hundred forty-nine thousand. A modest bonus pushes them over the line, and the credit is gone. The predictable response is to bunch just below the threshold, defer income, or adjust how they report it.",
+   "设想一对年收入十四万九千美元的夫妇。一笔不大的奖金就让他们越线，抵免随之消失。可以预见的反应是把收入压在门槛之下、推迟收入，或者调整申报方式。"
+  ],
+  [
+   2,
+   "With respect, Professor, isn't that a feature rather than a bug? We want the credit to reach middle-income families, not the wealthy.",
+   "教授，恕我直言，这难道不是特点而非缺陷吗？我们希望抵免惠及中等收入家庭，而不是富人。"
+  ],
+  [
+   1,
+   "The objective is reasonable, Mr. Castillo. My point is about design. A phase-out, where the credit declines gradually, achieves the same targeting without the sharp distortion. And the data complicates the premise: most claimants are already above the median income.",
+   "目标是合理的，Castillo先生。我说的是设计问题。逐步递减的方式，就是让抵免额逐渐减少，既能达到同样的定向效果，又没有急剧扭曲。而且数据让这个前提变得复杂：多数申领者本来就高于收入中位数。"
+  ],
+  [
+   3,
+   "Which raises a distributional question. Are we subsidizing purchases that would have happened anyway?",
+   "这引出一个分配问题。我们是否在补贴本来就会发生的购买？"
+  ],
+  [
+   1,
+   "Precisely, Representative Shah. Economists call that inframarginal spending. Studies estimate that between a half and two-thirds of credits go to buyers who would have bought the vehicle regardless. The subsidy raises the price of the car, in part, without changing the behavior it targets.",
+   "正是如此，Shah众议员。经济学家称之为边际内支出。研究估计，一半到三分之二的抵免流向了无论如何都会购买的买家。补贴在一定程度上推高了车价，却没有改变其针对的行为。"
+  ],
+  [
+   0,
+   "That's a striking claim. How confident are you in the estimate?",
+   "这个说法很惊人。你对这一估算有多大把握？"
+  ],
+  [
+   1,
+   "Moderately, Chairman. The range is wide, and results vary by region and model. I would describe the direction as robust and the magnitude as uncertain.",
+   "中等程度，主席。区间很宽，结果因地区和车型而异。我会说方向是稳健的，幅度则不确定。"
+  ],
+  [
+   2,
+   "Then what would you recommend instead? Eliminating the credit?",
+   "那你建议怎么做？取消这项抵免吗？"
+  ],
+  [
+   1,
+   "Not necessarily. I'd suggest three adjustments. First, replace the cliff with a phase-out over a fifty-thousand-dollar band. Second, make the credit available at the point of sale, so lower-income buyers aren't forced to wait for a tax refund. Third, add a sunset clause with a mandatory review.",
+   "不一定。我建议三项调整。第一，把悬崖改为在五万美元区间内逐步递减。第二，让抵免在购车时当场兑现，这样低收入买家就不必等税款退还。第三，增加附带强制审查的日落条款。"
+  ],
+  [
+   3,
+   "On the point-of-sale option, wouldn't dealers capture part of the benefit through higher sticker prices?",
+   "关于购车时当场兑现，经销商难道不会通过抬高标价截走一部分好处吗？"
+  ],
+  [
+   1,
+   "Some leakage is likely. That's why I'd couple it with price disclosure requirements. No design is perfect, but we can reduce the leakage.",
+   "一定程度的外流很可能出现。所以我建议配套价格披露要求。没有哪种设计是完美的，但我们可以减少外流。"
+  ],
+  [
+   0,
+   "Thank you, Professor. Your analysis gives us much to consider. We are adjourned until two o'clock.",
+   "谢谢教授。你的分析让我们有很多可考虑的内容。休会，两点钟继续。"
+  ]
+ ],
+ "pts": [
+  [
+   "a cliff effect",
+   "断崖效应",
+   ""
+  ],
+  [
+   "a feature rather than a bug",
+   "是特性而不是缺陷",
+   ""
+  ],
+  [
+   "would have happened anyway",
+   "本来就会发生",
+   ""
+  ]
+ ],
+ "source": {
+  "no": null,
+  "file": "Claude AI original",
+  "author": "Claude AI",
+  "keywords": [
+   "tax credit",
+   "cliff effect",
+   "phase-out",
+   "subsidy",
+   "distribution"
+  ]
+ },
+ "zh_status": "approved",
+ "keys": [
+  [
+   "a cliff effect",
+   "断崖效应",
+   ""
+  ],
+  [
+   "bunch just below the threshold",
+   "扎堆在门槛之下",
+   ""
+  ],
+  [
+   "a feature rather than a bug",
+   "是特性而不是缺陷",
+   ""
+  ],
+  [
+   "With respect, Professor",
+   "恕我直言，教授",
+   ""
+  ],
+  [
+   "would have happened anyway",
+   "本来就会发生",
+   ""
+  ]
+ ]
+}

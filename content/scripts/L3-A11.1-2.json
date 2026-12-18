@@ -1,0 +1,176 @@
+{
+ "id": "L3-A11.1-2",
+ "level": 3,
+ "topic": "A11",
+ "subtopic": "A11.1",
+ "format": "discuss",
+ "title": "Make Voting Mandatory?",
+ "zh": "投票该强制吗?",
+ "names": [
+  "Speaker Hale",
+  "Imani",
+  "Grant",
+  "Yuki"
+ ],
+ "about": "A modified parliamentary debate on the motion 'This House would make voting compulsory.' A Speaker chairs, with one Government debater, one Opposition debater, and a final closing from the Government.",
+ "tip": "Notice how each speaker announces a roadmap before arguing. Practice saying 'I'll make two points, then respond to...' at the start of your own speeches.",
+ "lines": [
+  [
+   0,
+   "The House will come to order. Tonight's motion: this House would make voting compulsory. First speaker for the Government, Imani, seven minutes.",
+   "本院开会。今晚的议题:本院主张实行强制投票。正方第一位发言人Imani,时间七分钟。"
+  ],
+  [
+   1,
+   "Thank you, Mr. Speaker. By compulsory, we mean a small fine, around twenty dollars, for failing to vote or to file a valid abstention. Nobody is forced to pick a candidate. I'll make two points: legitimacy, then fairness.",
+   "谢谢议长先生。我们所说的强制,是指不投票也不提交有效弃权者,处以约二十美元的小额罚款。没人被强迫选择候选人。我将提出两点:正当性,然后是公平性。"
+  ],
+  [
+   2,
+   "On a point of information: what counts as a valid abstention?",
+   "质询一下:什么算有效弃权?"
+  ],
+  [
+   1,
+   "A signed blank ballot or an online opt-out counts. First, legitimacy. When only half of eligible voters turn out, the winner speaks for a minority. Second, fairness. Low turnout is not random. It skews toward the old and the comfortable, so politicians court those groups. Compulsion fixes that skew.",
+   "签名的空白选票或网上选择退出都算。第一,正当性。当只有一半合格选民投票时,胜选者代表的只是少数。第二,公平性。低投票率不是随机的,它偏向年长和境况较好的人群,于是政客只讨好这些群体。强制投票能纠正这种偏差。"
+  ],
+  [
+   0,
+   "Thank you, Imani. Grant, for the Opposition, seven minutes.",
+   "谢谢Imani。Grant,代表反方,七分钟。"
+  ],
+  [
+   2,
+   "Thank you, Mr. Speaker. I'll make one point, then respond. The clash tonight is whether a vote that is required is still a meaningful vote.",
+   "谢谢议长先生。我先提出一点,再作回应。今晚的分歧在于,被要求的投票是否还有意义。"
+  ],
+  [
+   3,
+   "Point of information: do you accept that turnout would rise under this motion?",
+   "质询:你是否接受在该议案下投票率会上升?"
+  ],
+  [
+   2,
+   "Yes, I grant it. Even granting that turnout rises, it fails to deliver legitimacy because many new voters will be uninformed and resentful. Add random choices to the count, and you haven't amplified the public's voice; you've diluted it.",
+   "是的,我承认。即便承认投票率会上升,它也带不来正当性,因为许多新增选民既不了解情况又心怀不满。把随机的选择加进统计,你并没有放大民意,而是稀释了它。"
+  ],
+  [
+   1,
+   "Point of information: isn't voting already a civic duty, like jury service?",
+   "质询:投票不是早就像陪审义务一样是公民责任吗?"
+  ],
+  [
+   2,
+   "I'll take that in a moment. Second, a free society should let citizens stay out. Choosing not to vote can itself be a political statement. A fine, however small, turns a right into a duty.",
+   "我稍后回应。第二,自由社会应当允许公民不参与。选择不投票本身也可以是一种政治表态。罚款无论多小,都把权利变成了义务。"
+  ],
+  [
+   3,
+   "Mr. Speaker, I'll respond directly. My opponent says uninformed voters dilute the result. But we already allow uninformed people to vote today. The motion adds only those who are disengaged, and engagement is exactly what campaigns will chase.",
+   "议长先生,我直接回应。对方说不了解情况的选民会稀释结果。但如今我们本来就允许不了解情况的人投票。议案只是增加了那些不投入的人,而争取他们的投入,正是各竞选团队会去做的事。"
+  ],
+  [
+   1,
+   "Hear, hear!",
+   "说得好!"
+  ],
+  [
+   3,
+   "On liberty, we already require jury duty and taxes. And remember, we include a valid abstention, so silence still has a voice. The Opposition claims a fine makes a right into a duty. We say the right is untouched, and the duty is to show up.",
+   "关于自由,我们早就要求担任陪审员和纳税。而且别忘了,我们设有有效弃权,所以沉默依然有声音。反方说罚款把权利变成义务。我们说权利原封不动,义务只是到场。"
+  ],
+  [
+   2,
+   "May I offer a quick point of information? Does the Government concede that a person with no preference is being compelled to produce one?",
+   "我可以插入一个质询吗?正方是否承认,没有倾向的人是被迫要表现出一个倾向?"
+  ],
+  [
+   3,
+   "Not at all. The abstention option answers that. It costs thirty seconds and no one has to choose a side.",
+   "完全不是。弃权选项就回答了这一点。只需三十秒,没有人必须选边。"
+  ],
+  [
+   1,
+   "To close, let me summarize. The Opposition made two claims, dilution and liberty. Dilution failed because engagement follows turnout. Liberty failed because the motion preserves abstention. What remains is our case. As Churchill put it, \"Democracy is the worst form of government, except for all the others,\" and a government elected by everyone speaks for everyone.",
+   "最后让我总结。反方提出了两个主张:稀释和自由。稀释的主张不成立,因为参与度会随投票率而来。自由的主张不成立,因为议案保留了弃权。剩下的就是我方的论点。正如丘吉尔所说:“民主是最糟糕的政体,但其他的都更糟”,而由全体选出的政府,代表全体。"
+  ],
+  [
+   0,
+   "Thank you to all three speakers. The House will now adjourn to deliberate.",
+   "感谢三位发言人。本院现在休会,进行评议。"
+  ]
+ ],
+ "pts": [
+  [
+   "skews toward",
+   "偏向",
+   ""
+  ],
+  [
+   "I grant it.",
+   "我承认这一点。",
+   ""
+  ],
+  [
+   "dilute",
+   "稀释;削弱",
+   ""
+  ],
+  [
+   "Democracy is the worst form of government, except for all the others.",
+   "民主是最糟糕的政体,但其他的都更糟。",
+   "Winston Churchill"
+  ]
+ ],
+ "source": {
+  "no": null,
+  "file": "Claude AI original",
+  "author": "Claude AI",
+  "keywords": [
+   "compulsory voting",
+   "motion",
+   "point of information",
+   "rebuttal",
+   "summary"
+  ]
+ },
+ "zh_status": "approved",
+ "keys": [
+  [
+   "come to order",
+   "(会议)开始,请肃静",
+   ""
+  ],
+  [
+   "turn out",
+   "出席;前来投票",
+   ""
+  ],
+  [
+   "skews toward",
+   "偏向",
+   ""
+  ],
+  [
+   "I grant it.",
+   "我承认这一点。",
+   ""
+  ],
+  [
+   "dilute",
+   "稀释;削弱",
+   ""
+  ],
+  [
+   "concede",
+   "承认;让步",
+   ""
+  ],
+  [
+   "Democracy is the worst form of government, except for all the others.",
+   "民主是最糟糕的政体,但其他的都更糟。",
+   "Winston Churchill"
+  ]
+ ]
+}

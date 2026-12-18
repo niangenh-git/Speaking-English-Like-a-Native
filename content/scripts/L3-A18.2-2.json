@@ -1,0 +1,145 @@
+{
+ "id": "L3-A18.2-2",
+ "level": 3,
+ "topic": "A18",
+ "subtopic": "A18.2",
+ "format": "discuss",
+ "title": "Why Our Software Margins Are Slipping",
+ "zh": "软件业务的毛利为何下滑",
+ "names": [
+  "Anil",
+  "Committee Chair Weiss",
+  "Sofia",
+  "Brandon"
+ ],
+ "about": "Anil reviews unit economics for a subscription-software business and defends a plan to invest in customer retention rather than new sales.",
+ "tip": "Practice explaining a ratio in plain language first, then the number. Say 'the sensitivity here is...' to show which input matters most.",
+ "lines": [
+  [
+   0,
+   "Good morning. I'll cover three things: why gross margin fell, what the unit economics look like now, and where I'd put the next five million dollars. Short answer: invest in keeping customers, not in finding new ones. A bird in the hand is worth two in the bush.",
+   "早上好。我讲三件事：毛利为何下降，现在的单位经济是什么样，以及我会把接下来的五百万美元投到哪里。简短回答：投资留住客户，而不是寻找新客户。一鸟在手胜过双鸟在林。"
+  ],
+  [
+   0,
+   "Gross margin dropped from seventy-eight to seventy-one percent in eighteen months. Two causes. Cloud hosting costs rose twenty-two percent, and we added a free tier that now has thirty thousand users generating cost but no revenue.",
+   "毛利在十八个月内从百分之七十八降到了七十一。有两个原因。云托管成本上涨了百分之二十二，而且我们增加了免费版，现在有三万用户在产生成本却没有收入。"
+  ],
+  [
+   1,
+   "Let's talk about customer acquisition. What does it cost us to win a paying customer?",
+   "来谈谈获客。赢得一个付费客户要花我们多少钱？"
+  ],
+  [
+   0,
+   "Fourteen hundred dollars on average. A customer pays about three hundred dollars a month, and our margin is seventy-one percent, so we earn about two hundred thirteen dollars a month in gross profit. The payback period is therefore about six and a half months.",
+   "平均一千四百美元。一位客户每月支付约三百美元，而我们的毛利率是百分之七十一，所以每月赚约二百一十三美元毛利。因此回收期约为六个半月。"
+  ],
+  [
+   2,
+   "And churn?",
+   "那流失率呢？"
+  ],
+  [
+   0,
+   "Annual churn is nineteen percent. That means a customer's expected lifetime is a little over five years, and lifetime gross profit is about thirteen thousand dollars. So the ratio of lifetime value to acquisition cost is nine to one, which looks wonderful. But I don't trust it.",
+   "年流失率是百分之十九。这意味着客户的预期寿命略超五年，终身毛利约一万三千美元。因此终身价值与获客成本之比是九比一，看起来非常漂亮。但我并不信任它。"
+  ],
+  [
+   1,
+   "Why not?",
+   "为什么不信？"
+  ],
+  [
+   0,
+   "Because churn isn't uniform. Customers under a year old churn at thirty-four percent. Customers beyond two years churn at eight. A blended number flatters us, and the sensitivity here is large: if early churn rises just five points, the ratio falls to six to one.",
+   "因为流失并不均匀。使用不到一年的客户流失率是百分之三十四，超过两年的则是百分之八。混合的数字会美化我们，而且这里的敏感度很大：如果早期流失率只上升五个点，这个比率就降到六比一。"
+  ],
+  [
+   3,
+   "So your plan is to fix the first year.",
+   "所以你的计划是修复第一年。"
+  ],
+  [
+   0,
+   "Exactly. I propose three million for onboarding and customer success, and two million to shut down most of the free tier. Our estimate is that cutting first-year churn from thirty-four to twenty-six percent adds about four million dollars of annual gross profit.",
+   "没错。我建议三百万用于入门引导和客户成功，两百万用于关停大部分免费版。我们估计，把第一年流失率从百分之三十四降到二十六，每年可增加约四百万美元毛利。"
+  ],
+  [
+   2,
+   "What if sales growth stalls while you focus on retention?",
+   "如果你专注留存，销售增长停滞了怎么办？"
+  ],
+  [
+   0,
+   "Base case: new sales grow eight percent instead of twelve. Bear case: they flatten entirely. Even then, the retention plan returns more than the same money would earn in additional sales, because each saved customer is worth nine thousand dollars, and a new one costs fourteen hundred and then has to survive that first year.",
+   "基准情景：新增销售增长百分之八，而不是十二。悲观情景：完全持平。即使如此，留存计划的回报也高于把同样资金投入新增销售，因为每挽留一位客户值九千美元，而一位新客户要花一千四百美元，还得熬过第一年。"
+  ],
+  [
+   1,
+   "What would change your mind?",
+   "什么会让你改变主意？"
+  ],
+  [
+   0,
+   "If after two quarters, first-year churn hasn't dropped below thirty percent, I'd redirect the second tranche to sales and say so openly.",
+   "如果两个季度后第一年流失率还没降到百分之三十以下，我会把第二批资金转投销售，并公开说明。"
+  ],
+  [
+   1,
+   "Fair. I'll support it with that checkpoint.",
+   "可以。有这个检查点的话我支持。"
+  ]
+ ],
+ "pts": [
+  [
+   "A blended number flatters us",
+   "综合数字把我们美化了",
+   ""
+  ],
+  [
+   "A bird in the hand is worth two in the bush",
+   "一鸟在手胜过双鸟在林",
+   ""
+  ],
+  [
+   "the sensitivity here is large",
+   "这里的敏感度很大",
+   ""
+  ]
+ ],
+ "source": {
+  "no": null,
+  "file": "Claude AI original",
+  "author": "Claude AI",
+  "keywords": [
+   "unit economics",
+   "churn",
+   "margins",
+   "sensitivity"
+  ]
+ },
+ "zh_status": "approved",
+ "keys": [
+  [
+   "A blended number flatters us",
+   "综合数字把我们美化了",
+   ""
+  ],
+  [
+   "the sensitivity here is large",
+   "这里的敏感度很大",
+   ""
+  ],
+  [
+   "What would change your mind",
+   "什么会让你改变想法",
+   ""
+  ],
+  [
+   "A bird in the hand is worth two in the bush",
+   "一鸟在手胜过双鸟在林",
+   ""
+  ]
+ ]
+}

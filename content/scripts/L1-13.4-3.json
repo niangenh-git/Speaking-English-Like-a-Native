@@ -1,0 +1,136 @@
+{
+ "id": "L1-13.4-3",
+ "level": 1,
+ "topic": "T13",
+ "subtopic": "13.4",
+ "format": "conv",
+ "title": "Mom's New Job",
+ "zh": "妈妈的新工作",
+ "names": [
+  "Kai",
+  "Mom"
+ ],
+ "about": "Kai, a ten-year-old, talks with his mother after school. She has just started working as a nurse.",
+ "tip": "Practice simple questions and answers about family and jobs. Keep each sentence short and clear.",
+ "lines": [
+  [
+   0,
+   "Mom, you're home! You were gone a long time.",
+   "妈妈,你回来了!你去了好久。"
+  ],
+  [
+   1,
+   "I know, honey. Today was my first day at the hospital.",
+   "我知道,宝贝。今天是我在医院上班的第一天。"
+  ],
+  [
+   0,
+   "Did you like it? Were the people nice?",
+   "你喜欢吗?那里的人好吗?"
+  ],
+  [
+   1,
+   "Mm, yes, very nice. I'm tired, but I'm happy. I help sick people feel better.",
+   "嗯，是的，都很好。我很累，但很开心。我帮助病人好起来。"
+  ],
+  [
+   0,
+   "That's wonderful. I'm proud of you, Mom. Get some rest tonight.",
+   "太棒了。我为你骄傲，妈妈。今晚好好休息。"
+  ],
+  [
+   1,
+   "Thank you, Kai. Now, did you finish your homework?",
+   "谢谢你,Kai。对了,你做完作业了吗?"
+  ],
+  [
+   0,
+   "Um, almost. And I made a snack for you. It's a sandwich.",
+   "嗯，快写完了。我还给你做了点心。是个三明治。"
+  ],
+  [
+   1,
+   "How was school today?",
+   "今天在学校怎么样?"
+  ],
+  [
+   0,
+   "Good. We had art class, and I drew a picture of you.",
+   "很好。我们上了美术课,我画了一幅你的画像。"
+  ],
+  [
+   1,
+   "Aw, you're so thoughtful. I feel much better now. Let's eat it together.",
+   "啊，你真体贴。我现在感觉好多了。我们一起吃吧。"
+  ],
+  [
+   0,
+   "Mom, can I help you with dinner tonight?",
+   "妈妈,今晚我可以帮你做晚饭吗?"
+  ],
+  [
+   1,
+   "Yes, please. Can you give me a hand? You can wash the vegetables. We'll be a great team.",
+   "好啊。你能帮个忙吗？你可以洗菜。我们会是个很棒的团队。"
+  ]
+ ],
+ "pts": [
+  [
+   "I feel much better now.",
+   "我现在感觉好多了。"
+  ],
+  [
+   "my first day at the hospital",
+   "我在医院的第一天"
+  ],
+  [
+   "I help sick people feel better.",
+   "我帮助病人好起来。"
+  ]
+ ],
+ "source": {
+  "no": null,
+  "file": "Claude AI original",
+  "author": "Claude AI",
+  "keywords": [
+   "working mom",
+   "family",
+   "job",
+   "helping"
+  ]
+ },
+ "zh_status": "approved",
+ "keys": [
+  [
+   "my first day at the hospital",
+   "我在医院的第一天"
+  ],
+  [
+   "I help sick people feel better.",
+   "我帮助病人好起来。"
+  ],
+  [
+   "I feel much better now.",
+   "我现在感觉好多了。"
+  ],
+  [
+   "Let's eat it together.",
+   "我们一起吃吧。"
+  ],
+  [
+   "you're so thoughtful",
+   "你真体贴"
+  ],
+  [
+   "We'll be a great team.",
+   "我们会是个很棒的团队。"
+  ]
+ ],
+ "src528": [
+  77,
+  209
+ ],
+ "qa_flags": [
+  "woven-528"
+ ]
+}

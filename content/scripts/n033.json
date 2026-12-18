@@ -1,0 +1,161 @@
+{
+ "id": "n033",
+ "level": 2,
+ "topic": "T02",
+ "subtopic": "2.3",
+ "format": "conv",
+ "title": "Giving opinions, Agreeing and Disagreeing, Discussing",
+ "zh": "发表意见、赞同与反对、讨论",
+ "names": [
+  "Sue",
+  "Ken",
+  "Mary"
+ ],
+ "about": "Ken, Sue and Mary were talking about violence on television. Sue thought that there was too much violence on TV, while Ken disagreed with her. They stated their own opinions on the topic.",
+ "tip": "Play once with English hidden. Then role-play in pairs and swap roles.",
+ "lines": [
+  [
+   0,
+   "Well, Ken, if you ask me, there's too much violence on TV and streaming. Why, killing seems normal now.",
+   "嗯，肯，依我看，电视和流媒体上的暴力太多了。杀人现在好像成了常事。"
+  ],
+  [
+   1,
+   "Uh Sue, I’m not sure if I agree with you. I’ve never read any proof that supports your claim.",
+   "呃，苏，我不确定是否同意你的看法。我从没读到过支持你这一说法的证据。"
+  ],
+  [
+   0,
+   "Oh Ken, it’s common sense. The point is, is if you keep seeing shootings and muggings and stranglings, you won’t care if it happens on your street.",
+   "哦，肯，这是常识。关键是，如果你总是看到枪击、抢劫和勒杀，等它发生在你家那条街上，你也不会在乎了。"
+  ],
+  [
+   2,
+   "Hmm. I can see why, actually.",
+   "嗯。其实我能理解为什么。"
+  ],
+  [
+   1,
+   "Maybe, but don't get carried away. I've never met people that are that apathetic about violence.",
+   "也许吧，但别冲昏头脑。我从没遇到过对暴力这么冷漠的人。"
+  ],
+  [
+   0,
+   "Oh I’m sorry, I don’t see what you mean. Would you mind explaining that point?",
+   "哦，对不起，我不太明白你的意思。你能解释一下这一点吗？"
+  ],
+  [
+   1,
+   "Let me put it another way, Sue. The people on my street - they’re not influenced by what happens on television.",
+   "我换个说法吧，苏。我家那条街上的人——他们并没有受到电视里所发生之事的影响。"
+  ],
+  [
+   0,
+   "Oh, but people may care about violence on their street, but not about violence in general.",
+   "哦，可是人们也许会关心自己街上的暴力，却不关心一般意义上的暴力。"
+  ],
+  [
+   1,
+   "Wouldn’t you say that, television is just a passive way of letting off steam?",
+   "你不觉得，电视只不过是一种被动的发泄方式吗？"
+  ],
+  [
+   0,
+   "Oh Ken, you're onto something. That's exactly what I mean! People watching violence to cool off proves my point - they get used to violence!",
+   "哦，肯，你说到点子上了。我说的正是这个意思！人们看暴力来消气，这恰恰证明了我的观点——他们对暴力习以为常了！"
+  ],
+  [
+   2,
+   "I think that's well said, Sue. I mean, Ken, don't you see what she's saying?",
+   "我觉得苏说得很好。我是说，肯，你没听明白她的意思吗？"
+  ],
+  [
+   0,
+   "Yes! There’s got to be a better way to cool off!",
+   "是啊！一定有更好的方式来消气！"
+  ],
+  [
+   2,
+   "Absolutely. Well, like talking with friends, or sports, or reading, or…",
+   "绝对如此。比如和朋友聊天、运动、看书，或者……"
+  ],
+  [
+   1,
+   "I agree with you, Mary. Honestly, TV's really boring, so why argue about it?",
+   "我同意你的看法，玛丽。老实说，电视真的很无聊，何必为此争论呢？"
+  ],
+  [
+   0,
+   "[laughs] You said it.",
+   "（笑）你说得对。"
+  ],
+  [
+   2,
+   "[laughs] That’s true.",
+   "（笑）确实如此。"
+  ]
+ ],
+ "pts": [
+  [
+   "Let me put it another way",
+   "我换个说法"
+  ],
+  [
+   "letting off steam",
+   "发泄情绪"
+  ],
+  [
+   "if you ask me",
+   "依我看"
+  ]
+ ],
+ "source": {
+  "no": 33,
+  "file": "oral-foe-8.doc",
+  "author": "Leo Jones, C. von Baeyer",
+  "keywords": [
+   "oral English",
+   "dialogue",
+   "giving opinions",
+   "agreeing",
+   "disagreeing",
+   "discussing",
+   "television violence."
+  ]
+ },
+ "zh_status": "approved",
+ "keys": [
+  [
+   "if you ask me",
+   "依我看"
+  ],
+  [
+   "I'm not sure if I agree with you",
+   "我不确定我同意"
+  ],
+  [
+   "it's common sense",
+   "这是常识"
+  ],
+  [
+   "Let me put it another way",
+   "我换个说法"
+  ],
+  [
+   "Wouldn't you say that",
+   "你不觉得……吗"
+  ],
+  [
+   "letting off steam",
+   "发泄情绪"
+  ]
+ ],
+ "src528": [
+  133,
+  293,
+  486
+ ],
+ "qa_flags": [
+  "woven-528"
+ ]
+}

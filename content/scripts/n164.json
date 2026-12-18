@@ -1,0 +1,117 @@
+{
+ "id": "n164",
+ "level": 1,
+ "topic": "T09",
+ "subtopic": "9.3",
+ "format": "conv",
+ "title": "Personal Experience",
+ "zh": "个人经历",
+ "names": [
+  "A",
+  "B"
+ ],
+ "about": "A student asks his English teacher about his background and how he got his spoken English so good. The teacher shares his tips.",
+ "tip": "Play once with English hidden. Then role-play in pairs and swap roles.",
+ "lines": [
+  [
+   0,
+   "What did you do before you became an English teacher?",
+   "你当英语老师之前是做什么的？"
+  ],
+  [
+   1,
+   "I went to the University of Hong Kong and studied education.",
+   "我上的是香港大学，学的教育。"
+  ],
+  [
+   0,
+   "What was your major?",
+   "你的专业是什么？"
+  ],
+  [
+   1,
+   "I double-majored in education and English.",
+   "我双主修教育和英语。"
+  ],
+  [
+   0,
+   "Oh, no wonder your English is so good! How did you get your speaking so fluent?",
+   "哦，难怪你英语这么好！你的口语是怎么练得这么流利的？"
+  ],
+  [
+   1,
+   "Well, honestly, college gave me a lot of knowledge, but speaking is a skill. Don't get me wrong, I learned plenty there. But the only way to get better is to practice. That's why I made friends with a bunch of British and American students.",
+   "嗯，说实话，大学给了我很多知识，但口语是一种技能。不要误解我，我在那儿学到了不少。但想进步只有多练。所以我跟不少英国和美国学生交了朋友。"
+  ],
+  [
+   0,
+   "I know I need lots of practice, but I still don't know how to get better results.",
+   "我知道需要大量练习，但我还是不知道怎样才能更有成效。"
+  ],
+  [
+   1,
+   "Personally, I'd say talk in English as much as you can. Reading English out loud every day helps too. It trains you to think in everyday English.",
+   "我个人觉得，要尽可能多地用英语交流。每天大声朗读英文也有帮助，能训练你用日常英语思考。"
+  ],
+  [
+   0,
+   "Mm. That's helpful. Thanks for the advice. I'll start today and work harder.",
+   "嗯。这很有帮助。谢谢你的建议。我今天就开始，更加努力。"
+  ],
+  [
+   1,
+   "Anytime! Feel free to chat with me in English whenever we run into each other.",
+   "随时欢迎！我们每次碰到都可以随便用英语聊聊。"
+  ]
+ ],
+ "pts": [
+  [
+   "No wonder",
+   "难怪"
+  ],
+  [
+   "Feel free to",
+   "随时可以……"
+  ],
+  [
+   "as much as you can",
+   "尽可能多"
+  ]
+ ],
+ "source": {
+  "no": 164,
+  "file": "personal.doc",
+  "author": "严诚忠、朱妙南 编",
+  "keywords": [
+   "language learning",
+   "dialogue",
+   "giving advice"
+  ]
+ },
+ "zh_status": "approved",
+ "keys": [
+  [
+   "No wonder",
+   "难怪"
+  ],
+  [
+   "Feel free to",
+   "随时可以……"
+  ],
+  [
+   "as much as you can",
+   "尽可能多"
+  ],
+  [
+   "Personally, I'd say",
+   "我个人认为"
+  ]
+ ],
+ "qa_flags": [
+  "dated-modernized",
+  "woven-528"
+ ],
+ "src528": [
+  70
+ ]
+}

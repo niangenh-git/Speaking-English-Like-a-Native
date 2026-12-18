@@ -1,0 +1,138 @@
+{
+ "id": "n166",
+ "level": 1,
+ "topic": "T10",
+ "subtopic": "10.1",
+ "format": "conv",
+ "title": "Cut down on Your Drinking",
+ "zh": "少喝点酒",
+ "names": [
+  "Doctor",
+  "Patient"
+ ],
+ "about": "The man went to see a doctor. After the medical exam, he was advised to cut down on his drinking.",
+ "tip": "Play once with English hidden. Then role-play in pairs and swap roles.",
+ "lines": [
+  [
+   0,
+   "What seems to be the problem, sir?",
+   "先生，哪里不舒服？"
+  ],
+  [
+   1,
+   "Doctor, I can't sleep. I've lost my appetite, I ache all over, and I'm short of breath. I've got a bitter taste in my mouth, too.",
+   "医生，我睡不着，没胃口，浑身酸痛，还气短，嘴里发苦。"
+  ],
+  [
+   0,
+   "How long have you been feeling like this?",
+   "这样多久了？"
+  ],
+  [
+   1,
+   "Um, about three weeks now. I did see a doctor a week ago, but it just sort of hung on.",
+   "呃，大概三个星期了。一个星期前我看过医生，但就是一直不好。"
+  ],
+  [
+   0,
+   "Okay. Open your mouth and stick out your tongue, please. Hmm, it's pretty coated. Now lie down on the table. Let me listen to your heart and lungs. Well, I'm hearing a faint heart murmur.",
+   "好。请张嘴，把舌头伸出来。嗯，舌苔挺厚的。现在请躺到检查台上，我听听你的心肺。嗯，我听到有轻微的心脏杂音。"
+  ],
+  [
+   1,
+   "A murmur? That sounds terrible! I'm so scared. Am I going to die, Doctor?",
+   "杂音？听着太可怕了！我怕极了。医生，我要死了吗？"
+  ],
+  [
+   0,
+   "No, no. Don't jump to conclusions. It's not that serious. Let me check your blood pressure, too. Hmm, it's a bit high. Do you drink much?",
+   "不不，别急于下结论。没那么严重。我也量一下你的血压。嗯，有点高。你喝酒多吗？"
+  ],
+  [
+   1,
+   "Well, yeah, drinking is my life. I have at least a bottle of liquor a day.",
+   "嗯，是啊，喝酒就是我的命。我每天至少喝一瓶烈酒。"
+  ],
+  [
+   0,
+   "There you go. If you don't want to wreck your health, you should cut down on your drinking, or better yet, quit.",
+   "这就对了。如果你不想毁了自己的身体，就该少喝点，最好是戒掉。"
+  ],
+  [
+   1,
+   "Okay, Doctor. I'll take your advice.",
+   "好的，医生，我听您的。"
+  ],
+  [
+   0,
+   "I'll prescribe something for you. If you don't see a real improvement, come back and see me.",
+   "我给你开点药。如果没有明显好转，再来找我。"
+  ]
+ ],
+ "pts": [
+  [
+   "Don't jump to conclusions",
+   "别急于下结论"
+  ],
+  [
+   "lost my appetite",
+   "没胃口"
+  ],
+  [
+   "short of breath",
+   "气短"
+  ],
+  [
+   "take your advice",
+   "听从你的建议"
+  ]
+ ],
+ "source": {
+  "no": 166,
+  "file": "syz17.doc",
+  "author": "（未注明）",
+  "keywords": [
+   "oral English",
+   "dialogue",
+   "seeing a doctor",
+   "medicine",
+   "drink"
+  ]
+ },
+ "zh_status": "approved",
+ "keys": [
+  [
+   "Don't jump to conclusions",
+   "别急于下结论"
+  ],
+  [
+   "lost my appetite",
+   "没胃口"
+  ],
+  [
+   "short of breath",
+   "气短"
+  ],
+  [
+   "stick out your tongue",
+   "把舌头伸出来"
+  ],
+  [
+   "take your advice",
+   "听从你的建议"
+  ],
+  [
+   "wreck your health",
+   "毁了身体"
+  ]
+ ],
+ "qa_flags": [
+  "dated-modernized",
+  "woven-528"
+ ],
+ "src528": [
+  42,
+  118,
+  133
+ ]
+}

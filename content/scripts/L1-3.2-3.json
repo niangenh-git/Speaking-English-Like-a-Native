@@ -1,0 +1,128 @@
+{
+ "id": "L1-3.2-3",
+ "level": 1,
+ "topic": "T03",
+ "subtopic": "3.2",
+ "format": "conv",
+ "title": "Wrong Number",
+ "zh": "打错电话了",
+ "names": [
+  "Sam",
+  "Mrs. Lopez"
+ ],
+ "about": "A man calls a pizza shop but reaches a woman at home by mistake.",
+ "tip": "Say Sorry, wrong number and stay polite. If you hear a mistake, say the number slowly one digit at a time.",
+ "lines": [
+  [
+   0,
+   "Hello? Um, is this Tony's Pizza?",
+   "喂？呃，是托尼比萨店吗？"
+  ],
+  [
+   1,
+   "Uh, no, I'm sorry. This is a home. Who are you calling?",
+   "呃，不是，抱歉。这里是住家。你找谁？"
+  ],
+  [
+   0,
+   "Tony's Pizza. I want a large pizza. Is this 555-0187?",
+   "托尼比萨店。我想订一个大号比萨。这是555-0187吗？"
+  ],
+  [
+   1,
+   "No, this is 555-0178. You have the numbers mixed up.",
+   "不是，这是555-0178。你把数字弄混了。"
+  ],
+  [
+   0,
+   "Oh, I'm sorry. I must have typed the wrong number. I don't seem to have any luck today, and my family is very hungry.",
+   "哦，对不起。我肯定是打错号码了。我今天好像运气不佳，而且我全家都很饿。"
+  ],
+  [
+   1,
+   "Think nothing of it. It happens all the time.",
+   "别放在心上。这种事常有。"
+  ],
+  [
+   0,
+   "Sorry to bother you. Have a nice evening.",
+   "打扰了。祝你晚上愉快。"
+  ],
+  [
+   1,
+   "You too. By the way, I think Tony's number is 555-0187. Try again. The sooner, the better!",
+   "你也是。对了，我想托尼的号码是555-0187。再试试。越快越好！"
+  ],
+  [
+   0,
+   "Thank you so much! You are very kind.",
+   "太感谢了！你真好。"
+  ],
+  [
+   1,
+   "No problem. Enjoy your pizza!",
+   "没问题。祝你吃得开心！"
+  ]
+ ],
+ "pts": [
+  [
+   "typed the wrong number",
+   "输错了号码"
+  ],
+  [
+   "I don't seem to have any luck today.",
+   "我今天好像运气不佳。"
+  ],
+  [
+   "Is this Tony's Pizza?",
+   "是托尼比萨店吗？"
+  ]
+ ],
+ "source": {
+  "no": null,
+  "file": "Claude AI original",
+  "author": "Claude AI",
+  "keywords": [
+   "wrong number",
+   "phone",
+   "pizza",
+   "polite"
+  ]
+ },
+ "zh_status": "approved",
+ "keys": [
+  [
+   "Is this Tony's Pizza?",
+   "是托尼比萨店吗？"
+  ],
+  [
+   "This is a home.",
+   "这里是住家。"
+  ],
+  [
+   "typed the wrong number",
+   "输错了号码"
+  ],
+  [
+   "I don't seem to have any luck today.",
+   "我今天好像运气不佳。"
+  ],
+  [
+   "It happens all the time.",
+   "这种事常有。"
+  ],
+  [
+   "By the way",
+   "顺便说一下"
+  ]
+ ],
+ "qa_flags": [
+  "dated-modernized",
+  "woven-528"
+ ],
+ "src528": [
+  201,
+  51,
+  11
+ ]
+}

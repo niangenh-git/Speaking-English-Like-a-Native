@@ -1,0 +1,159 @@
+{
+ "id": "n242",
+ "level": 2,
+ "topic": "T14",
+ "subtopic": "14.1",
+ "format": "conv",
+ "title": "Thanksgiving Day in the US",
+ "zh": "美国的感恩节",
+ "names": [
+  "A",
+  "M"
+ ],
+ "about": "Mary is telling A about the origin of Thanksgiving Day in the US. The holiday was first celebrated in 1621 by the English pilgrims to America, to give thanks to God for the good harvest. The traditional food of the holiday are roast turkey and pumpkin pie.",
+ "tip": "Play once with English hidden. Then role-play in pairs and swap roles.",
+ "lines": [
+  [
+   0,
+   "Mary, last week in history class, our teacher asked if any of us knew anything about Thanksgiving. We all just looked at each other. Nobody could answer. So, can you tell me about it?",
+   "玛丽，上周历史课上，老师问我们有没有人了解感恩节。我们面面相觑，没人答得上来。所以，你能给我讲讲吗？"
+  ],
+  [
+   1,
+   "Oh, that would take a while to explain. I don't think you'd have the patience.",
+   "哦，这要讲很久。我想你没那个耐心听。"
+  ],
+  [
+   0,
+   "Come on, I'm really interested. Is it a national holiday in the United States?",
+   "来嘛，我真的很感兴趣。它是美国的法定节日吗？"
+  ],
+  [
+   1,
+   "Oh, yes, it's a truly American holiday, and it's closely tied to the earliest history of the country.",
+   "哦，是的，这是一个地地道道的美国节日，和这个国家最早的历史密切相关。"
+  ],
+  [
+   0,
+   "When was it first celebrated?",
+   "它是什么时候第一次庆祝的？"
+  ],
+  [
+   1,
+   "In 1621, by the English settlers, the Pilgrims.",
+   "1621年，由英国移民，也就是清教徒先辈庆祝的。"
+  ],
+  [
+   0,
+   "Who were the Pilgrims?",
+   "清教徒先辈是些什么人？"
+  ],
+  [
+   1,
+   "Well, they were religious people from England. At that time, they weren't allowed to worship in their own way, so they sailed to America on the Mayflower to have freedom of worship.",
+   "嗯，他们是来自英国的宗教人士。当时他们不能按自己的方式做礼拜，所以乘“五月花号”航行到美洲，为的是获得信仰自由。"
+  ],
+  [
+   0,
+   "What happened to them when they got to America?",
+   "他们到了美洲之后怎么样了？"
+  ],
+  [
+   1,
+   "During their first winter, more than half of the settlers died of starvation or disease. The survivors started farming, hunting and fishing, and worked very hard.",
+   "第一个冬天，超过一半的移民死于饥饿或疾病。幸存者开始种地、打猎、捕鱼，辛勤劳作。"
+  ],
+  [
+   0,
+   "Wow, it's incredible they survived at all. Did they have a good harvest the first year?",
+   "哇，真难以置信，他们居然活了下来。第一年收成好吗？"
+  ],
+  [
+   1,
+   "Yes, the harvest was richer than they'd ever expected. That's why they decided to set aside a day to give thanks to God.",
+   "好，收成比他们预想的丰盛得多。所以他们决定专门定一天来感谢上帝。"
+  ],
+  [
+   0,
+   "Oh, I see. How do Americans celebrate it now? And when is it?",
+   "哦，我明白了。现在美国人怎么庆祝？是哪一天？"
+  ],
+  [
+   1,
+   "It's on the fourth Thursday of November. It's a time for family reunions. The most traditional and popular dishes on the table are roast turkey and pumpkin pie. And lots more, of course.",
+   "在十一月的第四个星期四。这是家人团聚的日子。餐桌上最传统、最受欢迎的是烤火鸡和南瓜派，当然还有很多别的吃的。"
+  ],
+  [
+   0,
+   "Do you like roast turkey?",
+   "你喜欢烤火鸡吗？"
+  ],
+  [
+   1,
+   "Hmm, not really. But I love ice cream.",
+   "嗯，不太喜欢。不过我爱吃冰淇淋。"
+  ],
+  [
+   0,
+   "Okay, you've saved me. My history teacher won't give me a hard time now. I'll buy the ice cream. Come on, let's go!",
+   "好啦，你可帮了我大忙。这下历史老师不会为难我了。冰淇淋我来买。走吧！"
+  ]
+ ],
+ "pts": [
+  [
+   "closely tied to",
+   "与……密切相关"
+  ],
+  [
+   "set aside a day",
+   "专门定出一天"
+  ],
+  [
+   "give me a hard time",
+   "为难我"
+  ]
+ ],
+ "source": {
+  "no": 242,
+  "file": "thanksgiv.doc",
+  "author": "严诚忠、朱妙南 编",
+  "keywords": [
+   "giving information",
+   "dialogue",
+   "Thanksgiving Day"
+  ]
+ },
+ "zh_status": "approved",
+ "keys": [
+  [
+   "closely tied to",
+   "与……密切相关"
+  ],
+  [
+   "freedom of worship",
+   "信仰自由"
+  ],
+  [
+   "died of starvation",
+   "死于饥饿"
+  ],
+  [
+   "set aside a day",
+   "专门定出一天"
+  ],
+  [
+   "you’ve saved me",
+   "你帮了我大忙"
+  ],
+  [
+   "give me a hard time",
+   "为难我"
+  ]
+ ],
+ "src528": [
+  103
+ ],
+ "qa_flags": [
+  "woven-528"
+ ]
+}

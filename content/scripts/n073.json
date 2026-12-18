@@ -1,0 +1,151 @@
+{
+ "id": "n073",
+ "level": 1,
+ "topic": "T04",
+ "subtopic": "4.4",
+ "format": "conv",
+ "title": "How to Cash a Check",
+ "zh": "如何兑现支票",
+ "names": [
+  "Alex",
+  "Teller"
+ ],
+ "about": "Alex asks a bank teller what to do with a check he got in the mail. The teller shows him step by step how to deposit it with the bank's mobile app.",
+ "tip": "Play once with English hidden. Then role-play in pairs and swap roles.",
+ "lines": [
+  [
+   0,
+   "Good morning. Hi, I got this check in the mail and I'm not sure what to do with it.",
+   "早上好。你好，我邮箱里收到了这张支票，不知道该怎么处理。"
+  ],
+  [
+   1,
+   "No problem. Do you have an account with us?",
+   "没问题。您在我们银行有账户吗？"
+  ],
+  [
+   0,
+   "Yes, I do.",
+   "有的。"
+  ],
+  [
+   1,
+   "Great. Then the easiest way is to deposit it on our mobile app. Do you have the app on your phone?",
+   "太好了。那最简单的办法就是用我们的手机应用存入。您手机上装了应用吗？"
+  ],
+  [
+   0,
+   "Um, yes, but I've never used it for this.",
+   "呃，有，但我从没用它做过这个。"
+  ],
+  [
+   1,
+   "OK. First, sign the back of the check. That's called endorsing it. And under your signature, write \"For mobile deposit only.\"",
+   "好的。首先，在支票背面签名，这叫背书。然后在签名下面写上“仅限手机存入”。"
+  ],
+  [
+   0,
+   "Okay, my signature, and \"For mobile deposit only.\" So far, so good.",
+   "好的，签名，再写上“仅限手机存入”。目前一切顺利。"
+  ],
+  [
+   1,
+   "That's right. Take your time. Then open the app, tap \"Deposit,\" and choose your account.",
+   "对。别急，慢慢来。然后打开应用，点“存入”，再选择您的账户。"
+  ],
+  [
+   0,
+   "And then?",
+   "然后呢？"
+  ],
+  [
+   1,
+   "Type in the amount, and take a photo of the front and the back of the check. Make sure it's flat and the lighting is good.",
+   "输入金额，然后拍下支票正面和背面的照片。确保支票放平，光线要好。"
+  ],
+  [
+   0,
+   "Got it. Will the money show up right away?",
+   "明白了。钱会马上到账吗？"
+  ],
+  [
+   1,
+   "Well, usually by the next business day. Hold on to the paper check for a couple of weeks, just to be on the safe side.",
+   "嗯，通常下一个工作日到账。纸质支票请保留几周，以防万一。"
+  ],
+  [
+   0,
+   "Great. Thanks so much for your help.",
+   "太好了。非常感谢您的帮助。"
+  ],
+  [
+   1,
+   "Happy to help. Anytime. Have a good day!",
+   "乐意效劳。随时都可以。祝你今天愉快！"
+  ]
+ ],
+ "pts": [
+  [
+   "So far, so good.",
+   "目前一切顺利。"
+  ],
+  [
+   "Hold on to",
+   "保留，留着"
+  ],
+  [
+   "just to be on the safe side",
+   "为了保险起见"
+  ]
+ ],
+ "source": {
+  "no": 73,
+  "file": "syz10.doc",
+  "author": "（未注明）",
+  "keywords": [
+   "oral English",
+   "instructions",
+   "dialogue",
+   "banking",
+   "cheque",
+   "cash",
+   "money-drawing"
+  ]
+ },
+ "zh_status": "approved",
+ "keys": [
+  [
+   "I'm not sure what to do with it",
+   "我不知道该怎么处理它"
+  ],
+  [
+   "the easiest way is",
+   "最简单的办法是"
+  ],
+  [
+   "sign the back of the check",
+   "在支票背面签名"
+  ],
+  [
+   "So far, so good.",
+   "目前一切顺利。"
+  ],
+  [
+   "Hold on to",
+   "保留，留着"
+  ],
+  [
+   "just to be on the safe side",
+   "为了保险起见"
+  ]
+ ],
+ "qa_flags": [
+  "rewritten",
+  "dated-modernized",
+  "woven-528"
+ ],
+ "src528": [
+  19,
+  13
+ ]
+}

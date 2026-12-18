@@ -1,0 +1,196 @@
+{
+ "id": "n239",
+ "level": 2,
+ "topic": "T14",
+ "subtopic": "14.1",
+ "format": "conv",
+ "title": "Chinese New Year and American Christmas",
+ "zh": "中国春节与美国圣诞节",
+ "names": [
+  "Bob",
+  "Zhang",
+  "Qian",
+  "Wu"
+ ],
+ "about": "Bob asks Zhang Lin why Chinese new year never falls on a fixed date. Zhang Lin explains to him the difference between Chinese lunar calendar and western calendar. Then they talk more about the similarities and differences between Spring festival and Christmas.",
+ "tip": "Play once with English hidden. Then role-play in pairs and swap roles.",
+ "lines": [
+  [
+   0,
+   "Can I ask you something, Zhang Lin?",
+   "张林，我能问你点事吗？"
+  ],
+  [
+   1,
+   "Sure, go ahead.",
+   "当然，问吧。"
+  ],
+  [
+   0,
+   "I know Chinese New Year is always in either January or February. But why?",
+   "我知道中国新年总是在一月或二月。但这是为什么呢？"
+  ],
+  [
+   1,
+   "Well, I only know the Chinese lunar calendar is different from yours. Other than that, I've got no idea why.",
+   "嗯，我只知道中国的农历和你们的历法不同。除此之外，我也不知道为什么。"
+  ],
+  [
+   2,
+   "Um, I think it's because a Chinese year has twelve months of 29 or 30 days, so a lunar year is only 354 days. They add a leap month every few years to catch up.",
+   "嗯，我想是因为农历一年有十二个月，每月29天或30天，所以农历年只有354天。每隔几年会加一个闰月来补上。"
+  ],
+  [
+   0,
+   "Ah, I see. So it's about 11 days shorter than the Western calendar. That's why Chinese New Year never falls on the same date.",
+   "啊，原来如此。也就是说比西历短11天左右。这就是为什么春节的日期总是不固定。"
+  ],
+  [
+   2,
+   "Can I ask you something too, Bob?",
+   "我也能问你一个问题吗，鲍勃？"
+  ],
+  [
+   0,
+   "Sure.",
+   "当然。"
+  ],
+  [
+   2,
+   "Does everyone in your country go to church around Christmas?",
+   "你们国家的每个人在圣诞节前后都去教堂吗？"
+  ],
+  [
+   0,
+   "Well, some do, some don't. Christmas is a religious holiday celebrating the birth of Jesus Christ, and since many Americans are Christians, it's become a national holiday for all of us. But some people just stay home, and you don't have to be a Christian to join in church events.",
+   "嗯，有些人去，有些人不去。圣诞节是庆祝耶稣基督诞生的宗教节日，由于很多美国人是基督徒，它已成了我们所有人的全国性节日。但有些人就待在家里，而且你不必是基督徒也可以参加教会活动。"
+  ],
+  [
+   3,
+   "I heard Christmas started out as a celebration of the end of winter, when the sun begins its journey back from the south.",
+   "我听说圣诞节最初是为了庆祝冬天过去、太阳开始从南边往回走。"
+  ],
+  [
+   1,
+   "In that sense, Christmas is similar to Chinese New Year, because in ancient China the New Year festival also marked the end of a farming year.",
+   "从这个意义上说，圣诞节和春节很相似，因为在古代中国，新年节日也标志着一个农耕年的结束。"
+  ],
+  [
+   2,
+   "Mm. I guess that's why both holidays have big feasts.",
+   "嗯。我想这就是这两个节日都有大餐的原因吧。"
+  ],
+  [
+   3,
+   "But what we eat at Spring Festival is totally different from what Americans eat at Christmas.",
+   "可我们春节吃的东西，和美国人圣诞节吃的完全不同。"
+  ],
+  [
+   0,
+   "True. But it's hard to generalize about Christmas dinner, because America is huge and people came from all over the world. The main course is probably turkey, ham or goose. There might also be homemade soup, salad and mashed potatoes.",
+   "没错。不过圣诞晚餐吃什么很难一概而论，因为美国地大物博，人们来自世界各地。主菜大概是火鸡、火腿或鹅，可能还有自制的汤、沙拉和土豆泥。"
+  ],
+  [
+   2,
+   "What about dessert?",
+   "那甜点呢？"
+  ],
+  [
+   0,
+   "Oh, I almost forgot. Pumpkin pie and plum pudding are often served for dessert at Christmas dinner. That sounds so tempting!",
+   "哦，差点忘了。圣诞晚餐的甜点常常是南瓜派和李子布丁。听着就让人馋！"
+  ],
+  [
+   1,
+   "Oh, look at the time, it's already 4:15. Let's go grab something to eat.",
+   "哦，看看时间，已经四点一刻了。咱们去弄点吃的吧。"
+  ],
+  [
+   2,
+   "How about some New Year rice cakes at the cafeteria?",
+   "去食堂吃点年糕怎么样？"
+  ],
+  [
+   0,
+   "Sounds good.",
+   "听起来不错。"
+  ],
+  [
+   3,
+   "I can't. I'm running late. I've got an appointment with Prof. Zhao at 4:30. Sorry to run off like this.",
+   "我去不了。我快来不及了。我四点半跟赵教授约好了。不好意思，我得先走了。"
+  ],
+  [
+   1,
+   "No worries. You'd better hurry.",
+   "没事。你最好快点。"
+  ],
+  [
+   2,
+   "Okay. Let's go to the cafeteria, then!",
+   "好。那我们去食堂吧！"
+  ]
+ ],
+ "pts": [
+  [
+   "started out as",
+   "起初是"
+  ],
+  [
+   "In that sense,",
+   "从这个意义上说"
+  ],
+  [
+   "I’ve got no idea",
+   "我完全不知道"
+  ]
+ ],
+ "source": {
+  "no": 239,
+  "file": "oral-bsc-2.doc",
+  "author": "左焕琪",
+  "keywords": [
+   "oral English",
+   "conversation",
+   "holiday",
+   "festival",
+   "Spring Festival",
+   "Christmas"
+  ]
+ },
+ "zh_status": "approved",
+ "keys": [
+  [
+   "I’ve got no idea",
+   "我完全不知道"
+  ],
+  [
+   "falls on",
+   "(日期)落在"
+  ],
+  [
+   "join in",
+   "参加"
+  ],
+  [
+   "started out as",
+   "起初是"
+  ],
+  [
+   "In that sense,",
+   "从这个意义上说"
+  ],
+  [
+   "hard to generalize about",
+   "很难一概而论"
+  ],
+  [
+   "Sorry to run off",
+   "抱歉先走一步"
+  ]
+ ],
+ "src528": [],
+ "qa_flags": [
+  "woven-528"
+ ]
+}

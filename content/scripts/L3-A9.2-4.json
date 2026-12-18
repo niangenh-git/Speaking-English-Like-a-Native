@@ -1,0 +1,100 @@
+{
+ "id": "L3-A9.2-4",
+ "level": 3,
+ "topic": "A09",
+ "subtopic": "A9.2",
+ "format": "speech",
+ "title": "How mRNA Vaccines Work",
+ "zh": "mRNA疫苗的原理",
+ "names": [
+  "Dr. Lucia Ferreira"
+ ],
+ "about": "A medical educator explains how mRNA vaccines work to a teenager, to a clinician, and to a hospital board member deciding about supply contracts.",
+ "tip": "This is an education example, not medical advice. Practice keeping the core idea accurate in all three tiers: the vaccine gives instructions, the body makes a harmless piece, the immune system learns.",
+ "lines": [
+  [
+   0,
+   "I'll explain mRNA vaccines to three audiences in about ninety seconds each. This is an educational demonstration, and the core idea will stay the same each time. For a teenager: think of a recipe card. The vaccine delivers a short recipe, not the food. Your cells read it, cook up one harmless piece of a virus, called the spike protein, and your immune system learns what it looks like.",
+   "我用大约九十秒向三类听众讲解mRNA疫苗。这是教学示范，核心思想每次都保持不变。对青少年来说：想想一张食谱卡片。疫苗送来的是一份简短的食谱，不是食物。你的细胞读懂它，做出一小块无害的病毒部件，叫作刺突蛋白，你的免疫系统就学会了它的样子。"
+  ],
+  [
+   0,
+   "Then the recipe card is shredded within days. If the real virus ever shows up, your body has already practiced, like a fire drill, so it can respond fast. For a clinician: the vaccine uses nucleoside-modified mRNA encapsulated in lipid nanoparticles. After intramuscular injection, cells translate the mRNA into antigen, which is presented to T cells and recognized by B cells, producing neutralizing antibodies and memory responses.",
+   "然后这张食谱卡片在几天内就被分解掉了。以后真病毒出现时，你的身体已经演练过，就像消防演习一样，所以能迅速反应。对临床医生来说：疫苗使用封装在脂质纳米颗粒中的核苷修饰mRNA。肌肉注射后，细胞把mRNA翻译成抗原，抗原被呈递给T细胞并被B细胞识别，产生中和抗体和记忆反应。"
+  ],
+  [
+   0,
+   "The mRNA does not enter the nucleus and doesn't integrate into the genome. Common reactions, like fatigue and a sore arm, reflect innate immune activation. Rare adverse events, such as myocarditis, are well characterized, with risk varying by age and sex. Where evidence is still developing, I like to call a spade a spade, so I'd say so plainly. For instance, how long protection lasts against new variants is uncertain, and the answer likely differs by outcome. Protection against severe disease tends to last longer than against infection.",
+   "mRNA不进入细胞核，也不整合进基因组。常见反应，如疲劳和手臂酸痛，反映的是固有免疫的激活。罕见的不良事件，如心肌炎，已有充分的研究，风险因年龄和性别而异。在证据仍在发展的地方，我喜欢实话实说，所以会如实说明。比如，对新变种的保护能持续多久并不确定，答案可能因结局不同而有所差异。对重症的保护往往比对感染的保护持续更久。"
+  ],
+  [
+   0,
+   "For a hospital board member: here's what matters for your decision. This platform can be adapted to a new virus in weeks rather than months, which gives us flexibility in a surge. The trade-off is cold-chain logistics, since some formulations require ultra-cold freezers. In contract terms, I'd recommend two suppliers, a minimum guaranteed delivery clause, and a storage audit before the season. As Pasteur said, chance favors only the prepared mind. Budget roughly eighty thousand dollars for freezer capacity, which is small next to the cost of a missed supply.",
+   "对医院董事会成员来说：对你的决策重要的是这些。这个平台可以在几周而不是几个月内适应一种新病毒，这让我们在疫情高峰时有灵活性。代价是冷链物流，因为有些剂型需要超低温冷冻。在合同方面，我建议选两家供应商，写入最低保证交付条款，并在流感季之前做一次储存审核。正如巴斯德所说，机遇只青睐有准备的头脑。为冷冻容量预算大约八万美元，与供应中断的代价相比，这个数目不大。"
+  ],
+  [
+   0,
+   "The recipe card, the immune mechanism, and the contract. Different words, one accurate story. That's what audience calibration means.",
+   "食谱卡片、免疫机制和合同。不同的措辞，同一个准确的故事。这就是所谓的根据听众调整。"
+  ]
+ ],
+ "pts": [
+  [
+   "cook up",
+   "(这里指细胞)制造出;也指捏造、煮出",
+   ""
+  ],
+  [
+   "the trade-off is",
+   "代价/取舍是……",
+   ""
+  ],
+  [
+   "Chance favors only the prepared mind",
+   "机遇只青睐有准备的头脑",
+   "Louis Pasteur"
+  ]
+ ],
+ "source": {
+  "no": null,
+  "file": "Claude AI original",
+  "author": "Claude AI",
+  "keywords": [
+   "vaccine",
+   "explanation",
+   "audience",
+   "register",
+   "metaphor"
+  ]
+ },
+ "zh_status": "approved",
+ "keys": [
+  [
+   "cook up",
+   "(这里指细胞)制造出;也指捏造、煮出",
+   ""
+  ],
+  [
+   "Where evidence is still developing",
+   "在证据仍在积累的地方(科学表述中的谨慎措辞)",
+   ""
+  ],
+  [
+   "the trade-off is",
+   "代价/取舍是……",
+   ""
+  ],
+  [
+   "call a spade a spade",
+   "直言不讳、实话实说",
+   ""
+  ],
+  [
+   "Chance favors only the prepared mind",
+   "机遇只青睐有准备的头脑",
+   "Louis Pasteur"
+  ]
+ ],
+ "voice": "f",
+ "para": true
+}

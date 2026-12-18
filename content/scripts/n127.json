@@ -1,0 +1,152 @@
+{
+ "id": "n127",
+ "level": 1,
+ "topic": "T07",
+ "subtopic": "7.2",
+ "format": "conv",
+ "title": "Disagreement with a Supervisor",
+ "zh": "与上司意见不合",
+ "names": [
+  "Ms. Luo",
+  "Dr. Clark"
+ ],
+ "about": "Ms. Luo finds that she is being asked to work more hours than originally agreed. She goes to the supervisor’s office to discuss this with him.",
+ "tip": "Play once with English hidden. Then role-play in pairs and swap roles.",
+ "lines": [
+  [
+   0,
+   "Dr. Clark?",
+   "克拉克博士？"
+  ],
+  [
+   1,
+   "Oh. Hello, Ms. Luo. Come in. What’s on your mind?",
+   "哦。你好，罗小姐。请进。你有什么事？"
+  ],
+  [
+   0,
+   "Um, I really like my work but I have a problem with it.",
+   "嗯，我很喜欢我的工作，但有个问题。"
+  ],
+  [
+   1,
+   "What’s the matter? You’re doing a great job.",
+   "怎么了？你做得很出色。"
+  ],
+  [
+   0,
+   "I’m taking a lot of courses. Twenty hours is the most I can work on your project. But for the last three weeks I’ve been putting in 25 hours every week.",
+   "我选了很多课。我最多只能在您的项目上工作二十个小时。但过去三个星期，我每周都干了二十五个小时。"
+  ],
+  [
+   1,
+   "We're all working overtime to get this project done. In a couple of weeks the pressure will be off.",
+   "我们都在加班赶这个项目。再过几个星期，压力就会减轻了。"
+  ],
+  [
+   0,
+   "But midterms are coming up. I can't keep this up.",
+   "可是期中考试快到了。我不能再这样下去了。"
+  ],
+  [
+   1,
+   "Maybe you need to work on your programming. You've been making mistakes. Ms. Gollner mentioned them. If you're more careful, you'll get more done.",
+   "也许你需要提高编程水平。你一直在出错。格尔纳女士提到过。如果你更仔细，会做得更多。"
+  ],
+  [
+   0,
+   "I'm doing the best I can. But I'm up to my ears in work, and I really have a heavy load of classes.",
+   "我已经尽力了。但我忙得不可开交，而且课业负担真的很重。"
+  ],
+  [
+   1,
+   "Well, that's your problem. We need to get this report out.",
+   "嗯，那是你自己的问题。我们需要把这份报告交出去。"
+  ],
+  [
+   0,
+   "I'll do as much as I can. Maybe I can come in a few more evenings next week. But I really can't put in 25 hours every week.",
+   "我会尽力多做。也许下周我可以多来几个晚上。但我真的不能每周干二十五个小时。"
+  ],
+  [
+   1,
+   "Hmm. Okay, I'll try to find someone to take on part of the work. John's project wraps up this week. Maybe he can pitch in. I'll message him.",
+   "嗯。好吧，我会设法找个人分担一部分工作。约翰的项目这周就要收尾了。也许他能帮忙。我给他发条消息。"
+  ],
+  [
+   0,
+   "I hope so. Thanks.",
+   "希望如此。谢谢。"
+  ],
+  [
+   1,
+   "Okay. Look, I'm on your side. Take it easy until I find someone.",
+   "好的。听着，我支持你。在我找到人之前，放轻松点。"
+  ]
+ ],
+ "pts": [
+  [
+   "What's on your mind?",
+   "你有什么心事？"
+  ],
+  [
+   "I can't keep this up",
+   "我撑不下去了"
+  ],
+  [
+   "I'm doing the best I can",
+   "我已经尽力了"
+  ],
+  [
+   "take on",
+   "承担"
+  ]
+ ],
+ "source": {
+  "no": 127,
+  "file": "oral-sda-4.doc",
+  "author": "高蔼群、南希·多拉海特 编",
+  "keywords": [
+   "oral English",
+   "dialogue",
+   "complaint",
+   "disagreement",
+   "supervisor"
+  ]
+ },
+ "zh_status": "approved",
+ "keys": [
+  [
+   "What's on your mind?",
+   "你有什么心事？"
+  ],
+  [
+   "I can't keep this up",
+   "我撑不下去了"
+  ],
+  [
+   "I'm doing the best I can",
+   "我已经尽力了"
+  ],
+  [
+   "take on",
+   "承担"
+  ],
+  [
+   "wraps up",
+   "结束"
+  ],
+  [
+   "pitch in",
+   "搭把手"
+  ]
+ ],
+ "src528": [
+  94,
+  300,
+  86
+ ],
+ "qa_flags": [
+  "woven-528"
+ ]
+}

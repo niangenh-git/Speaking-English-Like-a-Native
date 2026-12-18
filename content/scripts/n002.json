@@ -1,0 +1,154 @@
+{
+ "id": "n002",
+ "level": 1,
+ "topic": "T01",
+ "subtopic": "1.1",
+ "format": "conv",
+ "title": "Getting Acquaintance",
+ "zh": "相识",
+ "names": [
+  "Jack",
+  "Martin"
+ ],
+ "about": "Jack and Martin are invited to a Christmas party. They haven’t met before. Now they hope they could make acquaintance with each other. And they happen to be in the same club.",
+ "tip": "Play once with English hidden. Then role-play in pairs and swap roles.",
+ "lines": [
+  [
+   1,
+   "Hello, nice party, isn't it?",
+   "你好，这个派对不错，是吧？"
+  ],
+  [
+   0,
+   "Yes, really. The performances are wonderful and the food's very good.",
+   "是啊，真的。表演很精彩，食物也很好。"
+  ],
+  [
+   1,
+   "I've never seen such a big party. Is this kind of party held every year here?",
+   "我从没见过这么大的派对。这儿每年都举办这种派对吗？"
+  ],
+  [
+   0,
+   "Right, the club usually invites a lot of students from other colleges for the occasion.",
+   "对，俱乐部通常会在这种时候邀请很多其他学院的学生。"
+  ],
+  [
+   1,
+   "Ah, I see. By the way, my name is Martin Johnson. Call me Martin.",
+   "啊，我明白了。顺便说一下，我叫马丁·约翰逊，叫我马丁就行。"
+  ],
+  [
+   0,
+   "Glad to meet you. Are you a member of the club, if you don't mind my asking?",
+   "很高兴认识你。如果你不介意我问的话，你是俱乐部的成员吗？"
+  ],
+  [
+   1,
+   "Yeah, there's a party for club members every weekend. It's a great way to make new friends. We can talk, discuss things we're interested in, even argue, but we never quarrel. We're one big family.",
+   "是的，每个周末俱乐部都为会员办派对。这是结识新朋友的好办法。我们可以聊天，讨论各自感兴趣的话题，甚至争论，但从不吵架。我们是一个大家庭。"
+  ],
+  [
+   0,
+   "That's great! By the way, do you happen to know Professor White?",
+   "太好了！对了，你认识怀特教授吗？"
+  ],
+  [
+   1,
+   "Oh, yeah. He teaches us Translation now.",
+   "哦，认识。他现在教我们翻译课。"
+  ],
+  [
+   0,
+   "Oh, Professor White was my English teacher back then.",
+   "哦，怀特教授那时候是我的英语老师。"
+  ],
+  [
+   1,
+   "Is that right? Well, what a coincidence! It's a small world.",
+   "是吗？真是太巧了！世界真小。"
+  ],
+  [
+   0,
+   "Yes, isn't it? So what are you studying?",
+   "是啊，不是吗？那你学什么专业？"
+  ],
+  [
+   1,
+   "I'm in the Chinese Department.",
+   "我在中文系。"
+  ],
+  [
+   0,
+   "Cool. Let's get together one of these days. How can I get in touch with you?",
+   "不错。找个时间聚聚吧。我怎样才能联系到你？"
+  ],
+  [
+   1,
+   "Give me your phone and I'll put my number in. Let's keep in touch.",
+   "把你的手机给我，我把号码存进去。保持联系吧。"
+  ]
+ ],
+ "pts": [
+  [
+   "if you don't mind my asking",
+   "如果你不介意我问的话"
+  ],
+  [
+   "do you happen to know",
+   "你碰巧认识……吗"
+  ],
+  [
+   "what a coincidence",
+   "真巧啊"
+  ]
+ ],
+ "source": {
+  "no": 2,
+  "file": "syz21.doc",
+  "author": "（未注明）",
+  "keywords": [
+   "oral English",
+   "dialogue",
+   "making friends",
+   "party",
+   "club"
+  ]
+ },
+ "zh_status": "approved",
+ "keys": [
+  [
+   "nice party, isn't it?",
+   "这聚会不错，是吧？（搭讪常用）"
+  ],
+  [
+   "if you don't mind my asking",
+   "如果你不介意我问的话"
+  ],
+  [
+   "do you happen to know",
+   "你碰巧认识……吗"
+  ],
+  [
+   "what a coincidence",
+   "真巧啊"
+  ],
+  [
+   "Let's get together one of these days.",
+   "找个时间聚聚吧。"
+  ],
+  [
+   "How can I get in touch with you?",
+   "我怎样才能联系到你？"
+  ]
+ ],
+ "src528": [
+  9,
+  91,
+  3,
+  27
+ ],
+ "qa_flags": [
+  "woven-528"
+ ]
+}

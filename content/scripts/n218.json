@@ -1,0 +1,156 @@
+{
+ "id": "n218",
+ "level": 2,
+ "topic": "T13",
+ "subtopic": "13.1",
+ "format": "conv",
+ "title": "Family in England and Abroad",
+ "zh": "英国和国外的家庭",
+ "names": [
+  "Margaret",
+  "Maria"
+ ],
+ "about": "Family life may differ in certain aspects from country to country. In Britain, family units are usually smaller, while in Spain, there are more extended families.",
+ "tip": "Play once with English hidden. Then role-play in pairs and swap roles.",
+ "lines": [
+  [
+   0,
+   "Is family life in England very different from family life in your country, Maria?",
+   "玛丽亚，英国的家庭生活和你们国家的家庭生活有很大不同吗？"
+  ],
+  [
+   1,
+   "Far from it. But I have noticed a few differences.",
+   "远非如此。不过我注意到了一些差异。"
+  ],
+  [
+   0,
+   "Oh, such as what?",
+   "哦，比如什么？"
+  ],
+  [
+   1,
+   "Well, family units seem to be smaller here than in my country. For you, the family is simply Mum, Dad and the kids.",
+   "嗯，这里的家庭规模似乎比我们国家的小。对你们来说，家庭就是妈妈、爸爸和孩子们。"
+  ],
+  [
+   0,
+   "Hmm. You have a more extended family circle, do you?",
+   "嗯。你们的家庭圈子更大，是吗？"
+  ],
+  [
+   1,
+   "Yes. It’s quite common in my country to have a grandmother and an unmarried aunt or uncle living with the family. And we wouldn’t dream of sending an elderly relative to a care home, for instance.",
+   "是的。在我们国家，祖母和未婚的姑姑或叔叔和家人住在一起很常见。比如，我们做梦也不会想到把年迈的亲戚送进养老院。"
+  ],
+  [
+   0,
+   "Ah, you take care of elderly relatives yourselves, I gather.",
+   "啊，我想你们是自己照顾年迈的亲戚。"
+  ],
+  [
+   1,
+   "Oh, yes. We haven’t got all your welfare services, and it’s the family’s duty to look after an elderly parent, for example.",
+   "哦，是的。我们没有你们那么多福利服务，比如说，赡养年迈的父母是家庭的责任。"
+  ],
+  [
+   0,
+   "What about hospitality? Do you think English families do a lot of entertaining?",
+   "待客方面呢？你认为英国家庭经常招待客人吗？"
+  ],
+  [
+   1,
+   "Yes, but in a rather formal way. You don’t like people to “drop in” without being invited first, do you? In my country it’s quite normal to drop in on friends and relatives.",
+   "是的，但方式相当正式。你们不喜欢别人没有事先邀请就“顺便拜访”，是吗？在我们国家，顺便拜访朋友和亲戚是很平常的事。"
+  ],
+  [
+   0,
+   "Have you ever lived with an English family?",
+   "你和英国家庭一起生活过吗？"
+  ],
+  [
+   1,
+   "Yes, I have. I was an au pair for a year. I learned a lot about English family life then. It dawned on me how fond English people are of their homes and families, their gardens and their pets.",
+   "是的，住过。我做了一年互惠生。那时我学到了很多英国家庭生活的知识。我忽然明白了，英国人是多么喜爱他们的家和家人、花园和宠物。"
+  ],
+  [
+   0,
+   "Mm. Pets? What sort of pets did they have?",
+   "嗯。宠物？他们养什么宠物？"
+  ],
+  [
+   1,
+   "Oh, all sorts — dogs, cats and goldfish.",
+   "哦，各种各样的——狗、猫和金鱼。"
+  ],
+  [
+   0,
+   "Did you enjoy living with the family?",
+   "你喜欢和这家人一起生活吗？"
+  ],
+  [
+   1,
+   "Oh, yes. They were very kind. Everybody helped with the washing-up, including the children, and we always found time to sit with a cup of tea and watch TV in the evenings. We should meet up soon, and I’ll show you my photos.",
+   "哦，是的。他们人很好。每个人都帮忙洗碗，包括孩子们，而且我们晚上总能抽出时间喝杯茶、看看电视。我们找个时间见面吧，我给你看照片。"
+  ]
+ ],
+ "pts": [
+  [
+   "wouldn’t dream of",
+   "绝不会想到（去做）"
+  ],
+  [
+   "I gather",
+   "我想；据我了解"
+  ],
+  [
+   "drop in on",
+   "顺便拜访"
+  ]
+ ],
+ "source": {
+  "no": 218,
+  "file": "oral-syt-6.doc",
+  "author": "J. F. de Freitas",
+  "keywords": [
+   "oral English",
+   "dialogue",
+   "family life",
+   "comparison"
+  ]
+ },
+ "zh_status": "approved",
+ "keys": [
+  [
+   "extended family circle",
+   "大家庭圈子"
+  ],
+  [
+   "wouldn’t dream of",
+   "绝不会想到（去做）"
+  ],
+  [
+   "I gather",
+   "我想；据我了解"
+  ],
+  [
+   "it’s the family’s duty to",
+   "……是家庭的责任"
+  ],
+  [
+   "look after",
+   "照顾"
+  ],
+  [
+   "drop in on",
+   "顺便拜访"
+  ]
+ ],
+ "src528": [
+  223,
+  36
+ ],
+ "qa_flags": [
+  "woven-528"
+ ]
+}

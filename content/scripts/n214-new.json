@@ -1,0 +1,152 @@
+{
+ "id": "n214-new",
+ "level": 2,
+ "topic": "T12",
+ "subtopic": "12.2",
+ "format": "conv",
+ "title": "A Post That Brought Him Home",
+ "zh": "一条帖子让他回了家",
+ "names": [
+  "Nina",
+  "Sam"
+ ],
+ "about": "Nina tells Sam how a neighborhood group chat and a social media post helped her family find her grandfather, who had gone missing on a cold evening.",
+ "tip": "Play once with English hidden. Then role-play in pairs and swap roles.",
+ "lines": [
+  [
+   0,
+   "Sam, did I ever tell you what happened with my grandfather last winter?",
+   "山姆，我有没有跟你讲过去年冬天我爷爷的事？"
+  ],
+  [
+   1,
+   "No. Is he all right? You've gone pale.",
+   "没有。他没事吧？你脸色都白了。"
+  ],
+  [
+   0,
+   "He's fine now. But it was the scariest night of my life. He went out for a walk after dinner and never came back.",
+   "他现在没事了。但那是我这辈子最可怕的一晚。他晚饭后出去散步，就再也没回来。"
+  ],
+  [
+   1,
+   "Oh no. Did you call the police?",
+   "天哪。你们报警了吗？"
+  ],
+  [
+   0,
+   "Right away. They took the details, but when it rains, it pours: it was dark, freezing, and he gets confused sometimes. We were beside ourselves, and I kept telling myself, don’t go to pieces.",
+   "马上报了。他们记录了情况，但屋漏偏逢连夜雨：天黑，又冷，而且他有时会糊涂。我们急得不行，我一直告诉自己别慌乱。"
+  ],
+  [
+   1,
+   "What did you do?",
+   "你们怎么做的？"
+  ],
+  [
+   0,
+   "My cousin posted his photo in our neighborhood group chat and on social media, with a short description of what he was wearing.",
+   "我表哥把他的照片发到了我们小区的群聊和社交媒体上，还简单描述了他穿的衣服。"
+  ],
+  [
+   1,
+   "Hmm. And people actually shared it?",
+   "嗯。真的有人转发吗？"
+  ],
+  [
+   0,
+   "Within minutes. Hundreds of strangers shared it. Then a woman a few streets over messaged us. She had seen him sitting at a bus stop and thought he looked lost.",
+   "几分钟内就有了。几百个陌生人转发。然后隔几条街的一位女士给我们发了消息，她看到他坐在公交站，觉得他像是迷路了。"
+  ],
+  [
+   1,
+   "Wow. Was he okay?",
+   "哇。他没事吧？"
+  ],
+  [
+   0,
+   "Cold and tired, but fine. She had even gone over and sat with him until we arrived with the car.",
+   "又冷又累，但没事。她甚至走过去陪他坐着，直到我们开车赶到。"
+  ],
+  [
+   1,
+   "That's incredible. Strangers really came through for you.",
+   "太不可思议了。陌生人真的帮了你们大忙。"
+  ],
+  [
+   0,
+   "They did. What goes around comes around. We put a tracker in his coat pocket now, but I'll never forget that night.",
+   "是啊。善有善报。我们现在在他外套口袋里放了定位器，但我永远不会忘记那个晚上。"
+  ],
+  [
+   1,
+   "Mm. I'm so glad it turned out well. Social media gets a bad rap, but sometimes it really helps.",
+   "嗯。我真高兴结果是好的。社交媒体总被人说不好，但有时真的帮得上忙。"
+  ]
+ ],
+ "keys": [
+  [
+   "you've gone pale",
+   "你脸色发白了"
+  ],
+  [
+   "the scariest night of my life",
+   "我一生中最可怕的一晚"
+  ],
+  [
+   "beside ourselves",
+   "急得不知所措"
+  ],
+  [
+   "a few streets over",
+   "隔几条街"
+  ],
+  [
+   "don’t go to pieces",
+   "别慌乱"
+  ],
+  [
+   "What goes around comes around",
+   "善有善报"
+  ]
+ ],
+ "pts": [
+  [
+   "you've gone pale",
+   "你脸色发白了"
+  ],
+  [
+   "the scariest night of my life",
+   "我一生中最可怕的一晚"
+  ],
+  [
+   "don’t go to pieces",
+   "别慌乱"
+  ],
+  [
+   "What goes around comes around",
+   "善有善报"
+  ]
+ ],
+ "source": {
+  "no": null,
+  "file": "Claude AI original",
+  "author": "Claude AI",
+  "keywords": [
+   "oral English",
+   "dialogue",
+   "social media",
+   "community",
+   "missing person"
+  ]
+ },
+ "zh_status": "approved",
+ "src528": [
+  370,
+  430,
+  413
+ ],
+ "qa_flags": [
+  "woven-528"
+ ]
+}

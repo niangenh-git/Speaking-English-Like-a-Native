@@ -1,0 +1,115 @@
+{
+ "id": "n229",
+ "level": 3,
+ "topic": "A09",
+ "subtopic": "A9.1",
+ "format": "speech",
+ "title": "Romance in the Classroom",
+ "zh": "教室里的浪漫",
+ "names": [
+  "Speaker"
+ ],
+ "about": "Although classroom is a place for knowledge and learning, it is also a place where love can be bred. There are many well-known couples whose love started in a classroom.",
+ "tip": "Read aloud once, then have learners repeat it sentence by sentence. Discuss the occasion and the audience.",
+ "lines": [
+  [
+   0,
+   "We can't say a classroom is a place for romance, but we can't deny the fact that many couples first got to know each other there. Where there are men and women, there is love. Love will find a way. It can grow anywhere, and the classroom is no exception.",
+   "我们不能说教室是谈情说爱的地方，但不能否认，许多夫妻最初就是在那里认识的。有男有女的地方就有爱。爱能找到出路。它可以在任何地方萌生，教室也不例外。"
+  ],
+  [
+   0,
+   "Like anywhere else, a classroom does not exist in a vacuum, and love can grow there too, even though we don't encourage young students to fall in love. There are many well-known couples whose love began in a classroom: scientists, statesmen, famous writers, directors, actors and actresses, and so on.",
+   "和别的地方一样，教室不是与世隔绝的，爱也可能在那里萌生，尽管我们不鼓励年轻学生谈恋爱。有许多著名的夫妻，他们的爱情始于教室，其中有科学家、政治家、著名作家、导演、演员等等。"
+  ],
+  [
+   0,
+   "For example, Lu Xun, the great Chinese writer, began his romance with Xu Guangping in a classroom. At that time, Lu Xun was a teacher at the Beiping Women's Normal School, and Xu Guangping was a student there. They fell in love with each other and eventually became husband and wife.",
+   "例如，中国伟大的作家鲁迅，与许广平的爱情就始于教室。当时鲁迅是北平女子师范学校的教师，许广平是那里的学生。他们彼此相爱，最终成为夫妻。"
+  ],
+  [
+   0,
+   "Pierre Curie and Marie Curie, two world-famous scientists, also began their love story in a classroom. Pierre Curie, a French physicist, taught at the University of Paris, and Marie, a Polish student, studied there as his student. Since they shared the same goal in life, they fell in love, and in the end they became husband and wife.",
+   "皮埃尔·居里和玛丽·居里这两位世界闻名的科学家，也是在教室里开始他们的爱情故事的。皮埃尔·居里是法国物理学家，在巴黎大学任教；玛丽是波兰学生，在那里读书，是他的学生。由于有着相同的人生目标，他们彼此相爱，最终结为夫妻。"
+  ],
+  [
+   0,
+   "Qian Sanqiang, a student of Madame Curie's and a well-known Chinese physicist who made great contributions to China's atomic bomb, married his classmate He Zehui. Their love, too, began in a classroom. Even Bill Clinton, the former U.S. president, married a classmate. He and Hillary met at Yale University.",
+   "钱三强是居里夫人的学生，也是对中国原子弹研制做出重大贡献的著名物理学家，他与同学何泽慧结为夫妻。他们的爱情同样始于教室。就连美国前总统比尔·克林顿，也娶了自己的同学。他和希拉里是在耶鲁大学认识的。"
+  ],
+  [
+   0,
+   "In conclusion, the classroom is a sacred place to a certain extent, because it's where students are educated and knowledge is passed on. But it's also an ordinary place where love can grow. After all, love conquers all.",
+   "总之，教室在某种程度上是个神圣的地方，因为那是学生受教育、知识得以传承的地方。但它也是爱情可以萌生的寻常之地。毕竟，爱能战胜一切。"
+  ]
+ ],
+ "pts": [
+  [
+   "be no exception",
+   "也不例外",
+   ""
+  ],
+  [
+   "not exist in a vacuum",
+   "不是与世隔绝的",
+   ""
+  ],
+  [
+   "to a certain extent",
+   "在某种程度上",
+   ""
+  ],
+  [
+   "Love will find a way.",
+   "爱能找到出路。",
+   ""
+  ]
+ ],
+ "source": {
+  "no": 229,
+  "file": "romance.doc",
+  "author": "严诚忠、戚元方 编著",
+  "keywords": [
+   "describing a phenomenon",
+   "speech",
+   "romance",
+   "love"
+  ]
+ },
+ "zh_status": "approved",
+ "keys": [
+  [
+   "be no exception",
+   "也不例外",
+   ""
+  ],
+  [
+   "not exist in a vacuum",
+   "不是与世隔绝的",
+   ""
+  ],
+  [
+   "to a certain extent",
+   "在某种程度上",
+   ""
+  ],
+  [
+   "make great contributions to",
+   "对……做出重大贡献",
+   ""
+  ],
+  [
+   "Love will find a way.",
+   "爱能找到出路。",
+   ""
+  ],
+  [
+   "Love conquers all.",
+   "爱能战胜一切。",
+   ""
+  ]
+ ],
+ "voice": "m",
+ "voice_note": "uncertain: speaker unnamed; guessed male",
+ "para": true
+}

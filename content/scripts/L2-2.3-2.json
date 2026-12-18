@@ -1,0 +1,137 @@
+{
+ "id": "L2-2.3-2",
+ "level": 2,
+ "topic": "T02",
+ "subtopic": "2.3",
+ "format": "conv",
+ "title": "Weekend Getaway Debate",
+ "zh": "周末出游之争",
+ "names": [
+  "Rosa",
+  "Ethan"
+ ],
+ "about": "A married couple disagrees about where to spend a long weekend, the mountains or the beach, and finds a compromise.",
+ "tip": "Disagree gently with I see what you mean, but... and offer a compromise with How about if we...? Notice how each person gives a reason.",
+ "lines": [
+  [
+   0,
+   "So, I've been looking at cabins in the mountains for our long weekend. There's a nice one with a hot tub for under two hundred a night.",
+   "我一直在看周末长假要住的山间小木屋。有一间不错的，带按摩浴缸，一晚不到两百美元。"
+  ],
+  [
+   1,
+   "Hmm, I see what you mean, but I was kind of hoping for the beach. We haven't been in over a year.",
+   "嗯，我明白你的意思，不过我其实更想去海边。我们一年多没去了。"
+  ],
+  [
+   0,
+   "The beach in October? It'll be freezing, and half the places will be closed.",
+   "十月去海边？会冷得要命，还有一半的店都关门了。"
+  ],
+  [
+   1,
+   "That's actually the best part. No crowds, cheaper hotels, and long walks on an empty shore. To me, that's the perfect getaway.",
+   "这恰恰是最好的地方。没有人群，酒店便宜，还能在空荡荡的海岸上长长散步。对我来说那才是完美的度假。"
+  ],
+  [
+   0,
+   "I get that, but work has been crazy, and I really need to unplug. In the mountains, there's no cell signal. I just want to slow down and enjoy life.",
+   "我明白，但最近工作忙翻了，我真的需要断开网络。山里没有手机信号。我只想放慢脚步，享受生活。"
+  ],
+  [
+   1,
+   "Um, honestly, I'd go stir-crazy without something to do. At least at the beach there's a boardwalk and some cafes.",
+   "呃，说实话，没事做的话我会憋疯的。海边至少有木栈道和咖啡馆。"
+  ],
+  [
+   0,
+   "Fair point. Let's find a happy medium. There's a lake town about two hours away with hiking trails and little restaurants.",
+   "说得对。我们找个折衷办法吧。两个小时车程外有个湖边小镇，有徒步小径和小餐馆。"
+  ],
+  [
+   1,
+   "A lake town... that's not a bad idea. Is there a place that's cozy, not just a motel?",
+   "湖边小镇……这主意不错。有没有那种温馨的地方，不只是汽车旅馆？"
+  ],
+  [
+   0,
+   "Well, there's a little inn right on the water. They've got fireplaces in the rooms, and it's about a hundred and fifty a night.",
+   "嗯，水边有家小旅馆。房间里有壁炉，一晚大约一百五十美元。"
+  ],
+  [
+   1,
+   "Okay, now you're making it hard to say no. How about if we go there, and next spring we do the beach?",
+   "好吧，你这样让我很难拒绝。要不这次去那儿，明年春天再去海边？"
+  ],
+  [
+   0,
+   "Deal. We'll sort out the beach trip next spring. Let's stop chatting and get down to the nitty-gritty. I'll book the inn tonight before you change your mind.",
+   "一言为定。明年春天去海边的事到时再定。别聊了，我们来谈实质细节吧。我今晚就订旅馆，免得你变卦。"
+  ],
+  [
+   1,
+   "Ha! You're the boss. Just make sure there's a fireplace.",
+   "哈！听你的，你说了算。只要确保有壁炉就行。"
+  ]
+ ],
+ "pts": [
+  [
+   "Let's find a happy medium.",
+   "我们找个折衷办法吧。"
+  ],
+  [
+   "You're the boss.",
+   "听你的，你说了算。"
+  ],
+  [
+   "stir-crazy",
+   "闷得发疯"
+  ]
+ ],
+ "source": {
+  "no": null,
+  "file": "Claude AI original",
+  "author": "Claude AI",
+  "keywords": [
+   "opinions",
+   "compromise",
+   "weekend trip",
+   "disagree politely"
+  ]
+ },
+ "zh_status": "approved",
+ "keys": [
+  [
+   "stir-crazy",
+   "闷得发疯"
+  ],
+  [
+   "Fair point.",
+   "说得对。"
+  ],
+  [
+   "Let's find a happy medium.",
+   "我们找个折衷办法吧。"
+  ],
+  [
+   "not a bad idea",
+   "不错的主意"
+  ],
+  [
+   "hard to say no",
+   "让人难以拒绝"
+  ],
+  [
+   "You're the boss.",
+   "听你的，你说了算。"
+  ]
+ ],
+ "src528": [
+  356,
+  72,
+  491
+ ],
+ "qa_flags": [
+  "woven-528"
+ ]
+}

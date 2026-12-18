@@ -1,0 +1,211 @@
+{
+ "id": "n141",
+ "level": 2,
+ "topic": "T08",
+ "subtopic": "8.1",
+ "format": "conv",
+ "title": "Trade Exhibition",
+ "zh": "贸易展览会",
+ "names": [
+  "Norman",
+  "Brown"
+ ],
+ "about": "A Tim Brown from a Card company expresses interest in buying ten printers offered at a 15% discount.",
+ "tip": "Play once with English hidden. Then role-play in pairs and swap roles.",
+ "lines": [
+  [
+   0,
+   "Hi there, I'm Bob Norman, with Rotaflex. Can I help you with anything?",
+   "你好，我是鲍勃·诺曼，罗塔弗莱克斯公司的。需要我帮您什么吗？"
+  ],
+  [
+   1,
+   "Oh, hi. My name’s Tim Brown. How’re you doing? Pleased to meet you.",
+   "哦，你好。我叫蒂姆·布朗。你好吗？很高兴认识你。"
+  ],
+  [
+   0,
+   "Good, thanks, and you?",
+   "挺好的，谢谢，您呢？"
+  ],
+  [
+   1,
+   "Fine, thanks. I wanted to ask you about the rotary printer you have here. I just have a quick question.",
+   "很好，谢谢。我想问一下你们这里展出的这台轮转印刷机。我只有一个简短的问题。"
+  ],
+  [
+   0,
+   "Ah, yes, now you mean our R75.",
+   "啊，对，您说的是我们的R75。"
+  ],
+  [
+   1,
+   "Yes, that's right, the R75. Now, what I'd like to know is whether it can handle high-quality embossed greeting cards. That's the sort of thing we do.",
+   "对，就是R75。我想知道的是，它能不能处理高品质的压纹贺卡。我们做的就是这类产品。"
+  ],
+  [
+   0,
+   "Certainly. That's no problem at all.",
+   "当然可以，完全没问题。"
+  ],
+  [
+   1,
+   "Fine. Now… you see, we're looking for replacements for our twenty-year-old machines.",
+   "好。是这样，我们想替换用了二十年的旧机器。"
+  ],
+  [
+   0,
+   "Mmhmm.",
+   "嗯哼。"
+  ],
+  [
+   1,
+   "So we need the latest technology. Now, if we were interested in making a firm order, how quickly could you deliver the machines?",
+   "所以我们需要最新技术。现在，如果我们有意下确定的订单，你们多快能交货？"
+  ],
+  [
+   0,
+   "Well, I can’t give you a firm delivery date myself at this moment. But we can deliver pretty quickly.",
+   "嗯，我自己现在不能给您一个确切的交货日期。不过我们可以交货很快。"
+  ],
+  [
+   1,
+   "My firm would be interested in ten machines.",
+   "我们公司想订十台机器。"
+  ],
+  [
+   0,
+   "Yes. Oh, that’s very good.",
+   "是的。哦，那太好了。"
+  ],
+  [
+   1,
+   "I was wondering, could we get a 15% discount on an order that size?",
+   "我想问一下，这么大的订单能不能给我们打85折？"
+  ],
+  [
+   0,
+   "Well, that's not so simple. Er, as you can see from our catalogue here, we normally offer 12% on orders of that kind.",
+   "嗯，这没那么简单。呃，正如您在我们的目录上看到的，这类订单我们通常给12%。"
+  ],
+  [
+   1,
+   "Yeah, I read that. But the company down the hall is willing to give me 15%.",
+   "嗯，我看到了。不过走廊那头那家公司愿意给我15%。"
+  ],
+  [
+   0,
+   "Well, of course, we'd be delighted to do business with you, Mr. Brown. And I'd like to draw your attention to the latest laser-driven technology the R75 contains.",
+   "嗯，当然，我们很乐意和您做生意，布朗先生。我还想请您注意R75所采用的最新激光驱动技术。"
+  ],
+  [
+   1,
+   "Yes, very interesting, but the discount is important.",
+   "是的，很有意思，不过折扣很重要。"
+  ],
+  [
+   0,
+   "Look, I'd like to check with my head office about any special arrangements we might be able to make for you. I'll let you know by the end of the week.",
+   "这样吧，我想向总部确认一下，看能否为您做些特别安排。我会在本周末前给您答复。"
+  ],
+  [
+   1,
+   "Yes, that's fine. It's not that much of a hurry. I still have to report back to my board.",
+   "好的，可以。不是那么着急。我还得向董事会汇报。"
+  ],
+  [
+   0,
+   "Oh, yes, of course.",
+   "哦，是的，当然。"
+  ],
+  [
+   1,
+   "Look, here's my card. Just drop me an email about the discount in the next two weeks.",
+   "对了，这是我的名片。接下来两周内给我发封邮件说说折扣的事就行。"
+  ],
+  [
+   0,
+   "Yes, of course. Very well, Mr. Brown, I'd be only too pleased to do that for you. It's been a pleasure talking to you.",
+   "好的，当然。没问题，布朗先生，我非常乐意。和您交谈很愉快。"
+  ],
+  [
+   1,
+   "Mmm.",
+   "嗯。"
+  ],
+  [
+   0,
+   "Oh, and here’s my card as well.",
+   "哦，这也是我的名片。"
+  ]
+ ],
+ "pts": [
+  [
+   "firm order",
+   "确定订单"
+  ],
+  [
+   "firm delivery date",
+   "确切交货日期"
+  ],
+  [
+   "draw your attention to",
+   "提请您注意"
+  ],
+  [
+   "report back to",
+   "向……汇报"
+  ]
+ ],
+ "source": {
+  "no": 141,
+  "file": "syz09.doc",
+  "author": "（未注明）",
+  "keywords": [
+   "oral English",
+   "dialogue",
+   "trade",
+   "exhibition"
+  ]
+ },
+ "zh_status": "approved",
+ "keys": [
+  [
+   "I wanted to ask you about",
+   "我想问问……"
+  ],
+  [
+   "firm order",
+   "确定订单"
+  ],
+  [
+   "firm delivery date",
+   "确切交货日期"
+  ],
+  [
+   "draw your attention to",
+   "提请您注意"
+  ],
+  [
+   "report back to",
+   "向……汇报"
+  ],
+  [
+   "drop me an email",
+   "给我发封邮件"
+  ],
+  [
+   "only too pleased",
+   "非常乐意"
+  ],
+  [
+   "do business with",
+   "与……做生意"
+  ]
+ ],
+ "qa_flags": [
+  "dated-modernized",
+  "woven-528"
+ ],
+ "src528": []
+}

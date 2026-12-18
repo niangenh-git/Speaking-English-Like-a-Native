@@ -1,0 +1,167 @@
+{
+ "id": "n085",
+ "level": 1,
+ "topic": "T05",
+ "subtopic": "5.2",
+ "format": "conv",
+ "title": "The House You Live In",
+ "zh": "你住的房子",
+ "names": [
+  "Alice",
+  "Bob"
+ ],
+ "about": "Bob describes his new downtown apartment to Alice. It's modern and convenient for shopping and work, and has central heating, but it's also quite expensive.",
+ "tip": "Play once with English hidden. Then role-play in pairs and swap roles.",
+ "lines": [
+  [
+   0,
+   "So where do you live now, Bob?",
+   "鲍勃，你现在住在哪儿？"
+  ],
+  [
+   1,
+   "I just moved into an apartment downtown.",
+   "我刚搬进市中心的一间公寓。"
+  ],
+  [
+   0,
+   "Nice! What's it like?",
+   "不错嘛！怎么样？"
+  ],
+  [
+   1,
+   "It's great. It's modern, and there's lots of light.",
+   "很棒。很现代，采光也好。"
+  ],
+  [
+   0,
+   "Which floor is it on?",
+   "在几楼？"
+  ],
+  [
+   1,
+   "The fifth. There's an elevator, thank goodness.",
+   "五楼。谢天谢地有电梯。"
+  ],
+  [
+   0,
+   "How big is it?",
+   "有多大？"
+  ],
+  [
+   1,
+   "Pretty big. It has two bedrooms, one bathroom, a kitchen and a living room.",
+   "挺大的。有两间卧室、一个卫生间、一个厨房和一间客厅。"
+  ],
+  [
+   0,
+   "Is it close to the shops?",
+   "离商店近吗？"
+  ],
+  [
+   1,
+   "Yeah, it's right in the middle of town. There are plenty of stores and cafes nearby.",
+   "近，就在市中心。附近有很多商店和咖啡馆。"
+  ],
+  [
+   0,
+   "Mm, so it's really convenient. That's really something.",
+   "嗯，那真的很方便。真了不起。"
+  ],
+  [
+   1,
+   "It is. I can even walk to work.",
+   "是的。我甚至可以走路上班。"
+  ],
+  [
+   0,
+   "I envy you. My commute takes an hour. Does it have central heating?",
+   "我羡慕你。我上班路上要一个小时。有中央供暖吗？"
+  ],
+  [
+   1,
+   "Yes, it does.",
+   "有的。"
+  ],
+  [
+   0,
+   "Hmm. It must be pricey, living in a place like that.",
+   "嗯。住在那样的地方一定很贵吧。"
+  ],
+  [
+   1,
+   "Oh, yeah, it's really expensive. Honestly, I don't know how much longer I can afford it.",
+   "哦，是的，真的很贵。说实话，我不知道还能负担多久。"
+  ],
+  [
+   0,
+   "Well, money comes and goes. Enjoy it while you can!",
+   "钱财乃身外之物。趁现在好好享受吧！"
+  ]
+ ],
+ "pts": [
+  [
+   "thank goodness",
+   "谢天谢地"
+  ],
+  [
+   "I envy you.",
+   "我羡慕你。"
+  ],
+  [
+   "It must be pricey",
+   "一定很贵"
+  ],
+  [
+   "Money comes and goes.",
+   "钱财乃身外之物。"
+  ]
+ ],
+ "source": {
+  "no": 85,
+  "file": "house.doc",
+  "author": "齐伟钧 主编",
+  "keywords": [
+   "describing places",
+   "dialogue",
+   "apartment"
+  ]
+ },
+ "zh_status": "approved",
+ "keys": [
+  [
+   "What's it like?",
+   "那里怎么样？"
+  ],
+  [
+   "thank goodness",
+   "谢天谢地"
+  ],
+  [
+   "right in the middle of town",
+   "就在市中心"
+  ],
+  [
+   "I envy you.",
+   "我羡慕你。"
+  ],
+  [
+   "It must be pricey",
+   "一定很贵"
+  ],
+  [
+   "Money comes and goes.",
+   "钱财乃身外之物。"
+  ]
+ ],
+ "qa_flags": [
+  "rewritten",
+  "dated-modernized",
+  "woven-528"
+ ],
+ "src528": [
+  2,
+  107,
+  174
+ ]
+}

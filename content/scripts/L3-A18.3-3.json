@@ -1,0 +1,150 @@
+{
+ "id": "L3-A18.3-3",
+ "level": 3,
+ "topic": "A18",
+ "subtopic": "A18.3",
+ "format": "discuss",
+ "title": "When a Flu Shot Study Meets the Real World",
+ "zh": "流感疫苗研究与现实世界",
+ "names": [
+  "Dr. Mbeki",
+  "Dr. Fournier",
+  "Mr. Dunn",
+  "Dr. Ahmed"
+ ],
+ "about": "A public-health advisory group reviews a hypothetical study of a new influenza vaccine in older adults and decides how to word recommendations for clinics.",
+ "tip": "This is a teaching case with invented figures. Practice saying a risk ratio in two ways: relative ('cut by a third') and absolute ('from 3 in 100 to 2 in 100').",
+ "lines": [
+  [
+   0,
+   "Thank you for joining. This is a teaching scenario with invented figures. Our job is to decide how to word a recommendation about a new influenza vaccine for adults over sixty-five. Let me summarize the study, then I'll suggest wording.",
+   "感谢大家参加。这是个使用虚构数字的教学情景。我们的任务是决定如何措辞关于一种新流感疫苗的建议，对象是六十五岁以上成年人。我先概述研究，然后提出措辞建议。"
+  ],
+  [
+   0,
+   "The trial enrolled twenty thousand older adults across one flu season. Laboratory-confirmed influenza occurred in three percent of those who received the standard vaccine and two percent of those who received the new one. The risk ratio is point six seven, with a confidence interval of point five two to point eight six.",
+   "该试验在一个流感季纳入两万名老年人。接种标准疫苗的人中，实验室确诊的流感发生率为百分之三，接种新疫苗者为百分之二。风险比为零点六七，置信区间为零点五二到零点八六。"
+  ],
+  [
+   1,
+   "So a thirty-three percent reduction. That's a strong headline.",
+   "所以降低了百分之三十三。这个标题很有力。"
+  ],
+  [
+   0,
+   "It is, but let me put it in absolute terms. Three in a hundred versus two in a hundred. One fewer case per hundred people vaccinated. That's still a real benefit, but a more modest sentence.",
+   "是的，但我用绝对数字来表达：一百人里三例对两例。每接种一百人，少一例。这仍然是真实的益处，但是个更谦和的说法。"
+  ],
+  [
+   2,
+   "I run a clinic, so I'll be blunt. Patients will ask, 'Will it stop me from getting the flu?' What can I truthfully say?",
+   "我经营一家诊所，我就直说了。患者会问：“它能让我不得流感吗？”我能如实说什么？"
+  ],
+  [
+   0,
+   "I'd say it lowers your chance, but it doesn't remove it. In the study, about two in a hundred still got sick. And an important detail: severe illness was rarer in both groups, so I'd focus on the reduction in hospitalization.",
+   "我会说，它降低你的风险，但不会消除。在研究中，仍有约百分之二的人得了病。还有一个重要细节：两组的重症都较少见，所以我会重点说住院率的下降。"
+  ],
+  [
+   3,
+   "What did the study show on hospitalization?",
+   "研究中住院情况如何？"
+  ],
+  [
+   0,
+   "Hospitalizations were point-nine percent versus one-point-one. That's a small absolute difference, and the interval includes zero, so the study wasn't large enough to prove an effect on hospitalization. I think we should say that plainly.",
+   "住院率为百分之零点九对一点一。绝对差异很小，而且区间包含零，所以这项研究的规模不足以证明对住院有影响。我认为我们应该直白地说出来。"
+  ],
+  [
+   1,
+   "Plainly, but not in a way that discourages people from the vaccine they already have.",
+   "要直白，但不能让人们对现有的疫苗失去信心。"
+  ],
+  [
+   0,
+   "I share that concern, and it's an ethical tension. Honesty is the best policy when it comes to uncertainty, and we also don't want to create unnecessary doubt about vaccines that are well established. The wording has to do both jobs.",
+   "我同意这个顾虑，这是个伦理上的张力。在不确定性面前，诚实为上策，我们也不想对已经确立的疫苗制造不必要的怀疑。措辞要同时完成这两件事。"
+  ],
+  [
+   2,
+   "Can you give me a draft sentence?",
+   "能给我一句草稿吗？"
+  ],
+  [
+   0,
+   "Something like: 'In one large study, the new vaccine reduced confirmed flu from three in a hundred to two in a hundred. Evidence on hospital stays is not yet clear. Talk with your clinician about which vaccine is right for you.'",
+   "类似这样：“在一项大型研究中，新疫苗把确诊流感从每一百人三例降到两例。关于住院的证据尚不明确。请与您的临床医生讨论哪种疫苗适合您。”"
+  ],
+  [
+   3,
+   "I'd add that the trial lasted only one season, and flu strains change.",
+   "我想补充，试验只持续了一个流感季，而流感毒株会变。"
+  ],
+  [
+   0,
+   "Good addition. 'One season' goes into the footnote. Does the group agree?",
+   "补充得好。“一个季节”放进脚注。大家同意吗？"
+  ],
+  [
+   1,
+   "Agreed. Let's circulate the draft.",
+   "同意。我们传阅草稿吧。"
+  ]
+ ],
+ "pts": [
+  [
+   "an ethical tension",
+   "一种伦理上的两难",
+   ""
+  ],
+  [
+   "circulate the draft",
+   "传阅草稿",
+   ""
+  ],
+  [
+   "put it in absolute terms",
+   "用绝对数字来说",
+   ""
+  ]
+ ],
+ "source": {
+  "no": null,
+  "file": "Claude AI original",
+  "author": "Claude AI",
+  "keywords": [
+   "vaccine",
+   "risk ratio",
+   "absolute risk",
+   "wording"
+  ]
+ },
+ "zh_status": "approved",
+ "keys": [
+  [
+   "put it in absolute terms",
+   "用绝对数字来说",
+   ""
+  ],
+  [
+   "a strong headline",
+   "一个很有冲击力的结论",
+   ""
+  ],
+  [
+   "an ethical tension",
+   "一种伦理上的两难",
+   ""
+  ],
+  [
+   "circulate the draft",
+   "传阅草稿",
+   ""
+  ],
+  [
+   "Honesty is the best policy",
+   "诚实为上策",
+   ""
+  ]
+ ]
+}

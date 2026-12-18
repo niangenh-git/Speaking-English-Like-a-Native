@@ -1,0 +1,184 @@
+{
+ "id": "n176",
+ "level": 2,
+ "topic": "T10",
+ "subtopic": "10.3",
+ "format": "conv",
+ "title": "Rethinking the Drink",
+ "zh": "重新看待喝酒",
+ "names": [
+  "Bart",
+  "Lisa"
+ ],
+ "about": "Bart and Lisa talk about new health warnings on alcohol, why moderate drinking looks less harmless than people once thought, and why many younger people are cutting back or going \"sober curious\".",
+ "tip": "Play once with English hidden. Then role-play in pairs and swap roles.",
+ "lines": [
+  [
+   0,
+   "Did you see the news? A lot of doctors are saying even moderate drinking isn't as harmless as we thought.",
+   "你看新闻了吗？很多医生说，即使适度饮酒也不像我们以前想的那么无害。"
+  ],
+  [
+   1,
+   "Yeah, I saw that. Didn't the U.S. Surgeon General put out a warning about alcohol and cancer?",
+   "嗯，我看到了。美国卫生局局长不是发过一份关于酒精和癌症的警告吗？"
+  ],
+  [
+   0,
+   "Right. It said alcohol is linked to at least seven types of cancer, and it called for stronger warning labels on bottles.",
+   "对。警告说酒精至少与七种癌症有关，还呼吁在酒瓶上加上更醒目的警示标签。"
+  ],
+  [
+   1,
+   "Seriously? I always heard a glass of red wine a day was good for your heart.",
+   "真的吗？我一直听说每天一杯红酒对心脏有好处。"
+  ],
+  [
+   0,
+   "That's the old story. Newer research suggests the benefits were overblown, and a lot of the early studies didn't take other habits into account.",
+   "那是老说法了。新的研究认为那些好处被夸大了，而且很多早期研究没有把其他生活习惯考虑进去。"
+  ],
+  [
+   1,
+   "Hmm. So what counts as heavy drinking, then?",
+   "嗯。那么，怎样才算酗酒呢？"
+  ],
+  [
+   0,
+   "Binge drinking is usually defined as four or five drinks in about two hours. The reality is, plenty of people do that on weekends without thinking twice.",
+   "狂饮通常是指大约两小时内喝下四五杯。现实是，很多人周末这样喝，想都不想。"
+  ],
+  [
+   1,
+   "Honestly, I'm not surprised. My cousin went through a rough patch last year and started having a few drinks every night just to unwind.",
+   "说实话我不意外。我表哥去年过得很不顺，开始每天晚上喝几杯来放松。"
+  ],
+  [
+   0,
+   "That's how it creeps up on you. It starts as a way to take the edge off, and before you know it, it's a habit.",
+   "它就是这样悄悄找上你的。一开始只是为了缓解压力，不知不觉就成了习惯。"
+  ],
+  [
+   1,
+   "Uh, is it mostly older people, though?",
+   "呃，不过，主要是年纪大的人吗？"
+  ],
+  [
+   0,
+   "Actually, no. Surveys say young adults are drinking less than their parents did. Some say Gen Z would rather stay sharp and save money.",
+   "其实不是。调查显示，年轻人喝得比他们的父母少。有人说，Z世代更愿意保持头脑清醒，也更想省钱。"
+  ],
+  [
+   1,
+   "I can see that. I've noticed more people ordering mocktails or non-alcoholic beer at bars.",
+   "这我信。我注意到酒吧里点无酒精鸡尾酒和无醇啤酒的人变多了。"
+  ],
+  [
+   0,
+   "Yeah, the \"sober curious\" trend is huge. Lots of people try Dry January and end up cutting back for good.",
+   "是啊，“好奇戒酒”这股潮流很火。很多人试了“干一月”，最后就永久少喝了。"
+  ],
+  [
+   1,
+   "I did Dry January once. I slept better, my mood improved, and I had way more energy.",
+   "我有一年试过“干一月”。我睡得更好，心情变好，精力也充沛多了。"
+  ],
+  [
+   0,
+   "That's pretty common. Still, I don't think you have to give up drinking completely. It's about knowing your limits.",
+   "这很常见。不过，我觉得也不必彻底戒酒，关键是要知道自己的限度。"
+  ],
+  [
+   1,
+   "Absolutely. Everything in moderation, as they say.",
+   "完全正确。俗话说，凡事适度。"
+  ],
+  [
+   0,
+   "Exactly. If you do drink, pace yourself, have some water in between, and never get behind the wheel.",
+   "没错。要喝的话，就控制节奏，中间喝点水，千万别开车。"
+  ],
+  [
+   1,
+   "And these days there's no excuse. You can just call a rideshare.",
+   "而且现在没有任何借口了，叫个网约车就行。"
+  ],
+  [
+   0,
+   "True. A twenty-dollar ride beats a lifetime of regret.",
+   "没错。花二十美元打个车，总比后悔一辈子强。"
+  ],
+  [
+   1,
+   "I'll drink to that, with a soda, of course.",
+   "这话我赞成，当然，我用汽水来干杯。"
+  ]
+ ],
+ "keys": [
+  [
+   "binge drinking",
+   "狂饮，暴饮"
+  ],
+  [
+   "without thinking twice",
+   "不假思索"
+  ],
+  [
+   "take the edge off",
+   "缓解（压力、焦虑）"
+  ],
+  [
+   "creeps up on you",
+   "悄悄地找上你"
+  ],
+  [
+   "sober curious",
+   "好奇戒酒（少喝或不喝酒的潮流）"
+  ],
+  [
+   "cutting back",
+   "减少"
+  ],
+  [
+   "in moderation",
+   "适度地"
+  ],
+  [
+   "pace yourself",
+   "控制节奏"
+  ]
+ ],
+ "pts": [
+  [
+   "binge drinking",
+   "狂饮，暴饮"
+  ],
+  [
+   "take the edge off",
+   "缓解（压力、焦虑）"
+  ],
+  [
+   "sober curious",
+   "好奇戒酒（少喝或不喝酒的潮流）"
+  ],
+  [
+   "in moderation",
+   "适度地"
+  ]
+ ],
+ "source": {
+  "no": null,
+  "file": "Claude AI original",
+  "author": "Claude AI",
+  "keywords": [
+   "talking about a phenomenon",
+   "dialogue",
+   "alcohol and health"
+  ]
+ },
+ "zh_status": "approved",
+ "src528": [],
+ "qa_flags": [
+  "woven-528"
+ ]
+}

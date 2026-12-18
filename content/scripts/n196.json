@@ -1,0 +1,98 @@
+{
+ "id": "n196",
+ "level": 3,
+ "topic": "A17",
+ "subtopic": "A17.2",
+ "format": "speech",
+ "title": "Chinese Films Meet New Challenges",
+ "zh": "中国电影面临新挑战",
+ "names": [
+  "Speaker"
+ ],
+ "about": "The speaker looks at how Chinese films have gone from being overshadowed by Hollywood to competing with it, and argues that films combining Chinese culture and modern life have a bright future.",
+ "tip": "Read aloud once, then have learners repeat it sentence by sentence. Discuss the occasion and the audience.",
+ "lines": [
+  [
+   0,
+   "Good morning, everyone. Not long ago, when young people in China picked a movie for the weekend, they often thought of Hollywood blockbusters first. Imported films, with their fast pace, dazzling special effects and huge marketing budgets, drew big crowds, while many Chinese films were dismissed as predictable and out of touch.",
+   "大家早上好。不久前，中国的年轻人挑周末看什么电影时，常常最先想到的是好莱坞大片。进口片节奏快、特效炫目、宣传预算庞大，吸引了大批观众，而许多国产片则被认为老套、脱离生活。"
+  ],
+  [
+   0,
+   "Today, the picture looks very different. Chinese films now go head-to-head with Hollywood, and some homegrown titles have topped the box office at home and abroad. What changed? I think there are three main reasons. First, technology and craftsmanship have caught up. Chinese studios now make science fiction and animation with visual effects that rival those of foreign productions.",
+   "如今情况大不相同。国产电影现在直接与好莱坞竞争，一些本土影片在国内外都登上了票房榜首。是什么改变了？我认为主要有三个原因。第一，技术和工艺已经赶了上来。中国的制作公司现在拍出的科幻片和动画片，视觉效果足以媲美国外作品。"
+  ],
+  [
+   0,
+   "Second, audiences have become more demanding. Viewers who grew up on streaming platforms and short videos have seen films from all over the world, and they won't settle for a weak story. Third, filmmakers have learned to tell stories that feel close to real life. Films like The Wandering Earth, Hi, Mom and Ne Zha managed to win over huge audiences by blending Chinese culture with modern emotions and humor.",
+   "第二，观众的要求更高了。在流媒体平台和短视频陪伴下长大的观众看过世界各地的电影，他们不会满足于一个平庸的故事。第三，电影人学会了讲述贴近现实生活的故事。《流浪地球》《你好，李焕英》和《哪吒》这样的电影，把中国文化与现代情感和幽默结合起来，赢得了大批观众。"
+  ],
+  [
+   0,
+   "And Chinese stories are travelling. Ne Zha 2 became one of the biggest animated hits ever, and audiences far beyond China lined up to see it. The proof of the pudding is in the eating: people everywhere will watch a great story, whatever language it is told in.",
+   "而且中国故事正在走向世界。《哪吒之魔童闹海》成为史上最卖座的动画电影之一，中国以外的观众也排队去看。俗话说，布丁好不好，吃了才知道：无论用什么语言讲述，世界各地的人都愿意看一个好故事。"
+  ],
+  [
+   0,
+   "Of course, challenges remain. Cinemas now compete with streaming, short videos and even micro-dramas for people's time, and word of mouth spreads in minutes on social media, so a weak film can flop almost overnight. Tastes are also becoming more diverse, so it is really hard to make a film that pleases everyone.",
+   "当然，挑战依然存在。电影院现在要和流媒体、短视频甚至微短剧争夺人们的时间，口碑在社交媒体上几分钟就能传开，一部平庸的电影几乎一夜之间就会扑街。观众的口味也越来越多元，所以要拍出一部让所有人都满意的电影真的很难。"
+  ],
+  [
+   0,
+   "We have to admit that gaps still exist in storytelling and in the film industry as a whole, but films that combine Chinese culture and modern life have a bright future. Thank you for your attention.",
+   "我们必须承认，在故事讲述和整个电影工业上仍存在差距，但把中国文化与现代生活结合起来的电影，前景一片光明。谢谢大家的聆听。"
+  ]
+ ],
+ "pts": [
+  [
+   "go head-to-head with",
+   "正面交锋",
+   "idiom"
+  ],
+  [
+   "won't settle for",
+   "不会满足于",
+   "idiom"
+  ],
+  [
+   "win over",
+   "赢得（人心）",
+   "phrasal verb"
+  ]
+ ],
+ "source": {
+  "no": 196,
+  "file": "film.doc",
+  "author": "彭青龙",
+  "keywords": [
+   "giving opinions",
+   "speech",
+   "Chinese film"
+  ]
+ },
+ "zh_status": "approved",
+ "keys": [
+  [
+   "go head-to-head with",
+   "正面交锋",
+   "idiom"
+  ],
+  [
+   "won't settle for",
+   "不会满足于",
+   "idiom"
+  ],
+  [
+   "win over",
+   "赢得（人心）",
+   "phrasal verb"
+  ],
+  [
+   "flop",
+   "扑街；失败",
+   "slang verb"
+  ]
+ ],
+ "voice": "m",
+ "para": true
+}

@@ -1,0 +1,169 @@
+{
+ "id": "L3-A2.2-2",
+ "level": 3,
+ "topic": "A02",
+ "subtopic": "A2.2",
+ "format": "discuss",
+ "title": "Hard Questions from an Investor",
+ "zh": "投资人的尖锐提问",
+ "names": [
+  "Kavya",
+  "Daniel",
+  "Roberta"
+ ],
+ "about": "Kavya, a startup founder, pitches a meal-kit service for hospitals to two skeptical investors, Daniel and Roberta, in a pitch meeting in Chicago.",
+ "tip": "Notice how Kavya never gets defensive. She answers numbers with numbers and uses 'Let me be specific'. Practice staying calm while someone doubts your assumptions.",
+ "lines": [
+  [
+   0,
+   "Thank you both for seeing me. Every day, U.S. hospitals throw away millions of meals that patients never eat. We deliver patient-specific meals, ordered the night before, and cut that waste by half.",
+   "谢谢两位接见。美国医院每天扔掉数百万份病人根本没吃的饭菜。我们提供按病人定制、前一晚下单的餐食，把浪费减少一半。"
+  ],
+  [
+   1,
+   "Kavya, I'll cut to the chase. Unit economics. What does one meal cost you, and what do you charge?",
+   "Kavya，我开门见山。单位经济效益。一份餐你的成本是多少，卖多少？"
+  ],
+  [
+   0,
+   "Let me be specific. Our cost is eight dollars forty, and we charge eleven. That's a gross margin of about twenty-four percent, which I know is thin. But hospitals pay on a contract, and our churn is near zero.",
+   "我说具体点。我们的成本是八块四，售价十一块。毛利率大约百分之二十四，我知道这很薄。但医院是按合同付款，我们的流失率接近零。"
+  ],
+  [
+   2,
+   "Twenty-four percent is thin. Food distributors work on that, and they're huge. Imitation is the sincerest form of flattery, but what's to stop one of them from copying you?",
+   "百分之二十四确实薄。食品分销商也是这个利润率，而且规模巨大。模仿是最真诚的恭维，但有什么能阻止他们模仿你们？"
+  ],
+  [
+   0,
+   "Honestly, nothing stops them from trying. But copying our model means copying the ordering software, which took us three years to build, plus the dietitian partnerships. Their advantage is scale, ours is integration, and in hospitals, integration wins.",
+   "老实说，没什么能阻止他们尝试。但复制我们的模式意味着复制订餐软件，我们花了三年做出来，还有营养师合作关系。他们的优势是规模，我们的是整合，而在医院，整合胜出。"
+  ],
+  [
+   1,
+   "That's a claim. Do you have evidence that integration wins?",
+   "那是个论断。你有证据证明整合会胜出吗？"
+  ],
+  [
+   0,
+   "I do. We signed a four-year contract with a hospital that had previously used a national distributor. Their reason, in writing, was reduced nursing time. I can send you that letter.",
+   "有。我们和一家之前用全国性分销商的医院签了四年合同。他们书面写的理由是减少了护理时间。我可以把那封信发给你们。"
+  ],
+  [
+   2,
+   "Let's talk cost to acquire. Hospital sales cycles are long. How long until a contract closes?",
+   "谈谈获客成本。医院的销售周期很长。签一份合同要多久？"
+  ],
+  [
+   0,
+   "Seven to nine months. I'd rather tell you the real number than a flattering one. That's why we're asking for two million dollars: it funds two more sales people and covers the wait.",
+   "七到九个月。我宁愿告诉你们真实的数字，而不是好听的。所以我们要两百万美元：用来多雇两名销售，并撑过等待期。"
+  ],
+  [
+   1,
+   "And if the sales cycle is twelve months, not nine?",
+   "如果销售周期是十二个月而不是九个月呢？"
+  ],
+  [
+   0,
+   "Then our runway shrinks from twenty-two months to about eighteen, which is still enough to close at least five more hospitals. I've built that case into the model, and I'm happy to walk you through it.",
+   "那我们的资金可用期会从二十二个月缩短到约十八个月，仍足以再签至少五家医院。我已经把这种情况放进模型了，很乐意带你们过一遍。"
+  ],
+  [
+   2,
+   "You're the first founder this month who's admitted the weak spot. That helps.",
+   "你是本月第一个承认弱点的创始人。这点加分。"
+  ],
+  [
+   1,
+   "Send us the model and the letter. We'll come back to you by Thursday.",
+   "把模型和那封信发给我们。我们周四前给你答复。"
+  ],
+  [
+   2,
+   "If we did invest, what milestones would you hit in the first twelve months?",
+   "如果我们投资，你前十二个月的里程碑是什么？"
+  ],
+  [
+   1,
+   "Three hospitals live by month six, ten by month twelve, and a gross margin of thirty percent as volume rises. If you hold me to those, I'm comfortable.",
+   "六个月内三家医院上线，十二个月内十家，销量上升后毛利率达到三成。如果你们以此要求我，我没问题。"
+  ],
+  [
+   0,
+   "Will do. Thank you for the tough questions. They made the pitch better.",
+   "好的。谢谢你们的尖锐提问，它们让提案更好了。"
+  ]
+ ],
+ "pts": [
+  [
+   "cut to the chase",
+   "开门见山、直奔主题",
+   ""
+  ],
+  [
+   "unit economics",
+   "单位经济效益",
+   ""
+  ],
+  [
+   "runway",
+   "（资金）可维持的运营时间",
+   ""
+  ],
+  [
+   "walk you through",
+   "向你逐步讲解",
+   ""
+  ]
+ ],
+ "source": {
+  "no": null,
+  "file": "Claude AI original",
+  "author": "Claude AI",
+  "keywords": [
+   "investor",
+   "unit economics",
+   "moat",
+   "founder"
+  ]
+ },
+ "zh_status": "approved",
+ "keys": [
+  [
+   "cut to the chase",
+   "开门见山、直奔主题",
+   ""
+  ],
+  [
+   "unit economics",
+   "单位经济效益",
+   ""
+  ],
+  [
+   "runway",
+   "（资金）可维持的运营时间",
+   ""
+  ],
+  [
+   "walk you through",
+   "向你逐步讲解",
+   ""
+  ],
+  [
+   "hold me to those",
+   "你可以拿这些来要求我",
+   ""
+  ],
+  [
+   "churn",
+   "客户流失率",
+   ""
+  ],
+  [
+   "Imitation is the sincerest form of flattery.",
+   "模仿是最真诚的恭维。",
+   ""
+  ]
+ ]
+}

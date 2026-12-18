@@ -1,0 +1,129 @@
+{
+ "id": "L3-A9.3-5",
+ "level": 3,
+ "topic": "A09",
+ "subtopic": "A9.3",
+ "format": "discuss",
+ "title": "Should Tipping Be Abolished?",
+ "zh": "小费制度该取消吗？",
+ "names": [
+  "Coach Paul",
+  "Leila"
+ ],
+ "about": "A speaking coach gives Leila a debate prompt on restaurant tipping, then forces a change to the viewpoint of a server at the one-minute mark.",
+ "tip": "Tipping is a common cultural question for visitors. Practice moving from your own view to another person's without contradicting your whole speech: 'From her side of the table...'",
+ "lines": [
+  [
+   0,
+   "Leila, here's your prompt: 'Restaurant tipping should be abolished.' Two minutes, no notes. I'll cut in once with a twist. Begin.",
+   "Leila，你的题目：“餐厅小费应该取消。”两分钟，不看笔记。我会插进来给一个变化。开始。"
+  ],
+  [
+   1,
+   "Okay, let me start with an observation. When I first came to the United States, I was confused. In my country, the price on the menu is the price you pay. Here, a thirty-dollar dinner can quietly become thirty-nine.",
+   "好的，让我先从一个观察说起。我刚来美国时很困惑。在我的国家，菜单上的价格就是你付的价格。在这里，一顿三十美元的晚餐会悄悄变成三十九美元。"
+  ],
+  [
+   1,
+   "That raises a real tension. Tipping is supposed to reward good service, but research suggests tips depend more on things like the bill size and even the server's appearance than on how good the service was. So it's less fair than it looks.",
+   "这引出了一个真实的张力。小费本应奖励好的服务，但研究表明，小费更多取决于账单金额，甚至服务员的外貌，而不是服务好坏。所以它没有看上去那么公平。"
+  ],
+  [
+   1,
+   "My initial stance is yes, abolish it, and build the wages into menu prices, so customers know the real cost and servers get a stable income.",
+   "我最初的立场是赞成取消，把工资计入菜单价格，这样顾客知道真实成本，服务员也有稳定收入。"
+  ],
+  [
+   0,
+   "That's sixty seconds. Twist: now speak as a server who works at a busy restaurant, and respond to what you just said.",
+   "一分钟了。变化：现在以一家繁忙餐厅服务员的身份说话，并回应你刚才说的话。"
+  ],
+  [
+   1,
+   "That changes things, so let me shift. From the server's side of the table, the picture is different. On a good Saturday night, I might earn two hundred dollars in tips. If you abolish tipping and the owner sets my wage at fifteen dollars an hour, I might make less.",
+   "这改变了情况，所以让我转换一下。从服务员的角度看，情形不同。在一个生意好的周六晚上，我也许能挣两百美元小费。如果取消小费，老板把我的工资定为每小时十五美元，我挣的可能更少。"
+  ],
+  [
+   1,
+   "I'd also worry about the people who say 'just raise the prices'. Customers might see a higher menu price and go to the place next door. The owner may cut staff to survive, and that means fewer shifts for me.",
+   "我还会担心那些说“只要提高价格”的人。顾客看到更高的菜单价格，可能会去隔壁那家。老板为了生存可能裁员，那就意味着我的班次更少。"
+  ],
+  [
+   1,
+   "But I'd also be honest. Tipping makes me anxious. My income depends on strangers' moods, and I've been stiffed after doing everything right. So my position as a server is: change the system, but only with a guaranteed living wage.",
+   "但我也要坦率地说。小费让我焦虑。我的收入取决于陌生人的情绪，我也有过把一切做好却没拿到小费的经历。所以我作为服务员的立场是：改变制度，但必须保证维持生活的工资。"
+  ],
+  [
+   1,
+   "The implication is that abolishing tipping isn't a yes-or-no question. It's a question about who carries the risk, the worker, the customer, or the owner. Whichever answer we choose, someone has to carry it.",
+   "这个结论是，取消小费不是个是或否的问题。它是个谁来承担风险的问题，是工人、顾客，还是老板。无论我们选择哪个答案，总得有人来承担。"
+  ],
+  [
+   0,
+   "Time. You kept your first view alive inside the second. How did that feel?",
+   "时间到。你让第一个观点在第二个角色里依然活着。感觉如何？"
+  ],
+  [
+   1,
+   "Strange but helpful. It reminded me that every price has a person standing behind it.",
+   "奇怪，但有帮助。它提醒我，每一个价格背后都站着一个人。"
+  ]
+ ],
+ "pts": [
+  [
+   "stiffed",
+   "被(顾客)少给或不给小费;被赖账",
+   ""
+  ],
+  [
+   "a guaranteed living wage",
+   "有保障的维生工资",
+   ""
+  ],
+  [
+   "who carries the risk",
+   "谁来承担风险",
+   ""
+  ]
+ ],
+ "source": {
+  "no": null,
+  "file": "Claude AI original",
+  "author": "Claude AI",
+  "keywords": [
+   "impromptu",
+   "tipping",
+   "perspective",
+   "stance",
+   "culture"
+  ]
+ },
+ "zh_status": "approved",
+ "keys": [
+  [
+   "stiffed",
+   "被(顾客)少给或不给小费;被赖账",
+   ""
+  ],
+  [
+   "a guaranteed living wage",
+   "有保障的维生工资",
+   ""
+  ],
+  [
+   "who carries the risk",
+   "谁来承担风险",
+   ""
+  ],
+  [
+   "isn't a yes-or-no question",
+   "不是一个简单的是非题",
+   ""
+  ],
+  [
+   "from the server's side of the table",
+   "从服务员的角度来看",
+   ""
+  ]
+ ]
+}

@@ -1,0 +1,155 @@
+{
+ "id": "L3-A18.3-2",
+ "level": 3,
+ "topic": "A18",
+ "subtopic": "A18.3",
+ "format": "discuss",
+ "title": "Screening: Benefit and Harm",
+ "zh": "筛查的获益与危害",
+ "names": [
+  "Dr. Okoro",
+  "Dr. Lindgren",
+  "Ms. Park",
+  "Dr. Alvarez"
+ ],
+ "about": "At a public-health advisory meeting, Dr. Okoro briefs a panel on a hypothetical screening program, weighing earlier detection against false positives and overdiagnosis.",
+ "tip": "This is an invented example for teaching. Practice explaining a screening result using natural frequencies, such as 'out of 1,000 people', which are easier to follow than percentages.",
+ "lines": [
+  [
+   0,
+   "Thank you, Chair. This briefing is educational and uses invented numbers. The question: should a health department recommend screening adults over fifty for a hypothetical condition we'll call condition X? I'll give the evidence, the trade-offs, and my confidence level.",
+   "谢谢主席。本次简报用于教学，数字为虚构。问题是：卫生部门是否应该建议五十岁以上成年人筛查一种假设的疾病，我们称之为X病？我会给出证据、取舍和我的把握程度。"
+  ],
+  [
+   0,
+   "A large trial followed one hundred thousand people for ten years. Deaths from condition X were seven per thousand in the unscreened group and five per thousand in the screened group. So screening prevented about two deaths per thousand people.",
+   "一项大型试验对十万人随访了十年。X病的死亡人数，未筛查组是每千人七例，筛查组是五例。所以筛查大约让每千人少了两例死亡。"
+  ],
+  [
+   1,
+   "That sounds worthwhile. What's the catch?",
+   "听起来值得。有什么代价？"
+  ],
+  [
+   0,
+   "There are two. First, false positives. Out of every thousand people screened, about a hundred get a positive result that turns out to be wrong. Each of them goes through further tests, and some through anxiety and an unnecessary procedure.",
+   "有两个。第一，假阳性。每筛查一千人，大约有一百人得到最终证明错误的阳性结果。他们每个人都要做进一步检查，有些人还要经历焦虑和不必要的手术。"
+  ],
+  [
+   0,
+   "Second, overdiagnosis. Some cancers grow so slowly that they would never have caused symptoms. We estimate that for each death prevented, about three people are treated for a condition that would never have harmed them. Treatment has real risks.",
+   "第二，过度诊断。有些癌症生长非常缓慢，永远不会引起症状。我们估计每避免一例死亡，大约有三个人被治疗了一种本来永远不会伤害他们的疾病。治疗是有真实风险的。"
+  ],
+  [
+   2,
+   "As a patient advocate, I'd say people deserve to hear this. The pamphlets I see say only 'screening saves lives'.",
+   "作为患者权益倡导者，我认为人们应该听到这些。我看到的宣传册上只写着“筛查拯救生命”。"
+  ],
+  [
+   0,
+   "I agree, and that's an ethical point. Informed choice means telling people both the benefit and the harm in numbers they can use. Something like: out of a thousand people, two avoid death, a hundred get a false alarm, and some are treated unnecessarily.",
+   "我同意，这是个伦理问题。知情选择意味着用人们能够理解的数字，同时告诉他们益处和危害。比如：一千个人里，有两人避免了死亡，一百人经历虚惊，有些人接受了不必要的治疗。"
+  ],
+  [
+   3,
+   "How strong is the evidence? One trial isn't a lot.",
+   "证据有多强？一项试验不算多。"
+  ],
+  [
+   0,
+   "I'd grade it moderate. The trial was well designed, but it was in one country, and participants were healthier than average. The confidence interval on the death reduction runs from point five to three-point-five per thousand, so the benefit could be quite small.",
+   "我会评为中等。试验设计良好，但只在一个国家进行，参与者比平均水平更健康。死亡减少的置信区间在每千人零点五到三点五之间，所以获益可能相当小。"
+  ],
+  [
+   1,
+   "What about equity? Who actually uses screening?",
+   "公平性呢？实际上谁会使用筛查？"
+  ],
+  [
+   0,
+   "Uptake was seventy percent among insured people and thirty-five percent among uninsured people. If we recommend screening without removing cost barriers, we may widen the gap in outcomes.",
+   "参保人群的参与率是百分之七十，未参保人群是百分之三十五。如果我们建议筛查而不消除费用障碍，就可能扩大结局上的差距。"
+  ],
+  [
+   2,
+   "So what do you recommend?",
+   "那你建议什么？"
+  ],
+  [
+   0,
+   "I recommend offering screening as an informed choice, not a default push, with a plain-language decision aid, and funding access for uninsured adults. And I recommend we revisit this after the second trial reports next year.",
+   "我建议把筛查作为知情选择提供，而不是默认推行，配备通俗易懂的决策辅助材料，并为未参保成年人提供资金保障。我还建议在明年第二项试验公布后重新审视。"
+  ],
+  [
+   1,
+   "That's a measured position. Let's draft guidance language this week.",
+   "这是个审慎的立场。我们本周起草指导意见的措辞。"
+  ]
+ ],
+ "pts": [
+  [
+   "informed choice",
+   "知情选择",
+   ""
+  ],
+  [
+   "cost barriers",
+   "费用障碍",
+   ""
+  ],
+  [
+   "false positive",
+   "假阳性",
+   ""
+  ],
+  [
+   "a measured position",
+   "一个审慎的立场",
+   ""
+  ]
+ ],
+ "source": {
+  "no": null,
+  "file": "Claude AI original",
+  "author": "Claude AI",
+  "keywords": [
+   "screening",
+   "overdiagnosis",
+   "risk communication",
+   "equity"
+  ]
+ },
+ "zh_status": "approved",
+ "keys": [
+  [
+   "false positive",
+   "假阳性",
+   ""
+  ],
+  [
+   "overdiagnosis",
+   "过度诊断",
+   ""
+  ],
+  [
+   "a measured position",
+   "一个审慎的立场",
+   ""
+  ],
+  [
+   "informed choice",
+   "知情选择",
+   ""
+  ],
+  [
+   "cost barriers",
+   "费用障碍",
+   ""
+  ],
+  [
+   "revisit this",
+   "重新审视这一点",
+   ""
+  ]
+ ]
+}

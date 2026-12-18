@@ -1,0 +1,183 @@
+{
+ "id": "n011",
+ "level": 2,
+ "topic": "T01",
+ "subtopic": "1.3",
+ "format": "conv",
+ "title": "Buying Birthday Gifts",
+ "zh": "挑选生日礼物",
+ "names": [
+  "Lisa",
+  "Mike"
+ ],
+ "about": "Lisa and Mike are friends. A few birthdays are coming up this month, so they bounce around ideas for gifts for Lisa's dad, their teacher, Cindy, and Mike's brother.",
+ "tip": "Play once with English hidden. Then role-play in pairs and swap roles.",
+ "lines": [
+  [
+   0,
+   "Hey, Mike. What's up?",
+   "嗨，迈克。怎么了？"
+  ],
+  [
+   1,
+   "Hey, Lisa. Tomorrow's my dad's birthday and I still haven't gotten him anything. I never know what to get him.",
+   "嗨，丽莎。明天是我爸的生日，我还什么都没买。我从来不知道该送他什么。"
+  ],
+  [
+   0,
+   "How about a necktie? That's what I always get my father.",
+   "送条领带怎么样？我总是给我爸买领带。"
+  ],
+  [
+   1,
+   "Um, yeah, but I always get him a tie. I'd like to get something different for a change.",
+   "呃，是啊，可我每次都送领带。我想换个花样。"
+  ],
+  [
+   0,
+   "Well, let's see. How about movie tickets for two? He and your mom can go out on a date!",
+   "嗯，我想想。送两张电影票怎么样？他和你妈妈可以去约会！"
+  ],
+  [
+   1,
+   "That's a great idea! I'll book them on my phone right now.",
+   "好主意！我现在就用手机订。"
+  ],
+  [
+   0,
+   "And it's Miss Gibson's birthday on Friday, right? We should get her something.",
+   "周五是吉布森老师的生日，对吧？我们应该送她点东西。"
+  ],
+  [
+   1,
+   "Oh, right. It slipped my mind. How about some chocolates?",
+   "哦，对。我忘了。送点巧克力怎么样？"
+  ],
+  [
+   0,
+   "People always give chocolates. It's a bit boring.",
+   "大家总是送巧克力，有点无聊。"
+  ],
+  [
+   1,
+   "Totally. She just moved, and her new apartment was so empty. She could really use something for her living room. A picture, maybe?",
+   "就是。她刚搬家，新公寓里空荡荡的。她客厅真需要点东西。也许一幅画？"
+  ],
+  [
+   0,
+   "We don't know her taste in art, though. And a good painting? Forget it, I'm just keeping my head above water. What about a nice potted plant?",
+   "不过我们不知道她的艺术品味。而且一幅好画？算了，我现在只是勉强维持。买盆漂亮的盆栽怎么样？"
+  ],
+  [
+   1,
+   "That sounds good. We can pick one up at the garden shop on our way to school.",
+   "不错。我们上学路上可以在园艺店买一盆。"
+  ],
+  [
+   0,
+   "Oh, and what are we getting Cindy? Maybe a book?",
+   "对了，我们送辛迪什么？也许一本书？"
+  ],
+  [
+   1,
+   "Mm. Maybe, but definitely not chocolates. She's trying to lose weight.",
+   "嗯。可能吧，但绝对不能是巧克力，她在减肥。"
+  ],
+  [
+   0,
+   "Right. Let's get her something she really likes. She loves rap, so how about a music streaming gift card?",
+   "对。送她真正喜欢的东西。她爱听说唱，送张音乐会员礼品卡怎么样？"
+  ],
+  [
+   1,
+   "Good idea. I can send one by email in two minutes.",
+   "好主意。我两分钟就能用邮件发一张。"
+  ],
+  [
+   0,
+   "Last one. It's my little brother Kyle's birthday, and I'm tired of giving him books and video games.",
+   "最后一个。是我弟弟凯尔的生日，我受够了总是送他书和电子游戏。"
+  ],
+  [
+   1,
+   "Oh, that's easy. I gave my brother cash last year and he loved it. He was so surprised.",
+   "哦，这简单。我去年给我弟弟送了现金，他喜欢极了，还很惊喜。"
+  ],
+  [
+   0,
+   "Hey, you've hit the nail on the head. He wouldn't expect it, and he could buy what he really wants.",
+   "嘿，你说到点子上了。他想不到，还能买自己真正想要的东西。"
+  ],
+  [
+   1,
+   "Exactly. Just Venmo him some money and add a funny emoji.",
+   "没错。直接用Venmo转点钱给他，再配个搞笑表情。"
+  ]
+ ],
+ "pts": [
+  [
+   "for a change",
+   "换个花样"
+  ],
+  [
+   "could really use",
+   "真的需要"
+  ],
+  [
+   "trying to lose weight",
+   "在减肥"
+  ],
+  [
+   "You've hit the nail on the head.",
+   "你说到点子上了。"
+  ]
+ ],
+ "source": {
+  "no": 11,
+  "file": "oral-pls-18.doc",
+  "author": "何福胜",
+  "keywords": [
+   "speaking",
+   "dialogue",
+   "birthday",
+   "gift"
+  ]
+ },
+ "zh_status": "approved",
+ "keys": [
+  [
+   "I never know what to get him",
+   "我从来不知道该送他什么"
+  ],
+  [
+   "for a change",
+   "换个花样"
+  ],
+  [
+   "could really use",
+   "真的需要"
+  ],
+  [
+   "trying to lose weight",
+   "在减肥"
+  ],
+  [
+   "a nice potted plant",
+   "一盆漂亮的盆栽"
+  ],
+  [
+   "You've hit the nail on the head.",
+   "你说到点子上了。"
+  ]
+ ],
+ "qa_flags": [
+  "rewritten",
+  "dated-modernized",
+  "woven-528"
+ ],
+ "src528": [
+  59,
+  357,
+  329
+ ]
+}

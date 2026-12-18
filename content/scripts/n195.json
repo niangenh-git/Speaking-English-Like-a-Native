@@ -1,0 +1,130 @@
+{
+ "id": "n195",
+ "level": 1,
+ "topic": "T11",
+ "subtopic": "11.2",
+ "format": "conv",
+ "title": "Music or Money",
+ "zh": "音乐还是金钱",
+ "names": [
+  "Mr. Davies",
+  "Martin"
+ ],
+ "about": "Martin loves playing the guitar and is busy preparing for a gig. He thinks music could change his life. His father disagrees and thinks he should work hard at school and find a decent job. They have different opinions and nearly argue.",
+ "tip": "Play once with English hidden. Then role-play in pairs and swap roles.",
+ "lines": [
+  [
+   0,
+   "(quietly) Why aren't you doing your homework?",
+   "（轻声地）你怎么没在做作业？"
+  ],
+  [
+   1,
+   "I'll do it later, Dad. The more we rehearse, the better we sound. I've got to nail these chords first. Our band's playing a gig on Saturday.",
+   "我晚点做，爸。我们排练得越多，就越好听。我得先把这些和弦练熟。我们乐队周六有场演出。"
+  ],
+  [
+   0,
+   "(laughs) Oh, is that right? So I suppose you'll be a big star next?",
+   "（笑）哦，是吗？那我猜你接下来就要成大明星了？"
+  ],
+  [
+   1,
+   "Uh, we hope so. A guy from a record label is coming to the gig, so I'd better play well.",
+   "呃，我们希望如此。有个唱片公司的人要来看演出，所以我最好弹好点。"
+  ],
+  [
+   0,
+   "That'll be the day! You'd better get on with your homework! You can practice all day Saturday.",
+   "想得美！你最好赶紧去做作业！周六你可以练一整天。"
+  ],
+  [
+   1,
+   "Oh, Dad. Give me a break! You just don't get it. This gig could change my life.",
+   "哦，爸。饶了我吧！你根本不懂。这场演出可能会改变我的人生。"
+  ],
+  [
+   0,
+   "It certainly could! You'd better wise up. You've got exams next month. Important ones. If you don't get good grades, you won't get a decent job.",
+   "那当然可能！你最好放聪明点。你下个月有考试，很重要的考试。如果成绩不好，你就找不到像样的工作。"
+  ],
+  [
+   1,
+   "(rudely) I don't need good grades to play the guitar. And I don't want a boring old job in a bank, either.",
+   "（无礼地）弹吉他不需要好成绩。而且我也不想在银行做份无聊的老工作。"
+  ],
+  [
+   0,
+   "(angrily) Oh, don't you? Whose boring old job paid for this house? And for that guitar? You'll have to stand on your own two feet someday.",
+   "（生气地）哦，是吗？是谁那份无聊的老工作供出了这栋房子？还有那把吉他？你总有一天得自立。"
+  ],
+  [
+   1,
+   "(sighs) Yours, I know. But I'd rather be happy than rich.",
+   "（叹气）是你的，我知道。但我宁愿快乐也不要有钱。"
+  ]
+ ],
+ "pts": [
+  [
+   "nail these chords",
+   "把这些和弦练熟"
+  ],
+  [
+   "That'll be the day",
+   "想得美"
+  ],
+  [
+   "playing a gig",
+   "参加演出"
+  ]
+ ],
+ "source": {
+  "no": 195,
+  "file": "oral-ltt-7.doc",
+  "author": "（未注明）",
+  "keywords": [
+   "oral English",
+   "dialogue",
+   "music",
+   "opinion",
+   "disagreeing"
+  ]
+ },
+ "zh_status": "approved",
+ "keys": [
+  [
+   "nail these chords",
+   "把这些和弦练熟"
+  ],
+  [
+   "playing a gig",
+   "参加演出"
+  ],
+  [
+   "You just don't get it",
+   "你就是不明白"
+  ],
+  [
+   "I'd rather be happy than rich",
+   "我宁愿快乐也不要富有"
+  ],
+  [
+   "Is that right",
+   "是吗"
+  ],
+  [
+   "That'll be the day",
+   "想得美"
+  ]
+ ],
+ "qa_flags": [
+  "dated-modernized",
+  "woven-528"
+ ],
+ "src528": [
+  273,
+  307,
+  371,
+  395
+ ]
+}

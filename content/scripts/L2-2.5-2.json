@@ -1,0 +1,146 @@
+{
+ "id": "L2-2.5-2",
+ "level": 2,
+ "topic": "T02",
+ "subtopic": "2.5",
+ "format": "conv",
+ "title": "I'm Sorry I Forgot",
+ "zh": "对不起，我忘了",
+ "names": [
+  "Jenna",
+  "Kyle"
+ ],
+ "about": "Jenna is upset because her roommate Kyle forgot to pick her up from the train station last night.",
+ "tip": "Notice the three parts of a good apology: say sorry, explain without making excuses, and offer to make it right. Practice the tone, serious but not dramatic.",
+ "lines": [
+  [
+   0,
+   "Kyle, we need to talk about last night. I stood outside the station for an hour in the cold.",
+   "凯尔，我们得谈谈昨晚的事。我在车站外面冷风里站了一个小时。"
+  ],
+  [
+   1,
+   "Jenna, I owe you an apology. I completely dropped the ball. I fell asleep on the couch after work, and my phone was on silent.",
+   "Jenna，我欠你一个道歉。我彻底搞砸了。我下班后在沙发上睡着了，手机还开着静音。"
+  ],
+  [
+   0,
+   "I called you five times. It's not just that I was cold. I was worried something happened to you.",
+   "我给你打了五次电话。不只是冷，我还担心你出什么事了。"
+  ],
+  [
+   1,
+   "I know, and I feel awful. I saw all the missed calls this morning. There's no excuse. I should have set an alarm.",
+   "我知道，我心里特别难受。今早我看到了所有未接来电。没有任何借口。我本该定个闹钟的。"
+  ],
+  [
+   0,
+   "Mm. Thank you for saying that. Honestly, I'm more hurt than angry. You promised you'd be there.",
+   "嗯。谢谢你这么说。老实说，我更多是伤心而不是生气。你答应过会来的。"
+  ],
+  [
+   1,
+   "You're right, and that's on me. Forgive me for breaking my promise. I should have told you when I realized I was too tired. How did you get home?",
+   "你说得对，这是我的错。请原谅我食言。我发现自己太累的时候就该告诉你。你是怎么回家的？"
+  ],
+  [
+   0,
+   "I ended up taking a taxi. Twenty-eight dollars, plus a tip.",
+   "我最后打了辆出租车。二十八美元，还要加小费。"
+  ],
+  [
+   1,
+   "Let me pay you back. I'll Venmo you right now. And I'd like to treat you to dinner tonight, if you'll let me.",
+   "让我把钱还你。我现在就用Venmo转给你。今晚我想请你吃饭，如果你愿意的话。"
+  ],
+  [
+   0,
+   "Oh, you don't have to cover the whole thing, but I wouldn't say no to dinner.",
+   "哦，你不用全包，不过晚饭我不会拒绝。"
+  ],
+  [
+   1,
+   "Done. And from now on, if I'm picking you up, I'll text you when I leave. That way you'll never be left hanging.",
+   "一言为定。而且从现在起，我去接你的话，出发时会给你发消息。这样你就不会再被晾在那里了。"
+  ],
+  [
+   0,
+   "I'd appreciate that. Listen, I know things have been hectic for you lately.",
+   "那我很感激。听着，我知道你最近很忙乱。"
+  ],
+  [
+   1,
+   "That's no reason to let you down, though. I really mean it. You have my word. It won't happen again.",
+   "不过这不是让你失望的理由。我是认真的。我向你保证。不会再发生了。"
+  ],
+  [
+   0,
+   "Okay. Apology accepted. Just don't make me wait in the cold again!",
+   "好吧。我接受你的道歉。只是别再让我在寒风里等了！"
+  ],
+  [
+   1,
+   "Deal. I'll even bring a coffee next time.",
+   "说定了。下次我甚至带杯咖啡去。"
+  ]
+ ],
+ "pts": [
+  [
+   "dropped the ball",
+   "搞砸了；失职"
+  ],
+  [
+   "Forgive me for breaking my promise.",
+   "请原谅我食言。"
+  ],
+  [
+   "You have my word.",
+   "我向你保证。"
+  ]
+ ],
+ "source": {
+  "no": null,
+  "file": "Claude AI original",
+  "author": "Claude AI",
+  "keywords": [
+   "apology",
+   "roommates",
+   "responsibility",
+   "making amends"
+  ]
+ },
+ "zh_status": "approved",
+ "keys": [
+  [
+   "dropped the ball",
+   "搞砸了；失职"
+  ],
+  [
+   "There's no excuse.",
+   "没有借口。"
+  ],
+  [
+   "more hurt than angry",
+   "伤心多于生气"
+  ],
+  [
+   "Forgive me for breaking my promise.",
+   "请原谅我食言。"
+  ],
+  [
+   "You have my word.",
+   "我向你保证。"
+  ],
+  [
+   "Apology accepted.",
+   "接受你的道歉。"
+  ]
+ ],
+ "src528": [
+  140,
+  177
+ ],
+ "qa_flags": [
+  "woven-528"
+ ]
+}

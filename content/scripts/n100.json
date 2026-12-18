@@ -1,0 +1,115 @@
+{
+ "id": "n100",
+ "level": 1,
+ "topic": "T06",
+ "subtopic": "6.2",
+ "format": "conv",
+ "title": "What Seems to be the Trouble",
+ "zh": "出了什么问题",
+ "names": [
+  "A",
+  "B"
+ ],
+ "about": "A resident in a hotel was complaining to the manager that he was not allowed to go into the nightclub. The manager explained to him that there would be special programs in the nightclub. There was an entrance charge. The resident thought it was too expensive and chose to entertain himself in the room instead.",
+ "tip": "Play once with English hidden. Then role-play in pairs and swap roles.",
+ "lines": [
+  [
+   0,
+   "And what seems to be the trouble, sir?",
+   "先生，出了什么问题？"
+  ],
+  [
+   1,
+   "They don’t want to let me into the nightclub.",
+   "他们不让我进夜总会。"
+  ],
+  [
+   0,
+   "Well, I’m afraid there is an entrance charge, sir.",
+   "嗯，先生，恐怕要收入场费。"
+  ],
+  [
+   1,
+   "But come on, I'm a resident here! This is ridiculous.",
+   "可是，拜托，我是住店的客人！这太荒唐了。"
+  ],
+  [
+   0,
+   "Take it easy, sir. I'm very sorry, but it's something of a special evening. Our guest performer tonight is a well-known DJ, and I'm afraid tickets do cost eighty euros each. Chances are slim, as it's a popular night, but I could see if there are any left, if you'd like one. We generally try to keep a few back for residents.",
+   "请别着急，先生。非常抱歉，但今晚有点特别。今晚的特邀表演者是一位著名DJ，恐怕票价确实是每张八十欧元。今晚很受欢迎，机会渺茫，但如果您想要的话，我可以看看还有没有剩下的。我们通常会为住客留几张。"
+  ],
+  [
+   1,
+   "Eighty euros? Hmm. That's a bit steep. Oh well, never mind. On second thought, I don't feel up to it tonight. Could you have them send up a bottle of scotch to my room? I'll entertain myself instead.",
+   "八十欧元？嗯。有点贵了。唉，算了。转念一想，我今晚没那个兴致。你能让他们送一瓶威士忌到我房间吗？我自己找乐子好了。"
+  ],
+  [
+   0,
+   "Very good, sir. That is room 634, isn’t it?",
+   "好的，先生。是634房间，对吗？"
+  ]
+ ],
+ "pts": [
+  [
+   "Chances are slim.",
+   "机会渺茫。"
+  ],
+  [
+   "a bit steep",
+   "有点贵"
+  ],
+  [
+   "on second thought",
+   "再想想"
+  ]
+ ],
+ "source": {
+  "no": 100,
+  "file": "oral-ltt-13.doc",
+  "author": "（未注明）",
+  "keywords": [
+   "oral English",
+   "dialogue",
+   "complain",
+   "hotel",
+   "service",
+   "nightclub"
+  ]
+ },
+ "zh_status": "approved",
+ "keys": [
+  [
+   "what seems to be the trouble",
+   "出了什么问题"
+  ],
+  [
+   "something of a special evening",
+   "有点特别的夜晚"
+  ],
+  [
+   "Chances are slim.",
+   "机会渺茫。"
+  ],
+  [
+   "I could see if there are any left",
+   "我可以看看还有没有剩下的"
+  ],
+  [
+   "a bit steep",
+   "有点贵"
+  ],
+  [
+   "on second thought",
+   "再想想"
+  ]
+ ],
+ "qa_flags": [
+  "dated-modernized",
+  "woven-528"
+ ],
+ "src528": [
+  86,
+  35,
+  192
+ ]
+}

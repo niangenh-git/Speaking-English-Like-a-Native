@@ -1,0 +1,170 @@
+{
+ "id": "n074",
+ "level": 1,
+ "topic": "T04",
+ "subtopic": "4.4",
+ "format": "conv",
+ "title": "Opening a Bank Account",
+ "zh": "开立银行账户",
+ "names": [
+  "Mr. Lu",
+  "Teller",
+  "Account Manager"
+ ],
+ "about": "Mr. Lu goes to a bank to open an account. The bank has checking and savings accounts. He opens a checking account and puts in fifty dollars.",
+ "tip": "Play once with English hidden. Then role-play in pairs and swap roles.",
+ "lines": [
+  [
+   0,
+   "Hello. I won't take much time. I'd like to open an account.",
+   "你好。我不会占用太多时间，我想开一个账户。"
+  ],
+  [
+   1,
+   "Sure. Go over to that desk. Someone there will help you.",
+   "好的。请到那边那张桌子，那里的工作人员会帮您。"
+  ],
+  [
+   0,
+   "Hi. I'd like to open an account.",
+   "你好。我想开个账户。"
+  ],
+  [
+   2,
+   "Great. Have a seat. What kind of account do you want?",
+   "好的。请坐。您想开哪种账户？"
+  ],
+  [
+   0,
+   "Um, what kinds do you have?",
+   "呃，你们有哪几种？"
+  ],
+  [
+   2,
+   "We have checking and savings accounts.",
+   "我们有支票账户和储蓄账户。"
+  ],
+  [
+   0,
+   "I'll only be here for a short time. I want to deposit my paycheck and be able to get my money whenever I need it. Which one do you think I should get?",
+   "我只会在这里待很短时间。我想存工资，并且需要时随时能取钱。你觉得我该开哪一种？"
+  ],
+  [
+   2,
+   "A checking account comes with a debit card, so you can pay with your card or phone and take cash out of any ATM, twenty-four hours a day. A savings account is for keeping money you don't need right away.",
+   "支票账户配有借记卡，您可以刷卡或用手机支付，也可以随时在任何自动取款机取现，二十四小时都行。储蓄账户则是用来存放暂时不用的钱。"
+  ],
+  [
+   0,
+   "How much does each account cost?",
+   "每种账户要收多少费用？"
+  ],
+  [
+   2,
+   "Mm, the checking account has a monthly fee unless you set up direct deposit. The savings account is free.",
+   "嗯，支票账户有月费，除非您设置了直接存款。储蓄账户是免费的。"
+  ],
+  [
+   0,
+   "Well, my employer pays by direct deposit, so I'll take the checking account.",
+   "嗯，我的雇主是直接存款发工资，所以我选支票账户。"
+  ],
+  [
+   2,
+   "Perfect. Can I see your ID, please? Take your time filling out this form, and sign here, where I've marked the X.",
+   "好。能看一下您的证件吗？请慢慢填这张表，并在我画X的地方签名。"
+  ],
+  [
+   2,
+   "How much would you like to put in to start?",
+   "您想先存多少钱？"
+  ],
+  [
+   0,
+   "Fifty dollars. Here you go.",
+   "五十美元。给你。"
+  ],
+  [
+   2,
+   "All right. Your debit card will come in the mail in about a week. In the meantime, download our app so you can check your balance.",
+   "好的。您的借记卡大约一周后会邮寄到。在此期间，请下载我们的应用，这样您就能查看余额。"
+  ],
+  [
+   0,
+   "Thank you. So far, so good. Is that all?",
+   "谢谢。目前一切顺利。就这些了吗？"
+  ],
+  [
+   2,
+   "You're all set. Have a great day!",
+   "都办好了。祝您愉快！"
+  ],
+  [
+   0,
+   "Thanks. You too.",
+   "谢谢。你也是。"
+  ]
+ ],
+ "pts": [
+  [
+   "I won't take much time.",
+   "不会花你很多时间。"
+  ],
+  [
+   "direct deposit",
+   "直接存款"
+  ],
+  [
+   "In the meantime",
+   "在此期间"
+  ]
+ ],
+ "source": {
+  "no": 74,
+  "file": "oral-sda-1.doc",
+  "author": "高蔼群、南希·多拉海特 编",
+  "keywords": [
+   "oral English",
+   "dialogue",
+   "bank",
+   "open an account"
+  ]
+ },
+ "zh_status": "approved",
+ "keys": [
+  [
+   "open an account",
+   "开立账户"
+  ],
+  [
+   "I won't take much time.",
+   "不会花你很多时间。"
+  ],
+  [
+   "take cash out of",
+   "从……取现金"
+  ],
+  [
+   "direct deposit",
+   "直接存款"
+  ],
+  [
+   "a monthly fee",
+   "月费"
+  ],
+  [
+   "In the meantime",
+   "在此期间"
+  ]
+ ],
+ "qa_flags": [
+  "rewritten",
+  "dated-modernized",
+  "woven-528"
+ ],
+ "src528": [
+  98,
+  13,
+  19
+ ]
+}

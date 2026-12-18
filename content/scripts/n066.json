@@ -1,0 +1,118 @@
+{
+ "id": "n066",
+ "level": 1,
+ "topic": "T04",
+ "subtopic": "4.3",
+ "format": "conv",
+ "title": "Frozen Foods",
+ "zh": "冷冻食品",
+ "names": [
+  "Anne",
+  "Renata"
+ ],
+ "about": "Anne and Renata talk about tinned and frozen food in England. In Italy people fuss more about cooking and spend more time on meals, while the English often eat out on special occasions.",
+ "tip": "Play once with English hidden. Then role-play in pairs and swap roles.",
+ "lines": [
+  [
+   0,
+   "Do you think we make too much use of tinned and frozen foods in England? The supermarkets are full of them, aren't they? Let's face it, that's probably why our food isn't very tasty.",
+   "你觉得我们在英国过多使用罐头和冷冻食品了吗？超市里全是这些，不是吗？说实话，大概这就是我们的食物不太好吃的原因。"
+  ],
+  [
+   1,
+   "But some frozen foods are excellent, aren’t they? And think of all the work we’d have to do in the kitchen if it weren’t for the gadgets and the frozen food!",
+   "不过有些冷冻食品很不错，不是吗？想想要是没有这些小家电和冷冻食品，我们在厨房里得做多少活儿啊！"
+  ],
+  [
+   0,
+   "I couldn't agree more! But you spend much more time cooking and preparing meals in your country than we do in England, don't you?",
+   "我完全同意！但你们国家花在烹饪和准备饭菜上的时间比我们英国多得多，不是吗？"
+  ],
+  [
+   1,
+   "Yes, I suppose we do. You make less fuss about food than we do. We have two big meals a day, lunch and dinner, and spend a lot of time preparing them. You have one big meal a day, apart from breakfast, and spend less time preparing it.",
+   "是的，我想是这样。你们对食物没那么讲究。我们每天吃两顿大餐，午餐和晚餐，要花很多时间准备。你们除了早餐，每天吃一顿大餐，准备的时间比较少。"
+  ],
+  [
+   0,
+   "Well, yes, but we’re just as fond of food as you are.",
+   "嗯，是的，不过我们和你们一样喜爱美食。"
+  ],
+  [
+   1,
+   "You certainly don’t show it.",
+   "你们肯定没有表现出来。"
+  ],
+  [
+   0,
+   "We do fuss about food sometimes, and remember, we like to eat out on special occasions. London is full of foreign restaurants where you can get all the exotic dishes of the world. You must come out with us one evening, Renata.",
+   "我们有时也会在吃上讲究，而且别忘了，遇到特别的日子我们喜欢出去吃。伦敦到处都是外国餐馆，世界各地的异国菜肴都能吃到。你一定要哪天晚上跟我们一起出去，蕾娜塔。"
+  ],
+  [
+   1,
+   "Thank you very much, I'd love to. Just tell me when. That’s what I like about London. Variety is the spice of life! There’s always so much to see and do.",
+   "非常感谢，我很乐意。你定好时间告诉我就行。这就是我喜欢伦敦的地方。变化多端才有滋味！这里总有那么多东西可看可玩。"
+  ]
+ ],
+ "pts": [
+  [
+   "if it weren't for",
+   "要不是有"
+  ],
+  [
+   "make less fuss about",
+   "不那么大惊小怪"
+  ],
+  [
+   "I couldn't agree more.",
+   "我完全同意。"
+  ]
+ ],
+ "source": {
+  "no": 66,
+  "file": "oral-syt-5.doc",
+  "author": "J. F. de Freitas",
+  "keywords": [
+   "oral English",
+   "dialogue",
+   "food",
+   "fast food",
+   "comparison"
+  ]
+ },
+ "zh_status": "approved",
+ "keys": [
+  [
+   "make too much use of",
+   "过度使用"
+  ],
+  [
+   "if it weren't for",
+   "要不是有"
+  ],
+  [
+   "make less fuss about",
+   "不那么大惊小怪"
+  ],
+  [
+   "apart from breakfast",
+   "除了早餐"
+  ],
+  [
+   "You certainly don't show it.",
+   "你可一点没表现出来。"
+  ],
+  [
+   "I couldn't agree more.",
+   "我完全同意。"
+  ]
+ ],
+ "src528": [
+  130,
+  425,
+  288
+ ],
+ "qa_flags": [
+  "woven-528"
+ ]
+}

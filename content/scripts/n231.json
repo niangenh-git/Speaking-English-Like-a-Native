@@ -1,0 +1,131 @@
+{
+ "id": "n231",
+ "level": 1,
+ "topic": "T13",
+ "subtopic": "13.3",
+ "format": "conv",
+ "title": "I Can Handle It Myself",
+ "zh": "我自己能处理",
+ "names": [
+  "Man",
+  "Woman"
+ ],
+ "about": "The man and the woman are in conflict about whether the woman needs advice or sympathy. He wants to solve the problem for her; while she wants him to understand her difficulty.",
+ "tip": "Play once with English hidden. Then role-play in pairs and swap roles.",
+ "lines": [
+  [
+   0,
+   "How's your day going at work?",
+   "你今天上班还顺利吗？"
+  ],
+  [
+   1,
+   "Well, I guess it's okay. I'm just kind of frustrated with Jim, though.",
+   "嗯，还行吧。不过我对吉姆有点火大。"
+  ],
+  [
+   0,
+   "How come?",
+   "怎么了？"
+  ],
+  [
+   1,
+   "He has trouble getting his work done on time, so he's always asking me for help. I'm fed up with him.",
+   "他总是不能按时完成工作，所以老是找我帮忙。我受够他了。"
+  ],
+  [
+   0,
+   "Oh, that's easy. Just tell him no.",
+   "哦，这简单。直接跟他说不行。"
+  ],
+  [
+   1,
+   "Don't get me wrong, I feel bad because I want to be a nice person, but I don't always have time to help him. I've got a ton of my own work, and I'm under a lot of pressure.",
+   "别误会，我心里过意不去，因为我想做个好人，可我不是总有时间帮他。我自己的活儿也一大堆，我压力很大。"
+  ],
+  [
+   0,
+   "So tell him that. It's his job, not your responsibility.",
+   "那就这么跟他说。那是他的工作，不是你的责任。"
+  ],
+  [
+   1,
+   "Um, he's such a nice guy, and I really enjoy working with him. I wish I knew what to do.",
+   "嗯，他人真的很好，我也很喜欢和他共事。我真希望知道该怎么办。"
+  ],
+  [
+   0,
+   "I've been telling you what to do! Just tell him you're not going to do his work for him anymore.",
+   "我不是一直在告诉你该怎么办吗！就告诉他你不会再替他干活了。"
+  ],
+  [
+   1,
+   "I'm not asking you what to do. I just want you to understand that this is hard for me.",
+   "我不是在问你该怎么办。我只是想让你明白，这对我来说不容易。"
+  ],
+  [
+   0,
+   "If you don't want a solution, why bring it up?",
+   "如果你不想要解决办法，那还提它干嘛？"
+  ]
+ ],
+ "pts": [
+  [
+   "kind of frustrated with",
+   "对……有点火大"
+  ],
+  [
+   "has trouble getting his work done",
+   "很难完成工作"
+  ],
+  [
+   "I feel bad because",
+   "我心里过意不去，因为"
+  ]
+ ],
+ "source": {
+  "no": 231,
+  "file": "handle.doc",
+  "author": "Karen Carlisi & Susana Christie",
+  "keywords": [
+   "men and women",
+   "dialogue",
+   "conflict"
+  ]
+ },
+ "zh_status": "approved",
+ "keys": [
+  [
+   "kind of frustrated with",
+   "对……有点火大"
+  ],
+  [
+   "has trouble getting his work done",
+   "很难完成工作"
+  ],
+  [
+   "I feel bad because",
+   "我心里过意不去，因为"
+  ],
+  [
+   "I wish I knew what to do",
+   "我真希望知道该怎么办"
+  ],
+  [
+   "do his work for him",
+   "替他干活"
+  ],
+  [
+   "why bring it up?",
+   "干嘛提它？"
+  ]
+ ],
+ "src528": [
+  47,
+  70,
+  71
+ ],
+ "qa_flags": [
+  "woven-528"
+ ]
+}

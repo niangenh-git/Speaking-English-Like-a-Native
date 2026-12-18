@@ -1,0 +1,166 @@
+{
+ "id": "L3-A2.1-5",
+ "level": 3,
+ "topic": "A02",
+ "subtopic": "A2.1",
+ "format": "discuss",
+ "title": "Joint Venture Kickoff",
+ "zh": "合资项目启动会",
+ "names": [
+  "Helen",
+  "Rajiv",
+  "Mei",
+  "Oliver",
+  "Sofia"
+ ],
+ "about": "Helen chairs the first call of a joint venture between a Singapore firm and a London firm. Participants come from legal, finance, technology and communications.",
+ "tip": "This is a kickoff, so listen for how Helen sets ground rules early and uses names to hand over the floor. Try writing your own three-rule opening.",
+ "lines": [
+  [
+   0,
+   "Welcome, everyone. Since this is our first call, I'd like to set a few ground rules. One, we keep updates to three minutes. Two, if you're not sure, ask. Three, we'll write down every decision. Does that sound workable?",
+   "欢迎各位。这是第一次会议，我想先定几条规矩。第一，汇报不超过三分钟。第二，不确定就问。第三，每个决定都记录下来。这样可行吗？"
+  ],
+  [
+   1,
+   "Fine by me. In Singapore we like clear ownership, so I'd add, one name beside every task.",
+   "我没问题。在新加坡我们喜欢职责清晰，所以我想补充：每项任务旁边写一个名字。"
+  ],
+  [
+   0,
+   "Great addition, Rajiv. Let's move to item one: the legal structure. Oliver, where are we?",
+   "这个补充很好，Rajiv。进入第一项：法律结构。Oliver，进展如何？"
+  ],
+  [
+   3,
+   "We're about eighty percent there. The main open question is where the IP sits. London would prefer a holding company in Ireland, but Singapore may see that as, shall we say, a stretch.",
+   "大概完成了八成。主要未决问题是知识产权放在哪里。伦敦倾向于在爱尔兰设控股公司，但新加坡可能觉得那有点勉强。"
+  ],
+  [
+   0,
+   "Thank you. Mei, finance, your view? I'd like to hear how this affects tax.",
+   "谢谢。Mei，财务方面，你怎么看？我想听听这对税务有什么影响。"
+  ],
+  [
+   2,
+   "Ireland is efficient on paper, but our auditors would want a clear business reason for it, not just savings. So I'd say, proceed with caution.",
+   "爱尔兰纸面上很高效，但我们的审计师会要一个明确的商业理由，而不只是省钱。所以我建议谨慎推进。"
+  ],
+  [
+   4,
+   "Can I jump in? From the communications side, partners will read the structure as a signal. If it looks like tax engineering, the press will notice, so, simple is better.",
+   "我能插一句吗？从传播角度，合作伙伴会把结构当作信号。如果看起来像税务筹划，媒体会注意到，所以越简单越好。"
+  ],
+  [
+   0,
+   "Sofia, that's a point we haven't heard, and I'm glad you raised it. Oliver, could a simpler structure still meet your legal needs?",
+   "Sofia，这是我们还没听到的角度，很高兴你提出来。Oliver，更简单的结构还能满足你的法律需求吗？"
+  ],
+  [
+   3,
+   "It could. A joint company registered in Singapore with a licensing agreement would take longer to draft, perhaps two extra weeks, but it's cleaner.",
+   "可以。在新加坡注册合资公司再加一份许可协议，起草要多花大约两周，但更清晰。"
+  ],
+  [
+   1,
+   "Two weeks is acceptable if the structure is transparent. Look before you leap; we're not in a hurry to be clever.",
+   "如果结构透明，两周可以接受。三思而后行，我们不急着耍聪明。"
+  ],
+  [
+   0,
+   "I think we can converge. Let me test it: simple structure, Singapore-registered, licensing agreement, two extra weeks. Does anyone object? Speak now or forever hold your peace, otherwise we'll record it as agreed.",
+   "我觉得我们的意见能趋于一致。我来确认一下：简单结构、在新加坡注册、许可协议、多花两周。有人反对吗？现在有异议就说，否则以后别再开口，我们就记为通过。"
+  ],
+  [
+   2,
+   "No objection, but I'll need the draft to check the tax treatment.",
+   "没有异议，但我需要看草案来核对税务处理。"
+  ],
+  [
+   4,
+   "For the announcement, may I suggest we hold it until the structure is final? Premature news tends to create more questions than answers.",
+   "关于公告，我建议等结构定稿再发。过早的消息往往带来更多问题而非答案。"
+  ],
+  [
+   1,
+   "Agreed. Nothing goes public before Mei and Oliver sign off on it, and that should be written into our rules.",
+   "同意。在Mei和Oliver签字之前不对外公布，这应该写进我们的规则。"
+  ],
+  [
+   0,
+   "Noted. Decision one is recorded. Actions: Oliver circulates a draft in ten days, Mei reviews tax, Sofia drafts a short announcement. Our next call is the fourteenth. Thanks, everyone. That was a good start.",
+   "已记录。决定一达成。行动：Oliver十天内发出草案，Mei审核税务，Sofia起草简短公告。下次会议十四号。谢谢大家，开局不错。"
+  ]
+ ],
+ "pts": [
+  [
+   "a stretch",
+   "有些牵强",
+   ""
+  ],
+  [
+   "proceed with caution",
+   "谨慎行事",
+   ""
+  ],
+  [
+   "sign off on",
+   "正式批准、签字同意",
+   ""
+  ],
+  [
+   "Too many cooks spoil the broth.",
+   "厨师太多烧坏汤（人多手杂误事）。",
+   ""
+  ]
+ ],
+ "source": {
+  "no": null,
+  "file": "Claude AI original",
+  "author": "Claude AI",
+  "keywords": [
+   "kickoff",
+   "ground rules",
+   "joint venture",
+   "decision"
+  ]
+ },
+ "zh_status": "approved",
+ "keys": [
+  [
+   "a stretch",
+   "有些牵强",
+   ""
+  ],
+  [
+   "proceed with caution",
+   "谨慎行事",
+   ""
+  ],
+  [
+   "converge",
+   "意见趋于一致",
+   ""
+  ],
+  [
+   "Speak now or forever hold your peace.",
+   "现在有异议就说，否则以后别再开口。",
+   ""
+  ],
+  [
+   "sign off on",
+   "正式批准、签字同意",
+   ""
+  ],
+  [
+   "Too many cooks spoil the broth.",
+   "厨师太多烧坏汤（人多手杂误事）。",
+   ""
+  ],
+  [
+   "Look before you leap.",
+   "三思而后行。",
+   ""
+  ]
+ ]
+}

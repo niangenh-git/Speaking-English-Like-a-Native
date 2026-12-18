@@ -1,0 +1,122 @@
+{
+ "id": "n072",
+ "level": 1,
+ "topic": "T04",
+ "subtopic": "4.3",
+ "format": "conv",
+ "title": "Food Shortage",
+ "zh": "粮食短缺",
+ "names": [
+  "John",
+  "Ann"
+ ],
+ "about": "John and Ann are talking about food shortages. They both think it is wrong to waste food when so many people in the world go hungry.",
+ "tip": "Play once with English hidden. Then role-play in pairs and swap roles.",
+ "lines": [
+  [
+   0,
+   "Do you realize that while we have at least two good meals a day, in some parts of the world there are thousands of people starving?",
+   "你有没有意识到，我们每天至少吃两顿好饭，而世界上有些地方却有成千上万的人在挨饿？"
+  ],
+  [
+   1,
+   "I couldn't agree more! It's quite shocking the way we take food for granted. And we're so wasteful, too! I get very upset when I see people wasting good food, don't you?",
+   "我完全同意！我们把食物视为理所当然，真令人震惊。而且我们也太浪费了！看到有人浪费好好的食物，我很难受，你不是吗？"
+  ],
+  [
+   0,
+   "Mm, yes, I suppose I do. But people are wasteful because food is plentiful and because most of us can afford to eat reasonably well.",
+   "嗯，是的，我想是。不过人们浪费是因为食物充足，而且我们大多数人都吃得起相当不错的饭。"
+  ],
+  [
+   1,
+   "Reasonably well? I think we eat far too much, more than is good for us! Eat to live, not live to eat, that's what I say. And think of all the food we import from abroad! We should produce more of our own food, cut down on imports and help needy countries more.",
+   "相当不错？我认为我们吃得太多了，超过了对健康有益的量！为生存而吃，而不是为吃而活，我就是这么说的。再想想我们从国外进口的所有食物！我们应该多生产自己的粮食，减少进口，更多地帮助贫困国家。"
+  ],
+  [
+   0,
+   "Yes, but we've imported food in exchange for our industrial products for generations now. Well, it's become part of our economic system.",
+   "是的，但我们用工业产品换取进口食品已经好几代了。嗯，这已经成为我们经济体系的一部分。"
+  ],
+  [
+   1,
+   "Yes, it’s time we changed the system.",
+   "是的，是时候改变这个体系了。"
+  ],
+  [
+   1,
+   "We'll always have to import some food, I know. But we shouldn't depend so much on exports, should we?",
+   "我知道我们总得进口一些食物。但我们不该这么依赖出口，对吧？"
+  ],
+  [
+   0,
+   "I wonder whether the economists would agree with you, Ann.",
+   "我不知道经济学家会不会同意你的看法，安。"
+  ],
+  [
+   1,
+   "Time will tell. But I'll keep saying it until someone listens!",
+   "时间会证明一切。不过我会一直说下去，直到有人听进去！"
+  ]
+ ],
+ "pts": [
+  [
+   "take food for granted",
+   "把食物视为理所当然"
+  ],
+  [
+   "Eat to live, not live to eat",
+   "为生存而吃，而不是为吃而活"
+  ],
+  [
+   "cut down on",
+   "减少"
+  ]
+ ],
+ "source": {
+  "no": 72,
+  "file": "oral-syt-3.doc",
+  "author": "J. F. de Freitas",
+  "keywords": [
+   "oral English",
+   "dialogue",
+   "food",
+   "starvation"
+  ]
+ },
+ "zh_status": "approved",
+ "keys": [
+  [
+   "take food for granted",
+   "把食物视为理所当然"
+  ],
+  [
+   "Eat to live, not live to eat",
+   "为生存而吃，而不是为吃而活"
+  ],
+  [
+   "cut down on",
+   "减少"
+  ],
+  [
+   "in exchange for",
+   "以……作交换"
+  ],
+  [
+   "depend so much on",
+   "过分依赖"
+  ],
+  [
+   "I wonder whether",
+   "我不知道是否"
+  ]
+ ],
+ "src528": [
+  130,
+  445,
+  82
+ ],
+ "qa_flags": [
+  "woven-528"
+ ]
+}

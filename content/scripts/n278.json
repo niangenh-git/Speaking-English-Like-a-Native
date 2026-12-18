@@ -1,0 +1,103 @@
+{
+ "id": "n278",
+ "level": 3,
+ "topic": "A08",
+ "subtopic": "A8.1",
+ "format": "speech",
+ "title": "Presenting the Governor’s Award",
+ "zh": "颁发理事奖",
+ "names": [
+  "Speaker"
+ ],
+ "about": "This is a presentation speech delivered at the ceremony for the Governors Award, given to Bob Hope. It lists the honors the recipient has won over the years before announcing his name.",
+ "tip": "Read aloud once, then have learners repeat it sentence by sentence. Discuss the occasion and the audience.",
+ "lines": [
+  [
+   0,
+   "Each year the board of governors of the Academy of Television Arts and Sciences selects a candidate to receive its most prestigious award, the Governor’s Award. The recipient of this year’s award is a man whose career in television is so monumental in terms of length and public acceptance that he is truly unique in his field.",
+   "每年，电视艺术与科学学院的理事会都会遴选一位候选人，授予其最负盛名的奖项——理事奖。今年的获奖者，其电视生涯之长、深受公众欢迎的程度，都堪称不朽，在他的领域里真正独一无二。"
+  ],
+  [
+   0,
+   "Many labels have been attached to him over the years by fans, television critics, and heads of state. President Kennedy called him “America’s most prized ambassador of good will throughout the world” when he awarded him the Congressional Gold Medal. Other Presidents from Roosevelt to Reagan did see fit to make him the most decorated civilian in the United States.",
+   "多年来，影迷、电视评论家和国家元首给他贴上了许多标签。肯尼迪总统在授予他国会金质奖章时，称他为“美国在全世界最珍贵的亲善大使”。从罗斯福到里根的其他几位总统，也确实认为适宜让他成为美国获勋最多的平民。"
+  ],
+  [
+   0,
+   "Tonight we honor him for his contribution to television. Bob Hope has been delighting television audiences with his magnificent humor for 35 years now, and we’re certain that he will continue for many more. For this ability to make us laugh during the good times and laugh even harder during the bad times laughter is the best medicine, and we owe him a great debt.",
+   "今晚，我们为他对电视事业的贡献而致敬。鲍勃·霍普以他精彩的幽默娱乐电视观众已有35年，我们相信他还会继续很多年。对于他在顺境中让我们欢笑、在逆境中让我们笑得更开怀的这种本领，笑是最好的良药，我们欠他一份巨大的人情。"
+  ],
+  [
+   0,
+   "He is an ageless wonder, a household name, and for all of us, Hope springs eternal in the human breast. Ladies and gentlemen, the recipient of this year’s Governor’s Award, Mr. Bob Hope!",
+   "他是一位不老的奇才，一位家喻户晓的人物，对我们所有人来说，希望（Hope）永远在人心中永远涌现。女士们先生们，今年理事奖的获得者，鲍勃·霍普先生！"
+  ]
+ ],
+ "pts": [
+  [
+   "see fit to",
+   "认为适宜（做某事）",
+   ""
+  ],
+  [
+   "owe someone a great debt",
+   "欠某人一份大人情",
+   ""
+  ],
+  [
+   "Hope springs eternal in the human breast.",
+   "希望在人心中永远涌现",
+   "Alexander Pope"
+  ],
+  [
+   "Laugh, and the world laughs with you; weep, and you weep alone.",
+   "你笑，世界与你同笑；你哭，只有你独自哭泣",
+   "Ella Wheeler Wilcox"
+  ]
+ ],
+ "source": {
+  "no": 278,
+  "file": "pregov.doc",
+  "author": "王守仁、肖锁章 主编",
+  "keywords": [
+   "speeches on special occasions",
+   "present an award"
+  ]
+ },
+ "zh_status": "approved",
+ "keys": [
+  [
+   "see fit to",
+   "认为适宜（做某事）",
+   ""
+  ],
+  [
+   "owe someone a great debt",
+   "欠某人一份大人情",
+   ""
+  ],
+  [
+   "a household name",
+   "家喻户晓的人物",
+   ""
+  ],
+  [
+   "Hope springs eternal in the human breast.",
+   "希望在人心中永远涌现",
+   "Alexander Pope"
+  ],
+  [
+   "Laughter is the best medicine.",
+   "笑是最好的良药",
+   ""
+  ],
+  [
+   "Laugh, and the world laughs with you; weep, and you weep alone.",
+   "你笑，世界与你同笑；你哭，只有你独自哭泣",
+   "Ella Wheeler Wilcox"
+  ]
+ ],
+ "voice": "m",
+ "voice_note": "speaker gender not stated; guess m",
+ "para": true
+}

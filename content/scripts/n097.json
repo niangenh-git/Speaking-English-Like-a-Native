@@ -1,0 +1,176 @@
+{
+ "id": "n097",
+ "level": 1,
+ "topic": "T06",
+ "subtopic": "6.2",
+ "format": "conv",
+ "title": "Can I Have Breakfast in My Room?",
+ "zh": "我能在房间里吃早餐吗？",
+ "names": [
+  "Yvonne",
+  "Clerk",
+  "Maid"
+ ],
+ "about": "Yvonne Deraine stays at a hotel. She goes to the reception desk and asks whether they can serve breakfast in her room. The clerk tells her the serving time and also asks her to order from a menu. The next morning, a maid brings the breakfast to her room.",
+ "tip": "Play once with English hidden. Then role-play in pairs and swap roles.",
+ "lines": [
+  [
+   0,
+   "Can I have breakfast in my room?",
+   "我能在房间里吃早餐吗？"
+  ],
+  [
+   1,
+   "Certainly, madam. Breakfast is served in your room from 7 o’clock until 10. Here is the menu.",
+   "当然可以，女士。早餐供应时间是七点到十点。这是菜单。"
+  ],
+  [
+   0,
+   "Thank you. (looks at the menu) What do guests usually order?",
+   "谢谢。（看着菜单）客人一般点什么？"
+  ],
+  [
+   1,
+   "The Continental breakfast is very popular, madam.",
+   "欧陆式早餐很受欢迎，女士。"
+  ],
+  [
+   0,
+   "Then I'd like the Continental breakfast.",
+   "那我就要欧陆式早餐。"
+  ],
+  [
+   1,
+   "Yes, madam. And at what time would you like it?",
+   "好的，女士。您想几点用？"
+  ],
+  [
+   0,
+   "Mm, about half past eight, I think.",
+   "嗯，大概八点半吧。"
+  ],
+  [
+   1,
+   "8:30. Very good, madam. And what kind of fruit juice would you like? We have pineapple, orange or grapefruit.",
+   "八点半。很好，女士。您想要什么果汁？我们有菠萝汁、橙汁、葡萄柚汁。"
+  ],
+  [
+   0,
+   "Um, I think I'd like the pineapple, please.",
+   "嗯，我想要菠萝汁，谢谢。"
+  ],
+  [
+   1,
+   "Pineapple juice. Would you care for a cup of coffee or tea?",
+   "菠萝汁。要来杯咖啡或茶吗？"
+  ],
+  [
+   0,
+   "Coffee please.",
+   "咖啡，谢谢。"
+  ],
+  [
+   1,
+   "Thank you very much. Goodnight.",
+   "非常感谢。晚安。"
+  ],
+  [
+   0,
+   "(next morning, a light knock at the door) Yes… come in.",
+   "（第二天早上，传来轻轻的敲门声）请……进。"
+  ],
+  [
+   2,
+   "I’ve brought you your breakfast, Madam.",
+   "女士，我给您送早餐来了。"
+  ],
+  [
+   0,
+   "Oh yes. Thank you. Could you put it on the desk over there please?",
+   "哦，好的。谢谢。能把它放在那边的桌子上吗？"
+  ],
+  [
+   2,
+   "Shall I pour you a cup of coffee straight away, madam?",
+   "女士，要我马上给您倒杯咖啡吗？"
+  ],
+  [
+   0,
+   "No, thanks. I’ll pour it myself in a minute.",
+   "不用了，谢谢。我一会儿自己倒。"
+  ],
+  [
+   2,
+   "Is there anything else, madam?",
+   "女士，还需要别的吗？"
+  ],
+  [
+   0,
+   "No-no, I don’t think so, thank you.",
+   "不，不用了，我想没有了，谢谢。"
+  ],
+  [
+   2,
+   "Not at all, madam. Enjoy your breakfast.",
+   "不客气，女士。请慢用早餐。"
+  ]
+ ],
+ "pts": [
+  [
+   "Continental breakfast",
+   "欧陆式早餐"
+  ],
+  [
+   "straight away",
+   "立刻"
+  ],
+  [
+   "Can I have breakfast in my room?",
+   "我能在房间里吃早餐吗？"
+  ]
+ ],
+ "source": {
+  "no": 97,
+  "file": "oral-ltt-4.doc",
+  "author": "（未注明）",
+  "keywords": [
+   "oral English",
+   "conversation",
+   "hotel",
+   "room service"
+  ]
+ },
+ "zh_status": "approved",
+ "keys": [
+  [
+   "Can I have breakfast in my room?",
+   "我能在房间里吃早餐吗？"
+  ],
+  [
+   "Continental breakfast",
+   "欧陆式早餐"
+  ],
+  [
+   "at what time would you like it",
+   "您想几点用"
+  ],
+  [
+   "Could you put it on the desk",
+   "能把它放在书桌上吗"
+  ],
+  [
+   "straight away",
+   "立刻"
+  ],
+  [
+   "Is there anything else",
+   "还有别的吗"
+  ]
+ ],
+ "src528": [
+  17
+ ],
+ "qa_flags": [
+  "woven-528"
+ ]
+}

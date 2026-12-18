@@ -1,0 +1,215 @@
+{
+ "id": "n126",
+ "level": 2,
+ "topic": "T07",
+ "subtopic": "7.1",
+ "format": "conv",
+ "title": "Who will be offered the job?",
+ "zh": "谁会得到这份工作？",
+ "names": [
+  "Mrs. Carter",
+  "Mr. David"
+ ],
+ "about": "Mr. David and Mrs. Carter work in a hotel. They have just interviewed four people who are applying for the job of hotel receptionist. They are now talking about each person and trying to make a choice among the four.",
+ "tip": "Play once with English hidden. Then role-play in pairs and swap roles.",
+ "lines": [
+  [
+   0,
+   "Okay, that's it. Now we have to make a decision. We might as well do it now, don't you think?",
+   "好了，就这些。现在我们得做决定了。我们不妨现在就定，你说呢？"
+  ],
+  [
+   1,
+   "Sure. Let's see. First we saw Frank Briszinski. What did you think of him?",
+   "当然。我们看看。首先我们见的是弗兰克·布里辛斯基。你觉得他怎么样？"
+  ],
+  [
+   0,
+   "Hmm. Frank... Well, he was certainly a very polite young man.",
+   "嗯。弗兰克……嗯，他确实是个非常有礼貌的年轻人。"
+  ],
+  [
+   1,
+   "Yeah. And very relaxed, too. That's important.",
+   "是啊。而且很放松。这很重要。"
+  ],
+  [
+   0,
+   "But his appearance!",
+   "可是他的外表！"
+  ],
+  [
+   1,
+   "Mm. He wasn't dressed well at all, was he? He showed up in jeans and sneakers!",
+   "嗯。他穿得一点也不得体，是吧？他穿着牛仔裤和运动鞋就来了！"
+  ],
+  [
+   0,
+   "But he did have a nice voice. He'll sound good on the phone.",
+   "不过他的声音确实不错。他接电话听起来会很好。"
+  ],
+  [
+   1,
+   "True. And I thought he seemed very sharp. He answered all our questions really well.",
+   "没错。而且我觉得他看起来很机灵。我们所有的问题他都回答得很好。"
+  ],
+  [
+   0,
+   "I'll give you that. But dressing well matters. Anyway, let's think about the others. What about Barbara Jones? She had a nice voice, too. She'd sound good on the phone, and she was dressed well. What did you think of her?",
+   "这点我承认。但着装得体很重要。好了，我们来想想其他人。巴巴拉·琼斯怎么样？她的声音也很好听。她接电话会很好听，穿着也得体。你觉得她怎么样？"
+  ],
+  [
+   1,
+   "Mm. She did look very neat. Very nicely dressed. But...",
+   "嗯。她看起来确实很整洁。穿得很漂亮。但是……"
+  ],
+  [
+   0,
+   "But so shy! She wouldn't be very good at talking to people at the front desk, would she?",
+   "但是太害羞了！她在前台和人打交道不会太擅长，对吧？"
+  ],
+  [
+   1,
+   "No. That's really my worry about her. But she seemed pretty smart, I thought.",
+   "不。这确实是我对她的担心。不过我觉得她挺聪明的。"
+  ],
+  [
+   0,
+   "Yes, she did seem intelligent. But so nervous. So uncomfortable.",
+   "是的，她看起来确实聪明。但是太紧张了。太不自在了。"
+  ],
+  [
+   1,
+   "Mm-hmm. Okay. Now, who was next? Oh, right. David Wallace. I thought he was really good, had a lot of potential. What about you?",
+   "嗯哼。好。接下来是谁？哦，对了。戴维·华莱士。我觉得他真的很不错，很有潜力。你呢？"
+  ],
+  [
+   0,
+   "Yeah, he seemed like a really bright guy, didn't he? He was dressed nicely, too, and made a great first impression.",
+   "是啊，他看起来是个非常聪明的家伙，不是吗？他穿得也很得体，给人的第一印象很好。"
+  ],
+  [
+   1,
+   "And what about his personality? He seemed relaxed to me, the kind of person you feel comfortable with right away. I was pretty impressed.",
+   "那他的性格呢？我觉得他很放松，是那种一见面就让人觉得舒服的人。我印象挺深的。"
+  ],
+  [
+   0,
+   "Me too. He was polite, but also really friendly and relaxed, like you said. I think he'll be great with the guests at the front desk, don't you?",
+   "我也是。他很有礼貌，但也像你说的那样非常友好、放松。我觉得他对前台的客人会很出色，你说呢？"
+  ],
+  [
+   1,
+   "Definitely. He had a very pleasant voice, too.",
+   "绝对是。他的声音也很悦耳。"
+  ],
+  [
+   0,
+   "Right. Was there anyone else? Oh yeah, Lois Johnson. Honestly, I didn't think much of her. She was too quiet. She hardly said a word.",
+   "对。还有别人吗？哦，对了，洛伊丝·约翰逊。说实话，我不怎么看好她。她太安静了，几乎一句话也没说。"
+  ],
+  [
+   1,
+   "Right. And when she did talk, I could barely hear her. She spoke so quietly!",
+   "没错。而且她说话时，我几乎听不清。她说得太轻了！"
+  ],
+  [
+   0,
+   "Yeah. She was polite enough, I guess... But another thing: she wasn't dressed well for an interview. I'm not sure she'd know how to dress for this job.",
+   "是啊。我想她够礼貌了……不过还有一点：她面试穿得不得体。我不确定她知道怎么为这份工作着装。"
+  ],
+  [
+   1,
+   "Exactly. And she didn't seem to understand half of our questions, either. Her strange answers raised a few eyebrows when she did answer!",
+   "没错。而且她好像连一半的问题都没听懂。她回答时给出的古怪答案引起了一些人的质疑！"
+  ],
+  [
+   0,
+   "Mm. Okay, so I guess we've found our receptionist, right?",
+   "嗯。好。那我想我们找到前台接待了，对吧？"
+  ],
+  [
+   1,
+   "Yes, I think so. We'll offer the job to David Wallace.",
+   "是的，我想是的。我们把这份工作给戴维·华莱士。"
+  ],
+  [
+   0,
+   "Perfect. Let's call it a day.",
+   "太好了。今天就到此为止吧。"
+  ]
+ ],
+ "pts": [
+  [
+   "We might as well",
+   "我们不妨"
+  ],
+  [
+   "showed up in",
+   "穿着……出现"
+  ],
+  [
+   "a lot of potential",
+   "很有潜力"
+  ],
+  [
+   "made a great first impression",
+   "给人留下很好的第一印象"
+  ]
+ ],
+ "source": {
+  "no": 126,
+  "file": "oral-pls-09.doc",
+  "author": "何福胜",
+  "keywords": [
+   "speaking",
+   "dialogue",
+   "job interview",
+   "personality",
+   "character"
+  ]
+ },
+ "zh_status": "approved",
+ "keys": [
+  [
+   "We might as well",
+   "我们不妨"
+  ],
+  [
+   "showed up in",
+   "穿着……出现"
+  ],
+  [
+   "a lot of potential",
+   "很有潜力"
+  ],
+  [
+   "made a great first impression",
+   "给人留下很好的第一印象"
+  ],
+  [
+   "the kind of person you feel comfortable with",
+   "让你觉得自在的那种人"
+  ],
+  [
+   "I was pretty impressed",
+   "我印象很深"
+  ],
+  [
+   "I didn't think much of her",
+   "我对她评价不高"
+  ],
+  [
+   "hardly said a word",
+   "几乎没说话"
+  ]
+ ],
+ "qa_flags": [
+  "dated-modernized",
+  "woven-528"
+ ],
+ "src528": [
+  28,
+  415
+ ]
+}

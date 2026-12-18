@@ -1,0 +1,111 @@
+{
+ "id": "n160",
+ "level": 1,
+ "topic": "T09",
+ "subtopic": "9.3",
+ "format": "conv",
+ "title": "English Learning",
+ "zh": "学英语",
+ "names": [
+  "L",
+  "C"
+ ],
+ "about": "Two university students are talking about experience of making progress in English learning.",
+ "tip": "Play once with English hidden. Then role-play in pairs and swap roles.",
+ "lines": [
+  [
+   0,
+   "Do you feel like you're making progress with your English listening and speaking?",
+   "你觉得你的英语听说有进步吗？"
+  ],
+  [
+   1,
+   "Oh, yeah, definitely. The practice sessions in the language lab have really helped me. You know, when I first started the course, I'd totally freeze whenever someone spoke to me in English. The teacher said so much that I just couldn't catch. It was awful.",
+   "哦，是的，肯定有。语言实验室的练习对我帮助真的很大。你知道，我刚开始上这门课时，只要有人用英语和我说话，我就完全僵住。老师说的很多话我根本听不懂。真糟糕。"
+  ],
+  [
+   0,
+   "Same here. My spoken English was pretty bad half a year ago. My foreign teacher, Mr. Cox, really helped me a lot. The podcasts and videos he recommended have been great, and the \"listen and repeat\" method has made me sound a lot more natural. Now I'm much more confident speaking English.",
+   "我也一样。半年前我的英语口语相当差。我的外教考克斯先生帮了我很大的忙。他推荐的播客和视频特别棒，“听后跟读”的方法让我听起来自然多了。现在我说英语自信多了。"
+  ],
+  [
+   1,
+   "Good for you! Confidence seems to be a huge part of speaking.",
+   "真为你高兴！自信似乎是口语的一大关键。"
+  ],
+  [
+   0,
+   "Mm-hm. I also think we need to keep a good balance between speaking and writing. Practice makes perfect, but speaking takes extra practice if you want to get really good at it.",
+   "嗯哼。我也认为我们得在口语和写作之间保持良好的平衡。熟能生巧，不过要想说得真正好，口语需要额外多练。"
+  ],
+  [
+   1,
+   "I agree. Why don't we get some more friends to join us, maybe in a group chat, and practice English together regularly?",
+   "我同意。不如我们拉更多朋友加入，比如建个群聊，定期一起练英语？"
+  ],
+  [
+   0,
+   "Great idea! I’ll give it a shot.",
+   "好主意！我来试一试。"
+  ]
+ ],
+ "pts": [
+  [
+   "making progress",
+   "取得进步"
+  ],
+  [
+   "Same here.",
+   "我也一样。"
+  ],
+  [
+   "couldn't catch",
+   "没听懂"
+  ]
+ ],
+ "source": {
+  "no": 160,
+  "file": "english.doc",
+  "author": "严诚忠、戚元方 编著",
+  "keywords": [
+   "language learning",
+   "dialogue",
+   "learning English"
+  ]
+ },
+ "zh_status": "approved",
+ "keys": [
+  [
+   "making progress",
+   "取得进步"
+  ],
+  [
+   "Same here.",
+   "我也一样。"
+  ],
+  [
+   "couldn't catch",
+   "没听懂"
+  ],
+  [
+   "keep a good balance",
+   "保持良好平衡"
+  ],
+  [
+   "get really good at",
+   "变得很擅长"
+  ],
+  [
+   "sound a lot more natural",
+   "听起来自然得多"
+  ]
+ ],
+ "qa_flags": [
+  "dated-modernized",
+  "woven-528"
+ ],
+ "src528": [
+  444,
+  429
+ ]
+}

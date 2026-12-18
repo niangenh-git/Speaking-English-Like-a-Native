@@ -1,0 +1,148 @@
+{
+ "id": "L2-7.3-1",
+ "level": 2,
+ "topic": "T07",
+ "subtopic": "7.3",
+ "format": "conv",
+ "title": "Asking for a Raise",
+ "zh": "谈加薪",
+ "names": [
+  "Elaine",
+  "Mr. Brooks"
+ ],
+ "about": "Elaine, a marketing coordinator, meets her manager Mr. Brooks to discuss a promotion and a raise after two years in the job.",
+ "tip": "Notice how Elaine prepares her case with facts before making the ask, and how she stays calm when the answer is \"not yet.\" Practice the phrase \"I'd like to talk about my role.\"",
+ "lines": [
+  [
+   0,
+   "Thanks for meeting with me, Mr. Brooks. I know it's a busy week.",
+   "谢谢您抽时间见我，Brooks先生。我知道这周很忙。"
+  ],
+  [
+   1,
+   "Not at all, Elaine. Please sit down. What's on your mind?",
+   "没关系，Elaine。请坐，有什么事？"
+  ],
+  [
+   0,
+   "Um, I'd like to talk about my role and where it's heading. I've been here two years now, and I feel ready for more responsibility.",
+   "呃，我想谈谈我的职位和发展方向。我在这里两年了，觉得自己可以承担更多责任。"
+  ],
+  [
+   1,
+   "I appreciate you bringing it up. What did you have in mind?",
+   "谢谢你提出来。你是怎么想的？"
+  ],
+  [
+   0,
+   "Well, over the past year, I've taken the lead on our email campaigns, and open rates have gone up by twenty percent. I've also trained the two new interns.",
+   "嗯，过去一年我负责主导电子邮件营销活动，打开率提高了百分之二十。我还培训了两位新实习生。"
+  ],
+  [
+   1,
+   "Yes, I've noticed. Your work has been excellent, honestly. You deserve more credit than you give yourself.",
+   "是的，我注意到了。说实话，你的工作非常出色。你值得更多的肯定，别太谦虚。"
+  ],
+  [
+   0,
+   "Thank you. Let's get down to the nitty-gritty: I'd like to be considered for the senior coordinator position, and I'd like to discuss my salary as well.",
+   "谢谢。我们来谈实质细节吧：我想被考虑担任高级协调员，也想谈谈我的薪水。"
+  ],
+  [
+   1,
+   "I see. Well, the budget is tight this year, so I can't promise a big raise right now. It's up in the air.",
+   "我明白了。嗯，今年预算很紧，所以我现在不能保证大幅加薪。这件事悬而未决。"
+  ],
+  [
+   0,
+   "I understand. Would it be possible to take on the senior duties now and review the title and salary in six months?",
+   "我理解。能不能先让我承担高级协调员的职责，六个月后再评估头衔和薪资？"
+  ],
+  [
+   1,
+   "Hmm. That's a reasonable middle ground. Let's find a happy medium. Let me talk to HR and see what we can do.",
+   "嗯。这是个合理的折衷。我们找个折衷办法吧。我去和人事部谈谈，看看能怎么办。"
+  ],
+  [
+   0,
+   "That would be great. Is there anything specific I should work on to make my case stronger?",
+   "那太好了。有没有什么具体的地方我应该加强，让我的理由更有说服力？"
+  ],
+  [
+   1,
+   "Honestly, I'd like to see you present to the executive team. It would raise your profile.",
+   "说实话，我希望你能向管理层做汇报，这样能提高你的知名度。"
+  ],
+  [
+   0,
+   "I'd welcome that. I'll start preparing a presentation on our latest campaign.",
+   "我很乐意。我会开始准备一份关于最新营销活动的汇报。"
+  ],
+  [
+   1,
+   "Good. Can I get back to you in a couple of days? I want to talk to HR first.",
+   "好。过一两天再回复你，可以吗？我想先和人事部谈谈。"
+  ]
+ ],
+ "pts": [
+  [
+   "taken the lead on",
+   "牵头负责"
+  ],
+  [
+   "raise your profile",
+   "提升你的知名度"
+  ],
+  [
+   "What did you have in mind?",
+   "你有什么想法？"
+  ]
+ ],
+ "source": {
+  "no": null,
+  "file": "Claude AI original",
+  "author": "Claude AI",
+  "keywords": [
+   "career",
+   "promotion",
+   "raise",
+   "negotiation"
+  ]
+ },
+ "zh_status": "approved",
+ "keys": [
+  [
+   "taken the lead on",
+   "牵头负责"
+  ],
+  [
+   "raise your profile",
+   "提升你的知名度"
+  ],
+  [
+   "What did you have in mind?",
+   "你有什么想法？"
+  ],
+  [
+   "the budget is tight",
+   "预算紧张"
+  ],
+  [
+   "make my case stronger",
+   "让我的理由更有力"
+  ],
+  [
+   "a reasonable middle ground",
+   "合理的折衷"
+  ]
+ ],
+ "src528": [
+  356,
+  57,
+  263,
+  491
+ ],
+ "qa_flags": [
+  "woven-528"
+ ]
+}

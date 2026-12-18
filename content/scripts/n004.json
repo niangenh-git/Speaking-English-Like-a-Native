@@ -1,0 +1,141 @@
+{
+ "id": "n004",
+ "level": 1,
+ "topic": "T01",
+ "subtopic": "1.1",
+ "format": "conv",
+ "title": "Welcoming a Visitor",
+ "zh": "迎接客人",
+ "names": [
+  "Jane",
+  "Mr. Smith"
+ ],
+ "about": "Jane is meeting Mr. Smith, a visiting colleague she has never met, at the airport. At first they are a little formal, then they relax and chat like friends.",
+ "tip": "Read aloud once, then practice in pairs. Try it again as if you were meeting an old friend, and notice what changes.",
+ "lines": [
+  [
+   0,
+   "Mr. Smith? Hi, I'm Jane. We've been texting.",
+   "史密斯先生？你好，我是简。我们一直在发消息联系。"
+  ],
+  [
+   1,
+   "Jane! I've heard so much about you! It's very nice to meet you in person. It's very kind of you to pick me up.",
+   "简！久仰大名！很高兴见到你本人。你来接我真是太好了。"
+  ],
+  [
+   0,
+   "It's a pleasure. How was the flight?",
+   "别客气，这是我的荣幸。航班怎么样？"
+  ],
+  [
+   1,
+   "Not bad, but we hit a bit of a bumpy ride over the mountains.",
+   "还行，不过飞过山区的时候有点颠簸。"
+  ],
+  [
+   0,
+   "Oh, no. You must be exhausted. Here, let me get that.",
+   "哎呀，你一定累坏了。来，我来拿。"
+  ],
+  [
+   1,
+   "Oh, thanks, but I can manage. It's only one bag.",
+   "哦，谢谢，不过我自己能行，就一个包。"
+  ],
+  [
+   0,
+   "Mm, okay, then. My car's just outside. Is this your first time here?",
+   "嗯，好吧。我的车就在外面。你是第一次来这儿吗？"
+  ],
+  [
+   1,
+   "It is. I'm here on business, but I'm really looking forward to seeing the city.",
+   "是的，我来出差，不过我很期待看看这座城市。"
+  ],
+  [
+   0,
+   "Great. By the way, please call me Jane. Everybody does.",
+   "太好了。对了，叫我简就行，大家都这么叫。"
+  ],
+  [
+   1,
+   "Sure, Jane. And I'm Tom.",
+   "好的，简。我叫汤姆。"
+  ],
+  [
+   0,
+   "Nice, Tom. Make yourself at home. We'll drop your bags at the hotel and then grab a bite.",
+   "好的，汤姆。别拘束。我们先把行李送到酒店，然后去吃点东西。"
+  ],
+  [
+   1,
+   "The sooner, the better. I'm starving!",
+   "越快越好，我饿坏了！"
+  ]
+ ],
+ "pts": [
+  [
+   "I can manage",
+   "我自己能行"
+  ],
+  [
+   "make yourself at home",
+   "别拘束，当成自己家"
+  ],
+  [
+   "grab a bite",
+   "随便吃点东西"
+  ],
+  [
+   "I've heard so much about you!",
+   "久仰大名！"
+  ]
+ ],
+ "source": {
+  "no": 4,
+  "file": "welcome.doc",
+  "author": "L. G. Alexander et al.",
+  "keywords": [
+   "meeting people",
+   "dialogue",
+   "welcome"
+  ]
+ },
+ "zh_status": "approved",
+ "keys": [
+  [
+   "I can manage",
+   "我自己能行"
+  ],
+  [
+   "make yourself at home",
+   "别拘束，当成自己家"
+  ],
+  [
+   "grab a bite",
+   "随便吃点东西"
+  ],
+  [
+   "I've heard so much about you!",
+   "久仰大名！"
+  ],
+  [
+   "The sooner, the better.",
+   "越快越好。"
+  ],
+  [
+   "Is this your first time here?",
+   "你是第一次来这儿吗？"
+  ]
+ ],
+ "qa_flags": [
+  "rewritten",
+  "woven-528"
+ ],
+ "src528": [
+  142,
+  216,
+  11
+ ]
+}

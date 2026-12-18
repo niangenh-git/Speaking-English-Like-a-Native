@@ -1,0 +1,169 @@
+{
+ "id": "n044",
+ "level": 1,
+ "topic": "T03",
+ "subtopic": "3.1",
+ "format": "conv",
+ "title": "Looking For MacDougal",
+ "zh": "找麦克杜格尔",
+ "names": [
+  "JoEllen",
+  "Ralph",
+  "Dr. MacDougal"
+ ],
+ "about": "Ralph Zimmermann calls Dr. MacDougal's department, but the secretary says he's in a meeting until twelve. Ralph asks him to call back on his cell.",
+ "tip": "Play once with English hidden. Then role-play in pairs and swap roles.",
+ "lines": [
+  [
+   0,
+   "Linguistics Department, this is JoEllen. How can I help you?",
+   "语言学系，我是乔埃伦。有什么可以帮您？"
+  ],
+  [
+   1,
+   "Hi, I couldn't get through on his direct line. Could I speak with Dr. MacDougal, please?",
+   "你好，他的直线电话我打不通。我可以和麦克杜格尔博士通话吗？"
+  ],
+  [
+   0,
+   "May I ask who's calling?",
+   "请问您是哪位？"
+  ],
+  [
+   1,
+   "Ralph Zimmermann.",
+   "拉尔夫·齐默尔曼。"
+  ],
+  [
+   0,
+   "Thanks. What is this regarding?",
+   "谢谢。请问是什么事？"
+  ],
+  [
+   1,
+   "It's about my thesis meeting.",
+   "是关于我论文会议的事。"
+  ],
+  [
+   0,
+   "One moment, please. (buzz)",
+   "请稍等。（嗡的一声）"
+  ],
+  [
+   2,
+   "Yes?",
+   "什么事？"
+  ],
+  [
+   0,
+   "Sorry to bother you, Dr. MacDougal. There's a Ralph Zimmermann on the line. Do you want to take it?",
+   "打扰了，麦克杜格尔博士。有位拉尔夫·齐默尔曼在线上。您要接吗？"
+  ],
+  [
+   2,
+   "No, tell him to call back later. I'm in a meeting until twelve. Could you hold my calls, please?",
+   "不接，让他晚点再打来。我要开会开到十二点。请帮我挡掉电话好吗？"
+  ],
+  [
+   0,
+   "Of course. (click) I'm sorry, sir, Dr. MacDougal's in a meeting right now. Would you like to leave a message?",
+   "好的。（咔嗒一声）对不起，先生，麦克杜格尔博士正在开会。您要留言吗？"
+  ],
+  [
+   1,
+   "Um, could you tell me when he'll be free?",
+   "嗯，你能告诉我他什么时候有空吗？"
+  ],
+  [
+   0,
+   "Well, the meeting's supposed to run until twelve. Do you want to try again then?",
+   "嗯，会议应该会开到十二点。您要不要到时候再打来？"
+  ],
+  [
+   1,
+   "Oh, I can't, unfortunately. Could you ask him to call me back this afternoon on my cell?",
+   "哦，很遗憾我不行。能请他今天下午打我手机回电话吗？"
+  ],
+  [
+   0,
+   "Sure. What's the number?",
+   "好的。号码是多少？"
+  ],
+  [
+   1,
+   "It's 512-555-0146. Or he can just text me. Thanks so much.",
+   "512-555-0146。或者他直接发短信给我也行。非常感谢。"
+  ],
+  [
+   0,
+   "No problem. Leave it to me. I'll pass it on.",
+   "没问题。交给我吧，我会转达的。"
+  ]
+ ],
+ "pts": [
+  [
+   "What is this regarding?",
+   "这是关于什么的？"
+  ],
+  [
+   "call back later",
+   "稍后回电"
+  ],
+  [
+   "hold my calls",
+   "帮我挡电话"
+  ],
+  [
+   "Leave it to me.",
+   "交给我来办。"
+  ]
+ ],
+ "source": {
+  "no": 44,
+  "file": "syz62.doc",
+  "author": "（未注明）",
+  "keywords": [
+   "oral English",
+   "dialogue",
+   "making appointments",
+   "meeting"
+  ]
+ },
+ "zh_status": "approved",
+ "keys": [
+  [
+   "May I ask who's calling?",
+   "请问您是哪位？"
+  ],
+  [
+   "What is this regarding?",
+   "这是关于什么的？"
+  ],
+  [
+   "call back later",
+   "稍后回电"
+  ],
+  [
+   "hold my calls",
+   "帮我挡电话"
+  ],
+  [
+   "Would you like to leave a message?",
+   "您要留言吗？"
+  ],
+  [
+   "Leave it to me.",
+   "交给我来办。"
+  ]
+ ],
+ "qa_flags": [
+  "dated-modernized",
+  "woven-528"
+ ],
+ "src528": [
+  75,
+  126,
+  23,
+  124
+ ]
+}

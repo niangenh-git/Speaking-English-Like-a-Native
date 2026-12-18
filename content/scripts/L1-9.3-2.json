@@ -1,0 +1,136 @@
+{
+ "id": "L1-9.3-2",
+ "level": 1,
+ "topic": "T09",
+ "subtopic": "9.3",
+ "format": "conv",
+ "title": "English Homework",
+ "zh": "英语作业",
+ "names": [
+  "Ms. Gray",
+  "Wei"
+ ],
+ "about": "After class, student Wei asks his teacher Ms. Gray for help with his English homework.",
+ "tip": "Practice asking for help: \"Could you help me?\" and \"What does ... mean?\" Repeat each question aloud three times.",
+ "lines": [
+  [
+   0,
+   "Um, Ms. Gray, can I ask you something about the homework?",
+   "呃，格雷老师，我能问您一些作业的问题吗？"
+  ],
+  [
+   1,
+   "Of course, Wei. Which part?",
+   "当然，Wei。哪一部分？"
+  ],
+  [
+   0,
+   "Question five. I don't understand this word: \"borrow.\" What does it mean?",
+   "第五题。我不懂这个词“borrow”，是什么意思？"
+  ],
+  [
+   1,
+   "\"Borrow\" means you take something and give it back later. For example, \"Can I borrow your pen?\"",
+   "“Borrow”的意思是拿某样东西，之后再还。比如，“我能借你的笔吗？”"
+  ],
+  [
+   0,
+   "Oh, I see. And \"lend\"?",
+   "哦，我明白了。那“lend”呢？"
+  ],
+  [
+   1,
+   "Hmm, good question. \"Lend\" is the opposite. I lend you my pen. You borrow my pen.",
+   "嗯，问得好。“Lend”是反过来的。我借给你我的笔。你借我的笔。"
+  ],
+  [
+   0,
+   "Okay. So I say, \"Could you lend me a book?\"",
+   "好的。那我可以说“你能借我一本书吗？”"
+  ],
+  [
+   1,
+   "Yes, that's perfect! Your English is getting better.",
+   "对，说得完美！你的英语越来越好了。"
+  ],
+  [
+   0,
+   "Thank you. But I still make many mistakes when I write. I'm working on it.",
+   "谢谢。但我写作时还是会犯很多错。我正在努力。"
+  ],
+  [
+   1,
+   "Don't sell yourself short. Try to write three sentences every day. Then bring them to me.",
+   "别小看自己。试着每天写三句话。然后拿来给我。"
+  ],
+  [
+   0,
+   "Three sentences. Okay, I can do that. Could you check them, please?",
+   "三个句子。好，我能做到。你能帮我检查吗？"
+  ],
+  [
+   1,
+   "Of course. I'm happy to help. See you tomorrow, Wei.",
+   "当然。我很乐意帮忙。明天见，魏。"
+  ]
+ ],
+ "pts": [
+  [
+   "make many mistakes",
+   "犯很多错"
+  ],
+  [
+   "Could you check them, please?",
+   "您能帮我检查一下吗？"
+  ],
+  [
+   "ask you something about the homework",
+   "问您一些作业的问题"
+  ]
+ ],
+ "source": {
+  "no": null,
+  "file": "Claude AI original",
+  "author": "Claude AI",
+  "keywords": [
+   "learning English",
+   "homework",
+   "teacher",
+   "vocabulary"
+  ]
+ },
+ "zh_status": "approved",
+ "keys": [
+  [
+   "ask you something about the homework",
+   "问您一些作业的问题"
+  ],
+  [
+   "borrow",
+   "借入"
+  ],
+  [
+   "the opposite",
+   "相反"
+  ],
+  [
+   "For example",
+   "例如"
+  ],
+  [
+   "make many mistakes",
+   "犯很多错"
+  ],
+  [
+   "Could you check them, please?",
+   "您能帮我检查一下吗？"
+  ]
+ ],
+ "src528": [
+  391,
+  61
+ ],
+ "qa_flags": [
+  "woven-528"
+ ]
+}

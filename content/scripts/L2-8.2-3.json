@@ -1,0 +1,158 @@
+{
+ "id": "L2-8.2-3",
+ "level": 2,
+ "topic": "T08",
+ "subtopic": "8.2",
+ "format": "discuss",
+ "title": "Where Should Our Ad Money Go?",
+ "zh": "广告预算花在哪里",
+ "names": [
+  "Nora",
+  "Greg",
+  "Fatima",
+  "Leo"
+ ],
+ "about": "Four members of a restaurant's management team debate how to spend a $5,000 advertising budget.",
+ "tip": "Each speaker defends a different channel. Notice phrases for agreeing, disagreeing politely and summing up: \"I see your point, but...\" and \"So where does that leave us?\"",
+ "lines": [
+  [
+   0,
+   "Okay, team, we have five thousand dollars for advertising this quarter. Let's hear some ideas. Greg, you first.",
+   "好了各位，这个季度我们有五千美元的广告预算。大家说说想法，Greg你先说。"
+  ],
+  [
+   1,
+   "Um, I vote for local radio. Our regulars are older, and they listen to the morning shows on the way to work.",
+   "呃，我投本地广播一票。我们的常客年纪偏大，他们上班路上会听早间节目。"
+  ],
+  [
+   2,
+   "I see your point, Greg, but radio is expensive, and you can't tell who's actually coming in because of it. I'd put most of it into social media.",
+   "Greg，我明白你的意思，但广播很贵，而且你没法知道谁是因为它而来的。我会把大部分钱投在社交媒体上。"
+  ],
+  [
+   3,
+   "Social media does reach younger people, but honestly, everyone's fighting for attention there. Our feed gets buried fast.",
+   "社交媒体确实能接触到年轻人，但说实话，大家都在抢注意力，我们的内容很快就被淹没了。"
+  ],
+  [
+   2,
+   "That's why I'd pay influencers. A food blogger with fifteen thousand followers charges only two hundred dollars for a post.",
+   "所以我才想付费请网红。一位有一万五千粉丝的美食博主发一条才收两百美元。"
+  ],
+  [
+   1,
+   "Two hundred dollars for one post? You can't be serious! That seems like a lot for something that disappears in a day.",
+   "一条帖子两百美元？你不是认真的吧！对于一天就消失的东西来说，这似乎太贵了。"
+  ],
+  [
+   0,
+   "Leo, you've been quiet. What do you think?",
+   "Leo，你一直没说话，你怎么想？"
+  ],
+  [
+   3,
+   "Uh, honestly, I'd spend on the things people see when they walk by. Better signs, a nicer window, and a sidewalk board for the lunch special.",
+   "呃，说实话，我会把钱花在路人能看到的东西上，比如更好的招牌、更漂亮的橱窗，还有午餐特价的人行道看板。"
+  ],
+  [
+   1,
+   "That's not really advertising, though. That's just decorating.",
+   "但那不算真正的广告，只是装饰。"
+  ],
+  [
+   3,
+   "I'd argue it is. Half our new customers say they just noticed us while walking past.",
+   "我认为算。我们一半的新顾客说他们是路过时无意中注意到我们的。"
+  ],
+  [
+   1,
+   "Hmm. Good thinking, Leo. I hadn't counted the people walking past.",
+   "嗯。想得好，利奥。我没把路过的人算进去。"
+  ],
+  [
+   0,
+   "Interesting. So where does that leave us? Can we combine ideas?",
+   "有意思。那我们现在的结论是什么？能把几个想法结合起来吗？"
+  ],
+  [
+   2,
+   "What if we split it? Two thousand for social media, two thousand for signage, and a thousand to test radio for a month?",
+   "要不我们分开用？两千投社交媒体，两千做招牌，一千试投一个月的广播？"
+  ],
+  [
+   1,
+   "Well, I can live with that, as long as we track the results.",
+   "嗯，我可以接受，只要我们追踪效果。"
+  ],
+  [
+   3,
+   "Good. Let's walk the talk: we can ask every new customer how they heard about us.",
+   "好。我们要说到做到：可以问每位新顾客是怎么知道我们的。"
+  ],
+  [
+   0,
+   "Great. Failing to plan is planning to fail, so Fatima, can you draft a plan by Friday? We'll meet again in three months and see what worked.",
+   "好。不做计划就是计划失败，所以Fatima，你周五前能拟个计划吗？三个月后再开会，看看什么有效。"
+  ]
+ ],
+ "pts": [
+  [
+   "I vote for",
+   "我投……一票"
+  ],
+  [
+   "I can live with that.",
+   "我可以接受。"
+  ],
+  [
+   "Failing to plan is planning to fail.",
+   "不做计划，就是计划失败。"
+  ]
+ ],
+ "source": {
+  "no": null,
+  "file": "Claude AI original",
+  "author": "Claude AI",
+  "keywords": [
+   "advertising",
+   "budget",
+   "debate",
+   "restaurant"
+  ]
+ },
+ "zh_status": "approved",
+ "keys": [
+  [
+   "I vote for",
+   "我投……一票"
+  ],
+  [
+   "I see your point, Greg, but",
+   "我明白你的意思，Greg，但是"
+  ],
+  [
+   "So where does that leave us?",
+   "那我们现在怎么办（结论是什么）？"
+  ],
+  [
+   "I can live with that.",
+   "我可以接受。"
+  ],
+  [
+   "as long as we track the results",
+   "只要我们追踪效果"
+  ],
+  [
+   "Failing to plan is planning to fail.",
+   "不做计划，就是计划失败。"
+  ]
+ ],
+ "src528": [
+  447,
+  475
+ ],
+ "qa_flags": [
+  "woven-528"
+ ]
+}

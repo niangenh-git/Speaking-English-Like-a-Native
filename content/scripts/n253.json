@@ -1,0 +1,241 @@
+{
+ "id": "n253",
+ "level": 2,
+ "topic": "T15",
+ "subtopic": "15.1",
+ "format": "conv",
+ "title": "A Recent Burglary",
+ "zh": "最近的一起入室盗窃",
+ "names": [
+  "Zhou",
+  "Jack",
+  "Wang"
+ ],
+ "about": "Wang and Zhou have invited Jack to dinner. After dinner, Jack told them of a recent burglary taking place in the neighborhood. And he warned them to be careful.",
+ "tip": "Play once with English hidden. Then role-play in pairs and swap roles.",
+ "lines": [
+  [
+   0,
+   "Would you like some coffee, Jack?",
+   "杰克，你要来点咖啡吗？"
+  ],
+  [
+   1,
+   "Yes, thanks. That was a delicious dinner. I really enjoyed it.",
+   "好的，谢谢。晚饭真好吃，我吃得很开心。"
+  ],
+  [
+   2,
+   "Our pleasure. Milk? Sugar?",
+   "别客气。加牛奶吗？加糖吗？"
+  ],
+  [
+   1,
+   "No, thanks. I take it black.",
+   "不用了，谢谢。我喝黑咖啡。"
+  ],
+  [
+   0,
+   "Want to watch something? We just got a TV.",
+   "想看点什么吗？我们刚弄了台电视。"
+  ],
+  [
+   1,
+   "Oh, a TV? Where did you guys get a TV?",
+   "哦，电视？你们从哪儿弄来的电视？"
+  ],
+  [
+   2,
+   "We bought it secondhand off Facebook Marketplace from a guy a few blocks over. The picture’s pretty sharp.",
+   "我们在 Facebook Marketplace 上从附近一个人手里买的二手货。画面挺清楚的。"
+  ],
+  [
+   1,
+   "Nice. But now that you’ve got a TV and two laptops in the place, you’d better make sure your apartment is secure.",
+   "不错。不过既然你们家里现在有一台电视和两台笔记本电脑，你们最好确保公寓够安全。"
+  ],
+  [
+   0,
+   "Really? Why?",
+   "真的吗？为什么？"
+  ],
+  [
+   1,
+   "You know the Taylors?",
+   "你们认识泰勒一家吗？"
+  ],
+  [
+   0,
+   "The people who live above us?",
+   "住在我们楼上的那家人？"
+  ],
+  [
+   1,
+   "Yeah. They got robbed two days ago.",
+   "对。他们两天前被盗了。"
+  ],
+  [
+   2,
+   "How awful. How did it happen?",
+   "太可怕了。是怎么发生的？"
+  ],
+  [
+   1,
+   "Very simple. Mr. and Mrs. Taylor went to bed and forgot to lock the window that leads out onto their fire escape. A burglar climbed in and cleaned them out.",
+   "很简单。泰勒夫妇睡觉时忘了锁通向太平梯的窗户。一个窃贼爬了进来，把他们洗劫一空。"
+  ],
+  [
+   0,
+   "What do you mean \"cleaned them out\"?",
+   "你说的“洗劫一空”是什么意思？"
+  ],
+  [
+   1,
+   "I don’t mean he washed the floors for them. I mean he took everything of any value: cash, watches, the TV, a laptop, everything.",
+   "我不是说他给他们擦了地板。我是说他把所有值钱的东西都拿走了：现金、手表、电视、笔记本电脑，全都拿了。"
+  ],
+  [
+   0,
+   "I'm so scared now. Do our windows have locks?",
+   "我现在好害怕。我们的窗户有锁吗？"
+  ],
+  [
+   1,
+   "Hmm. Let's have a look. Yes. These windows have two kinds of locks. This one on the top just twists to lock when the window is closed, and this window guard allows you to leave the window open a little, but prevents it from being opened any further.",
+   "嗯。我们看看。有。这些窗户有两种锁。顶上这个只要在窗户关上时拧一下就锁上，而这个窗户防护装置可以让你把窗户开一点缝，但防止它被开得更大。"
+  ],
+  [
+   2,
+   "Um, couldn’t the burglar just smash the window?",
+   "嗯，窃贼不能直接砸窗户吗？"
+  ],
+  [
+   1,
+   "Sure. But that makes a lot of noise and increases his risk.",
+   "当然可以。但那会发出很大的声响，增加他的风险。"
+  ],
+  [
+   0,
+   "How did the burglar carry the TV and all those things down the fire escape from the Taylors' apartment?",
+   "窃贼是怎么把电视和那些东西从泰勒家公寓沿太平梯搬下去的？"
+  ],
+  [
+   1,
+   "He didn’t. He had a buddy at the front door. He opened the door, passed the stuff out, and pulled the door shut behind him.",
+   "他没有。他有个同伙等在前门。他打开门，把东西递出去，再把门带上。"
+  ],
+  [
+   0,
+   "Well. That could have been a lot worse. I guess the Taylors were lucky they didn't get hurt.",
+   "嗯。那本来可能糟糕得多。我想泰勒夫妇很幸运，没有受伤。"
+  ],
+  [
+   1,
+   "Yeah. Lucky and smart.",
+   "是啊。既幸运又聪明。"
+  ],
+  [
+   2,
+   "What do you mean?",
+   "你这是什么意思？"
+  ],
+  [
+   1,
+   "They did the smart thing: they heard the burglar, but they stayed in bed, kept very quiet and pretended to be asleep. When the burglar left, they called 911 right away.",
+   "他们做了聪明的事：他们听到了窃贼，但待在床上，保持安静，假装睡着了。窃贼走后，他们立刻打了911。"
+  ],
+  [
+   2,
+   "What if you see a person out on your fire escape trying to get in?",
+   "如果你看到有人在你家太平梯上想进来呢？"
+  ],
+  [
+   1,
+   "Then you do the opposite: make lots of noise, yell, and call 911 immediately.",
+   "那你就反过来：大声制造噪音，大喊大叫，并立刻打911。"
+  ],
+  [
+   0,
+   "Thanks for all the advice, Jack. You can count on us. We'll try to follow it.",
+   "谢谢你所有的建议，杰克。你可以信赖我们，我们会尽量照做。"
+  ],
+  [
+   1,
+   "Please do. I don't want to be telling the Taylors any stories about my friends Zhou and Wang.",
+   "请一定照做。我可不想给泰勒夫妇讲什么关于我朋友周和王的故事。"
+  ]
+ ],
+ "pts": [
+  [
+   "now that you’ve got",
+   "既然你们现在有"
+  ],
+  [
+   "cleaned them out",
+   "把他们洗劫一空"
+  ],
+  [
+   "did the smart thing",
+   "做了聪明的事"
+  ],
+  [
+   "You can count on us.",
+   "你可以信赖我们。"
+  ]
+ ],
+ "source": {
+  "no": 253,
+  "file": "syz45.doc",
+  "author": "（未注明）",
+  "keywords": [
+   "oral English",
+   "dialogue",
+   "giving advice",
+   "crime",
+   "burglary"
+  ]
+ },
+ "zh_status": "approved",
+ "keys": [
+  [
+   "bought it secondhand",
+   "买的二手货"
+  ],
+  [
+   "a few blocks over",
+   "隔几个街区的地方"
+  ],
+  [
+   "now that you’ve got",
+   "既然你们现在有"
+  ],
+  [
+   "you’d better make sure",
+   "你们最好确保"
+  ],
+  [
+   "cleaned them out",
+   "把他们洗劫一空"
+  ],
+  [
+   "pretended to be asleep",
+   "假装睡着"
+  ],
+  [
+   "did the smart thing",
+   "做了聪明的事"
+  ],
+  [
+   "You can count on us.",
+   "你可以信赖我们。"
+  ]
+ ],
+ "qa_flags": [
+  "dated-modernized",
+  "woven-528"
+ ],
+ "src528": [
+  48,
+  118
+ ]
+}

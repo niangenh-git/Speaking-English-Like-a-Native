@@ -1,0 +1,176 @@
+{
+ "id": "n216",
+ "level": 1,
+ "topic": "T12",
+ "subtopic": "12.3",
+ "format": "conv",
+ "title": "How to Record on Your Phone",
+ "zh": "如何用手机录音",
+ "names": [
+  "M",
+  "L"
+ ],
+ "about": "Lynda is showing Mike how to use the voice recorder app on his phone. The steps for recording, saving and playing back are explained.",
+ "tip": "Play once with English hidden. Then role-play in pairs and swap roles.",
+ "lines": [
+  [
+   0,
+   "Um, Lynda, could you show me how to use the voice recorder on my phone? I want to record my classes.",
+   "嗯，琳达，你能教我怎么用手机上的录音机吗？我想把上课内容录下来。"
+  ],
+  [
+   1,
+   "Sure. First, open the app. It’s the one with the little microphone on it.",
+   "当然。首先，打开那个应用，就是上面有个小麦克风的那个。"
+  ],
+  [
+   0,
+   "This one here?",
+   "是这个吗？"
+  ],
+  [
+   1,
+   "That’s the one. Tap it.",
+   "就是那个。点一下。"
+  ],
+  [
+   0,
+   "Okay, it’s open. Now what?",
+   "好，打开了。接下来呢？"
+  ],
+  [
+   1,
+   "See the big red button at the bottom? Tap that to start recording.",
+   "看到下面那个大红按钮了吗？点它就开始录音。"
+  ],
+  [
+   0,
+   "Like this?",
+   "这样吗？"
+  ],
+  [
+   1,
+   "Yep, that’s it. You’ll see the timer start.",
+   "对，就是这样。你会看到计时器开始走。"
+  ],
+  [
+   0,
+   "Oh, I see it going. How do I stop?",
+   "哦，我看到它在走了。怎么停止？"
+  ],
+  [
+   1,
+   "Just tap the red button again. Make sure the phone is close to the teacher, though, or it won’t pick up much.",
+   "再点一下红色按钮就行。不过要让手机离老师近一点，不然录不到多少。"
+  ],
+  [
+   0,
+   "Got it. Should I put it on my desk?",
+   "明白了。我该把它放在桌上吗？"
+  ],
+  [
+   1,
+   "Yeah, near the front is best. And turn on Do Not Disturb, or a text will buzz in the middle of the recording.",
+   "对，靠前最好。还要打开勿扰模式，不然录到一半会有短信嗡嗡响。"
+  ],
+  [
+   0,
+   "Good idea. And how do I save it?",
+   "好主意。那怎么保存呢？"
+  ],
+  [
+   1,
+   "When you stop, it asks you to name the file. Type something like “Biology, Monday.”",
+   "停止后它会让你给文件起名。输入类似“生物课，周一”这样的名字。"
+  ],
+  [
+   0,
+   "Like that?",
+   "这样吗？"
+  ],
+  [
+   1,
+   "Perfect! Now tap play to listen to it.",
+   "太好了！现在点播放来听一下。"
+  ],
+  [
+   0,
+   "Wow, it sounds clear. It’s cool. What’s this trash can icon?",
+   "哇，声音很清楚。太酷了。这个垃圾桶图标是什么？"
+  ],
+  [
+   1,
+   "That deletes the file. Be careful not to tap it by mistake, or the recording’s gone.",
+   "那是删除文件。小心别不小心点到，不然录音就没了。"
+  ],
+  [
+   0,
+   "Oh, I see. So that’s play and that’s delete.",
+   "哦，我明白了。所以这个是播放，那个是删除。"
+  ],
+  [
+   1,
+   "Exactly. Oh, and ask your teacher first if it’s okay to record. The more you try, the easier it gets, so give it a few goes. You’ve got it!",
+   "没错。哦，还有，先问问老师能不能录音。试得越多就越容易，所以多试几次。你学会了！"
+  ]
+ ],
+ "pts": [
+  [
+   "show me how to",
+   "教我怎么……"
+  ],
+  [
+   "That’s the one.",
+   "就是那个。"
+  ],
+  [
+   "It’s cool",
+   "太酷了"
+  ]
+ ],
+ "source": {
+  "no": 216,
+  "file": "recorder.doc",
+  "author": "严诚忠、戚元方 编著",
+  "keywords": [
+   "asking for information",
+   "dialogue",
+   "giving instructions",
+   "operate a cassette recorder"
+  ]
+ },
+ "zh_status": "approved",
+ "keys": [
+  [
+   "show me how to",
+   "教我怎么……"
+  ],
+  [
+   "That’s the one.",
+   "就是那个。"
+  ],
+  [
+   "Do Not Disturb",
+   "勿扰模式"
+  ],
+  [
+   "in the middle of",
+   "在……进行到一半时"
+  ],
+  [
+   "You’ve got it!",
+   "你学会了！"
+  ],
+  [
+   "It’s cool",
+   "太酷了"
+  ]
+ ],
+ "qa_flags": [
+  "rewritten",
+  "woven-528"
+ ],
+ "src528": [
+  306
+ ]
+}

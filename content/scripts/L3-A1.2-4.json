@@ -1,0 +1,189 @@
+{
+ "id": "L3-A1.2-4",
+ "level": 3,
+ "topic": "A01",
+ "subtopic": "A1.2",
+ "format": "discuss",
+ "title": "Support Versus Sales: Who Dropped It?",
+ "zh": "客服与销售:谁漏了这件事?",
+ "names": [
+  "Carmen Díaz",
+  "Victor Lang",
+  "Dana Whitaker"
+ ],
+ "about": "A major customer was upset when a promised feature fix never arrived. Carmen, head of support, and Victor, head of sales, blame each other, and their VP Dana steps in.",
+ "tip": "Notice how Dana lowers the temperature: she slows the pace, names the shared goal, and turns blame into a process question. Practice saying \"Let's separate the people from the problem\" when a discussion gets heated.",
+ "lines": [
+  [
+   0,
+   "Victor, I told your team in writing, twice, that the customer needed that fix by the first. Your reps just kept promising things.",
+   "Victor,我已经两次书面通知你的团队,客户需要在一号前拿到那个修复。你的销售员却一直在做承诺。"
+  ],
+  [
+   1,
+   "That's not fair, Carmen. We can't promise or not promise what we don't control. Your engineers never gave us a date.",
+   "这不公平,Carmen。我们没法控制的事,既不能承诺也不能不承诺。你们的工程师从没给过我们日期。"
+  ],
+  [
+   2,
+   "Okay, let's slow down for a second. I can hear that you're both frustrated, and that's understandable. This account is worth about 1.4 million a year.",
+   "好,我们先慢一点。我听得出你们都很沮丧,这可以理解。这个客户每年价值约一百四十万美元。"
+  ],
+  [
+   0,
+   "Right, and that's why I'm upset. When we lose track of a promise to a customer like that, I feel like we're letting them down.",
+   "对,所以我才这么难过。当我们忘了对这样一个客户的承诺,我觉得是辜负了他们。"
+  ],
+  [
+   2,
+   "Carmen, let me check I'm following. You're worried that the customer was let down, and you feel sales created expectations support couldn't meet. Is that right?",
+   "Carmen,让我确认我是否理解。你担心客户失望,而且你觉得销售创造的期望是客服无法满足的。对吗?"
+  ],
+  [
+   0,
+   "Yes. That's it exactly.",
+   "对,正是这样。"
+  ],
+  [
+   2,
+   "Victor, from your side, what's the concern?",
+   "Victor,从你这边来看,你担心什么?"
+  ],
+  [
+   1,
+   "My reps are on the phone with clients every day. If we don't have a date, we have to say something. And honestly, I'm tired of being blamed for things we're not told.",
+   "我的销售员每天都在和客户通电话。如果没有日期,我们总得说点什么。说实话,我厌倦了为我们没被告知的事被责备。"
+  ],
+  [
+   2,
+   "So you need accurate information to give clients, and the current process doesn't deliver it. Did I capture that?",
+   "所以你需要准确的信息给客户,而现有流程没有提供。我概括对了吗?"
+  ],
+  [
+   1,
+   "That's about right.",
+   "差不多是这样。"
+  ],
+  [
+   2,
+   "Then let's separate the people from the problem. I don't think anyone here acted in bad faith. The problem is that a customer promise lived in an email thread and nobody owned it.",
+   "那么让我们把人和问题分开。我不认为这里有人怀有恶意。问题是,对客户的承诺只存在于一个邮件串里,没有人负责。"
+  ],
+  [
+   0,
+   "I'll admit I could have escalated sooner instead of just emailing.",
+   "我承认我本可以更早升级处理,而不只是发邮件。"
+  ],
+  [
+   1,
+   "And I could've asked engineering directly rather than guessing. I'm sorry for the tone I took.",
+   "而我本可以直接去问工程部门,而不是猜测。我为我的语气道歉。"
+  ],
+  [
+   2,
+   "Thank you both. United we stand, divided we fall, so here's what I propose: one shared tracker for customer commitments, with a named owner and a date. Nothing gets promised unless it's on the list.",
+   "谢谢你们两位。团结则存,分裂则亡,所以我的提议是:建立一个共享的客户承诺追踪表,每项都有指定负责人和日期。不在清单上的事,不能向客户承诺。"
+  ],
+  [
+   0,
+   "I can set that up by Thursday.",
+   "我周四前可以建好。"
+  ],
+  [
+   1,
+   "And my team will use it. Let's call the client together tomorrow.",
+   "我的团队会使用它。我们明天一起给客户打电话吧。"
+  ],
+  [
+   2,
+   "Before we close, let me summarize. Carmen builds the tracker by Thursday, Victor's team uses it, and the two of you join the client call tomorrow. I'll check in on Friday.",
+   "结束前我来总结一下。Carmen周四前建好追踪表,Victor的团队使用它,你们两位明天一起参加客户电话。我周五跟进。"
+  ],
+  [
+   0,
+   "Sounds right. And Victor, thank you for saying sorry.",
+   "没问题。还有,Victor,谢谢你道歉。"
+  ],
+  [
+   1,
+   "Thanks, Carmen. I'm glad we cleared it up.",
+   "谢谢,Carmen。我很高兴我们把事情说清楚了。"
+  ]
+ ],
+ "pts": [
+  [
+   "lose track of",
+   "忘了跟进;失去掌控",
+   ""
+  ],
+  [
+   "separate the people from the problem",
+   "把人与问题分开",
+   "Roger Fisher & William Ury, Getting to Yes"
+  ],
+  [
+   "in bad faith",
+   "不怀好意;不诚实地",
+   ""
+  ],
+  [
+   "United we stand, divided we fall.",
+   "团结则存,分裂则亡。",
+   ""
+  ]
+ ],
+ "source": {
+  "no": null,
+  "file": "Claude AI original",
+  "author": "Claude AI",
+  "keywords": [
+   "de-escalation",
+   "blame",
+   "shared tracker",
+   "customer commitments"
+  ]
+ },
+ "zh_status": "approved",
+ "keys": [
+  [
+   "lose track of",
+   "忘了跟进;失去掌控",
+   ""
+  ],
+  [
+   "separate the people from the problem",
+   "把人与问题分开",
+   "Roger Fisher & William Ury, Getting to Yes"
+  ],
+  [
+   "in bad faith",
+   "不怀好意;不诚实地",
+   ""
+  ],
+  [
+   "slow down for a second",
+   "先缓一缓",
+   ""
+  ],
+  [
+   "nobody owned it",
+   "没人负责这件事",
+   ""
+  ],
+  [
+   "letting them down",
+   "让他们失望",
+   ""
+  ],
+  [
+   "cleared it up",
+   "把误会弄清楚了",
+   ""
+  ],
+  [
+   "United we stand, divided we fall.",
+   "团结则存,分裂则亡。",
+   ""
+  ]
+ ]
+}

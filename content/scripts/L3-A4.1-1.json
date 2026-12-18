@@ -1,0 +1,160 @@
+{
+ "id": "L3-A4.1-1",
+ "level": 3,
+ "topic": "A04",
+ "subtopic": "A4.1",
+ "format": "discuss",
+ "title": "Does the Feed Shape Us?",
+ "zh": "信息流在塑造我们吗？",
+ "names": [
+  "Moderator Hall",
+  "Dr. Ruiz",
+  "Kwame",
+  "Elise"
+ ],
+ "about": "A policy panel discusses whether recommendation algorithms polarize public opinion. Dr. Ruiz is a data scientist, Kwame a journalist and Elise a platform policy lead.",
+ "tip": "Notice how speakers separate correlation from causation and ask about incentives. Practice the question 'What would we expect to see if that were true?'",
+ "lines": [
+  [
+   0,
+   "Welcome to tonight's panel. Our question: do recommendation algorithms polarize us, or do they simply reflect what we already believe? Dr. Ruiz, start us off with what the data say.",
+   "欢迎来到今晚的讨论。我们的问题是：推荐算法是在让我们两极分化，还是只是反映我们本来的信念？Ruiz博士，请先谈谈数据怎么说。"
+  ],
+  [
+   1,
+   "Thank you. The honest answer is, it's mixed. Studies show that people who consume more extreme content tend to be more polarized. But that's a correlation, and correlation is not causation. It doesn't tell us whether the feed pushed them or whether they went looking.",
+   "谢谢。老实说，结果是混合的。研究显示接触更多极端内容的人往往更两极化。但那只是相关性，而相关不等于因果。它并不能说明是信息流推动了他们，还是他们自己去找的。"
+  ],
+  [
+   2,
+   "But surely, Dr. Ruiz, the design matters. If a platform rewards outrage because outrage keeps people scrolling, then the system isn't neutral. It's built to favor certain content.",
+   "但是，Ruiz博士，设计肯定有影响。如果平台奖励愤怒，因为愤怒让人不停地刷，那么这个系统就不是中立的，它被设计成偏向某类内容。"
+  ],
+  [
+   1,
+   "I'd separate two claims. One, that the algorithm amplifies emotional content. That's well supported. Two, that this amplification changes people's political beliefs. That's much less clear. Experiments that switched users' feeds for a few months found small effects on attitudes.",
+   "我要把两个主张分开。一，算法放大情绪化内容，这有充分支持。二，这种放大改变人们的政治信念，这就不那么清楚了。几个月更换用户信息流的实验发现，对态度的影响很小。"
+  ],
+  [
+   3,
+   "If I may speak from inside a platform, the incentives are more complicated than 'engagement at all costs.' Advertisers dislike toxic content, so we have a commercial reason to demote it. The difficulty is that definitions of 'toxic' vary by country.",
+   "如果我从平台内部发言，激励比『不惜一切追求互动』复杂得多。广告主不喜欢有害内容，所以我们有商业理由降低其权重。难点在于『有害』的定义各国不同。"
+  ],
+  [
+   2,
+   "With respect, Elise, that's what platforms always say. What would independent researchers find if they could audit the system? Right now we depend on what companies choose to release.",
+   "恕我直言，Elise，平台总是这么说。如果独立研究者能审计这个系统，会发现什么？现在我们只能靠公司愿意公布的内容。"
+  ],
+  [
+   3,
+   "That's a legitimate criticism. I'd support structured access for vetted researchers, though privacy law makes it harder than it sounds.",
+   "这是个正当的批评。我支持为审核过的研究者提供结构化访问，不过隐私法让它比听上去难。"
+  ],
+  [
+   0,
+   "Dr. Ruiz, on the question of sources: how should an ordinary reader judge a study that claims either that algorithms are harmless or that they're destroying democracy?",
+   "Ruiz博士，关于信息来源：普通读者该如何判断一项声称算法无害、或正在摧毁民主的研究？"
+  ],
+  [
+   1,
+   "Ask four things: who funded it, how large and how representative the sample is, whether the effect is measured over weeks or years, and whether other teams replicated it. Remember Carl Sagan: extraordinary claims require extraordinary evidence, and extraordinary headlines usually rest on thin evidence.",
+   "问四件事：谁出的资金，样本多大、有无代表性，效果是测几周还是几年，以及其他团队是否复现。记住卡尔·萨根的话：非凡的主张需要非凡的证据，而惊人的标题通常基于单薄的证据。"
+  ],
+  [
+   2,
+   "And I'd add, as a journalist, who benefits from the framing. Both 'algorithms are evil' and 'algorithms are innocent' conveniently serve someone.",
+   "作为记者我还要补充：谁从这种叙事中受益。『算法是邪恶的』和『算法是无辜的』都恰好对某些人有利。"
+  ],
+  [
+   3,
+   "That's fair. And I'd say the structural problem is that attention is the product. Until the business model changes, tweaks will only go so far.",
+   "这很公平。我认为结构性问题在于注意力就是产品。商业模式不变，调整只能走到一定程度。"
+  ],
+  [
+   0,
+   "A sobering note to end on. If the audience takes away one thing, what should it be?",
+   "以一个令人清醒的话题结束。如果观众只能带走一件事，应该是什么？"
+  ],
+  [
+   2,
+   "One closing point on language. Notice that we've said 'amplify', not 'cause'. Careful vocabulary is a form of honesty in this debate.",
+   "最后谈谈用语。注意我们说的是『放大』，而不是『导致』。在这场辩论里，谨慎的措辞本身就是一种诚实。"
+  ],
+  [
+   3,
+   "Agreed, and I'd add 'associated with' and 'is consistent with'. Those phrases keep us from claiming more than we know.",
+   "同意，我还要补充『与……相关』和『与……一致』。这些说法让我们不会说得超出我们所知。"
+  ],
+  [
+   1,
+   "F. Scott Fitzgerald said the test of a first-rate intelligence is the ability to hold two opposed ideas in the mind at the same time, and still retain the ability to function. So: the algorithms matter, and we don't yet know how much.",
+   "菲茨杰拉德说过，一流智力的标志，是同时容纳两种相反的想法而仍能行事。所以：算法很重要，而我们尚不清楚有多重要。"
+  ]
+ ],
+ "pts": [
+  [
+   "only go so far",
+   "作用有限，只能到此为止",
+   ""
+  ],
+  [
+   "Correlation is not causation.",
+   "相关不等于因果",
+   ""
+  ],
+  [
+   "Extraordinary claims require extraordinary evidence.",
+   "非凡的主张需要非凡的证据",
+   "Carl Sagan"
+  ],
+  [
+   "Sunlight is said to be the best of disinfectants.",
+   "阳光据说是最好的消毒剂（公开透明是对付弊端的良方）",
+   "Louis Brandeis"
+  ]
+ ],
+ "source": {
+  "no": null,
+  "file": "Claude AI original",
+  "author": "Claude AI",
+  "keywords": [
+   "algorithms",
+   "polarization",
+   "causation",
+   "platform incentives"
+  ]
+ },
+ "zh_status": "approved",
+ "keys": [
+  [
+   "at all costs",
+   "不惜一切代价",
+   ""
+  ],
+  [
+   "only go so far",
+   "作用有限，只能到此为止",
+   ""
+  ],
+  [
+   "Correlation is not causation.",
+   "相关不等于因果",
+   ""
+  ],
+  [
+   "Extraordinary claims require extraordinary evidence.",
+   "非凡的主张需要非凡的证据",
+   "Carl Sagan"
+  ],
+  [
+   "Sunlight is said to be the best of disinfectants.",
+   "阳光据说是最好的消毒剂（公开透明是对付弊端的良方）",
+   "Louis Brandeis"
+  ],
+  [
+   "The test of a first-rate intelligence is the ability to hold two opposed ideas in the mind at the same time, and still retain the ability to function.",
+   "一流智力的标志，是同时容纳两种相反的想法而仍能行事",
+   "F. Scott Fitzgerald"
+  ]
+ ]
+}

@@ -1,0 +1,245 @@
+{
+ "id": "n171",
+ "level": 2,
+ "topic": "T10",
+ "subtopic": "10.2",
+ "format": "conv",
+ "title": "An interview between a reporter and a model",
+ "zh": "记者与模特的访谈",
+ "names": [
+  "Reporter",
+  "Model"
+ ],
+ "about": "A reporter is asking a model how she stays in shape. The model says that she doesn’t jog, but she swims a lot. She is not a vegetarian, but she eats little meat.",
+ "tip": "Play once with English hidden. Then role-play in pairs and swap roles.",
+ "lines": [
+  [
+   0,
+   "So, Patty, how do you stay in such fantastic shape? Do you have a gym membership?",
+   "帕蒂，你是怎么保持这么好的身材的？你有健身房会员卡吗？"
+  ],
+  [
+   1,
+   "Oh, thank you. No, I don't. I don't need one because I get plenty of exercise. I try to work out every day.",
+   "哦，谢谢。没有。我不需要，因为我运动量很大。我尽量每天锻炼。"
+  ],
+  [
+   0,
+   "Oh, what do you do? I'm guessing you've got all sorts of expensive equipment at home?",
+   "哦，你做什么运动？我猜你家里有各种昂贵的器械吧？"
+  ],
+  [
+   1,
+   "Um, not really. I don't use any equipment, actually.",
+   "呃，没有。其实我不用任何器械。"
+  ],
+  [
+   0,
+   "Do you jog?",
+   "你慢跑吗？"
+  ],
+  [
+   1,
+   "No. I'm not a big fan of jogging. It bores me to tears.",
+   "不。我不太喜欢慢跑，它无聊死了。"
+  ],
+  [
+   0,
+   "You don't jog? Did you ever?",
+   "你不慢跑？以前跑过吗？"
+  ],
+  [
+   1,
+   "Well, yes, I used to, but I got so bored that I gave it up.",
+   "嗯，跑过，但我太无聊了，就放弃了。"
+  ],
+  [
+   0,
+   "So what do you do?",
+   "那你做什么运动？"
+  ],
+  [
+   1,
+   "I swim a lot. I hit the pool about four times a week, and I try to swim at least a mile each time.",
+   "我游很多泳。我每周大约去泳池四次，每次尽量至少游一英里。"
+  ],
+  [
+   0,
+   "Wow, so that's four miles a week? How long does that take you?",
+   "哇，那一周就是四英里？要多长时间？"
+  ],
+  [
+   1,
+   "About forty minutes.",
+   "大约四十分钟。"
+  ],
+  [
+   0,
+   "And what else do you play?",
+   "你还玩什么别的运动？"
+  ],
+  [
+   1,
+   "Well, tennis is my main sport.",
+   "嗯，网球是我的主要运动。"
+  ],
+  [
+   0,
+   "Really? How often do you play?",
+   "真的？你多久打一次？"
+  ],
+  [
+   1,
+   "A couple of times a week. Listen, are you sure your readers care this much about me?",
+   "一周几次。听着，你确定你的读者这么关心我吗？"
+  ],
+  [
+   0,
+   "Well, I may not use everything. Just a few more questions. What about your diet? Do you stick to anything special?",
+   "嗯，我可能不会全都用上。再问几个问题。你的饮食呢？有什么特别坚持的吗？"
+  ],
+  [
+   1,
+   "Well, I eat very little meat. I don't think a lot of meat is good for you. Mind you, I'm not a vegetarian. I usually have meat only once or twice a week. I eat lots of fruit and veggies.",
+   "嗯，我吃的肉很少。我觉得吃太多肉对身体不好。不过要说明一下，我不是素食者。我通常一周只吃一两次肉。我吃很多水果和蔬菜。"
+  ],
+  [
+   0,
+   "Ah, I see. And I don't suppose you smoke.",
+   "啊，明白了。我想你不抽烟吧。"
+  ],
+  [
+   1,
+   "No. I quit over five years ago.",
+   "不抽。我五年多前就戒了。"
+  ],
+  [
+   0,
+   "How much sleep do you usually get?",
+   "你通常睡多久？"
+  ],
+  [
+   1,
+   "Well, in my line of work, you really need plenty of sleep. We often start super early in the morning, so I try to get at least seven hours a night.",
+   "嗯，在我这一行，你真的需要充足的睡眠。我们常常一大早就开工，所以我尽量每晚至少睡七个小时。"
+  ],
+  [
+   0,
+   "Oh, is that enough?",
+   "哦，这够吗？"
+  ],
+  [
+   1,
+   "It is for me.",
+   "对我来说够了。"
+  ],
+  [
+   0,
+   "Well, thanks for sharing a few of your beauty secrets with us. Oh, one last question. Have you always been this slim? I mean, did you ever have a weight problem as a kid?",
+   "好，谢谢你和我们分享一些美容秘诀。哦，最后一个问题。你一直这么苗条吗？我是说，你小时候有没有体重问题？"
+  ],
+  [
+   1,
+   "Well, now that you mention it, I was pretty chubby as a little girl. People used to call me \"Fatty Patty.\"",
+   "嗯，既然你提到了，我小时候相当胖。人们过去叫我“胖帕蒂”。"
+  ],
+  [
+   0,
+   "They did?",
+   "他们这么叫你？"
+  ],
+  [
+   1,
+   "Yeah, and that's how I learned how much exercise matters. I hated being called Fatty Patty.",
+   "是啊，我就是这样懂得运动有多重要的。我讨厌被叫“胖帕蒂”。"
+  ],
+  [
+   0,
+   "Hmm, maybe we could run a picture of you as a chubby little girl?",
+   "嗯，也许我们可以登一张你小时候胖嘟嘟的照片？"
+  ],
+  [
+   1,
+   "Oh, that'll be the day! I don't think that's a good idea at all.",
+   "哦，想得美！我觉得这完全不是个好主意。"
+  ],
+  [
+   0,
+   "What a great idea. Our readers will love it. Yes, let's definitely dig up a photo...",
+   "这主意太棒了。读者们一定会喜欢。对，我们一定要找一张照片……"
+  ],
+  [
+   1,
+   "Oh, no, please, don't give me a hard time...",
+   "哦，不，求你了，别为难我……"
+  ]
+ ],
+ "pts": [
+  [
+   "not a big fan of",
+   "不太喜欢"
+  ],
+  [
+   "bores me to tears",
+   "无聊得要命"
+  ],
+  [
+   "now that you mention it",
+   "你这么一提"
+  ]
+ ],
+ "source": {
+  "no": 171,
+  "file": "oral-pls-12.doc",
+  "author": "何福胜",
+  "keywords": [
+   "speaking",
+   "dialogue",
+   "health",
+   "exercise"
+  ]
+ },
+ "zh_status": "approved",
+ "keys": [
+  [
+   "not a big fan of",
+   "不太喜欢"
+  ],
+  [
+   "bores me to tears",
+   "无聊得要命"
+  ],
+  [
+   "hit the pool",
+   "去游泳池"
+  ],
+  [
+   "in my line of work",
+   "在我这一行"
+  ],
+  [
+   "now that you mention it",
+   "你这么一提"
+  ],
+  [
+   "stick to",
+   "坚持（饮食）"
+  ],
+  [
+   "dig up",
+   "挖出来"
+  ],
+  [
+   "don't give me a hard time",
+   "别为难我"
+  ]
+ ],
+ "qa_flags": [
+  "dated-modernized",
+  "woven-528"
+ ],
+ "src528": [
+  307,
+  389
+ ]
+}

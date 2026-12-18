@@ -1,0 +1,150 @@
+{
+ "id": "L1-17.2-1",
+ "level": 1,
+ "topic": "T17",
+ "subtopic": "17.2",
+ "format": "conv",
+ "title": "My Funny Cat",
+ "zh": "我那只好笑的猫",
+ "names": [
+  "Susan",
+  "Peter"
+ ],
+ "about": "Susan tells her friend Peter a short, funny story about her cat.",
+ "tip": "Listen for the past tense verbs: jumped, found, looked, ran. Practice telling a short story about your pet or a friend's pet.",
+ "lines": [
+  [
+   0,
+   "Peter, guess what my cat did yesterday.",
+   "Peter,猜猜我的猫昨天干了什么。"
+  ],
+  [
+   1,
+   "What did she do?",
+   "她干了什么?"
+  ],
+  [
+   0,
+   "I made a sandwich and left it on the table.",
+   "我做了个三明治,放在桌上。"
+  ],
+  [
+   1,
+   "Uh-oh. Did she eat it?",
+   "哎呀。她吃了吗?"
+  ],
+  [
+   0,
+   "No! She jumped on the table and took the cheese. I yelled, \"Knock it off!\"",
+   "没有！她跳上桌子叼走了奶酪。我大喊：“少来这一套！”"
+  ],
+  [
+   1,
+   "Hmm, just the cheese? That's funny!",
+   "嗯，只拿了奶酪？真好笑！"
+  ],
+  [
+   0,
+   "Then she ran under the bed with it.",
+   "然后她叼着奶酪跑到床底下去了。"
+  ],
+  [
+   1,
+   "What did you do?",
+   "你怎么办的?"
+  ],
+  [
+   0,
+   "I looked under the bed. She looked at me like, \"Who, me?\" I said, \"I don't buy your story.\"",
+   "我往床底下看。她看着我，好像在说：“谁，我？”我说：“我不信你的说法。”"
+  ],
+  [
+   1,
+   "Ha ha! She's a little thief.",
+   "哈哈!她是个小偷。"
+  ],
+  [
+   0,
+   "I know. But I love her anyway. She is my best friend.",
+   "我知道。但我还是爱她。她是我最好的朋友。"
+  ],
+  [
+   1,
+   "Next time, put the cheese away. Or buy her some!",
+   "下次把奶酪收起来。或者给她买一点!"
+  ],
+  [
+   0,
+   "She is sleeping on my bed now. She looks so sweet.",
+   "她现在睡在我的床上。看起来好可爱。"
+  ],
+  [
+   1,
+   "Don't believe her. She is planning something new!",
+   "别信她。她正在计划新花样!"
+  ]
+ ],
+ "pts": [
+  [
+   "guess what",
+   "你猜怎么着"
+  ],
+  [
+   "Who, me?",
+   "谁，我？"
+  ],
+  [
+   "I don't buy your story.",
+   "我不信你的说法。"
+  ],
+  [
+   "a little thief",
+   "小贼"
+  ]
+ ],
+ "source": {
+  "no": null,
+  "file": "Claude AI original",
+  "author": "Claude AI",
+  "keywords": [
+   "pet",
+   "cat",
+   "funny story",
+   "past tense"
+  ]
+ },
+ "zh_status": "approved",
+ "keys": [
+  [
+   "guess what",
+   "你猜怎么着"
+  ],
+  [
+   "Who, me?",
+   "谁，我？"
+  ],
+  [
+   "I don't buy your story.",
+   "我不信你的说法。"
+  ],
+  [
+   "a little thief",
+   "小贼"
+  ],
+  [
+   "put the cheese away",
+   "把奶酪收起来"
+  ],
+  [
+   "planning something new",
+   "又在策划新花样"
+  ]
+ ],
+ "src528": [
+  305,
+  121
+ ],
+ "qa_flags": [
+  "woven-528"
+ ]
+}

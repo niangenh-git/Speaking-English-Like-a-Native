@@ -1,0 +1,164 @@
+{
+ "id": "n064",
+ "level": 1,
+ "topic": "T04",
+ "subtopic": "4.2",
+ "format": "conv",
+ "title": "The Snack Bar",
+ "zh": "小吃店",
+ "names": [
+  "Cashier",
+  "Man 1",
+  "Man 2"
+ ],
+ "about": "Two men order food at a hamburger place. The cashier takes the orders, tells them no alcohol is served, and asks whether they're eating in.",
+ "tip": "Read aloud once, then have learners repeat it sentence by sentence. Discuss the occasion and the audience.",
+ "lines": [
+  [
+   0,
+   "Hi, welcome to Happy Hamburger. What can I get you?",
+   "你好，欢迎光临开心汉堡。想点些什么？"
+  ],
+  [
+   1,
+   "Um, a Maxi Quarterpounder for me, please. With fries.",
+   "嗯，我要一个大号四分之一磅汉堡，配薯条。"
+  ],
+  [
+   0,
+   "Anything else, sir?",
+   "先生，还要别的吗？"
+  ],
+  [
+   1,
+   "Hmm. A banana split, I think. I can't resist sweets.",
+   "嗯。我想来一个香蕉船。我抵挡不了甜食。"
+  ],
+  [
+   0,
+   "And what would you like to drink with your meal?",
+   "用餐配什么饮料？"
+  ],
+  [
+   1,
+   "Can I get a beer?",
+   "可以来杯啤酒吗？"
+  ],
+  [
+   0,
+   "I'm sorry, sir, we don't serve alcohol.",
+   "对不起，先生，我们不卖酒。"
+  ],
+  [
+   1,
+   "A cold milk, then, please.",
+   "那来杯冰牛奶吧。"
+  ],
+  [
+   0,
+   "And for you, sir?",
+   "您呢，先生？"
+  ],
+  [
+   2,
+   "I'll have the cheeseburger with a side salad, please. That smells great.",
+   "我要一个芝士汉堡，配一份配菜沙拉。闻起来真香。"
+  ],
+  [
+   0,
+   "And for dessert?",
+   "甜点呢？"
+  ],
+  [
+   2,
+   "I'll decide later.",
+   "我晚点再决定。"
+  ],
+  [
+   0,
+   "Take your time. And to drink?",
+   "别急。那饮料呢？"
+  ],
+  [
+   2,
+   "A cola, please.",
+   "请来杯可乐。"
+  ],
+  [
+   0,
+   "Is that for here or to go?",
+   "在这儿吃还是带走？"
+  ],
+  [
+   1,
+   "For here, thanks.",
+   "在这儿吃，谢谢。"
+  ],
+  [
+   0,
+   "Great. And the cola? It's on the house today. You can tap your card or phone here.",
+   "好的。那可乐呢？今天免费赠送。您可以在这里刷卡或刷手机。"
+  ]
+ ],
+ "pts": [
+  [
+   "a side salad",
+   "配菜沙拉"
+  ],
+  [
+   "for here or to go",
+   "堂食还是外带"
+  ],
+  [
+   "Take your time.",
+   "别急，慢慢来。"
+  ]
+ ],
+ "source": {
+  "no": 64,
+  "file": "syz32.doc",
+  "author": "（未注明）",
+  "keywords": [
+   "oral English",
+   "dialogue",
+   "meals and restaurant",
+   "snack bar",
+   "order"
+  ]
+ },
+ "zh_status": "approved",
+ "keys": [
+  [
+   "What can I get you?",
+   "您要点什么？"
+  ],
+  [
+   "we don't serve alcohol",
+   "我们不供应酒类"
+  ],
+  [
+   "a side salad",
+   "配菜沙拉"
+  ],
+  [
+   "for here or to go",
+   "堂食还是外带"
+  ],
+  [
+   "tap your card or phone",
+   "刷卡或刷手机"
+  ],
+  [
+   "Take your time.",
+   "别急，慢慢来。"
+  ]
+ ],
+ "qa_flags": [
+  "dated-modernized",
+  "woven-528"
+ ],
+ "src528": [
+  13,
+  345
+ ]
+}

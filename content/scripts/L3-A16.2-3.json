@@ -1,0 +1,165 @@
+{
+ "id": "L3-A16.2-3",
+ "level": 3,
+ "topic": "A16",
+ "subtopic": "A16.2",
+ "format": "discuss",
+ "title": "Bringing Production Back Home",
+ "zh": "制造业回迁小组讨论",
+ "names": [
+  "Beth Collins",
+  "Miguel Ortega",
+  "Priyanka Shah",
+  "Gareth Lloyd"
+ ],
+ "about": "At a supply chain summit, moderator Beth Collins leads a panel on moving production closer to home. Miguel Ortega is a logistics executive, Priyanka Shah advises manufacturers, and Gareth Lloyd runs a mid-sized parts company.",
+ "tip": "Priyanka disagrees politely, then offers a concrete number. Practice softening a disagreement with 'I see it a little differently' and following up with evidence.",
+ "lines": [
+  [
+   0,
+   "Good afternoon. For the next forty minutes: is bringing production closer to home a smart strategy, or an expensive overreaction? Miguel, you first.",
+   "下午好。接下来四十分钟：把生产搬到离家更近的地方是明智的战略，还是代价高昂的反应过度？Miguel，你先说。"
+  ],
+  [
+   1,
+   "Thanks, Beth. I'd say it's smart, but only for certain products. Over the last few years, we've seen shipping times double and prices swing wildly. For items customers need quickly, being close pays off. As they say, there's no place like home.",
+   "谢谢，Beth。我认为是明智的，但只限于某些产品。过去几年，我们看到运输时间翻倍、价格大幅波动。对于客户急需的商品，靠近市场是值得的。常言道，金窝银窝不如自己的狗窝。"
+  ],
+  [
+   2,
+   "I see it a little differently. Moving production costs much more than most executives expect. The factory is the easy part. The supplier network around it takes ten years to build.",
+   "我的看法稍有不同。搬迁生产的成本比大多数高管预想的高得多。工厂是容易的部分，周围的供应商网络需要十年才能建成。"
+  ],
+  [
+   0,
+   "Gareth, you've actually done a move. What was it like?",
+   "Gareth，你真的做过搬迁。是什么感觉？"
+  ],
+  [
+   3,
+   "Humbling. We moved one product line, and our unit cost rose eighteen percent in the first year. By year three, with automation, we were within four percent of the old cost, and our delivery time fell from nine weeks to ten days.",
+   "很受教育。我们搬迁了一条产品线，第一年单位成本上升了百分之十八。到第三年，借助自动化，我们的成本已经接近原来的水平，只差百分之四，而交货时间从九周缩短到十天。"
+  ],
+  [
+   2,
+   "That's a good result, and it supports my point about patience. Most firms don't survive year one.",
+   "这个结果很好，也支持了我关于耐心的观点。大多数公司撑不过第一年。"
+  ],
+  [
+   1,
+   "Can I build on that? The firms that survive usually moved in stages: first the final assembly, then components. They didn't try to relocate everything at once.",
+   "我可以接着说吗？撑下来的公司通常是分阶段搬的：先是最终组装，然后是零部件。他们没有试图一次搬完所有东西。"
+  ],
+  [
+   0,
+   "Priyanka, would you agree with that staged approach?",
+   "Priyanka，你同意这种分阶段的做法吗？"
+  ],
+  [
+   2,
+   "Largely, yes. And I'd add that you need a clear trigger. For example, move a product when the shipping delay risk costs more than the local labor premium.",
+   "基本同意。我还要补充，你需要一个明确的触发条件。比如，当运输延误风险的成本超过本地劳动力溢价时，就搬迁该产品。"
+  ],
+  [
+   3,
+   "I like that rule. It turns a gut feeling into a calculation.",
+   "我喜欢这个规则。它把直觉变成了计算。"
+  ],
+  [
+   0,
+   "Let's turn to people. Is there actually a workforce for this? Gareth?",
+   "我们来谈谈人。真的有劳动力吗？Gareth？"
+  ],
+  [
+   3,
+   "That's the hard part. We train from scratch. We partnered with a community college, and it took eighteen months to fill our first twenty positions.",
+   "那是最难的部分。我们从零开始培训。我们与一所社区大学合作，花了十八个月才填满最初的二十个岗位。"
+  ],
+  [
+   1,
+   "One quick note from the logistics side: ports and trucking capacity matter too. Moving closer doesn't help if the roads can't carry it.",
+   "从物流角度简单说一句：港口和卡车运输能力同样重要。如果道路承载不了，搬得近也没用。"
+  ],
+  [
+   0,
+   "We're almost out of time. Last question, one sentence each: what would you tell a CEO considering this?",
+   "时间快到了。最后一个问题，每人一句：对考虑这件事的 CEO，你会说什么？"
+  ],
+  [
+   2,
+   "Do the math product by product.",
+   "逐个产品算清楚账。"
+  ],
+  [
+   3,
+   "Budget for a hard first year.",
+   "为艰难的第一年做好预算。"
+  ],
+  [
+   1,
+   "Start with what customers can't wait for.",
+   "先从客户等不起的产品开始。"
+  ],
+  [
+   0,
+   "Thank you all. Please join me in thanking our panelists.",
+   "谢谢各位。请和我一起感谢我们的嘉宾。"
+  ]
+ ],
+ "pts": [
+  [
+   "from scratch",
+   "从零开始",
+   ""
+  ],
+  [
+   "do the math",
+   "算一算账",
+   ""
+  ],
+  [
+   "swing wildly",
+   "大幅波动",
+   ""
+  ]
+ ],
+ "source": {
+  "no": null,
+  "file": "Claude AI original",
+  "author": "Claude AI",
+  "keywords": [
+   "panel",
+   "supply chain",
+   "disagreeing politely",
+   "moderation"
+  ]
+ },
+ "zh_status": "approved",
+ "keys": [
+  [
+   "swing wildly",
+   "大幅波动",
+   ""
+  ],
+  [
+   "I see it a little differently.",
+   "我的看法稍有不同",
+   ""
+  ],
+  [
+   "from scratch",
+   "从零开始",
+   ""
+  ],
+  [
+   "do the math",
+   "算一算账",
+   ""
+  ],
+  [
+   "There's no place like home.",
+   "金窝银窝不如自己的狗窝",
+   ""
+  ]
+ ]
+}

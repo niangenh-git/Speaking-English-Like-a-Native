@@ -1,0 +1,147 @@
+{
+ "id": "L2-1.2-3",
+ "level": 2,
+ "topic": "T01",
+ "subtopic": "1.2",
+ "format": "discuss",
+ "title": "Round the Table",
+ "zh": "围坐自我介绍",
+ "names": [
+  "Facilitator Diane",
+  "Raj",
+  "Sofia",
+  "Mr. Lee"
+ ],
+ "about": "At the first meeting of a community volunteer group in Atlanta, a facilitator asks each person to introduce themselves.",
+ "tip": "In a group introduction, give your name, one fact about yourself, and why you are there. Keep it under thirty seconds, and react warmly to others.",
+ "lines": [
+  [
+   0,
+   "Good evening, everybody. Thanks for coming out on a rainy night. I'm Diane, and I'll be your facilitator. Let's go around the room. Raj, would you like to start? Only if you're comfortable, of course.",
+   "大家晚上好。感谢你们在雨夜赶来。我是黛安，我来当主持人。我们挨个儿自我介绍吧。拉杰，你愿意先开始吗？当然，只要你觉得自在就行。"
+  ],
+  [
+   1,
+   "Uh, sure. Hi, everyone. I'm Raj. I work as a software tester, and I've lived in Atlanta for about two years. I'm here because I want to meet people outside of work.",
+   "呃，好的。大家好，我是拉杰。我是软件测试员，在亚特兰大住了大约两年。我来这里是因为想认识工作以外的人。"
+  ],
+  [
+   0,
+   "Welcome, Raj. Sofia, how about you?",
+   "欢迎，拉杰。索菲亚，你呢？"
+  ],
+  [
+   2,
+   "Hi, I'm Sofia. I grew up in Brazil, and I teach Portuguese at a community college. I've always loved gardening, so I signed up for the community garden project.",
+   "大家好，我是索菲亚。我在巴西长大，在一所社区大学教葡萄牙语。我一直喜欢园艺，所以报名参加了社区花园项目。"
+  ],
+  [
+   1,
+   "Oh, that's cool. I signed up for it too! Great minds think alike. I know nothing about plants, so you'll have to teach me.",
+   "哦，真棒。我也报名了！英雄所见略同。我对植物一窍不通，所以你得教教我。"
+  ],
+  [
+   2,
+   "Happy to! Everybody starts somewhere.",
+   "乐意！万事开头难嘛。"
+  ],
+  [
+   0,
+   "Mm. Love that attitude. Mr. Lee, would you like to go next?",
+   "嗯。我喜欢这种态度。李先生，轮到您了。"
+  ],
+  [
+   3,
+   "Certainly, with pleasure. Please, call me Henry. I'm retired now, but I was a mail carrier for thirty-five years, so I know every street in this part of town.",
+   "当然乐意。请叫我亨利。我现在退休了，不过我当了三十五年邮递员，所以这一带的每条街我都熟。"
+  ],
+  [
+   1,
+   "Thirty-five years? Wow. You must have some great stories.",
+   "三十五年？哇。您一定有不少精彩故事。"
+  ],
+  [
+   3,
+   "Oh, a few. I'll share them if you bring the coffee.",
+   "哦，有一些。你要是带咖啡来，我就讲给你听。"
+  ],
+  [
+   0,
+   "That's a deal! And finally, me. I'm Diane. I work at the library, and I started this group because I believe a neighborhood is only as strong as the people in it.",
+   "一言为定！最后是我。我是黛安，在图书馆工作。我发起这个小组，是因为我相信一个社区的力量取决于其中的人。"
+  ],
+  [
+   2,
+   "That's a lovely way to put it. I think we have a great mix of people here.",
+   "这话说得真好。我觉得我们这里的人组合得很棒。"
+  ],
+  [
+   3,
+   "Agreed. Different backgrounds, same goal.",
+   "同意。背景不同，目标一致。"
+  ],
+  [
+   0,
+   "Perfect. Now that we've all met, let's talk about our first project. Who has ideas?",
+   "太好了。既然大家都认识了，我们来谈谈第一个项目吧。谁有想法？"
+  ]
+ ],
+ "pts": [
+  [
+   "go around the room",
+   "轮流介绍"
+  ],
+  [
+   "Everybody starts somewhere.",
+   "万事开头难。"
+  ],
+  [
+   "signed up for",
+   "报名参加"
+  ]
+ ],
+ "source": {
+  "no": null,
+  "file": "Claude AI original",
+  "author": "Claude AI",
+  "keywords": [
+   "group introductions",
+   "volunteers",
+   "community",
+   "icebreaker"
+  ]
+ },
+ "zh_status": "approved",
+ "keys": [
+  [
+   "go around the room",
+   "轮流介绍"
+  ],
+  [
+   "Everybody starts somewhere.",
+   "万事开头难。"
+  ],
+  [
+   "signed up for",
+   "报名参加"
+  ],
+  [
+   "I know nothing about",
+   "我对……一窍不通"
+  ],
+  [
+   "Different backgrounds, same goal.",
+   "背景不同，目标相同。"
+  ],
+  [
+   "That's a deal!",
+   "一言为定！"
+  ]
+ ],
+ "src528": [
+  353
+ ],
+ "qa_flags": [
+  "woven-528"
+ ]
+}

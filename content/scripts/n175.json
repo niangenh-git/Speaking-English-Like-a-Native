@@ -1,0 +1,139 @@
+{
+ "id": "n175",
+ "level": 1,
+ "topic": "T10",
+ "subtopic": "10.3",
+ "format": "conv",
+ "title": "Getting Rid of Alcoholism",
+ "zh": "戒酒",
+ "names": [
+  "A",
+  "Tom"
+ ],
+ "about": "A offers Tom a drink, but Tom has quit. He urges A to give up drinking for the sake of his health and tells how he did it himself.",
+ "tip": "Play once with English hidden. Then role-play in pairs and swap roles.",
+ "lines": [
+  [
+   0,
+   "Tom, want a drink?",
+   "汤姆，要来一杯吗？"
+  ],
+  [
+   1,
+   "Thanks, but I'm afraid I can't. I quit.",
+   "谢谢，不过恐怕不行，我戒了。"
+  ],
+  [
+   0,
+   "You did? I could never do that. I'm really hooked on alcohol.",
+   "你戒了？我可做不到。我真的酒瘾很大。"
+  ],
+  [
+   1,
+   "Well, it's bad for your health. Look at you, you've got no energy at all.",
+   "嗯，这对你的健康不好。你看你，一点精神都没有。"
+  ],
+  [
+   0,
+   "Uh, yeah. I know the habit's doing me no good.",
+   "呃，是啊。我知道这个习惯对我没好处。"
+  ],
+  [
+   1,
+   "Then why don't you just give it up?",
+   "那你为什么不干脆戒掉？"
+  ],
+  [
+   0,
+   "But, you see... drinking means something to me. It's become part of my life.",
+   "可是，你知道……喝酒对我有意义。它已经成了我生活的一部分。"
+  ],
+  [
+   1,
+   "Honestly, you might change your mind after you hear my story. I used to be an alcoholic. I never thought I could quit. But last month I gave it a shot for two weeks, and I swore off it for good. It wasn't as hard as I thought.",
+   "说真的，听了我的经历你可能会改变主意。我以前是个酒鬼，从没想过自己能戒掉。但上个月我试了两个星期，就彻底发誓不再碰了。没有我想的那么难。"
+  ],
+  [
+   0,
+   "Hmm. I just don't know what to say. But I'm not sure I can bring myself to do it.",
+   "嗯。我真不知道该说什么。但我不确定自己能不能下得了这个决心。"
+  ],
+  [
+   1,
+   "I promise it'll work if you really try. Start today. Don't put it off.",
+   "我保证，只要你真心去做就管用。今天就开始吧，别再拖了。"
+  ],
+  [
+   0,
+   "Okay. Thanks, Tom.",
+   "好吧。谢谢你，汤姆。"
+  ]
+ ],
+ "pts": [
+  [
+   "hooked on",
+   "对……上瘾"
+  ],
+  [
+   "gave it a shot",
+   "试了一下"
+  ],
+  [
+   "swore off",
+   "发誓戒掉"
+  ],
+  [
+   "bring myself to",
+   "说服自己去做"
+  ]
+ ],
+ "source": {
+  "no": 175,
+  "file": "syz52.doc",
+  "author": "（未注明）",
+  "keywords": [
+   "oral English",
+   "dialogue",
+   "suggestion",
+   "health",
+   "drinking",
+   "alcohol",
+   "bad habit"
+  ]
+ },
+ "zh_status": "approved",
+ "keys": [
+  [
+   "I'm afraid I can't.",
+   "恐怕我不行。"
+  ],
+  [
+   "hooked on",
+   "对……上瘾"
+  ],
+  [
+   "gave it a shot",
+   "试了一下"
+  ],
+  [
+   "swore off",
+   "发誓戒掉"
+  ],
+  [
+   "bring myself to",
+   "说服自己去做"
+  ],
+  [
+   "doing me no good",
+   "对我没好处"
+  ]
+ ],
+ "qa_flags": [
+  "dated-modernized",
+  "woven-528"
+ ],
+ "src528": [
+  114,
+  220
+ ]
+}

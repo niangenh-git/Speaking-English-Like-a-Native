@@ -1,0 +1,148 @@
+{
+ "id": "n050",
+ "level": 1,
+ "topic": "T03",
+ "subtopic": "3.2",
+ "format": "conv",
+ "title": "Checking Theatre Schedule by Phone",
+ "zh": "电话查询剧院节目表",
+ "names": [
+  "Box Office",
+  "Jennifer"
+ ],
+ "about": "Jennifer calls the Warner Theater to ask what is showing this week. It is a double feature: two movies shown one after the other for the price of one ticket.",
+ "tip": "Play once with English hidden. Then role-play in pairs and swap roles.",
+ "lines": [
+  [
+   0,
+   "Warner Theater.",
+   "华纳剧院。"
+  ],
+  [
+   1,
+   "Yes, what are you showing this week?",
+   "你好，这个星期你们放映什么电影？"
+  ],
+  [
+   0,
+   "Well, starting today we have Cold Feet and The Lost Soul.",
+   "嗯，从今天开始我们放映《冷脚》和《迷失的灵魂》。"
+  ],
+  [
+   1,
+   "Cold Feet and The Lost Soul? I've never heard of that movie. Who's in it?",
+   "《冷脚》和《迷失的灵魂》？我从没听说过这部电影。谁主演的？"
+  ],
+  [
+   0,
+   "I'm sorry, but you misunderstood. Those are two movies. Cold Feet is the first one, and then The Lost Soul is after that.",
+   "对不起，您误会了。那是两部电影。《冷脚》是第一部，然后是《迷失的灵魂》。"
+  ],
+  [
+   1,
+   "Oh, I see. I didn't realize it was a double feature.",
+   "哦，我明白了。我没想到是连映两部。"
+  ],
+  [
+   0,
+   "Yes, we always have a double feature during the week.",
+   "是的，工作日我们总是连场放映。"
+  ],
+  [
+   1,
+   "Um, could you tell me when the first one starts?",
+   "嗯，你能告诉我第一部什么时候开始吗？"
+  ],
+  [
+   0,
+   "Seven-fifteen.",
+   "七点十五分。"
+  ],
+  [
+   1,
+   "Oh, that reminds me. Could I buy tickets online?",
+   "哦，这倒提醒了我。我可以在网上买票吗？"
+  ],
+  [
+   0,
+   "Sure, on our website or on our app.",
+   "可以，在我们的网站或手机应用上都行。"
+  ],
+  [
+   1,
+   "OK, great. I'll book online now. Bye.",
+   "好的，太好了。我现在就在线订票。再见。"
+  ],
+  [
+   0,
+   "You bet! Bye.",
+   "没问题！再见。"
+  ]
+ ],
+ "pts": [
+  [
+   "Who's in it?",
+   "谁主演的？"
+  ],
+  [
+   "you misunderstood",
+   "你误会了"
+  ],
+  [
+   "double feature",
+   "连映两部电影"
+  ],
+  [
+   "That reminds me.",
+   "这倒提醒了我。"
+  ]
+ ],
+ "source": {
+  "no": 50,
+  "file": "syz55.doc",
+  "author": "（未注明）",
+  "keywords": [
+   "oral English",
+   "dialogue",
+   "getting information",
+   "telephone",
+   "theatre",
+   "movie"
+  ]
+ },
+ "zh_status": "approved",
+ "keys": [
+  [
+   "what are you showing this week",
+   "这周放什么电影"
+  ],
+  [
+   "Who's in it?",
+   "谁主演的？"
+  ],
+  [
+   "you misunderstood",
+   "你误会了"
+  ],
+  [
+   "double feature",
+   "连映两部电影"
+  ],
+  [
+   "Could you tell me when",
+   "你能告诉我什么时候"
+  ],
+  [
+   "That reminds me.",
+   "这倒提醒了我。"
+  ]
+ ],
+ "qa_flags": [
+  "dated-modernized",
+  "woven-528"
+ ],
+ "src528": [
+  62,
+  202
+ ]
+}

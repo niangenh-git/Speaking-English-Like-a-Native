@@ -1,0 +1,153 @@
+{
+ "id": "L2-15.2-1",
+ "level": 2,
+ "topic": "T15",
+ "subtopic": "15.2",
+ "format": "discuss",
+ "title": "Cameras on Every Corner?",
+ "zh": "街角都装摄像头吗",
+ "names": [
+  "Moderator Gina",
+  "Councilman Ortiz",
+  "Dr. Patel",
+  "Ms. Brooks"
+ ],
+ "about": "At a town hall meeting, a moderator asks a city councilman, a privacy professor, and a store owner whether the city should add more security cameras.",
+ "tip": "Practice making a point and then giving a reason with 'because'. Listen for how the speakers politely interrupt and disagree.",
+ "lines": [
+  [
+   0,
+   "Good evening, everyone. Tonight's topic: the city wants to add two hundred new security cameras downtown. Councilman Ortiz, why?",
+   "大家晚上好。今晚的话题：市政府想在市中心新增两百个监控摄像头。奥尔蒂斯议员，为什么？"
+  ],
+  [
+   1,
+   "Simply put, safety. Last year, car break-ins downtown went up by almost a third. Cameras help us solve crimes faster.",
+   "简单说，为了安全。去年市中心的汽车被砸案增加了近三分之一。摄像头帮我们更快破案。"
+  ],
+  [
+   0,
+   "Dr. Patel, you study privacy. Your reaction?",
+   "帕特尔博士，您研究隐私。您怎么看？"
+  ],
+  [
+   2,
+   "I understand the goal, but my concern is what happens to the footage. There are a lot of rumors going around about who can see it and how long it's kept. Without clear rules, it's a slippery slope.",
+   "我理解这个目标，但我担心的是录像会怎样处理。有很多谣言在流传，说谁能看、保存多久。没有明确规则，这就是个滑坡。"
+  ],
+  [
+   1,
+   "With respect, we do have rules, and the buck stops here with my office. The footage is deleted after thirty days unless it's part of an investigation.",
+   "恕我直言，我们确实有规则，责任到此为止，由我的办公室负责。录像三十天后删除，除非涉及调查。"
+  ],
+  [
+   2,
+   "Well, on paper, yes. But rules can change quietly, and people deserve a say.",
+   "嗯，纸面上是这样。但规定可能悄悄改变，而市民应该有发言权。"
+  ],
+  [
+   0,
+   "Ms. Brooks, you own a flower shop downtown. What's your view?",
+   "布鲁克斯女士，您在市中心开花店。您怎么看？"
+  ],
+  [
+   3,
+   "Um, honestly, I'm torn. I've had my window smashed twice, and I'd feel safer with cameras. But I don't want my customers to feel watched.",
+   "呃，老实说，我很矛盾。我的橱窗被砸过两次，有摄像头我会觉得更安全。但我不希望顾客觉得被监视。"
+  ],
+  [
+   1,
+   "That's a fair concern. We'd put up signs so people know where the cameras are.",
+   "这个担心有道理。我们会设置标志，让大家知道摄像头在哪儿。"
+  ],
+  [
+   2,
+   "Signs are a start, but studies show cameras don't always prevent crime. Sometimes it just moves down the street.",
+   "标志是个开始，但研究表明摄像头并不总能预防犯罪。有时只是把犯罪转移到了隔壁街。"
+  ],
+  [
+   3,
+   "Better lighting might do more for us, to be honest. A camera can't stop a window from being smashed, after all.",
+   "说实话，更好的照明可能对我们更有用。毕竟，摄像头拦不住别人砸窗户。"
+  ],
+  [
+   0,
+   "Mm. So is there a compromise? Councilman?",
+   "嗯。那有折中办法吗？议员？"
+  ],
+  [
+   1,
+   "We could start with a smaller pilot, say fifty cameras, and review the results in a year.",
+   "我们可以先做个小规模试点，比如五十个摄像头，一年后评估效果。"
+  ],
+  [
+   2,
+   "I could live with that, as long as the review is public.",
+   "只要评估结果公开，我可以接受。"
+  ],
+  [
+   0,
+   "Sounds like we've found some common ground. Let's open the floor to questions.",
+   "听起来我们找到了一些共同点。现在开放提问。"
+  ]
+ ],
+ "pts": [
+  [
+   "There are a lot of rumors going around.",
+   "有很多谣言在流传。"
+  ],
+  [
+   "a slippery slope",
+   "滑坡"
+  ],
+  [
+   "With respect",
+   "恕我直言"
+  ]
+ ],
+ "source": {
+  "no": null,
+  "file": "Claude AI original",
+  "author": "Claude AI",
+  "keywords": [
+   "security cameras",
+   "privacy",
+   "town hall",
+   "debate"
+  ]
+ },
+ "zh_status": "approved",
+ "keys": [
+  [
+   "security cameras",
+   "监控摄像头"
+  ],
+  [
+   "There are a lot of rumors going around.",
+   "有很多谣言在流传。"
+  ],
+  [
+   "a slippery slope",
+   "滑坡"
+  ],
+  [
+   "With respect",
+   "恕我直言"
+  ],
+  [
+   "a smaller pilot",
+   "小范围试点"
+  ],
+  [
+   "I could live with that.",
+   "我可以接受。"
+  ]
+ ],
+ "src528": [
+  191,
+  241
+ ],
+ "qa_flags": [
+  "woven-528"
+ ]
+}

@@ -1,0 +1,164 @@
+{
+ "id": "n114",
+ "level": 1,
+ "topic": "T06",
+ "subtopic": "6.4",
+ "format": "conv",
+ "title": "Tell Me About Singapore",
+ "zh": "给我讲讲新加坡",
+ "names": [
+  "Alice",
+  "Bob"
+ ],
+ "about": "Bob is telling Alice about his impressions of Singapore. He says it's a nice, small island city by the sea, famous for its food, with charming scenery.",
+ "tip": "Play once with English hidden. Then role-play in pairs and swap roles.",
+ "lines": [
+  [
+   0,
+   "Oh, I heard you just got back from Singapore!",
+   "哦，我听说你刚从新加坡回来！"
+  ],
+  [
+   1,
+   "Yeah, only last month.",
+   "是啊，就上个月。"
+  ],
+  [
+   0,
+   "Well, tell me about it.",
+   "快跟我说说吧。"
+  ],
+  [
+   1,
+   "It's a really nice city, with lovely parks and gardens.",
+   "那是一座很不错的城市，有可爱的公园和花园。"
+  ],
+  [
+   0,
+   "How big is it?",
+   "它有多大？"
+  ],
+  [
+   1,
+   "Not very big. It's a small island, but about six million people live there.",
+   "不太大。它是个小岛，不过大约有六百万人住在那里。"
+  ],
+  [
+   0,
+   "Hmm, where is it, exactly?",
+   "嗯，它到底在哪里？"
+  ],
+  [
+   1,
+   "At the southern tip of Malaysia, right by the sea.",
+   "在马来西亚的最南端，就在海边。"
+  ],
+  [
+   0,
+   "What's it famous for?",
+   "它以什么闻名？"
+  ],
+  [
+   1,
+   "It's famous for its food, especially the seafood.",
+   "它以美食闻名，尤其是海鲜。"
+  ],
+  [
+   0,
+   "Mm, that sounds delicious already! What did you like most about it?",
+   "嗯，听起来已经很好吃了！你最喜欢它什么？"
+  ],
+  [
+   1,
+   "Hmm, it's hard to say, but I'd go with the scenery. It's gorgeous, and so green.",
+   "嗯，很难说，不过我会选风景。美极了，而且到处一片绿色。"
+  ],
+  [
+   0,
+   "When's the best time to go?",
+   "什么时候去最好？"
+  ],
+  [
+   1,
+   "I'd say between February and April, when it's a bit drier.",
+   "我觉得二月到四月，那时比较干燥一点。"
+  ],
+  [
+   0,
+   "What is there to do there?",
+   "那里有什么可玩的？"
+  ],
+  [
+   1,
+   "Loads to do. It's great for sightseeing and just relaxing.",
+   "有大把事可做。很适合观光，也很适合放松。"
+  ],
+  [
+   0,
+   "Sounds perfect. I'll give it a try next year.",
+   "听起来太棒了。我明年去试试。"
+  ]
+ ],
+ "pts": [
+  [
+   "just got back from",
+   "刚从……回来"
+  ],
+  [
+   "tell me about it",
+   "给我讲讲吧"
+  ],
+  [
+   "It's famous for",
+   "以……而闻名"
+  ],
+  [
+   "the best time to go",
+   "最佳出行时间"
+  ]
+ ],
+ "source": {
+  "no": 114,
+  "file": "singapore.doc",
+  "author": "齐伟钧 主编",
+  "keywords": [
+   "talking about places",
+   "Singapore"
+  ]
+ },
+ "zh_status": "approved",
+ "keys": [
+  [
+   "just got back from",
+   "刚从……回来"
+  ],
+  [
+   "tell me about it",
+   "给我讲讲吧"
+  ],
+  [
+   "It's famous for",
+   "以……而闻名"
+  ],
+  [
+   "What did you like most about it",
+   "你最喜欢它什么"
+  ],
+  [
+   "the best time to go",
+   "最佳出行时间"
+  ],
+  [
+   "I'll give it a try.",
+   "我来试一试。"
+  ]
+ ],
+ "qa_flags": [
+  "rewritten",
+  "woven-528"
+ ],
+ "src528": [
+  104,
+  429
+ ]
+}

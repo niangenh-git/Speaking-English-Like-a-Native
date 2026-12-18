@@ -1,0 +1,159 @@
+{
+ "id": "n057-new",
+ "level": 2,
+ "topic": "T04",
+ "subtopic": "4.1",
+ "format": "conv",
+ "title": "Shopping Online",
+ "zh": "网上购物",
+ "names": [
+  "Customer",
+  "Agent"
+ ],
+ "about": "A customer calls an online store because a sweater arrived in the wrong size. The agent explains how to return it, get a refund or exchange it.",
+ "tip": "Play once with English hidden. Then role-play in pairs and swap roles.",
+ "lines": [
+  [
+   0,
+   "Hi, I ordered a sweater last week and it's too small. Can I send it back?",
+   "你好，我上周订了一件毛衣，太小了。我能退货吗？"
+  ],
+  [
+   1,
+   "Of course. Thanks for calling. Can I have your order number? It's in your confirmation email.",
+   "当然可以。感谢来电。能告诉我您的订单号吗？在确认邮件里。"
+  ],
+  [
+   0,
+   "Sure, hold on.",
+   "好的，请稍等。"
+  ],
+  [
+   1,
+   "No rush.",
+   "不着急。"
+  ],
+  [
+   0,
+   "Okay, here it is. It starts with a W and then six digits.",
+   "好了，找到了。以W开头，后面是六位数字。"
+  ],
+  [
+   1,
+   "Got it. I see the order, a medium in navy. Would you like a refund or a different size?",
+   "收到。我看到订单了，藏青色中码。您想退款还是换个尺码？"
+  ],
+  [
+   0,
+   "I'd like to swap it for a large, if you have one in stock.",
+   "如果有现货，我想换成大码。"
+  ],
+  [
+   1,
+   "Let me check. Yes, we have a few left. I'll set that up for you. I'll send a prepaid return label to your email right now.",
+   "我查一下。有的，还剩几件。我来给您安排。我现在就把预付退货标签发到您的邮箱。"
+  ],
+  [
+   0,
+   "Do I have to pay for shipping?",
+   "我需要付运费吗？"
+  ],
+  [
+   1,
+   "No, returns are free within thirty days. Just print the label, stick it on the package and drop it off at any collection point.",
+   "不用，三十天内退货免费。打印标签，贴在包裹上，送到任何收件点就行。"
+  ],
+  [
+   0,
+   "I don't have a printer. Is there any other way?",
+   "我没有打印机。还有别的办法吗？"
+  ],
+  [
+   1,
+   "Yes! You can show the QR code on your phone at the counter and they'll print it for you.",
+   "有！您可以在柜台出示手机上的二维码，他们会帮您打印。"
+  ],
+  [
+   0,
+   "Mm, that's convenient. When will my new sweater ship?",
+   "嗯，真方便。我的新毛衣什么时候发货？"
+  ],
+  [
+   1,
+   "We'll send the large as soon as the carrier scans your return, usually within a couple of days. You'll get a tracking number by email.",
+   "承运商扫描到您的退货后，我们就会发出大码，通常两天内。您会通过邮件收到物流单号。"
+  ],
+  [
+   0,
+   "Great. Thanks for your help.",
+   "太好了，谢谢你的帮助。"
+  ],
+  [
+   1,
+   "Glad to help. Is there anything else I can help you with today?",
+   "很高兴能帮上忙。今天还有什么需要帮忙的吗？"
+  ],
+  [
+   0,
+   "No, that's everything. Have a good one!",
+   "没有了，就这些。祝你愉快！"
+  ]
+ ],
+ "keys": [
+  [
+   "send it back",
+   "寄回去"
+  ],
+  [
+   "order number",
+   "订单号"
+  ],
+  [
+   "swap it for",
+   "把它换成"
+  ],
+  [
+   "prepaid return label",
+   "预付退货标签"
+  ],
+  [
+   "tracking number",
+   "物流单号"
+  ],
+  [
+   "Have a good one",
+   "祝你愉快"
+  ]
+ ],
+ "pts": [
+  [
+   "swap it for",
+   "把它换成"
+  ],
+  [
+   "prepaid return label",
+   "预付退货标签"
+  ],
+  [
+   "send it back",
+   "寄回去"
+  ]
+ ],
+ "source": {
+  "no": null,
+  "file": "Claude AI original",
+  "author": "Claude AI",
+  "keywords": [
+   "oral English",
+   "dialogue",
+   "shopping",
+   "online orders",
+   "returns"
+  ]
+ },
+ "zh_status": "approved",
+ "src528": [],
+ "qa_flags": [
+  "woven-528"
+ ]
+}

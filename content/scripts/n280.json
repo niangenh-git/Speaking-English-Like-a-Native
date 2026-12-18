@@ -1,0 +1,94 @@
+{
+ "id": "n280",
+ "level": 3,
+ "topic": "A08",
+ "subtopic": "A8.1",
+ "format": "speech",
+ "title": "A Thank Speech",
+ "zh": "感谢致辞",
+ "names": [
+  "Speaker"
+ ],
+ "about": "The speaker, a project director, gives full credit to three team members and expresses thanks to them for the accomplishments they have achieved together.",
+ "tip": "Read aloud once, then have learners repeat it sentence by sentence. Discuss the occasion and the audience.",
+ "lines": [
+  [
+   0,
+   "As project director, I must confess that I am tempted to grab all the credit for what has been accomplished here. The fact is, however, that nobody would ever believe that such a complex undertaking could have been the work of a single person.",
+   "作为项目主任，我必须承认，我很想把这里所完成的功劳都据为己有。然而事实是，没有人会相信如此复杂的工程是一个人完成的。"
+  ],
+  [
+   0,
+   "Actually, my team consisted of three – three very dedicated and multitalented individuals, the sum of whose efforts far exceeds what anyone has the right to expect from two dozen first-class researchers, engineers, and managers. Henry had charge of Phase I of the project, which included acquisition of rights and properties and negotiation of long-term licenses.",
+   "实际上，我的团队由三个人组成——三位非常敬业、多才多艺的人，他们共同努力的成果，远远超出了人们对二十四位一流研究人员、工程师和管理人员所能期望的。亨利负责项目的第一阶段，包括获取权利和资产，以及谈判长期许可。"
+  ],
+  [
+   0,
+   "He can cut through red tape with the finesse and precision of a master surgeon. Charlotte took us through Phase II and III, preliminary and final design. One can only stand in awe of an imagination like hers. Then Karl launched the final phase, fabrication. No firm has ever had a more efficient, dedicated, and resourceful engineer.",
+   "他能突破繁文缛节，就像一位外科圣手那样灵巧而精准。夏洛特带领我们完成了第二和第三阶段，即初步设计和最终设计。人们只能对她那样的想象力肃然起敬。然后卡尔启动了最后阶段，制造。没有哪家公司拥有过比他更高效、更敬业、更足智多谋的工程师。"
+  ],
+  [
+   0,
+   "Those of you who have the pleasure and privilege of knowing Henry, Charlotte, and Karl are well aware that these are uncompromising individuals. What you don’t know until you have worked closely with them for an extended period is how wonderfully they work together. The whole is greater than the sum of its parts. I am thankful to them individually and as a team. In every sense and on every level, they made this project a success.",
+   "你们当中有幸认识亨利、夏洛特和卡尔的人都很清楚，他们是绝不妥协的人。你们不知道的是，只有长期与他们密切合作之后，才会明白他们合作得有多出色。整体大于部分之和。我感谢他们每一位个人，也感谢他们这个团队。在各个方面、各个层面上，他们使这个项目取得了成功。"
+  ]
+ ],
+ "pts": [
+  [
+   "have charge of",
+   "负责；主管",
+   ""
+  ],
+  [
+   "cut through red tape",
+   "突破繁文缛节；绕开官僚程序",
+   ""
+  ],
+  [
+   "The whole is greater than the sum of its parts.",
+   "整体大于部分之和",
+   "Aristotle"
+  ]
+ ],
+ "source": {
+  "no": 280,
+  "file": "thank.doc",
+  "author": "王守仁、肖锁章 主编",
+  "keywords": [
+   "speeches on special occasions",
+   "thank speech",
+   "team work"
+  ]
+ },
+ "zh_status": "approved",
+ "keys": [
+  [
+   "grab all the credit",
+   "把功劳据为己有",
+   ""
+  ],
+  [
+   "have charge of",
+   "负责；主管",
+   ""
+  ],
+  [
+   "cut through red tape",
+   "突破繁文缛节；绕开官僚程序",
+   ""
+  ],
+  [
+   "stand in awe of",
+   "对……肃然起敬",
+   ""
+  ],
+  [
+   "The whole is greater than the sum of its parts.",
+   "整体大于部分之和",
+   "Aristotle"
+  ]
+ ],
+ "voice": "m",
+ "voice_note": "speaker gender not stated; guess m",
+ "para": true
+}

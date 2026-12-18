@@ -1,0 +1,318 @@
+{
+ "id": "n047",
+ "level": 2,
+ "topic": "T03",
+ "subtopic": "3.1",
+ "format": "conv",
+ "title": "Three telephone calls",
+ "zh": "三通电话",
+ "names": [
+  "A",
+  "B",
+  "C"
+ ],
+ "about": "Three phone calls: booking a doctor's appointment, trying to reach someone at a company, and a friend asking to borrow a car.",
+ "tip": "Play once with English hidden. Then role-play in pairs and swap roles.",
+ "lines": [
+  [
+   0,
+   "Good morning, Doctor's Surgery. Can I help you?",
+   "早上好，医生诊所。有什么可以帮您的？"
+  ],
+  [
+   1,
+   "Oh, yes, er, good morning. I'd like to make an appointment. Um ... I have a slight fever and I feel run-down, so as soon as possible, please.",
+   "哦，是的，呃，早上好。我想预约。嗯……我有点发烧，浑身没劲，所以越快越好。"
+  ],
+  [
+   0,
+   "Right. And is there a particular doctor you wish to see?",
+   "好的。您想看哪位医生吗？"
+  ],
+  [
+   1,
+   "Er, yes, er, Dr Jackson, please.",
+   "呃，是的，呃，请约杰克逊医生。"
+  ],
+  [
+   0,
+   "Right. I'll just have a look. Um ... Well, I'm afraid Dr Jackson is very busy ... the earliest appointment I can give you with her is the day after tomorrow.",
+   "好的。我看一下。嗯……恐怕杰克逊医生很忙……我能给您排的最早的时间是后天。"
+  ],
+  [
+   1,
+   "Oh...",
+   "哦……"
+  ],
+  [
+   0,
+   "Well, if that’s no good, there are two doctors with appointments this afternoon.",
+   "嗯，如果那样不行，今天下午有两位医生有空。"
+  ],
+  [
+   1,
+   "I'd rather see Dr Jackson, but I don't think I can wait another day.",
+   "我更想看杰克逊医生，但我觉得我再等不了一天了。"
+  ],
+  [
+   0,
+   "Well, I'm very sorry, but I could give you an appointment with Dr Morton at 3:45 this afternoon. He's very nice.",
+   "嗯，非常抱歉，我可以给您约今天下午3点45分的莫顿医生。他人很好。"
+  ],
+  [
+   1,
+   "I've never met Dr Morton. Would I have to explain everything all over again?",
+   "我没见过莫顿医生。我是不是得把所有情况重新解释一遍？"
+  ],
+  [
+   0,
+   "Not really, he'll have your notes. Would that be all right? 3:45?",
+   "不用，他会有您的病历。这样可以吗？3点45分？"
+  ],
+  [
+   1,
+   "Yeah, okay, I'll take it. That's fine.",
+   "好的，行，我就约这个吧。可以。"
+  ],
+  [
+   0,
+   "Right. Could I have your name, please?",
+   "好的。请问您的姓名？"
+  ],
+  [
+   1,
+   "Yes, it’s, er, it’s Mr. Jones.",
+   "好的，是，呃，琼斯先生。"
+  ],
+  [
+   0,
+   "Mr. Jones. Right, I've got you down for 3:45 this afternoon.",
+   "琼斯先生。好的，我已经给您登记了今天下午3点45分。"
+  ],
+  [
+   0,
+   "Good morning. Cambridge Chemicals.",
+   "早上好。剑桥化学公司。"
+  ],
+  [
+   1,
+   "Oh, good morning. Could I speak to Mr. Roberts, please? In the marketing department.",
+   "哦，早上好。请问我能和罗伯茨先生通话吗？在市场部。"
+  ],
+  [
+   0,
+   "Right And who shall I say is calling, please?",
+   "好的。请问是哪位找他？"
+  ],
+  [
+   1,
+   "My name is Carol Barnes. He doesn’t actually know me.",
+   "我叫卡罗尔·巴恩斯。他其实不认识我。"
+  ],
+  [
+   0,
+   "OK. One moment please. ... Er, I'm afraid Mr. Roberts isn't at his desk at the moment. I think he's just popped out.",
+   "好的。请稍等。……呃，恐怕罗伯茨先生现在不在座位上，我想他刚出去了一下。"
+  ],
+  [
+   1,
+   "Oh. Do you know when he’ll be back?",
+   "哦。你知道他什么时候回来吗？"
+  ],
+  [
+   0,
+   "No, I'm afraid I don't. But I can take a message ... or I can get him to call you back, if you like?",
+   "不知道，恐怕不知道。不过我可以帮您留个口信……或者让他给您回电话，您看呢？"
+  ],
+  [
+   1,
+   "No, it's just that I'm in meetings all morning and I'm short on time, you see. I think I'd like to speak to somebody else, if I can. Isn't there anybody else I can speak to?",
+   "不，只是我整个上午都在开会，时间很紧，您明白的。我想如果可以的话，找别人谈谈。还有别的人可以接听吗？"
+  ],
+  [
+   0,
+   "Er, well, I could see if Mr. Roberts’ secretary is there.",
+   "呃，嗯，我可以看看罗伯茨先生的秘书在不在。"
+  ],
+  [
+   1,
+   "Yes, well, I think I have to speak to someone. If you could put me through, I’d be very grateful.",
+   "是的，嗯，我想我得找个人谈。如果您能帮我转接，我会非常感激。"
+  ],
+  [
+   0,
+   "Right, right, I’ll put you through to Dennis, then.",
+   "好的，好的，那我给您转到丹尼斯那里。"
+  ],
+  [
+   1,
+   "Thanks very much.",
+   "非常感谢。"
+  ],
+  [
+   2,
+   "Hello, Marketing Department How can I help you?",
+   "你好，市场部，有什么可以帮您？"
+  ],
+  [
+   1,
+   "Ah, yeah, good morning. Carol Barnes here. I wonder if you can help me.",
+   "啊，是的，早上好。我是卡罗尔·巴恩斯。不知您能不能帮我个忙。"
+  ],
+  [
+   0,
+   "Hello.",
+   "喂。"
+  ],
+  [
+   1,
+   "Is that Joanne?",
+   "是乔安妮吗？"
+  ],
+  [
+   0,
+   "Yeah.",
+   "是啊。"
+  ],
+  [
+   1,
+   "Hi. It’s Nigel. How are you?",
+   "嗨。我是奈杰尔。你好吗？"
+  ],
+  [
+   0,
+   "Oh, busy…you know…but otherwise fine. How about you?",
+   "哦，忙，你知道……不过其他都好。你呢？"
+  ],
+  [
+   1,
+   "Well, I can't say the same. I haven't had a great week ... I had a little accident in the car at the weekend.",
+   "嗯，我可没法这么说。这周过得不太好……周末我开车出了个小事故。"
+  ],
+  [
+   0,
+   "Oh, no. Was anyone hurt?",
+   "哦，不。有人受伤吗？"
+  ],
+  [
+   1,
+   "No, no, nothing like that. But there's a bit of damage to the car and it's going to be off the road for a week or so. Actually, that's part of the reason I'm calling. I was wondering if I could ask you a big favor?",
+   "没有，没有，不是那样的。但车有点损坏，大约要有一个星期不能上路。其实这也是我打电话的原因之一。不知能不能请你帮个大忙？"
+  ],
+  [
+   0,
+   "Oh, yeah.",
+   "哦，好啊。"
+  ],
+  [
+   1,
+   "Yeah ... uh, I've got to go to Wales at the weekend and without the car I'm a bit stuck. I was wondering if I could possibly borrow your Golf for a couple of days?",
+   "是的……呃，我周末得去威尔士，没有车我有点为难。不知能不能借你的高尔夫车用几天？"
+  ],
+  [
+   0,
+   "What, this weekend? ...",
+   "什么，这个周末？……"
+  ],
+  [
+   1,
+   "Yeah, if it’s, if it’s possible.",
+   "是的，如果，如果可以的话。"
+  ],
+  [
+   0,
+   "Oh, look, Nigel, I'd love to, but I'm really sorry, I need it. I've got to go up to Manchester.",
+   "哦，听着，奈杰尔，我倒想借给你，可真的很抱歉，我自己要用。我得去曼彻斯特。"
+  ],
+  [
+   1,
+   "Oh, Joanne, don't worry. Look, I hope I didn't offend you.",
+   "哦，乔安妮，别担心。听着，希望我没有冒犯你。"
+  ],
+  [
+   0,
+   "No, any time, I’m really sorry.",
+   "不，随时都可以，我真的很抱歉。"
+  ],
+  [
+   1,
+   "It's ... it's really left me in a bit of a hole as far as transport goes ...",
+   "这……这真让我在出行方面有点陷入困境了……"
+  ],
+  [
+   0,
+   "Can't you just take the train? Or book a rental car online?",
+   "你就不能坐火车吗？或者在网上订辆租车？"
+  ],
+  [
+   1,
+   "Yeah, I'll check the app. Thanks anyway, Joanne. Sorry to bug you.",
+   "嗯，我去看看手机应用。还是谢谢你，乔安妮。不好意思打扰你了。"
+  ]
+ ],
+ "pts": [
+  [
+   "popped out",
+   "出去了一下"
+  ],
+  [
+   "I have a slight fever.",
+   "我有点低烧。"
+  ],
+  [
+   "the earliest appointment",
+   "最早的预约"
+  ]
+ ],
+ "source": {
+  "no": 47,
+  "file": "oral-pls-17.doc",
+  "author": "何福胜",
+  "keywords": [
+   "speaking",
+   "dialogue",
+   "telephone",
+   "call"
+  ]
+ },
+ "zh_status": "approved",
+ "keys": [
+  [
+   "the earliest appointment",
+   "最早的预约"
+  ],
+  [
+   "I've got you down for",
+   "我已给你登记了"
+  ],
+  [
+   "popped out",
+   "出去了一下"
+  ],
+  [
+   "take a message",
+   "记个留言"
+  ],
+  [
+   "put me through",
+   "帮我转接"
+  ],
+  [
+   "in a bit of a hole",
+   "陷入困境"
+  ],
+  [
+   "I have a slight fever.",
+   "我有点低烧。"
+  ]
+ ],
+ "qa_flags": [
+  "dated-modernized",
+  "woven-528"
+ ],
+ "src528": [
+  212,
+  97,
+  286
+ ]
+}

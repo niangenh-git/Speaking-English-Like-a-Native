@@ -1,0 +1,155 @@
+{
+ "id": "L3-A17.1-1",
+ "level": 3,
+ "topic": "A17",
+ "subtopic": "A17.1",
+ "format": "discuss",
+ "title": "Arsenic Strips in Village Wells",
+ "zh": "乡村水井的砷检测试纸",
+ "names": [
+  "Dr. Okafor",
+  "Chair Lindqvist",
+  "Dr. Tanaka",
+  "Prof. Silva"
+ ],
+ "about": "Dr. Okafor presents a low-cost water-testing study at an international environmental symposium, then answers an indirect question and an idiom-heavy question from the floor.",
+ "tip": "Practice the three signposts aloud: 'First... Second... Third...'. Then rehearse the repair phrase 'Let me check that I understand your question' so you can decode polite, indirect questions calmly.",
+ "lines": [
+  [
+   1,
+   "Good morning, everyone. Our next speaker is Dr. Ngozi Okafor, who will present a low-cost method for monitoring arsenic in village wells. Dr. Okafor, please.",
+   "大家早上好。下一位报告人是恩戈齐·奥卡福博士，她将介绍一种监测乡村水井砷含量的低成本方法。奥卡福博士，请。"
+  ],
+  [
+   0,
+   "Thank you, and good morning. I will speak for twelve minutes, and I have organized my talk in three parts. First, the problem. Second, our method. Third, our results and what they mean for policy.",
+   "谢谢，大家早上好。我将讲十二分钟，报告分为三个部分：第一，问题；第二，我们的方法；第三，研究结果及其对政策的意义。"
+  ],
+  [
+   0,
+   "Let me begin with the problem. In many rural regions, drinking water comes from shallow wells, and testing each well in a laboratory is both expensive and slow. As a result, most wells are never tested at all. As W. H. Auden wrote, thousands have lived without love, not one without water.",
+   "先说问题。在许多农村地区，饮用水来自浅井，而把每口井都送到实验室检测既昂贵又缓慢。结果是，大多数水井从未被检测过。正如诗人奥登所写：没有爱，千万人活过；没有水，无人能活。"
+  ],
+  [
+   0,
+   "Now, turning to my second part, the method. We trained local volunteers to use a simple test strip, and we compared four hundred strip readings with laboratory measurements. To summarize the method in one sentence: volunteers collect, strips estimate, and laboratories confirm only the doubtful cases.",
+   "现在进入第二部分，方法。我们培训当地志愿者使用简易试纸，并把四百份试纸读数与实验室测量结果作比较。一句话概括：志愿者采样，试纸估测，实验室只确认存疑的样本。"
+  ],
+  [
+   0,
+   "That brings me to the results. The strips correctly identified ninety-one percent of the unsafe wells. However, they also marked some safe wells as unsafe, and I will return to this limitation in a moment.",
+   "接下来是结果。试纸正确识别出了百分之九十一的不安全水井。不过，它们也把一些安全的井误判为不安全，这一局限我稍后会再谈。"
+  ],
+  [
+   0,
+   "In conclusion, I would like to make two points. Strip testing cannot replace laboratories, but it can help us decide where to test first. Thank you. I would be glad to take your questions.",
+   "最后，我想强调两点。试纸检测不能取代实验室，但可以帮助我们决定优先检测哪里。谢谢大家，我很乐意回答各位的问题。"
+  ],
+  [
+   1,
+   "Thank you, Dr. Okafor. We have time for two or three questions. Please state your name and affiliation before you ask.",
+   "谢谢奥卡福博士。我们还有时间回答两三个问题。提问前请先报上姓名和单位。"
+  ],
+  [
+   2,
+   "Thank you for the clear talk. I am Hiroshi Tanaka, from Kyoto. I was wondering, perhaps, whether the figure of ninety-one percent might be, shall we say, a little optimistic, considering the volunteers' training?",
+   "谢谢您清晰的报告。我是来自京都的田中浩。我在想，也许，考虑到志愿者所受的培训，这个百分之九十一的数字是不是，怎么说呢，有点乐观？"
+  ],
+  [
+   0,
+   "Let me check that I understand your question. You are asking whether the volunteers' training may have inflated the accuracy rate. Is that correct?",
+   "让我确认一下我是否理解了您的问题。您是问志愿者的培训是否可能抬高了准确率，对吗？"
+  ],
+  [
+   2,
+   "Yes, that is what I meant. Thank you.",
+   "对，我就是这个意思，谢谢。"
+  ],
+  [
+   0,
+   "That is a fair concern. I have two answers. First, the volunteers did not know the laboratory results when they read the strips. Second, we repeated the test in a second district with new volunteers, and the accuracy was eighty-eight percent, which is similar.",
+   "这是个合理的担忧。我有两点回答。第一，志愿者读试纸时并不知道实验室的结果。第二，我们在另一个地区用新的志愿者重复了测试，准确率是百分之八十八，相近。"
+  ],
+  [
+   3,
+   "Thank you. Gabriela Silva, from São Paulo. I have two questions. First, what was the cost per well? And second, did the results actually move the needle for the communities?",
+   "谢谢。我是来自圣保罗的加布里埃拉·席尔瓦。我有两个问题。第一，每口井的成本是多少？第二，这些结果真的对社区产生了推动作用吗？"
+  ],
+  [
+   0,
+   "Thank you. Could you rephrase the second question? I am not sure I understood the expression 'move the needle'.",
+   "谢谢。能请您换种方式问第二个问题吗？我不太确定自己理解了“move the needle”这个说法。"
+  ],
+  [
+   3,
+   "Of course, sorry. I mean: did the communities change their decisions, for example by closing unsafe wells, after they received the results?",
+   "当然，抱歉。我的意思是：社区在拿到结果之后，有没有改变决定，比如关闭不安全的水井？"
+  ],
+  [
+   0,
+   "Thank you, that is clear. I will take your questions in order. The cost was about two dollars per well, including the strip and volunteer travel. And yes: in eleven of the fourteen villages, the committees closed or treated the unsafe wells within three months.",
+   "谢谢，现在清楚了。我按顺序回答。成本约为每口井两美元，包括试纸和志愿者的交通费。而且，在十四个村庄中，有十一个村的委员会在三个月内关闭或处理了不安全的水井。"
+  ],
+  [
+   1,
+   "Thank you both. Please join me in thanking Dr. Okafor once more.",
+   "谢谢二位。请大家再次向奥卡福博士致谢。"
+  ]
+ ],
+ "pts": [
+  [
+   "move the needle",
+   "产生明显效果;带来实质改变",
+   ""
+  ],
+  [
+   "shall we say",
+   "可以说;姑且这么说(委婉语)",
+   ""
+  ],
+  [
+   "Thousands have lived without love, not one without water.",
+   "没有爱,千万人活过;没有水,无人能活",
+   "W. H. Auden"
+  ]
+ ],
+ "source": {
+  "no": null,
+  "file": "Claude AI original",
+  "author": "Claude AI",
+  "keywords": [
+   "signposting",
+   "clarification",
+   "Q&A",
+   "conference talk"
+  ]
+ },
+ "zh_status": "approved",
+ "keys": [
+  [
+   "move the needle",
+   "产生明显效果;带来实质改变",
+   ""
+  ],
+  [
+   "shall we say",
+   "可以说;姑且这么说(委婉语)",
+   ""
+  ],
+  [
+   "That brings me to...",
+   "这就谈到了……(承上启下)",
+   ""
+  ],
+  [
+   "a fair concern",
+   "合理的担忧",
+   ""
+  ],
+  [
+   "Thousands have lived without love, not one without water.",
+   "没有爱,千万人活过;没有水,无人能活",
+   "W. H. Auden"
+  ]
+ ]
+}

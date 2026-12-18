@@ -1,0 +1,115 @@
+{
+ "id": "L3-A9.2-1",
+ "level": 3,
+ "topic": "A09",
+ "subtopic": "A9.2",
+ "format": "speech",
+ "title": "Public-Key Encryption, Three Ways",
+ "zh": "三种听众讲公钥加密",
+ "names": [
+  "Nadia Haddad"
+ ],
+ "about": "A security engineer demonstrates how to explain public-key encryption in 90 seconds each to a high-school student, a fellow engineer, and a company CEO.",
+ "tip": "Time yourself: about 90 seconds per audience. Change three things at each step: the comparison you use, the vocabulary, and the kind of number you mention.",
+ "lines": [
+  [
+   0,
+   "Let me explain one idea, public-key encryption, three times to three different audiences. Watch how the words change while the truth stays the same. Whatever is well conceived is clearly said, as Boileau put it. First, a high schooler. Imagine a mailbox with a slot on top. Anyone can drop a letter in, but only you have the key to open the door at the bottom. You can even print copies of the slot and hand out a copy to the whole world.",
+   "我把同一个概念，公钥加密，向三类不同的听众讲三遍。请注意，词语会变，而事实保持不变。正如布瓦洛所说，想得清楚，说得明白。首先对象是高中生。想象一个顶部有投信口的邮箱。任何人都可以把信投进去，但只有你有钥匙打开底部的门。你甚至可以把投信口复制出来，给全世界每个人发一份。"
+  ],
+  [
+   0,
+   "So your friends use the slot, which is your public key, to lock a message, and only your private key can unlock it. Even if a stranger watches the letter travel, all they see is gibberish. Why does this matter? Every time you buy sneakers online, your phone and the store use this trick to keep your card number secret. As the old saying goes, loose lips sink ships.",
+   "所以你的朋友用投信口，也就是你的公钥，把消息锁起来，只有你的私钥能打开。即使陌生人看着信件传递，他们看到的也只是一堆乱码。这为什么重要？每次你在网上买运动鞋，手机和商店都用这个技巧保护你的银行卡号不被泄露。俗话说，祸从口出，言多必失。"
+  ],
+  [
+   0,
+   "Now, a fellow engineer. Public-key cryptography relies on a trapdoor function: easy to compute in one direction, computationally infeasible to reverse without a secret. With RSA, that's the factoring of a large semiprime. In practice we rarely encrypt bulk data this way. We use the asymmetric step to agree on a session key, then switch to a symmetric cipher like AES for speed. Elliptic-curve variants give equivalent security with much shorter keys.",
+   "接下来是同行工程师。公钥密码学依赖于陷门函数：一个方向很容易计算，没有秘密信息则在计算上无法反推。以RSA为例，就是对一个大的半素数做因式分解。实际上我们很少用这种方式加密大量数据。我们用非对称步骤来协商会话密钥，然后切换到AES这样的对称密码以提高速度。椭圆曲线的变体用短得多的密钥提供同等的安全性。"
+  ],
+  [
+   0,
+   "The caveat is that Shor's algorithm would break both RSA and elliptic curves on a large quantum computer, which is why migration to post-quantum schemes is already underway. Finally, a CEO. Here's the headline: the mechanism that protects our customers' payments and our internal data rests on mathematics that will eventually weaken. That's a planned risk, not a surprise.",
+   "需要注意的是，Shor算法在大型量子计算机上可以破解RSA和椭圆曲线，这就是为什么向后量子方案的迁移已经在进行。最后是首席执行官。重点是这样的：保护我们客户付款和内部数据的机制，所依赖的数学在将来终会减弱。这是一个可预见的风险，而不是意外。"
+  ],
+  [
+   0,
+   "What does it mean for the business? Customer trust and regulatory compliance. A breach of encrypted customer data typically costs millions, and in some markets, using outdated encryption can itself trigger penalties. My recommendation is a three-year migration plan, with a budget of roughly two million dollars, completed in stages so that no customer-facing system is disrupted. I'd like a decision this quarter.",
+   "这对业务意味着什么？客户信任和监管合规。加密客户数据的泄露通常要花数百万美元，而且在某些市场，使用过时的加密本身就可能招致处罚。我的建议是制定一个三年迁移计划，预算大约两百万美元，分阶段完成，不影响任何面向客户的系统。我希望本季度能做出决定。"
+  ],
+  [
+   0,
+   "Notice what I did. For the student, a picture. For the engineer, precision and trade-offs. For the CEO, risk, cost and a decision. Different strokes for different folks. Same idea, three registers. That's the skill.",
+   "请注意我做了什么。对学生用图像，对工程师用精确性和取舍，对首席执行官用风险、成本和决策。各有所好，因人而异。同一个概念，三种语体。这就是要练的本领。"
+  ]
+ ],
+ "pts": [
+  [
+   "gibberish",
+   "乱码般的胡话，无法理解的内容",
+   ""
+  ],
+  [
+   "The caveat is that...",
+   "需要注意的是……（附带的保留条件）",
+   ""
+  ],
+  [
+   "Loose lips sink ships.",
+   "祸从口出，言多必失",
+   ""
+  ],
+  [
+   "Whatever is well conceived is clearly said.",
+   "想得清楚，说得明白",
+   "Nicolas Boileau"
+  ]
+ ],
+ "source": {
+  "no": null,
+  "file": "Claude AI original",
+  "author": "Claude AI",
+  "keywords": [
+   "register",
+   "encryption",
+   "audience",
+   "metaphor",
+   "ROI"
+  ]
+ },
+ "zh_status": "approved",
+ "keys": [
+  [
+   "gibberish",
+   "乱码般的胡话，无法理解的内容",
+   ""
+  ],
+  [
+   "hand out",
+   "分发",
+   ""
+  ],
+  [
+   "The caveat is that...",
+   "需要注意的是……（附带的保留条件）",
+   ""
+  ],
+  [
+   "Loose lips sink ships.",
+   "祸从口出，言多必失",
+   ""
+  ],
+  [
+   "Different strokes for different folks.",
+   "各有所好，因人而异",
+   ""
+  ],
+  [
+   "Whatever is well conceived is clearly said.",
+   "想得清楚，说得明白",
+   "Nicolas Boileau"
+  ]
+ ],
+ "voice": "f",
+ "para": true
+}

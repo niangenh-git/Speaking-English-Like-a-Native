@@ -1,0 +1,169 @@
+{
+ "id": "n081",
+ "level": 1,
+ "topic": "T05",
+ "subtopic": "5.1",
+ "format": "conv",
+ "title": "Looking for Rooms",
+ "zh": "找房间",
+ "names": [
+  "Visitor",
+  "Landlady"
+ ],
+ "about": "A man is looking for a room to rent. The landlady shows him around and they talk about the rent and who will be living there.",
+ "tip": "Play once with English hidden. Then role-play in pairs and swap roles.",
+ "lines": [
+  [
+   0,
+   "I saw the \"Two Rooms for Rent\" sign outside. Hope I've come to the right place.",
+   "我看到外面的“两间房出租”告示。希望我没找错地方。"
+  ],
+  [
+   1,
+   "Yes, you are. We do have two rooms for rent. Would you come in, please? . . . Here we are. You can use this one as bedroom, the other as sitting room. Or the other way round. It's up to you, anyway. You’re an office worker, aren’t you?",
+   "是的，您来对了。我们确实有两间房出租。请进。……到了。这间可以当卧室，另一间当起居室，或者反过来也行。这都由您决定。您是上班族，对吧？"
+  ],
+  [
+   0,
+   "You are right. How much do they rent for, altogether?",
+   "您说得对。这两间一共租金多少？"
+  ],
+  [
+   1,
+   "No hurry. Let's talk about it later. Are you married?",
+   "不急。我们待会儿再谈。你结婚了吗？"
+  ],
+  [
+   0,
+   "Yes.",
+   "结婚了。"
+  ],
+  [
+   1,
+   "How many children do you have?",
+   "你有几个孩子？"
+  ],
+  [
+   0,
+   "Not a single one.",
+   "一个也没有。"
+  ],
+  [
+   1,
+   "Well, I would like someone like you to be our tenant. The moment I saw you I knew you were a decent young man.",
+   "嗯，我很想让像您这样的人当我们的房客。我一见您就知道您是个正派的年轻人。"
+  ],
+  [
+   0,
+   "Uh, did you? ... This room here looks north, with a view of the harbor. Not bad. But I'm afraid it's not big enough to be a sitting room. You know, my wife and I would rather have a better and more comfortable place to \"stand\" and \"sit\" ...",
+   "呃，是吗？……这间房朝北，能看到海港。不错。不过恐怕不够大，当不了起居室。您知道，我太太和我更想要一个更好、更舒适的地方来“站”和“坐”……"
+  ],
+  [
+   1,
+   "Why, if you know how to make use of it, there’s plenty of room here for you two.",
+   "哎呀，如果您会利用的话，这儿足够你们两位用了。"
+  ],
+  [
+   0,
+   "Perhaps you are right. The rent----please?",
+   "也许您说得对。租金——请问多少？"
+  ],
+  [
+   1,
+   "Twelve hundred dollars a month. How about it?",
+   "每月一千二百美元。怎么样？"
+  ],
+  [
+   0,
+   "You've got to come down a bit.",
+   "你得再便宜一点。"
+  ],
+  [
+   1,
+   "I can't. Nowadays the cost of living is high ... All right, make it eleven fifty. That's the rock-bottom price. You can move in any time. You haven't got any heavy furniture to move, have you?",
+   "不行。如今生活费用很高……好吧，一千一百五十。这是最低价了。您随时可以搬进来。您没有什么笨重的家具要搬吧？"
+  ],
+  [
+   0,
+   "No. Except a heavy piano.",
+   "没有。除了一架很重的钢琴。"
+  ],
+  [
+   1,
+   "What? You have a piano!",
+   "什么？您有钢琴！"
+  ],
+  [
+   0,
+   "You see, my wife is a pianist while I am an amateur singer myself.",
+   "您看，我妻子是钢琴家，而我自己是业余歌手。"
+  ],
+  [
+   1,
+   "I see what you mean now--Your wife “sits” and plays the piano while you “stand” and sing. Well, in that case, I’m afraid I can’t let you have these two rooms. I'm sorry, but my mind is made up. We like to keep this house quiet…You see, I just can’t stand noise of any kind.",
+   "我现在明白你的意思了——你太太“坐”着弹钢琴，而你“站”着唱歌。唉，既然这样，恐怕我不能把这两间房租给你们。很抱歉，我心意已决。我们想让这房子保持安静……你知道，我实在受不了任何噪音。"
+  ]
+ ],
+ "pts": [
+  [
+   "No hurry.",
+   "不着急。"
+  ],
+  [
+   "You've got to come down a bit.",
+   "你得降点价。"
+  ],
+  [
+   "Hope I've come to the right place",
+   "希望我没找错地方"
+  ]
+ ],
+ "source": {
+  "no": 81,
+  "file": "syz18.doc",
+  "author": "（未注明）",
+  "keywords": [
+   "oral English",
+   "dialogue",
+   "housing",
+   "room",
+   "rent",
+   "tenant"
+  ]
+ },
+ "zh_status": "approved",
+ "keys": [
+  [
+   "Hope I've come to the right place",
+   "希望我没找错地方"
+  ],
+  [
+   "Or the other way round.",
+   "或者反过来。"
+  ],
+  [
+   "No hurry.",
+   "不着急。"
+  ],
+  [
+   "a decent young man",
+   "一个正派的年轻人"
+  ],
+  [
+   "You've got to come down a bit.",
+   "你得降点价。"
+  ],
+  [
+   "I see what you mean",
+   "我明白你的意思"
+  ]
+ ],
+ "qa_flags": [
+  "dated-modernized",
+  "woven-528"
+ ],
+ "src528": [
+  1,
+  416
+ ]
+}

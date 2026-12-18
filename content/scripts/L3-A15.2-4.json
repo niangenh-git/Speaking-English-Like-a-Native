@@ -1,0 +1,139 @@
+{
+ "id": "L3-A15.2-4",
+ "level": 3,
+ "topic": "A15",
+ "subtopic": "A15.2",
+ "format": "discuss",
+ "title": "Explaining the Decline of Local News",
+ "zh": "本地新闻衰落的三种解释",
+ "names": [
+  "Marcus Bell",
+  "Dr. Santoro"
+ ],
+ "about": "In a media studies seminar, Marcus Bell compares three scholarly explanations for the decline of local newspapers. Dr. Santoro runs the clock and asks him to commit to a position.",
+ "tip": "This lesson shows how to compare explanations by their evidence, not just their conclusions. Practice the sentence 'Each of these accounts predicts something different.'",
+ "lines": [
+  [
+   1,
+   "Marcus, four minutes. Three explanations for the decline of local news. And please, commit to a view at the end.",
+   "Marcus，四分钟。关于本地新闻衰落的三种解释。最后请明确表态。"
+  ],
+  [
+   0,
+   "Will do. Over the last two decades, thousands of local newspapers have closed or shrunk, and scholars have offered three main explanations: economic, technological, and political.",
+   "没问题。过去二十年来，成千上万的本地报纸停刊或缩减，学者们提出了三种主要解释：经济的、技术的和政治的。"
+  ],
+  [
+   0,
+   "The economic account says the business model collapsed when classified advertising moved online. Its evidence is financial: revenue records from publishers, showing that ad income fell much faster than readership. The method is archival and quantitative, and it's persuasive about timing.",
+   "经济解释认为，当分类广告转移到网上后，商业模式崩溃了。它的证据是财务方面的：出版商的收入记录显示，广告收入的下降远快于读者数量的下降。其方法是档案式的定量研究，对时间节点很有说服力。"
+  ],
+  [
+   0,
+   "The technological account tends to put the blame on changed habits. People now get news through feeds and search, so they stopped paying for bundled local coverage. This school relies on audience surveys and web traffic data, which show behavior well but say little about why people chose it.",
+   "技术解释往往把原因归咎于习惯的改变。人们现在通过信息流和搜索获取新闻，所以不再为打包的本地报道付费。这一派依靠受众调查和网络流量数据，这些数据能很好地呈现行为，却很少说明人们为什么这样选择。"
+  ],
+  [
+   0,
+   "The political account is the most interesting to me. It argues that corporate consolidation, particularly purchases by investment firms, stripped newsrooms for short-term profit. Its method is case comparison: paired towns with similar demographics but different owners.",
+   "政治解释在我看来最有意思。它认为企业整合，尤其是投资公司的收购，为了短期利润掏空了新闻编辑部。其方法是案例比较：选取人口特征相似但所有者不同的配对城镇。"
+  ],
+  [
+   0,
+   "Here's the key point. Each of these accounts predicts something different. If the economic account is right, independent papers should have collapsed just as fast. If the political account is right, they should fare better. And the evidence on independents is mixed.",
+   "关键在于，每种解释的预测各不相同。如果经济解释正确，独立报纸应该同样迅速地衰落。如果政治解释正确，它们的境况应该更好。而关于独立报纸的证据是好坏参半的。"
+  ],
+  [
+   0,
+   "I'd resist choosing a single cause. It seems more defensible to say the economic shock created the vulnerability, and ownership decisions determined which papers survived it.",
+   "我不愿意只选一个原因。更站得住脚的说法是，经济冲击造成了脆弱性，而所有权决策决定了哪些报纸能够挺过去。"
+  ],
+  [
+   0,
+   "My lens, then, is institutional. I look at how organizations respond to shocks, rather than at the shocks alone, and that makes ownership and governance the most useful variables for anyone hoping to rebuild local reporting.",
+   "因此我的视角是制度性的。我关注组织如何应对冲击，而不只是冲击本身，这使所有权与治理成为想重建本地报道的人最有用的变量。"
+  ],
+  [
+   0,
+   "So my bottom line: the economy helped open the door to decline, but decisions made inside the companies decided how many papers walked through it.",
+   "所以我的底线是：经济帮着打开了通向衰落的那扇门，但公司内部的决策决定了有多少报纸走了进去。"
+  ],
+  [
+   0,
+   "I'd add that the scholarship has a geographic blind spot. Nearly all of it studies the United States, where newspapers were privately owned. In countries with public funding for local media, the story looks quite different, which is an argument for the political account.",
+   "我还要补充，这方面的学术研究有地域盲区。几乎全部研究的是美国，那里的报纸是私人所有。在对本地媒体有公共资助的国家，情形大不相同，这支持了政治解释。"
+  ],
+  [
+   0,
+   "And there's a consequence we rarely measure: when a paper closes, who watches the town council? A few studies link closures to higher borrowing costs for local governments, but the evidence is thin.",
+   "还有一个我们很少测量的后果：报纸关门后，谁来监督镇议会？有几项研究把停刊与地方政府更高的借款成本联系起来，但证据还不够充分。"
+  ],
+  [
+   1,
+   "You committed. I'll take it. Thank you, Marcus.",
+   "你表态了。我接受。谢谢你，Marcus。"
+  ]
+ ],
+ "pts": [
+  [
+   "put the blame on",
+   "把责任归咎于",
+   ""
+  ],
+  [
+   "Were it left to me to decide whether we should have a government without newspapers, or newspapers without a government, I should not hesitate a moment to prefer the latter.",
+   "若要我在有政府而无报纸与有报纸而无政府之间选择,我会毫不犹豫选择后者。",
+   "Thomas Jefferson"
+  ],
+  [
+   "Quis custodiet ipsos custodes? (Who will guard the guards themselves?)",
+   "谁来监督监督者?",
+   "Juvenal"
+  ]
+ ],
+ "source": {
+  "no": null,
+  "file": "Claude AI original",
+  "author": "Claude AI",
+  "keywords": [
+   "synthesis",
+   "media",
+   "competing explanations",
+   "position"
+  ]
+ },
+ "zh_status": "approved",
+ "keys": [
+  [
+   "put the blame on",
+   "把责任归咎于",
+   ""
+  ],
+  [
+   "open the door to",
+   "为……打开方便之门,使……成为可能",
+   ""
+  ],
+  [
+   "fare better",
+   "境况更好",
+   ""
+  ],
+  [
+   "the writing is on the wall",
+   "大势已定;不祥之兆已现",
+   ""
+  ],
+  [
+   "Were it left to me to decide whether we should have a government without newspapers, or newspapers without a government, I should not hesitate a moment to prefer the latter.",
+   "若要我在有政府而无报纸与有报纸而无政府之间选择,我会毫不犹豫选择后者。",
+   "Thomas Jefferson"
+  ],
+  [
+   "Quis custodiet ipsos custodes? (Who will guard the guards themselves?)",
+   "谁来监督监督者?",
+   "Juvenal"
+  ]
+ ],
+ "voice": "m"
+}

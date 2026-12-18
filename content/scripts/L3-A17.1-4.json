@@ -1,0 +1,160 @@
+{
+ "id": "L3-A17.1-4",
+ "level": 3,
+ "topic": "A17",
+ "subtopic": "A17.1",
+ "format": "discuss",
+ "title": "Teaching Through Short Videos",
+ "zh": "用短视频教学的研究",
+ "names": [
+  "Dr. Ramirez",
+  "Chair Novak",
+  "Dr. Hoffmann",
+  "Dr. Park"
+ ],
+ "about": "Dr. Ramirez reports a classroom study on short instructional videos at an international education conference and responds to questions from two attendees with different communication styles.",
+ "tip": "Listen for how the speaker avoids sports and business idioms and uses neutral verbs instead. Practice asking a speaker to repeat a number: 'Could you repeat the figure on slide six?'",
+ "lines": [
+  [
+   1,
+   "Our next presentation comes from Dr. Elena Ramirez, who will talk about short videos in secondary school classrooms. Dr. Ramirez, please begin.",
+   "下一场报告由埃琳娜·拉米雷斯博士带来，她将讲中学课堂中的短视频。拉米雷斯博士，请开始。"
+  ],
+  [
+   0,
+   "Thank you. I will follow a simple structure. I will state the research question, describe the study, report what we found, and end with limits and next steps. The whole talk takes about ten minutes.",
+   "谢谢。我会采用简单的结构：陈述研究问题，描述研究设计，报告发现，最后说明局限和下一步。整个报告大约十分钟。"
+  ],
+  [
+   0,
+   "The research question is this: do short videos help students learn mathematics better than a traditional lesson of the same length? Many schools already use them, on the idea that a picture is worth a thousand words, but there is little careful evidence.",
+   "研究问题是：对于同样长度的内容，短视频是否比传统授课更能帮助学生学好数学？许多学校已经在用短视频了，理由是一图胜千言，但严谨的证据却很少。"
+  ],
+  [
+   0,
+   "Now the study. We worked with forty classrooms in two cities. Twenty classes used videos of four minutes each, and twenty received the usual lesson. We measured results with the same test, before and after six weeks.",
+   "现在说研究。我们与两个城市的四十个班级合作，其中二十个班使用每段四分钟的视频，另外二十个班接受常规授课。六周前后，我们用同一份测试来衡量结果。"
+  ],
+  [
+   0,
+   "Our main finding is modest. Students who used videos improved by about four points more, on a scale of one hundred. For students who began with low scores, the improvement was nine points. This second number surprised us.",
+   "我们的主要发现并不夸张。使用视频的学生，在百分制上多进步了约四分。起点分数低的学生，进步达九分。这第二个数字让我们感到意外。"
+  ],
+  [
+   0,
+   "There are two limitations. First, teachers chose to take part, so they may be unusually motivated. Second, six weeks is short, and the jury is still out on long-term effects. Therefore, we recommend caution. Thank you very much. I am ready for your questions.",
+   "有两点局限。第一，教师是自愿参加的，因此他们的积极性可能格外高。第二，六周时间较短，长期效果尚无定论。因此，我们建议保持谨慎。非常感谢，我准备好回答问题了。"
+  ],
+  [
+   1,
+   "Thank you. Who would like to start?",
+   "谢谢。谁想先来？"
+  ],
+  [
+   2,
+   "Yes. Jonas Hoffmann, Hamburg. Very interesting. Perhaps I could say that the effect size, it is not so large. One could ask if the effort is justified.",
+   "好的。我是汉堡的约纳斯·霍夫曼。很有意思。我也许可以说，效应量不算很大。人们可能会问，这样的投入是否值得。"
+  ],
+  [
+   0,
+   "Thank you. I want to be sure I understand. You are asking whether a four-point gain is large enough to justify the cost of producing videos?",
+   "谢谢。我想确认一下理解对不对。您是在问，四分的提高是否足以抵消制作视频的成本？"
+  ],
+  [
+   2,
+   "Yes. That is my question.",
+   "是的，这就是我的问题。"
+  ],
+  [
+   0,
+   "A good question. Production costs us about one hundred dollars per video, but each video is reused many times. For low-scoring students, a nine-point gain is educationally meaningful. So the answer depends on which students we want to help.",
+   "好问题。每段视频的制作成本约一百美元，但每段视频可以重复使用很多次。对于低分学生，九分的提高在教育上是有意义的。所以答案取决于我们想帮助哪些学生。"
+  ],
+  [
+   3,
+   "Hello, Soo-jin Park, Seoul. Sorry, I could not catch a number, the one for the low-scoring group. Could you repeat the figure?",
+   "您好，我是首尔的朴秀珍。抱歉，有个数字我没听清，就是低分组的那个。您能重复一下吗？"
+  ],
+  [
+   0,
+   "Certainly. Nine points. That is n-i-n-e. And the sample size in that group was three hundred and twelve students.",
+   "当然。九分。是 n-i-n-e。该组的样本量是三百一十二名学生。"
+  ],
+  [
+   3,
+   "Thank you. My second question: will you test other subjects?",
+   "谢谢。我的第二个问题：你们会测试其他学科吗？"
+  ],
+  [
+   0,
+   "Yes. Next year we plan to include science and reading, and we will extend the study from six weeks to one full semester.",
+   "会的。明年我们计划加入科学和阅读，并把研究周期从六周延长到整整一个学期。"
+  ],
+  [
+   1,
+   "Thank you, everyone. Let us move to the break.",
+   "谢谢大家。我们进入茶歇。"
+  ]
+ ],
+ "pts": [
+  [
+   "effect size",
+   "效应量(统计)",
+   ""
+  ],
+  [
+   "justify the cost",
+   "证明成本合理",
+   ""
+  ],
+  [
+   "A picture is worth a thousand words.",
+   "一图胜千言",
+   ""
+  ]
+ ],
+ "source": {
+  "no": null,
+  "file": "Claude AI original",
+  "author": "Claude AI",
+  "keywords": [
+   "education research",
+   "effect size",
+   "limitations",
+   "Q&A"
+  ]
+ },
+ "zh_status": "approved",
+ "keys": [
+  [
+   "effect size",
+   "效应量(统计)",
+   ""
+  ],
+  [
+   "catch (a number)",
+   "听清;听懂",
+   ""
+  ],
+  [
+   "the answer depends on",
+   "答案取决于……",
+   ""
+  ],
+  [
+   "justify the cost",
+   "证明成本合理",
+   ""
+  ],
+  [
+   "The jury is still out.",
+   "尚无定论",
+   ""
+  ],
+  [
+   "A picture is worth a thousand words.",
+   "一图胜千言",
+   ""
+  ]
+ ]
+}

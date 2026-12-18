@@ -1,0 +1,141 @@
+{
+ "id": "n060",
+ "level": 1,
+ "topic": "T04",
+ "subtopic": "4.2",
+ "format": "conv",
+ "title": "At a Vegetarian Lunch",
+ "zh": "素食午餐",
+ "names": [
+  "A",
+  "B"
+ ],
+ "about": "A is treating B with a vegetarian lunch. A sounds quite enthusiastic about the food, but B apparently can’t feel comfortable eating the food but she tries to be polite. B has to leave with an excuse in the end.",
+ "tip": "Play once with English hidden. Then role-play in pairs and swap roles.",
+ "lines": [
+  [
+   0,
+   "Hello, nice to see you. You’re just in time for a vegetarian lunch.",
+   "你好，见到你真高兴。你来得正好，赶上素食午餐。"
+  ],
+  [
+   1,
+   "Oh, how nice! I've never had one before.",
+   "哦，太好了！我从来没吃过素食午餐。"
+  ],
+  [
+   0,
+   "Ah, that’s splendid. It’ll be an experience. Have some cold cabbage soup.",
+   "啊，太棒了。这将是一次体验。来点冷白菜汤吧。"
+  ],
+  [
+   1,
+   "Hmm. Well just a little, please. It really looks most interesting.",
+   "嗯。那就来一点点吧。看起来真的很有意思。"
+  ],
+  [
+   0,
+   "Yes, doesn’t it? Try some elm fungusburger, very good with nettle sauce. Don’t you like the soup?",
+   "是啊，不是吗？尝尝榆树菌汉堡，配荨麻酱特别好吃。你不喜欢这汤吗？"
+  ],
+  [
+   1,
+   "Well, that's not my cup of tea, really, but very nice, all the same. Just one fungusburger, please, and a spot of sauce.",
+   "嗯，这真不是我喜欢的类型，不过还是很好吃。请只给我一个菌菇汉堡，再来一点酱。"
+  ],
+  [
+   0,
+   "My husband was up at six this morning, you know, collecting these. They seem to grow best in cemeteries.",
+   "我丈夫今天早上六点就起床了，你知道，去采这些东西。它们好像在墓地里长得最好。"
+  ],
+  [
+   1,
+   "Oh, really? Are you pulling my leg? I think I've had enough fungusburger for the time being. May I have some water?",
+   "哦，真的吗？你在开我玩笑吗？我想菌菇汉堡暂时吃够了。能给我点水吗？"
+  ],
+  [
+   0,
+   "Why not try some fermented parsnip wine instead?",
+   "为什么不试试发酵的欧防风酒呢？"
+  ],
+  [
+   1,
+   "Oh, fine. Hmm. It looks a little strange. Is it meant to be like that?",
+   "哦，好。嗯。它看起来有点怪。本来就是这样的吗？"
+  ],
+  [
+   0,
+   "Oh, yes. We keep it in the cowshed. The cows love it.",
+   "哦，是的。我们把它放在牛棚里。牛特别喜欢。"
+  ],
+  [
+   1,
+   "Oh, do they? It's incredible. Well, I don't think I've ever had anything quite like this before. Er, excuse me for a moment.",
+   "哦，是吗？真难以置信。嗯，我想我从没吃过这样的东西。呃，失陪一会儿。"
+  ]
+ ],
+ "pts": [
+  [
+   "That's not my cup of tea.",
+   "那不是我喜欢的类型。"
+  ],
+  [
+   "a spot of",
+   "一点点"
+  ],
+  [
+   "for the time being",
+   "暂时；眼下"
+  ],
+  [
+   "Are you pulling my leg?",
+   "你在开我玩笑吗？"
+  ]
+ ],
+ "source": {
+  "no": 60,
+  "file": "vegetari.doc",
+  "author": "严诚忠、朱妙南 编",
+  "keywords": [
+   "eating",
+   "dialogue",
+   "vegetarian lunch"
+  ]
+ },
+ "zh_status": "approved",
+ "keys": [
+  [
+   "That's not my cup of tea.",
+   "那不是我喜欢的类型。"
+  ],
+  [
+   "a spot of",
+   "一点点"
+  ],
+  [
+   "for the time being",
+   "暂时；眼下"
+  ],
+  [
+   "Are you pulling my leg?",
+   "你在开我玩笑吗？"
+  ],
+  [
+   "It's incredible.",
+   "难以置信。"
+  ],
+  [
+   "Excuse me for a moment.",
+   "失陪一会儿。"
+  ]
+ ],
+ "src528": [
+  238,
+  64,
+  110,
+  103
+ ],
+ "qa_flags": [
+  "woven-528"
+ ]
+}

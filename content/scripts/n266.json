@@ -1,0 +1,127 @@
+{
+ "id": "n266",
+ "level": 3,
+ "topic": "A03",
+ "subtopic": "A3.1",
+ "format": "discuss",
+ "title": "During the Seminar",
+ "zh": "研讨会期间",
+ "names": [
+  "Susan",
+  "Pedro",
+  "Zhou"
+ ],
+ "about": "Susan is giving a seminar. Pedro and Zhou are fellow students. They are discussing various kinds of energy sources. Susan believes that nuclear energy is the safest, and most economical and environmentally clean. However, Zhou and Pedro think that nuclear power is unsafe.",
+ "tip": "Play once with English hidden. Then role-play in pairs and swap roles.",
+ "lines": [
+  [
+   0,
+   "Having considered the pros and cons of various alternative energy sources, I conclude that nuclear energy is the safest, most economical and environmentally clean.",
+   "在考虑了各种替代能源的利弊之后，我得出结论：核能是最安全、最经济、也最环保的。"
+  ],
+  [
+   1,
+   "I’d like to say something here. I don’t agree at all. Nuclear energy has been shown to be extremely dangerous. Consider Three Mile Island and the accident at Chernobyl.",
+   "我想在这里说一句。我完全不同意。事实已经证明核能极其危险。想想三里岛和切尔诺贝利的事故。"
+  ],
+  [
+   0,
+   "Three Mile Island and Chernobyl were both flukes. Lightning never strikes twice in the same place. In any case there is no reason to believe that kind of thing would happen again.",
+   "三里岛和切尔诺贝利都是偶然的意外。闪电不会两次击中同一个地方。无论如何，没有理由认为那种事会再次发生。"
+  ],
+  [
+   2,
+   "In fact, there is every reason to expect accidents with nuclear energy plants. Accidents occur in all fields; why not in nuclear energy production? The point is how to protect against accidents.",
+   "事实上，完全有理由预料核电站会发生事故。事故在所有领域都会发生；为什么核能生产就不会？关键是如何防范事故。"
+  ],
+  [
+   0,
+   "Let me put that another way. People tend to get overly emotional about nuclear energy. I simply mean to say: why be any more concerned about these accidents than about others? The safeguards are perfectly adequate.",
+   "让我换个说法。人们对核能往往过于情绪化。我只是想说：为什么要比对其他事故更担心这些事故？安全措施是完全足够的。"
+  ],
+  [
+   2,
+   "I question whether the safeguards are adequate. If even one person is exposed to high levels of radiation I consider that too much. Better safe than sorry.",
+   "我怀疑安全措施是否足够。哪怕只有一个人暴露在高剂量辐射下，我都认为太多了。小心驶得万年船。"
+  ],
+  [
+   0,
+   "Don’t misunderstand me. Protection of the population has to be a concern. But beyond reasonable precautions we cannot worry about scattered individual incidents. A few people may suffer but society in general will benefit.",
+   "别误会我。保护民众必须是一个关注点。但在合理的预防措施之外，我们不能为零星的个别事件担忧。少数人可能受苦，但整个社会会受益。"
+  ],
+  [
+   1,
+   "So what you’re saying is that society comes first. What about the hazards of radioactive waste disposal? That can potentially harm large sections of the population.",
+   "所以你的意思是社会优先。那放射性废料处理的危害呢？那有可能伤害大部分民众。"
+  ],
+  [
+   0,
+   "You’re right that waste disposal was a problem. But with the use of fusion instead of fission, that difficulty is resolved.",
+   "你说得对，废料处理曾是个问题。但用聚变取代裂变，这个困难就解决了。"
+  ],
+  [
+   2,
+   "I still think that nuclear power is unsafe. I would like to hear much more detail about safeguards for ourselves and our environment.",
+   "我仍然认为核能是不安全的。我希望更详细地了解保护我们自己和环境的安全措施。"
+  ],
+  [
+   0,
+   "Obviously there are many factors to consider. Let’s wrap it up for now and pick this discussion up next time.",
+   "显然有许多因素需要考虑。我们先到这里，下次再接着讨论。"
+  ]
+ ],
+ "pts": [
+  [
+   "pros and cons",
+   "利弊",
+   ""
+  ],
+  [
+   "a fluke",
+   "侥幸、偶然事件",
+   ""
+  ],
+  [
+   "Better safe than sorry.",
+   "小心驶得万年船。",
+   ""
+  ]
+ ],
+ "source": {
+  "no": 266,
+  "file": "oral-sda-6.doc",
+  "author": "高蔼群、南希·多拉海特 编",
+  "keywords": [
+   "oral English",
+   "discussion",
+   "seminar",
+   "opinion",
+   "energy",
+   "nuclear energy",
+   "environment"
+  ]
+ },
+ "zh_status": "approved",
+ "keys": [
+  [
+   "pros and cons",
+   "利弊",
+   ""
+  ],
+  [
+   "a fluke",
+   "侥幸、偶然事件",
+   ""
+  ],
+  [
+   "Better safe than sorry.",
+   "小心驶得万年船。",
+   ""
+  ],
+  [
+   "Lightning never strikes twice in the same place.",
+   "闪电不会两次击中同一地方（意外不会重演）。",
+   ""
+  ]
+ ]
+}

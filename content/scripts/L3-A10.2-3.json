@@ -1,0 +1,167 @@
+{
+ "id": "L3-A10.2-3",
+ "level": 3,
+ "topic": "A10",
+ "subtopic": "A10.2",
+ "format": "discuss",
+ "title": "Where Did the Enrollment Go?",
+ "zh": "生源为什么下滑?",
+ "names": [
+  "Dr. Reyes",
+  "Hannah",
+  "Sam",
+  "Mrs. Lindqvist",
+  "Jordan"
+ ],
+ "about": "A community college dean convenes a small working group to figure out why fall enrollment in its nursing prerequisites dropped by a fifth.",
+ "tip": "Notice how Dr. Reyes sorts causes into 'demand' and 'supply' before debating. Practice using 'It could be that...' to float a hypothesis without sounding certain.",
+ "lines": [
+  [
+   0,
+   "Thank you all for making time. Fall enrollment in the nursing prerequisites is down twenty percent. I'd like us to resist the urge to jump to a fix, so we don't put the cart before the horse. First, sort possible causes into two buckets: demand and supply.",
+   "谢谢各位抽出时间。秋季护理先修课的报名人数下降了两成。我希望我们先别急着找对策,以免本末倒置。先把可能的原因分成两类:需求和供给。"
+  ],
+  [
+   1,
+   "Can you say a bit more about the buckets? Demand being fewer students wanting the courses, supply being something on our side limiting seats or access?",
+   "能再说明一下这两类吗?需求是想上课的学生变少了,供给是我们这边限制了名额或渠道,对吗?"
+  ],
+  [
+   0,
+   "Exactly. Hannah, you're in admissions. What do you see on the demand side?",
+   "没错。Hannah,你在招生办,需求这一侧你看到了什么?"
+  ],
+  [
+   1,
+   "Applications are flat, honestly. It's the conversion from application to registration that fell. It could be that students are applying, then getting stuck somewhere.",
+   "说实话,申请数量没变。下降的是从申请到注册的转化。可能是学生申请了,然后卡在了某个环节。"
+  ],
+  [
+   2,
+   "I think I know where. The new placement test went online this year, and many of our adult learners don't have a quiet place or reliable internet to take it.",
+   "我想我知道卡在哪。今年新的分班测试改成了线上,我们很多成人学生没有安静的场所或稳定的网络来做测试。"
+  ],
+  [
+   3,
+   "I'd want some numbers before we conclude that. I've taught here for twenty years, and in my experience, enrollment dips when the local hospital stops hiring. That's a demand story.",
+   "在下结论之前我想先看数据。我在这里教了二十年,据我的经验,本地医院停止招聘时,报名人数就会下滑。这是个需求方面的解释。"
+  ],
+  [
+   4,
+   "The hospital actually announced a hiring freeze in May. But I'd argue that explains a small slice. Our enrollment fell at three campuses, and only one is near that hospital.",
+   "医院确实在五月宣布了冻结招聘。但我认为这只能解释一小部分。我们三个校区的人数都降了,而只有一个靠近那家医院。"
+  ],
+  [
+   0,
+   "Good, Jordan. That's a useful test: if the hospital were the main cause, we'd expect the drop to be concentrated near it. It isn't. So let me rank. Placement test friction first, hospital second.",
+   "很好,Jordan。这是个有用的检验:如果主因是医院,下降应该集中在医院附近,但并非如此。我来排个序:分班测试的障碍第一,医院第二。"
+  ],
+  [
+   2,
+   "One complication is that the test also screens out students who'd likely fail. Making it easier could lower pass rates later. There's a real trade-off between access and readiness.",
+   "有一点比较棘手:这个测试同时也在筛掉可能不及格的学生。放宽它,日后及格率可能下降。在入学机会和学习准备之间确实存在取舍。"
+  ],
+  [
+   3,
+   "Which is why I'd keep the test but offer a proctored in-person option on campus, with evening hours.",
+   "所以我会保留测试,但增设校内有监考的现场选项,并安排晚间时段。"
+  ],
+  [
+   1,
+   "We could pilot that in October with a text-message reminder for everyone stuck at the test step. That's cheap and fast.",
+   "十月我们可以试行这个方案,并给所有卡在测试环节的人发短信提醒。又省钱又快。"
+  ],
+  [
+   0,
+   "Then phase one is the in-person option and reminders. Phase two, in spring, is a closer look at the hospital's impact on the one campus. And phase three, if needed, is a redesign of the test itself.",
+   "那么第一阶段是现场测试选项和提醒。第二阶段在春季,更仔细地考察医院对那个校区的影响。第三阶段如有必要,重新设计测试本身。"
+  ],
+  [
+   4,
+   "I'll build a tracker so we can see, week by week, how many applicants clear each step.",
+   "我来做一个追踪表,这样我们能逐周看到有多少申请人通过了每一步。"
+  ],
+  [
+   0,
+   "Perfect. Let's meet again in three weeks to look at the first results.",
+   "太好了。三周后再开会看第一批结果。"
+  ]
+ ],
+ "pts": [
+  [
+   "resist the urge to",
+   "克制住……的冲动",
+   ""
+  ],
+  [
+   "I'd argue",
+   "我认为(带论证意味)",
+   ""
+  ],
+  [
+   "a small slice",
+   "一小部分",
+   ""
+  ],
+  [
+   "put the cart before the horse",
+   "本末倒置;先做后做的次序弄反",
+   ""
+  ]
+ ],
+ "source": {
+  "no": null,
+  "file": "Claude AI original",
+  "author": "Claude AI",
+  "keywords": [
+   "enrollment",
+   "demand and supply",
+   "hypothesis",
+   "prioritize",
+   "pilot"
+  ]
+ },
+ "zh_status": "approved",
+ "keys": [
+  [
+   "resist the urge to",
+   "克制住……的冲动",
+   ""
+  ],
+  [
+   "I'd argue",
+   "我认为(带论证意味)",
+   ""
+  ],
+  [
+   "a small slice",
+   "一小部分",
+   ""
+  ],
+  [
+   "screens out",
+   "筛掉",
+   ""
+  ],
+  [
+   "One complication is",
+   "一个复杂之处是",
+   ""
+  ],
+  [
+   "a useful test",
+   "一个有用的检验",
+   ""
+  ],
+  [
+   "It could be that",
+   "也许是……(提出假设)",
+   ""
+  ],
+  [
+   "put the cart before the horse",
+   "本末倒置;先做后做的次序弄反",
+   ""
+  ]
+ ]
+}

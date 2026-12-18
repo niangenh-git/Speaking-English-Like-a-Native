@@ -1,0 +1,166 @@
+{
+ "id": "n192",
+ "level": 1,
+ "topic": "T11",
+ "subtopic": "11.2",
+ "format": "conv",
+ "title": "At an Art Gallery",
+ "zh": "在美术馆",
+ "names": [
+  "Mr. Chang",
+  "Mrs. Wilson"
+ ],
+ "about": "An artist is showing a lady some new sketches. The lady, a potential buyer of the sketches, is making comments on the color and the design, and suggesting improvements.",
+ "tip": "Play once with English hidden. Then role-play in pairs and swap roles.",
+ "lines": [
+  [
+   0,
+   "I've got a lot of new sketches to show you, Mrs. Wilson.",
+   "我有很多新画稿要给您看，威尔逊太太。"
+  ],
+  [
+   1,
+   "Great, thanks. I'd love to take a look.",
+   "太好了，谢谢。我很想看看。"
+  ],
+  [
+   0,
+   "Of course. I've got about twenty here in this room, and plenty more in the back. Let's start with the ones in here.",
+   "当然。这个房间里大约有二十幅，后面还有很多。我们先从这里的开始看。"
+  ],
+  [
+   1,
+   "Sounds good.",
+   "好的。"
+  ],
+  [
+   0,
+   "Here you go. What do you think of this one?",
+   "给您。您觉得这幅怎么样？"
+  ],
+  [
+   1,
+   "Hmm. Not bad. But I think it'd look better if this bunch of flowers were smaller, say, about twenty percent smaller.",
+   "嗯。还不错。但我觉得如果这一束花小一点会更好看，比如小百分之二十左右。"
+  ],
+  [
+   0,
+   "Fair enough. I'll make a note of that. What about the next one?",
+   "说得对。我记下来。下一幅怎么样？"
+  ],
+  [
+   1,
+   "Oh, this is a lot like the one I bought just last week.",
+   "哦，这幅跟我上周刚买的那幅很像。"
+  ],
+  [
+   0,
+   "Is it really? I wish I'd shown you these two weeks ago.",
+   "是吗？真希望我早两周就给您看这些。"
+  ],
+  [
+   1,
+   "You're probably right, Mr. Chang. Anyway, let's move on. What else have you got?",
+   "您可能说得对，张先生。不过，我们继续吧。还有什么？"
+  ],
+  [
+   0,
+   "Here you are.",
+   "给您。"
+  ],
+  [
+   1,
+   "Ooh, this is interesting. I like the design, but the colors are a bit too heavy.",
+   "哦，这幅有意思。我喜欢这个设计，但颜色有点太重了。"
+  ],
+  [
+   0,
+   "Are they? We can lighten them up if you like.",
+   "是吗？如果您愿意，我们可以把颜色调浅一点。"
+  ],
+  [
+   1,
+   "That'd be great. So how long would it take to redo the colors?",
+   "那太好了。那重新上色要多长时间？"
+  ],
+  [
+   0,
+   "Give me a couple of days. I'll get right on it.",
+   "给我几天时间。我马上着手。"
+  ],
+  [
+   1,
+   "Okay. That suits me fine! It'll look so much nicer with softer colors.",
+   "好的。这对我很合适！颜色柔和一点会好看得多。"
+  ],
+  [
+   0,
+   "I'm sure it will. I'll text you a photo as soon as it's ready, if that works for you.",
+   "我相信会的。一做好我就给您发张照片，您看可以吗？"
+  ],
+  [
+   1,
+   "Oh, that's very kind of you. Thank you.",
+   "哦，您真周到。谢谢。"
+  ]
+ ],
+ "pts": [
+  [
+   "make a note of that",
+   "记下这一点"
+  ],
+  [
+   "let's move on",
+   "我们看下一个吧"
+  ],
+  [
+   "lighten them up",
+   "把颜色调淡些"
+  ]
+ ],
+ "source": {
+  "no": 192,
+  "file": "gallery.doc",
+  "author": "齐伟钧 主编",
+  "keywords": [
+   "describing a picture",
+   "dialogue",
+   "giving opinions",
+   "artist"
+  ]
+ },
+ "zh_status": "approved",
+ "keys": [
+  [
+   "make a note of that",
+   "记下这一点"
+  ],
+  [
+   "let's move on",
+   "我们看下一个吧"
+  ],
+  [
+   "lighten them up",
+   "把颜色调淡些"
+  ],
+  [
+   "Give me a couple of days",
+   "给我几天时间"
+  ],
+  [
+   "if that works for you",
+   "如果你方便的话"
+  ],
+  [
+   "a bit too heavy",
+   "有点太浓重"
+  ]
+ ],
+ "qa_flags": [
+  "dated-modernized",
+  "woven-528"
+ ],
+ "src528": [
+  396
+ ]
+}

@@ -1,0 +1,143 @@
+{
+ "id": "L2-1.2-1",
+ "level": 2,
+ "topic": "T01",
+ "subtopic": "1.2",
+ "format": "conv",
+ "title": "Meeting the New Neighbor",
+ "zh": "认识新邻居",
+ "names": [
+  "Rosa",
+  "Ken"
+ ],
+ "about": "Rosa has just moved into an apartment in Portland and meets Ken, who lives across the hall, while carrying boxes.",
+ "tip": "Practice introducing yourself with your name, where you are from, and one small detail. Notice how Ken asks open questions to keep Rosa talking.",
+ "lines": [
+  [
+   0,
+   "Whoa, sorry. Am I in your way? I'm just trying to get these boxes inside.",
+   "哇，抱歉。我挡你路了吗？我只是想把这些箱子搬进去。"
+  ],
+  [
+   1,
+   "Not at all. Looks like you're moving in. I'm Ken, by the way. I live right across the hall, in 4B.",
+   "一点也没有。看样子你是搬进来的。对了，我是肯。我就住对门，4B。"
+  ],
+  [
+   0,
+   "Um, nice to meet you, Ken. I'm Rosa. I just got the keys this morning, so I'm still figuring everything out.",
+   "嗯，很高兴认识你，肯。我是罗莎。我今天早上才拿到钥匙，所以还在摸索。"
+  ],
+  [
+   1,
+   "Welcome to the building, Rosa! Where did you move from?",
+   "欢迎来到这栋楼，罗莎！你是从哪儿搬来的？"
+  ],
+  [
+   0,
+   "Well, originally I'm from Mexico City. I've been living in San Diego for the last six years. I got a job here at a design studio.",
+   "嗯，我原本来自墨西哥城。过去六年我一直住在圣地亚哥。我在这里的一家设计工作室找到了工作。"
+  ],
+  [
+   1,
+   "Oh, nice. Design is big here. What made you pick Portland?",
+   "哦，不错。设计行业在这里很发达。你为什么选择波特兰？"
+  ],
+  [
+   0,
+   "Well, my sister lives about twenty minutes away, and I'd always heard the city has great coffee and bike paths.",
+   "嗯，我姐姐住在大约二十分钟车程的地方，而且我一直听说这座城市的咖啡和自行车道都很棒。"
+  ],
+  [
+   1,
+   "Both are true. I can show you around the neighborhood, if you want. There's a great bakery around the corner.",
+   "两点都没错。你要是愿意，我可以带你在附近转转。拐角那儿有一家很棒的面包店。"
+  ],
+  [
+   0,
+   "I'd love that. Once I unpack, I'll take you up on it. What about you? How long have you been here?",
+   "我很乐意。等我整理好了，我一定找你。你呢？你在这儿多久了？"
+  ],
+  [
+   1,
+   "Hmm. About three years now. I teach high school science, so I know most of the families around here.",
+   "嗯。差不多三年了。我教高中科学，所以这附近大部分家庭我都认识。"
+  ],
+  [
+   0,
+   "That's great. It's good to know somebody. Can I knock on your door if I have questions about the building?",
+   "太好了。认识个人真好。我对这栋楼有问题的话，能敲你的门吗？"
+  ],
+  [
+   1,
+   "Of course. And if you need a hand with the heavy stuff, just shout. I'm usually home after four.",
+   "当然可以。要是搬重东西需要帮忙，喊一声就行。我通常四点后在家。"
+  ],
+  [
+   0,
+   "Thank you so much. I might take you up on that. This couch is a monster.",
+   "非常感谢。我可能真会找你帮忙。这张沙发太重了。"
+  ],
+  [
+   1,
+   "Ha! Say no more. Let me grab the other end.",
+   "哈！别说了。我来抬另一头。"
+  ]
+ ],
+ "pts": [
+  [
+   "figuring everything out",
+   "慢慢摸清一切"
+  ],
+  [
+   "Am I in your way?",
+   "我挡你的路了吗？"
+  ],
+  [
+   "across the hall",
+   "在走廊对面"
+  ]
+ ],
+ "source": {
+  "no": null,
+  "file": "Claude AI original",
+  "author": "Claude AI",
+  "keywords": [
+   "introductions",
+   "neighbors",
+   "moving in",
+   "where from"
+  ]
+ },
+ "zh_status": "approved",
+ "keys": [
+  [
+   "Am I in your way?",
+   "我挡你的路了吗？"
+  ],
+  [
+   "across the hall",
+   "在走廊对面"
+  ],
+  [
+   "figuring everything out",
+   "慢慢摸清一切"
+  ],
+  [
+   "show you around",
+   "带你四处看看"
+  ],
+  [
+   "need a hand",
+   "需要帮忙"
+  ],
+  [
+   "Say no more.",
+   "不用多说了。"
+  ]
+ ],
+ "src528": [],
+ "qa_flags": [
+  "woven-528"
+ ]
+}

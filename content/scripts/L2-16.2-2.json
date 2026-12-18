@@ -1,0 +1,136 @@
+{
+ "id": "L2-16.2-2",
+ "level": 2,
+ "topic": "T16",
+ "subtopic": "16.2",
+ "format": "discuss",
+ "title": "Can We Trust the Robot Doctor?",
+ "zh": "能信任机器人医生吗?",
+ "names": [
+  "Ms. Alvarez",
+  "Kevin",
+  "Dana"
+ ],
+ "about": "A moderator and two panelists at a community library talk about whether artificial intelligence should help doctors make decisions.",
+ "tip": "Practice giving a reason after every opinion, using \"because\" or \"the reason is...\". Try to disagree politely, the way Dana does.",
+ "lines": [
+  [
+   0,
+   "Welcome, everyone. Tonight's topic: should artificial intelligence help doctors decide on treatment? Kevin, you first.",
+   "欢迎各位。今晚的话题:人工智能应该帮助医生决定治疗方案吗?Kevin,你先说。"
+  ],
+  [
+   1,
+   "I'm all for it. A computer can read ten thousand X-rays in the time it takes a doctor to read ten. That's remarkable. It doesn't get tired, and it doesn't have bad days.",
+   "我完全赞成。电脑读一万张X光片的时间，医生只能读十张。这太了不起了。它不会累，也没有状态不好的日子。"
+  ],
+  [
+   2,
+   "Well, that's true, but I'm a little uneasy. If the machine makes a mistake, who's responsible? The doctor? The company?",
+   "嗯，确实如此,但我有点不安。如果机器出错了,谁来负责?医生?还是公司?"
+  ],
+  [
+   1,
+   "Ah, good question. I'd say the doctor stays in charge. The AI just gives a second opinion.",
+   "啊，问得好。我认为医生仍然是负责人,人工智能只是提供第二意见。"
+  ],
+  [
+   2,
+   "On paper, yes. But in real life, there's no way to be sure. Busy doctors might just click \"agree\" and move on.",
+   "理论上是的。但在现实中，谁也说不准。忙碌的医生可能只是点一下“同意”就了事。"
+  ],
+  [
+   0,
+   "So the worry is that people will stop thinking for themselves?",
+   "所以你担心的是人们会不再独立思考?"
+  ],
+  [
+   2,
+   "Exactly. Doctors should try to have a mind of their own. And there's privacy, too. These systems learn from millions of patient records. Did those patients ever agree to that?",
+   "没错。医生应该努力有自己的主见。还有隐私问题。这些系统从数百万份病历中学习。那些患者同意过吗？"
+  ],
+  [
+   1,
+   "That's a fair worry. I think the data should be anonymous, and patients should be able to opt out.",
+   "这个担心有道理。我认为数据应该匿名，患者应该可以选择退出。"
+  ],
+  [
+   0,
+   "Can we agree on some ground rules, then?",
+   "那我们能就一些基本规则达成一致吗?"
+  ],
+  [
+   2,
+   "Hmm. I'd start with this: a human makes the final call, and patients are told when AI was used.",
+   "嗯。我先提一条：由人来做最终决定，并且要告诉患者什么时候用了人工智能。"
+  ],
+  [
+   1,
+   "I can live with that. Fingers crossed it all works out. And the tools should be tested on all kinds of patients, not just one group.",
+   "我可以接受。希望一切顺利。而且这些工具应该在各种患者身上测试，而不只是一个群体。"
+  ],
+  [
+   0,
+   "Wonderful. It sounds like we agree on more than we expected.",
+   "太好了。看来我们的共识比预期的多。"
+  ]
+ ],
+ "pts": [
+  [
+   "try to have a mind of their own",
+   "努力有自己的主见"
+  ],
+  [
+   "I'm all for it.",
+   "我完全赞成。"
+  ],
+  [
+   "I'm a little uneasy.",
+   "我有点不安。"
+  ]
+ ],
+ "source": {
+  "no": null,
+  "file": "Claude AI original",
+  "author": "Claude AI",
+  "keywords": [
+   "artificial intelligence",
+   "medicine",
+   "privacy",
+   "responsibility"
+  ]
+ },
+ "zh_status": "approved",
+ "keys": [
+  [
+   "I'm all for it.",
+   "我完全赞成。"
+  ],
+  [
+   "I'm a little uneasy.",
+   "我有点不安。"
+  ],
+  [
+   "makes the final call",
+   "做最终决定"
+  ],
+  [
+   "opt out",
+   "选择退出"
+  ],
+  [
+   "ground rules",
+   "基本规则"
+  ],
+  [
+   "try to have a mind of their own",
+   "努力有自己的主见"
+  ]
+ ],
+ "src528": [
+  392
+ ],
+ "qa_flags": [
+  "woven-528"
+ ]
+}

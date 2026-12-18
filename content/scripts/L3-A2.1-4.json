@@ -1,0 +1,150 @@
+{
+ "id": "L3-A2.1-4",
+ "level": 3,
+ "topic": "A02",
+ "subtopic": "A2.1",
+ "format": "discuss",
+ "title": "A Tense Product Review",
+ "zh": "一场紧张的产品评审",
+ "names": [
+  "Joanna",
+  "Victor",
+  "Kenji",
+  "Amara"
+ ],
+ "about": "Joanna chairs a product review in which engineering (Victor) and sales (Amara) openly disagree about which features to build next. Kenji from support offers a third angle.",
+ "tip": "Notice how Joanna restates each position in neutral words before moving on. This lowers the heat. Practice paraphrasing an opponent's point before you reply.",
+ "lines": [
+  [
+   0,
+   "Let's begin. The goal today is a ranked list of three features for next quarter. I'm going to ask each of you to make your case in two minutes, and then we'll compare. Victor, you're first.",
+   "我们开始吧。今天的目标是为下季度排出三个功能的优先顺序。我会请每位用两分钟陈述理由，然后比较。Victor，你先来。"
+  ],
+  [
+   1,
+   "Thanks. Engineering wants to rebuild the search function. It's slow, it's fragile, and every new feature we add makes it worse. If we keep patching it, we'll hit a wall by summer.",
+   "谢谢。工程部想重建搜索功能。它很慢、很脆弱，我们每加一个新功能就更糟。如果继续打补丁，夏天就会撞墙。"
+  ],
+  [
+   2,
+   "With respect, Victor, that's an invisible feature. Customers don't buy search. They buy reports. I've lost two deals this month because we couldn't export a custom report, and...",
+   "恕我直言，Victor，那是个看不见的功能。客户不会为搜索买单，他们买的是报表。这个月我因为不能导出自定义报表丢了两单……"
+  ],
+  [
+   0,
+   "Amara, let me stop you for a second, because I want to be fair to both sides. So, what I'm hearing is: engineering sees a technical risk that grows over time, and sales sees revenue leaking right now. Have I got that right?",
+   "Amara，我先打断一下，因为我想对双方公平。我听到的是：工程部看到的是随时间增长的技术风险，销售部看到的是眼下正在流失的收入。我理解得对吗？"
+  ],
+  [
+   1,
+   "Yes, that's fair.",
+   "对，没错。"
+  ],
+  [
+   2,
+   "That's it exactly.",
+   "正是如此。"
+  ],
+  [
+   0,
+   "Good. Kenji, support sits between the two. What are the tickets telling you?",
+   "好。Kenji，支持部门夹在两者之间。工单告诉你什么？"
+  ],
+  [
+   3,
+   "Interestingly, about thirty percent of our tickets are people who can't find things. So the search problem is also a customer problem. It's just that nobody says 'I'd like better search.' They say 'Where's my invoice?'",
+   "有意思的是，大约三成工单是找不到东西的人。所以搜索问题其实也是客户问题，只是没人会说『我想要更好的搜索』，他们说的是『我的发票在哪？』"
+  ],
+  [
+   2,
+   "Okay, I'll concede that's a fair point. But I still need something I can show customers this quarter.",
+   "好吧，我承认这个说法有道理。但我仍然需要这个季度能给客户看的东西。"
+  ],
+  [
+   0,
+   "That seems to be the real tension: something visible now versus something foundational. Victor, is there a version of the search rebuild that ships in pieces?",
+   "这似乎才是真正的矛盾：现在可见的东西，还是打基础的东西。Victor，搜索重建有没有可能分批交付？"
+  ],
+  [
+   1,
+   "Possibly. We could ship the new search for reports first, since that's where the speed problem is worst. It'd take six weeks, and the export feature could ride along.",
+   "有可能。我们可以先为报表交付新搜索，因为那里速度问题最严重。要六周，导出功能可以顺带做。"
+  ],
+  [
+   2,
+   "Then I get my export, and he gets his foundation. Half a loaf is better than no bread, so I'd take that.",
+   "那我拿到导出功能，他拿到他的基础。有总比没有好，我愿意接受。"
+  ],
+  [
+   1,
+   "One condition from me: if the reports slip beyond the second month, I get to reopen the search question. I'm not giving it up, just sequencing it.",
+   "我有一个条件：如果报表功能拖过第二个月，我有权重提搜索问题。我不是放弃，只是排序。"
+  ],
+  [
+   3,
+   "That's reasonable, and support will track the 'can't find' tickets so we can see if it helps.",
+   "这很合理，支持部门会跟踪『找不到』的工单，看看有没有改善。"
+  ],
+  [
+   0,
+   "Let me draw this together. Feature one: report search and export, in phases. Feature two: the invoice finder Kenji described. Feature three is still open, and we'll decide it on Thursday. Victor owns the plan, Amara owns the customer messaging. Thank you all for staying constructive.",
+   "我来归纳一下。功能一：报表搜索与导出，分阶段。功能二：Kenji说的发票查找。功能三仍待定，周四决定。Victor负责方案，Amara负责客户沟通。谢谢两位保持建设性。"
+  ]
+ ],
+ "pts": [
+  [
+   "hit a wall",
+   "碰壁、走进死胡同",
+   ""
+  ],
+  [
+   "Half a loaf is better than no bread.",
+   "有总比没有好；半块面包也强过没有。",
+   ""
+  ],
+  [
+   "keep patching it",
+   "一直打补丁式修修补补",
+   ""
+  ]
+ ],
+ "source": {
+  "no": null,
+  "file": "Claude AI original",
+  "author": "Claude AI",
+  "keywords": [
+   "product review",
+   "paraphrase",
+   "conflict",
+   "prioritization"
+  ]
+ },
+ "zh_status": "approved",
+ "keys": [
+  [
+   "hit a wall",
+   "碰壁、走进死胡同",
+   ""
+  ],
+  [
+   "keep patching it",
+   "一直打补丁式修修补补",
+   ""
+  ],
+  [
+   "ride along",
+   "搭便车一起走（顺带）",
+   ""
+  ],
+  [
+   "I'll concede that",
+   "我承认这一点",
+   ""
+  ],
+  [
+   "Half a loaf is better than no bread.",
+   "有总比没有好；半块面包也强过没有。",
+   ""
+  ]
+ ]
+}

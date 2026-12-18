@@ -1,0 +1,150 @@
+{
+ "id": "L3-A18.1-3",
+ "level": 3,
+ "topic": "A18",
+ "subtopic": "A18.1",
+ "format": "discuss",
+ "title": "Splitting the Orders Database",
+ "zh": "拆分订单数据库",
+ "names": [
+  "Rohan",
+  "Principal Engineer Alvarez",
+  "Grace",
+  "Imani"
+ ],
+ "about": "Rohan proposes sharding an orders database to handle growth. A principal engineer probes hot spots, consistency and what happens when a shard fails.",
+ "tip": "Notice how Rohan gives numbers, names the assumptions behind them, and says what he does not know. Practice saying 'This assumes that...' about your own designs.",
+ "lines": [
+  [
+   0,
+   "Let me walk through the proposal. Today our orders table holds nine hundred million rows on one primary database. Writes peak at eleven thousand per second, and we're at roughly sixty percent of capacity. Growth is thirty percent a year, so we have about twelve months of room.",
+   "我来讲一下方案。目前我们的订单表在单个主数据库上有九亿行。写入峰值为每秒一万一千次，我们已用到容量的大约百分之六十。每年增长百分之三十，所以大约还有十二个月的余量。"
+  ],
+  [
+   0,
+   "I propose sharding by customer ID across sixteen shards. This assumes customers are roughly equal in size, and I'll come back to why that assumption worries me.",
+   "我提议按客户 ID 分成十六个分片。这假设各个客户的规模大致相当，我稍后会说明为什么这个假设让我担心。"
+  ],
+  [
+   1,
+   "Come back to it now. We have three customers who place more than half a percent of all orders. What happens to the shard that holds them?",
+   "现在就说吧。我们有三个客户的订单量占总量的百分之零点五以上。装着他们的分片会怎样？"
+  ],
+  [
+   0,
+   "It becomes a hot spot. In our load test, the busiest shard ran at about two-point-five times the average, and latency at the ninety-ninth percentile rose from eighty to three hundred milliseconds. So we'd need a special rule to split large customers across several shards.",
+   "它会成为热点。在我们的负载测试中，最忙的分片达到平均水平的约二点五倍，第九十九百分位的延迟从八十毫秒升到三百毫秒。所以我们需要一条特殊规则，把大客户分散到多个分片。"
+  ],
+  [
+   2,
+   "Does that special rule break our reporting queries? Finance runs joins across all customers every night.",
+   "这条特殊规则会不会破坏我们的报表查询？财务部每晚都要对所有客户做连接查询。"
+  ],
+  [
+   0,
+   "It does, I'm afraid. Cross-shard joins get slower, roughly four times in our test. My proposal is to replicate orders into a separate analytics store each night, so reports don't touch the live shards.",
+   "恐怕会的。跨分片连接会变慢，在我们的测试中大约慢四倍。我的方案是每晚把订单复制到一个独立的分析存储，让报表不触碰线上分片。"
+  ],
+  [
+   1,
+   "Consistency. A customer places an order, then immediately checks order history. Will they see it?",
+   "一致性。客户下单后立刻查看订单历史，他们会看到这笔订单吗？"
+  ],
+  [
+   0,
+   "Within a shard, yes. We read from the primary for the first thirty seconds after a write. After that, we read from replicas, which lag by under two seconds ninety-nine percent of the time. The remaining one percent is a risk we accept, and I'd put a banner in the app for that case.",
+   "同一分片内会。写入后的前三十秒，我们从主库读取；之后从副本读取，副本延迟在百分之九十九的时间里小于两秒。剩下的百分之一是我们接受的风险，这种情况下我会在应用里放一个提示。"
+  ],
+  [
+   3,
+   "What's the failure story? Say one shard goes down at noon.",
+   "失效的情形呢？假如中午有一个分片宕机。"
+  ],
+  [
+   0,
+   "Then one-sixteenth of customers can't place orders until failover, which takes about ninety seconds in our drills. During that time, we queue the orders and replay them. The danger is duplicate orders on replay, so every order carries an idempotency key.",
+   "那么十六分之一的客户在故障切换前无法下单，我们演练中切换大约需要九十秒。在此期间，我们把订单排队，然后重放。风险在于重放时出现重复订单，所以每笔订单都带有幂等键。"
+  ],
+  [
+   1,
+   "What's the cost? And what's the alternative if we don't do this?",
+   "成本是多少？如果不这么做，替代方案是什么？"
+  ],
+  [
+   0,
+   "Migration is roughly four engineer-quarters and an extra forty thousand dollars a month in infrastructure. The alternative is to buy a bigger machine, which gives us maybe eighteen months, but at about the same price, so we'd just kick the can down the road and face this decision again with less time.",
+   "迁移大约需要四个工程师季度，每月额外基础设施费用四万美元。替代方案是买更大的机器，大概能多撑十八个月，价格相当，等于是把问题拖到以后，还得在时间更紧的情况下再面对这个决定。"
+  ],
+  [
+   1,
+   "I'm inclined to approve the sharding, with two conditions: a hot-customer plan before launch, and a five-times load test. Grace, can you own the load test?",
+   "我倾向于批准分片，但有两个条件：上线前制定热点客户方案，并进行五倍负载测试。格雷丝，你能负责负载测试吗？"
+  ],
+  [
+   2,
+   "Yes, I'll own it.",
+   "可以，我来负责。"
+  ]
+ ],
+ "pts": [
+  [
+   "I'm inclined to approve",
+   "我倾向于批准",
+   ""
+  ],
+  [
+   "kick the can down the road",
+   "把问题拖到以后；拖延解决",
+   ""
+  ],
+  [
+   "hot spot",
+   "热点（负载集中处）",
+   ""
+  ]
+ ],
+ "source": {
+  "no": null,
+  "file": "Claude AI original",
+  "author": "Claude AI",
+  "keywords": [
+   "sharding",
+   "scalability",
+   "trade-offs",
+   "failure modes"
+  ]
+ },
+ "zh_status": "approved",
+ "keys": [
+  [
+   "hot spot",
+   "热点（负载集中处）",
+   ""
+  ],
+  [
+   "It does, I'm afraid",
+   "恐怕是的",
+   ""
+  ],
+  [
+   "a risk we accept",
+   "我们接受的风险",
+   ""
+  ],
+  [
+   "I'm inclined to approve",
+   "我倾向于批准",
+   ""
+  ],
+  [
+   "own the load test",
+   "负责压力测试",
+   ""
+  ],
+  [
+   "kick the can down the road",
+   "把问题拖到以后；拖延解决",
+   ""
+  ]
+ ]
+}

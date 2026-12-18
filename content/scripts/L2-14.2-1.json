@@ -1,0 +1,150 @@
+{
+ "id": "L2-14.2-1",
+ "level": 2,
+ "topic": "T14",
+ "subtopic": "14.2",
+ "format": "conv",
+ "title": "Rent Is Eating My Paycheck",
+ "zh": "房租吃掉了我的工资",
+ "names": [
+  "Carmen",
+  "Wes"
+ ],
+ "about": "Two friends in their thirties talk over lunch about rising rents in their city and what it means for young people.",
+ "tip": "Practice giving an opinion with a reason: 'The way I see it...'. Try the balanced phrases 'on the one hand' and 'on the other hand' in your own sentences.",
+ "lines": [
+  [
+   0,
+   "Did you hear? My landlord is raising my rent by two hundred dollars a month. Two hundred!",
+   "你听说了吗？我房东要把我的房租每月涨两百美元。两百！"
+  ],
+  [
+   1,
+   "Ouch. What are you paying now?",
+   "哎哟。你现在付多少？"
+  ],
+  [
+   0,
+   "Eighteen hundred for a one-bedroom. After this, it's two thousand. That's more than half of my paycheck. That's way out of my budget.",
+   "一居室一千八。涨完就是两千。那超过我薪水的一半。这远远超出了我的预算。"
+  ],
+  [
+   1,
+   "Mm. That's insane. The way I see it, wages just can't keep up with housing anymore.",
+   "嗯。太离谱了。依我看，工资已经完全赶不上房价房租了。"
+  ],
+  [
+   0,
+   "Exactly. My parents bought a house at twenty-five. I can barely save for a down payment.",
+   "就是。我父母二十五岁就买了房子。我连首付都很难攒下来。"
+  ],
+  [
+   1,
+   "Well, to be blunt, on the one hand, there's a shortage of apartments. On the other hand, a lot of new buildings are luxury units nobody can afford.",
+   "嗯，说句直白的，一方面公寓短缺。另一方面，很多新楼都是没人住得起的豪华户型。"
+  ],
+  [
+   0,
+   "Right. So who are they building for?",
+   "对。那他们是为谁建的？"
+  ],
+  [
+   1,
+   "People with deep pockets, mostly. Some cities are trying to require developers to include affordable units.",
+   "主要是有钱人。有些城市正在要求开发商必须包含一部分经济适用房。"
+  ],
+  [
+   0,
+   "Does that work?",
+   "有用吗？"
+  ],
+  [
+   1,
+   "That varies from place to place. It helps a little, but it's no silver bullet. Honestly, I think we need more building overall.",
+   "这因地而异。它有点帮助，但不是灵丹妙药。说实话，我认为总体上需要多盖房子。"
+  ],
+  [
+   0,
+   "Some of my neighbors would fight that tooth and nail. They don't want a tall building on our street.",
+   "我有些邻居会拼命反对。他们不想在我们这条街上盖高楼。"
+  ],
+  [
+   1,
+   "I get it. Nobody likes change in their own backyard. But then their own kids can't afford to live nearby.",
+   "我理解。谁都不喜欢身边有变化。可那样的话，他们自己的孩子就住不起附近的房子了。"
+  ],
+  [
+   0,
+   "Fair point. Meanwhile, I have no other choice. I might have to get a roommate again, at my age.",
+   "有道理。同时，我别无选择。我可能还得再找个室友合租，在我这个年纪。"
+  ],
+  [
+   1,
+   "Hey, there's no shame in that. Half my friends are doing it just to make ends meet.",
+   "嘿，这没什么丢人的。我一半朋友都这么做，只为勉强维持收支。"
+  ],
+  [
+   0,
+   "True. Thanks for listening. I just needed to vent.",
+   "也对。谢谢你听我说。我就是需要发发牢骚。"
+  ]
+ ],
+ "pts": [
+  [
+   "raising my rent",
+   "给我涨房租"
+  ],
+  [
+   "no silver bullet",
+   "不是灵丹妙药"
+  ],
+  [
+   "more than half of my paycheck",
+   "超过我薪水的一半"
+  ]
+ ],
+ "source": {
+  "no": null,
+  "file": "Claude AI original",
+  "author": "Claude AI",
+  "keywords": [
+   "rent",
+   "housing",
+   "wages",
+   "opinion"
+  ]
+ },
+ "zh_status": "approved",
+ "keys": [
+  [
+   "raising my rent",
+   "给我涨房租"
+  ],
+  [
+   "more than half of my paycheck",
+   "超过我薪水的一半"
+  ],
+  [
+   "wages can't keep up",
+   "工资跟不上"
+  ],
+  [
+   "a down payment",
+   "首付"
+  ],
+  [
+   "no silver bullet",
+   "不是灵丹妙药"
+  ],
+  [
+   "tooth and nail",
+   "拼命地"
+  ]
+ ],
+ "src528": [
+  170
+ ],
+ "qa_flags": [
+  "woven-528"
+ ]
+}

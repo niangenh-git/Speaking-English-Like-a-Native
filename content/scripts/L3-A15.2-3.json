@@ -1,0 +1,154 @@
+{
+ "id": "L3-A15.2-3",
+ "level": 3,
+ "topic": "A15",
+ "subtopic": "A15.2",
+ "format": "discuss",
+ "title": "The Social Media Wellbeing Debate",
+ "zh": "社交媒体与青少年福祉之争",
+ "names": [
+  "Aisha Karim",
+  "Prof. Lindgren"
+ ],
+ "about": "At a psychology department seminar, Aisha Karim briefs the group on three conflicting schools of thought about teen social media use and wellbeing. Prof. Lindgren keeps time.",
+ "tip": "Pay attention to how Aisha names the methodological weakness of each school without dismissing it. This fairness is part of scholarly tone.",
+ "lines": [
+  [
+   1,
+   "Aisha, four minutes. Three conflicting views on adolescents and social media. Go ahead.",
+   "Aisha，四分钟。关于青少年与社交媒体的三种冲突观点。请开始。"
+  ],
+  [
+   0,
+   "Thank you. I'll organize the research into the alarm school, the skeptic school, and what I'll call the differential-susceptibility school.",
+   "谢谢。我将把研究分为警示派、怀疑派，以及我称之为差异易感性的一派。"
+  ],
+  [
+   0,
+   "The alarm school argues that heavy use harms wellbeing, especially for girls. It points to population surveys showing that periods of rising screen time coincide with rising reports of anxiety. Its strength is scale, but the data are correlational, so the direction of influence is unclear.",
+   "警示派认为过度使用会损害福祉，尤其是对女孩。它引用人口调查，显示屏幕使用时间上升的同时，焦虑的报告也在上升。它的优势是规模大，但数据属于相关性数据，所以影响的方向并不清楚。"
+  ],
+  [
+   0,
+   "The skeptic school responds that the effect sizes are tiny, comparable to the link between wellbeing and eating potatoes. These researchers use pre-registered analyses and multiple datasets, which makes their approach very transparent. But critics say they average across everyone, so they may wash out real harm to a minority.",
+   "怀疑派回应说效应量极小，与福祉和吃土豆之间的关联相当。这些研究者使用预先注册的分析和多个数据集，使方法非常透明。但批评者认为他们对所有人取平均，可能把少数人受到的真实伤害冲淡了。"
+  ],
+  [
+   0,
+   "Which brings me to the third school. Differential susceptibility says that one man's meat is another man's poison: the same platform can help one teenager and hurt another, depending on prior vulnerability, what they do online, and who they're talking to. Their methods are diary studies, where teens report feelings several times a day.",
+   "这就引出了第三派。差异易感性认为，甲之蜜糖，乙之砒霜：同一个平台可能帮助一个青少年，也可能伤害另一个，取决于先前的脆弱性、他们在网上做什么，以及和谁交流。他们的方法是日记研究，让青少年每天多次报告感受。"
+  ],
+  [
+   0,
+   "Diary studies capture timing, which surveys can't. But they're small and costly, so it's hard to know how far the results travel.",
+   "日记研究能捕捉时间点，这是问卷做不到的。但它们规模小、成本高，所以很难知道结果能推广到多远。"
+  ],
+  [
+   0,
+   "So what separates the schools? Largely, the unit of analysis. The first two ask what happens to adolescents on average. The third asks what happens to which adolescent, when. Much of the apparent conflict dissolves once you see that they're answering different questions.",
+   "那么这几派的区别在哪里？主要在于分析单位。前两派问的是青少年平均而言会怎样，第三派问的是哪个青少年在什么时候会怎样。一旦明白它们回答的是不同的问题，许多表面的冲突就消解了。"
+  ],
+  [
+   0,
+   "My own lens is developmental. I'd argue that what matters is not time on the platform but what it can displace, such as sleep, and what it adds, such as connection. Both are measurable, and neither is captured by screen-time totals.",
+   "我自己的视角是发展性的。我认为重要的不是在平台上花了多少时间，而是它可能取代什么，比如睡眠，以及它增添了什么，比如联系。两者都是可以测量的，而屏幕时间总量都没有涵盖。"
+  ],
+  [
+   0,
+   "My takeaway: the question isn't whether social media is bad for teens. It's under which conditions, for whom, and through which mechanism.",
+   "我的结论是：问题不在于社交媒体对青少年是否有害，而在于在什么条件下、对谁、通过什么机制。"
+  ],
+  [
+   0,
+   "I should also flag who is missing. Most of this research draws on teens in a few wealthy countries, and on self-reports, which are shaped by what teenagers think they should say. Both limits matter when we compare schools.",
+   "我还要指出谁被遗漏了。这些研究大多来自少数富裕国家的青少年，并且依靠自我报告，而自我报告会受到青少年认为自己该怎么说的影响。比较各派时，这两个局限都很重要。"
+  ],
+  [
+   0,
+   "Some teams now combine diaries with phone logs, so they can check what teens say against what they do. If that approach scales, it could soften the disagreement between the first two schools.",
+   "一些团队现在把日记与手机日志结合，以便核对青少年所说与所做是否一致。如果这种方法能够扩大规模，就可能缓和前两派之间的分歧。"
+  ],
+  [
+   1,
+   "Thank you. Time, to the second. Questions?",
+   "谢谢。时间分毫不差。有问题吗？"
+  ]
+ ],
+ "pts": [
+  [
+   "wash out",
+   "被冲淡、抵消",
+   ""
+  ],
+  [
+   "One man's meat is another man's poison.",
+   "甲之蜜糖,乙之砒霜。",
+   ""
+  ],
+  [
+   "a drop in the bucket",
+   "杯水车薪;微不足道",
+   ""
+  ],
+  [
+   "The dose makes the poison.",
+   "剂量决定毒性。",
+   "Paracelsus"
+  ]
+ ],
+ "source": {
+  "no": null,
+  "file": "Claude AI original",
+  "author": "Claude AI",
+  "keywords": [
+   "synthesis",
+   "effect size",
+   "methodology",
+   "wellbeing"
+  ]
+ },
+ "zh_status": "approved",
+ "keys": [
+  [
+   "coincide with",
+   "与……同时发生,恰好一致",
+   ""
+  ],
+  [
+   "wash out",
+   "被冲淡、抵消",
+   ""
+  ],
+  [
+   "Which brings me to",
+   "这就引出了……",
+   ""
+  ],
+  [
+   "displace",
+   "取代,挤占",
+   ""
+  ],
+  [
+   "the unit of analysis",
+   "分析单位",
+   ""
+  ],
+  [
+   "One man's meat is another man's poison.",
+   "甲之蜜糖,乙之砒霜。",
+   ""
+  ],
+  [
+   "a drop in the bucket",
+   "杯水车薪;微不足道",
+   ""
+  ],
+  [
+   "The dose makes the poison.",
+   "剂量决定毒性。",
+   "Paracelsus"
+  ]
+ ],
+ "voice": "f"
+}

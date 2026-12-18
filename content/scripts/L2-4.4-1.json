@@ -1,0 +1,148 @@
+{
+ "id": "L2-4.4-1",
+ "level": 2,
+ "topic": "T04",
+ "subtopic": "4.4",
+ "format": "conv",
+ "title": "Opening a Checking Account",
+ "zh": "开支票账户",
+ "names": [
+  "Banker",
+  "Jun"
+ ],
+ "about": "A newcomer to the U.S. visits a bank branch to open a checking account and learns about fees, a debit card, and online banking.",
+ "tip": "Banking vocabulary comes in word pairs: checking and savings, deposit and withdraw, monthly fee and minimum balance. Learn them together.",
+ "lines": [
+  [
+   0,
+   "Good afternoon! Welcome to First Valley Bank. Please take a seat. How can I help you today?",
+   "下午好！欢迎来到First Valley银行。请坐。今天有什么可以帮您？"
+  ],
+  [
+   1,
+   "Hi. I'll be quick. I'd like to open a checking account. I just moved here for work, and I get paid by direct deposit.",
+   "你好。我很快就好。我想开一个支票账户。我刚搬来这里工作，工资是直接存入的。"
+  ],
+  [
+   0,
+   "Sure thing. Congratulations on the new job! Do you want a savings account as well?",
+   "没问题。恭喜新工作！您也想开储蓄账户吗？"
+  ],
+  [
+   1,
+   "Um, I have a nice sum of money put away, but for now I just need something simple. Are there any monthly fees?",
+   "呃，我存了一大笔钱，不过眼下我只需要简单的账户。有月费吗？"
+  ],
+  [
+   0,
+   "There's a twelve-dollar monthly fee, but we waive it if you set up direct deposit or keep a balance of fifteen hundred dollars.",
+   "月费是十二美元，不过如果您设置直接存款，或者账户余额保持在一千五百美元，我们就免除。"
+  ],
+  [
+   1,
+   "Good. I do have direct deposit, so that should work. What do I need to open the account?",
+   "好。我有直接存款，应该没问题。开户需要什么？"
+  ],
+  [
+   0,
+   "I'll need your passport, your visa documents, and a proof of address, like a lease or a utility bill.",
+   "我需要您的护照、签证文件，还有地址证明，比如租约或水电账单。"
+  ],
+  [
+   1,
+   "I brought my lease. Will that do?",
+   "我带了租约。可以吗？"
+  ],
+  [
+   0,
+   "Mm. That's perfect. How much would you like to deposit today to get started?",
+   "嗯。太好了。您今天想存多少钱开户？"
+  ],
+  [
+   1,
+   "Five hundred dollars. I have cash. Can I get a debit card right away?",
+   "五百美元。我有现金。我能马上拿到借记卡吗？"
+  ],
+  [
+   0,
+   "Sure. I'll ask them to rush it, and we'll mail the card to your address within a week. In the meantime, you can use our mobile app to check your balance and send money. Come to me if you're in any difficulty.",
+   "好的。我会请他们加急，借记卡一周内寄到您的地址。在此期间，您可以用我们的手机应用查看余额和转账。有困难就来找我。"
+  ],
+  [
+   1,
+   "Great. Is there a limit on ATM withdrawals?",
+   "太好了。自动取款机取款有限额吗？"
+  ],
+  [
+   0,
+   "Yes, up to six hundred dollars a day. And if you use another bank's ATM, there may be a three-dollar fee.",
+   "有，每天最多六百美元。如果您用别家银行的取款机，可能会收三美元手续费。"
+  ],
+  [
+   1,
+   "Good to know. Okay, where do I sign?",
+   "知道了。好，我在哪儿签字？"
+  ]
+ ],
+ "pts": [
+  [
+   "I have a nice sum of money put away.",
+   "我存了一大笔钱。"
+  ],
+  [
+   "Please take a seat.",
+   "请坐。"
+  ],
+  [
+   "we waive it",
+   "我们会免除"
+  ]
+ ],
+ "source": {
+  "no": null,
+  "file": "Claude AI original",
+  "author": "Claude AI",
+  "keywords": [
+   "bank",
+   "checking account",
+   "debit card",
+   "fees",
+   "deposit"
+  ]
+ },
+ "zh_status": "approved",
+ "keys": [
+  [
+   "we waive it",
+   "我们会免除"
+  ],
+  [
+   "proof of address",
+   "地址证明"
+  ],
+  [
+   "I have a nice sum of money put away.",
+   "我存了一大笔钱。"
+  ],
+  [
+   "Please take a seat.",
+   "请坐。"
+  ],
+  [
+   "where do I sign",
+   "在哪里签字"
+  ],
+  [
+   "Come to me if you're in any difficulty.",
+   "有困难就来找我。"
+  ]
+ ],
+ "src528": [
+  327,
+  514,
+  151
+ ],
+ "qa_flags": [
+  "woven-528"
+ ]
+}

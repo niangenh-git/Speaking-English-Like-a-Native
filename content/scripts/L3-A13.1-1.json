@@ -1,0 +1,159 @@
+{
+ "id": "L3-A13.1-1",
+ "level": 3,
+ "topic": "A13",
+ "subtopic": "A13.1",
+ "format": "interview",
+ "title": "After the Data Breach",
+ "zh": "数据泄露之后",
+ "names": [
+  "Carla Voss",
+  "Dr. Alan Whitfield"
+ ],
+ "about": "A radio reporter interviews a regional hospital's chief executive the morning after the hospital disclosed that patient records may have been accessed. The executive must stay calm and on message.",
+ "tip": "Mark the three-step pattern: answer briefly, bridge with a phrase like 'What matters most is...', then deliver the message. Practice saying your key message in fifteen seconds.",
+ "lines": [
+  [
+   0,
+   "Dr. Whitfield, thanks for joining us. Your hospital says patient records may have been accessed. How many patients are affected, and why weren't they protected?",
+   "Whitfield博士,感谢您的到来。贵院说患者记录可能被访问过。受影响的患者有多少,为什么没有得到保护?"
+  ],
+  [
+   1,
+   "Thank you, Carla. We're still confirming the number, and I won't guess until our investigators finish. What matters most right now is that every patient who may be affected hears from us directly this week.",
+   "谢谢,Carla。我们仍在核实数字,在调查人员完成之前我不会猜测。现在最重要的是,每一位可能受影响的患者本周都能直接收到我们的通知。"
+  ],
+  [
+   0,
+   "But you didn't answer the second part. Why weren't they protected? Isn't this negligence? Aren't you just going to close the stable door after the horse has bolted?",
+   "但您没有回答第二部分。为什么他们没有得到保护?这难道不是疏忽吗?你们是不是只想亡羊补牢,马跑了才关马厩门?"
+  ],
+  [
+   1,
+   "That's a fair question. We had security measures in place, and they were not enough. I take responsibility for that. And what I want patients to know is that we've brought in outside experts, and we're offering free credit monitoring starting today.",
+   "这个问题合理。我们有安全措施,但还不够。我对此负责。我想让患者知道的是,我们请了外部专家,并从今天起提供免费的信用监控。"
+  ],
+  [
+   0,
+   "Some of your own staff say they warned management last year about outdated systems. Is that true?",
+   "您自己的一些员工说他们去年就向管理层警示过系统过时。这是真的吗?"
+  ],
+  [
+   1,
+   "I can't speak to individual conversations until the review is complete, and I don't want to prejudge it. What I can say is that we've asked an independent firm to examine everything, including how concerns are raised, and we'll share the findings publicly.",
+   "在审查完成之前,我不能评论个别的谈话,也不想预先下结论。我能说的是,我们已请独立机构检查一切,包括如何提出担忧,并且会公开调查结果。"
+  ],
+  [
+   0,
+   "Do you expect to be sued?",
+   "您预计会被起诉吗?"
+  ],
+  [
+   1,
+   "I won't speculate about legal matters. My focus is on the people who trusted us with their information, and on how we make this right for them.",
+   "我不对法律问题作推测。我关注的是那些把信息托付给我们的人,以及我们如何把这件事补救好。"
+  ],
+  [
+   0,
+   "Some listeners are angry, Doctor. If you were a patient, would you trust this hospital again?",
+   "有些听众很愤怒,博士。如果您是患者,您还会信任这家医院吗?"
+  ],
+  [
+   1,
+   "I understand the anger, and I'd feel it too. Trust arrives on foot and leaves on horseback, and it's earned back with actions, not statements. That's why we're publishing our progress every two weeks, starting this Friday.",
+   "我理解这种愤怒,换作是我也会如此。信任来得慢、去得快,要靠行动来重新赢回,而不是靠声明。所以我们将从本周五开始,每两周公布一次进展。"
+  ],
+  [
+   0,
+   "Will you personally step down?",
+   "您个人会辞职吗?"
+  ],
+  [
+   1,
+   "I won't speculate about my own future. What I'm accountable for is how well we respond this month, and I intend to be judged on that.",
+   "我不推测自己的去留。我要负责的是我们这个月的应对做得有多好,我愿意据此接受评判。"
+  ],
+  [
+   0,
+   "Final question. What's the one thing you want patients to hear this morning?",
+   "最后一个问题。您希望患者今天早上听到的一件事是什么?"
+  ],
+  [
+   1,
+   "Three things, quickly. Check your mail this week for our letter. Take up the free credit monitoring. And call our dedicated line, anytime, with questions. We owe you answers and we will give them.",
+   "三件事,简要地说。本周查收我们的信函。使用免费的信用监控。有问题随时拨打我们的专线。我们欠您答案,我们一定会给。"
+  ],
+  [
+   0,
+   "Dr. Whitfield, thank you.",
+   "Whitfield博士,谢谢您。"
+  ],
+  [
+   1,
+   "Thank you, Carla, and thanks to your listeners for their patience.",
+   "谢谢你,Carla,也感谢你的听众的耐心。"
+  ]
+ ],
+ "pts": [
+  [
+   "step down",
+   "辞职下台",
+   ""
+  ],
+  [
+   "prejudge",
+   "预先下结论,妄加评判",
+   ""
+  ],
+  [
+   "Trust arrives on foot and leaves on horseback.",
+   "信任来得慢、去得快。",
+   ""
+  ]
+ ],
+ "source": {
+  "no": null,
+  "file": "Claude AI original",
+  "author": "Claude AI",
+  "keywords": [
+   "bridging",
+   "soundbite",
+   "crisis",
+   "radio",
+   "message discipline"
+  ]
+ },
+ "zh_status": "approved",
+ "keys": [
+  [
+   "step down",
+   "辞职下台",
+   ""
+  ],
+  [
+   "prejudge",
+   "预先下结论,妄加评判",
+   ""
+  ],
+  [
+   "make this right",
+   "把这件事补救好",
+   ""
+  ],
+  [
+   "accountable for",
+   "对……负责,承担责任",
+   ""
+  ],
+  [
+   "Trust arrives on foot and leaves on horseback.",
+   "信任来得慢、去得快。",
+   ""
+  ],
+  [
+   "close the stable door after the horse has bolted",
+   "马跑了才关马厩门;亡羊补牢(为时已晚)",
+   ""
+  ]
+ ]
+}

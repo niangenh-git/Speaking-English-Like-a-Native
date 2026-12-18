@@ -1,0 +1,149 @@
+{
+ "id": "n210-new",
+ "level": 3,
+ "topic": "A04",
+ "subtopic": "A4.2",
+ "format": "speech",
+ "title": "Living with Smart Machines",
+ "zh": "与智能机器共处",
+ "names": [
+  "Speaker"
+ ],
+ "about": "A speech about how computers, smartphones and AI have changed daily life, the real benefits and risks, and how to use them wisely.",
+ "tip": "Read aloud once, then have learners repeat it sentence by sentence. Discuss the occasion and the audience.",
+ "voice": "m",
+ "lines": [
+  [
+   0,
+   "Good morning, everyone.",
+   "大家早上好。"
+  ],
+  [
+   0,
+   "Think back to the last time your phone was out of reach. Did you feel a little uneasy? If so, you're not alone. Digital technology has become part of the furniture of our lives.",
+   "回想一下上一次手机不在身边的情形。你是不是有点不安？如果是，你并不孤单。数字技术已经成了我们生活中再寻常不过的一部分。"
+  ],
+  [
+   0,
+   "Only a generation ago, a computer was a bulky box on a desk. Today we carry far more powerful machines in our pockets, and artificial intelligence is quietly built into everything from maps to medical scans.",
+   "仅仅一代人以前，电脑还是桌上的一个笨重盒子。如今我们口袋里装着强大得多的机器，而人工智能已悄然融入从地图到医学影像的方方面面。"
+  ],
+  [
+   0,
+   "Let's give credit where it's due. Technology saves us time. We can video-call relatives on the other side of the world, pay a bill in seconds, and find an answer to almost any question in moments.",
+   "该肯定的要肯定。技术为我们节省了时间。我们可以和远在地球另一端的亲人视频通话，几秒钟付清账单，片刻之间找到几乎任何问题的答案。"
+  ],
+  [
+   0,
+   "AI tools can now summarize long reports, translate a conversation as it happens, and help doctors spot disease earlier. Used well, they free us from repetitive tasks so we can focus on creative and human work.",
+   "如今AI工具可以概括冗长的报告，实时翻译对话，帮助医生更早发现疾病。用得好的话，它们能让我们摆脱重复性工作，专注于有创造性、有人情味的事。"
+  ],
+  [
+   0,
+   "Remote work is another example. A laptop and a good connection mean that many people can work from home, or from a café, and spend less time stuck in traffic.",
+   "远程办公是另一个例子。有了笔记本电脑和良好的网络，许多人可以在家或咖啡馆工作，少受堵车之苦。"
+  ],
+  [
+   0,
+   "But technology is a double-edged sword. The same smartphone that connects us can also distract us. How many of us have sat at dinner with friends, and everyone was looking at a screen?",
+   "但技术是一把双刃剑。让我们彼此相连的智能手机，也会让我们分心。我们当中有多少人曾和朋友一起吃饭，却人人都在盯着屏幕？"
+  ],
+  [
+   0,
+   "There are bigger worries, too. Our personal data is collected and sold, scammers use fake messages and cloned voices, and AI can produce convincing images and articles that are completely false.",
+   "还有更大的担忧。我们的个人数据被收集和出售，骗子利用虚假信息和克隆的声音行骗，而AI能生成以假乱真的图片和文章，内容却完全是假的。"
+  ],
+  [
+   0,
+   "That's why I believe digital literacy matters as much as reading and writing. Check your sources. Think twice before you click. Use strong passwords and two-factor authentication. As the old saying goes, trust, but verify.",
+   "这就是为什么我认为数字素养和读写能力同样重要。要核实来源，点击前三思，使用强密码和双重验证。正如老话所说：信任，但要核实。"
+  ],
+  [
+   0,
+   "We should also remember that AI is only as good as the information it learns from. Garbage in, garbage out. It can be wrong, and it can be biased, so a human being still needs to make the final call.",
+   "我们还应记住，AI的水平取决于它所学习的信息。输入垃圾，输出垃圾。它可能出错，也可能带有偏见，所以最终的判断仍需由人来做。"
+  ],
+  [
+   0,
+   "The Norwegian Nobel laureate Christian Lange put it neatly: technology is a useful servant but a dangerous master. The choice is ours.",
+   "挪威诺贝尔奖得主克里斯蒂安·朗厄说得好：技术是有用的仆人，却是危险的主人。选择权在我们手中。"
+  ],
+  [
+   0,
+   "So, let's keep up with the times, but let's not lose ourselves. Learn new tools, stay curious, and protect your privacy. Switch off your notifications at dinner. Call a friend instead of just sending an emoji.",
+   "所以，让我们跟上时代，但不要迷失自我。学习新工具，保持好奇心，保护好隐私。吃饭时关掉通知，给朋友打个电话，而不只是发个表情。"
+  ],
+  [
+   0,
+   "The machines will keep getting smarter. Our job is to keep being wise. Thank you very much.",
+   "机器会越来越聪明，而我们要做的，是始终保持明智。非常感谢大家。"
+  ]
+ ],
+ "keys": [
+  [
+   "part of the furniture",
+   "（因太熟悉而）再寻常不过的一部分",
+   ""
+  ],
+  [
+   "give credit where it's due",
+   "该肯定的要肯定",
+   ""
+  ],
+  [
+   "a double-edged sword",
+   "双刃剑",
+   "Proverb"
+  ],
+  [
+   "think twice",
+   "三思",
+   ""
+  ],
+  [
+   "trust, but verify",
+   "信任，但要核实",
+   "Russian proverb, popularized by Ronald Reagan"
+  ],
+  [
+   "technology is a useful servant but a dangerous master",
+   "技术是有用的仆人，却是危险的主人",
+   "Christian Lous Lange"
+  ],
+  [
+   "keep up with the times",
+   "跟上时代",
+   ""
+  ]
+ ],
+ "pts": [
+  [
+   "a double-edged sword",
+   "双刃剑",
+   "Proverb"
+  ],
+  [
+   "trust, but verify",
+   "信任，但要核实",
+   "Russian proverb, popularized by Ronald Reagan"
+  ],
+  [
+   "technology is a useful servant but a dangerous master",
+   "技术是有用的仆人，却是危险的主人",
+   "Christian Lous Lange"
+  ]
+ ],
+ "source": {
+  "no": null,
+  "file": "Claude AI original",
+  "author": "Claude AI",
+  "keywords": [
+   "speech",
+   "computers",
+   "AI",
+   "technology",
+   "modern life"
+  ]
+ },
+ "zh_status": "approved"
+}

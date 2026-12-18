@@ -1,0 +1,147 @@
+{
+ "id": "n139",
+ "level": 1,
+ "topic": "T08",
+ "subtopic": "8.1",
+ "format": "conv",
+ "title": "A Business Trip Abroad",
+ "zh": "出国出差",
+ "names": [
+  "H",
+  "C"
+ ],
+ "about": "Helen asks a colleague for advice before a business trip abroad: the hotel, getting from the airport, bank and shop hours, and the weather.",
+ "tip": "Play once with English hidden. Then role-play in pairs and swap roles.",
+ "lines": [
+  [
+   0,
+   "… So where would you recommend I stay? What's the Holiday Inn like?",
+   "……那你推荐我住哪儿？假日酒店怎么样？"
+  ],
+  [
+   1,
+   "It's nice. It's right in the city center and has all the business facilities you'll need, including free Wi-Fi. The service is top-notch.",
+   "不错。它就在市中心，你需要的商务设施都有，包括免费Wi-Fi。服务一流。"
+  ],
+  [
+   0,
+   "Oh, great. I'll book a room there. Now, what's the best way to get to the hotel from the airport? Should I grab a taxi?",
+   "哦，太好了。那我就订那儿的房间。现在，从机场去酒店最好怎么走？我该打个车吗？"
+  ],
+  [
+   1,
+   "You can, but you don't have to. There's an excellent subway system, and Uber works fine there too.",
+   "可以，但没必要。那儿地铁很方便，打Uber也没问题。"
+  ],
+  [
+   0,
+   "Mmm… Can you tell me something about business hours? I mean, what time do the banks open?",
+   "嗯……你能跟我说说营业时间吗？我是说，银行几点开门？"
+  ],
+  [
+   1,
+   "The banks? They open at half past eight and close at four thirty.",
+   "银行？八点半开门，四点半关门。"
+  ],
+  [
+   0,
+   "I see. And are they open on Saturday too?",
+   "明白了。周六也开门吗？"
+  ],
+  [
+   1,
+   "I'm afraid not. And I'd better warn you, the shops close early on Saturday. During the week they're open until half past six, but on Saturdays they close at four.",
+   "恐怕不开。而且我得提醒你，周六商店关门早。平时营业到六点半，周六四点就关了。"
+  ],
+  [
+   0,
+   "Four! Okay. Now, what's the weather like at this time of year?",
+   "四点！好吧。那每年这个时候天气怎么样？"
+  ],
+  [
+   1,
+   "Well, it's usually warm, but sometimes it turns cold and rainy. So don't forget to pack for both! By the way, when are you going?",
+   "嗯，通常挺暖和，但有时会变得又冷又湿。所以别忘了两种天气的衣服都带上！对了，你什么时候去？"
+  ],
+  [
+   0,
+   "Oh, not until the middle of the month. The fifteenth, I think. Anything else I should know?",
+   "哦，要到这个月中旬。我想是十五号。还有什么我该知道的吗？"
+  ],
+  [
+   1,
+   "No, nothing I can think of. It's a lovely country, peaceful and laid-back, and the people are friendly. I'm sure you'll have a great time.",
+   "没有，我想不出别的了。那是个可爱的国家，平和悠闲，人们也很友好。我相信你会玩得很开心。"
+  ],
+  [
+   0,
+   "Thanks, you've been a big help. I'll text you from there.",
+   "谢谢，你帮了大忙。我到了那边给你发信息。"
+  ],
+  [
+   1,
+   "Anytime. Do text me from there. I'm sure it'll all go smoothly.",
+   "随时欢迎。到了那边记得发信息给我。我相信一切都会很顺利的。"
+  ]
+ ],
+ "pts": [
+  [
+   "top-notch",
+   "一流的"
+  ],
+  [
+   "grab a taxi",
+   "打辆出租车"
+  ],
+  [
+   "I'd better warn you",
+   "我得提醒你"
+  ],
+  [
+   "pack for both",
+   "两种天气的衣服都带上"
+  ]
+ ],
+ "source": {
+  "no": 139,
+  "file": "business.doc",
+  "author": "严诚忠、朱妙南 编",
+  "keywords": [
+   "asking for information",
+   "dialogue",
+   "business trip"
+  ]
+ },
+ "zh_status": "approved",
+ "keys": [
+  [
+   "top-notch",
+   "一流的"
+  ],
+  [
+   "grab a taxi",
+   "打辆出租车"
+  ],
+  [
+   "I'd better warn you",
+   "我得提醒你"
+  ],
+  [
+   "pack for both",
+   "两种天气的衣服都带上"
+  ],
+  [
+   "Anything else I should know?",
+   "还有什么我该知道的吗？"
+  ],
+  [
+   "laid-back",
+   "悠闲随和"
+  ]
+ ],
+ "qa_flags": [
+  "dated-modernized",
+  "woven-528"
+ ],
+ "src528": []
+}

@@ -1,0 +1,146 @@
+{
+ "id": "L3-A3.2-1",
+ "level": 3,
+ "topic": "A03",
+ "subtopic": "A3.2",
+ "format": "discuss",
+ "title": "Same News, Three Audiences",
+ "zh": "同一个消息，三种听众",
+ "names": [
+  "Coach Dana",
+  "Leo",
+  "Ms. Whitfield",
+  "Jamie",
+  "Mr. Ortiz"
+ ],
+ "about": "Coach Dana runs a register drill. Leo must deliver one message, that he cannot finish a report by Friday, to his director, to a close friend and to a client.",
+ "tip": "Compare the three versions line by line. Underline how the modal verbs, openers and idioms change. Then record your own version for a fourth audience.",
+ "lines": [
+  [
+   0,
+   "Here's today's message: 'I can't finish the report by Friday.' Leo, you'll say it three times to three people. First, your director, Ms. Whitfield. Formal, respectful. Go.",
+   "今天的信息是：『我周五完不成报告。』Leo，你要对三个人各说一遍。先对你的主管Whitfield女士，正式而尊重。开始。"
+  ],
+  [
+   1,
+   "Ms. Whitfield, I wanted to raise something with you. I'm afraid I may not be able to complete the report by Friday. Would it be possible to extend the deadline to Tuesday?",
+   "Whitfield女士，我想向您提个事。恐怕我周五可能无法完成报告。能否将截止日期延到周二？"
+  ],
+  [
+   2,
+   "I see. May I ask what's causing the delay?",
+   "明白。请问是什么原因造成延误？"
+  ],
+  [
+   1,
+   "The data from the regional office arrived late, and I'd rather submit something accurate than something rushed.",
+   "区域办公室的数据来得晚，我宁愿提交准确的，也不愿提交仓促的。"
+  ],
+  [
+   0,
+   "Good. Notice 'I'm afraid', 'may not', 'would it be possible'. That's distance. Now Jamie, your close friend. Casual, honest.",
+   "很好。注意『I'm afraid』『may not』『would it be possible』，这就是距离感。现在是Jamie，你的好朋友。随意而坦诚。"
+  ],
+  [
+   1,
+   "Dude, I'm toast. Don't shoot the messenger, but there's no way I'm getting this report done by Friday. The numbers came in so late, I'm totally swamped.",
+   "哥们，我完蛋了。别迁怒于报信的人，但周五绝对做不完这份报告。数据来得太晚，我忙得不可开交。"
+  ],
+  [
+   3,
+   "Ugh, that's rough. Want me to look over the charts so you can catch up?",
+   "唉，真惨。要我帮你看看图表，好让你赶上进度吗？"
+  ],
+  [
+   1,
+   "Seriously? You're a lifesaver. I owe you a beer.",
+   "真的吗？你是救星。我欠你一杯啤酒。"
+  ],
+  [
+   0,
+   "Same message, but 'toast', 'swamped', 'lifesaver' are idioms of closeness. Third audience: a client, Mr. Ortiz. Consultative: warm but professional, not too stiff.",
+   "信息相同，但『toast』『swamped』『lifesaver』是亲近关系的习语。第三位听众：客户Ortiz先生。咨询式的，亲切而专业，不要太拘谨。"
+  ],
+  [
+   1,
+   "Mr. Ortiz, thanks for your patience. I want to be upfront with you: we've had a delay on the data side, so the full report will reach you on Tuesday, not Friday. In the meantime, I can send a short summary so you're not left waiting.",
+   "Ortiz先生，感谢您的耐心。我想坦率告诉您：数据方面有延误，所以完整报告周二而不是周五送到。在此期间，我可以先发一份简短摘要，免得您干等。"
+  ],
+  [
+   4,
+   "Thank you for telling me early. A summary would be very helpful.",
+   "谢谢你提前告知。摘要会很有帮助。"
+  ],
+  [
+   0,
+   "Now the analysis. With the director you used a conditional question. With the friend you used blunt idioms. With the client you gave a reason, a new date and an offer. Leo, which was hardest?",
+   "现在分析。对主管你用了条件式提问；对朋友你用了直白的习语；对客户你给出理由、新日期和补救措施。Leo，哪个最难？"
+  ],
+  [
+   1,
+   "The client, I think. Too formal sounds cold, and too casual sounds careless, so I had to find the middle.",
+   "我觉得是客户。太正式显得冷淡，太随便显得草率，所以我得找中间点。"
+  ],
+  [
+   0,
+   "Exactly. That's pragmatic skill. Next, we'll try it with bad news going upward, which is harder still.",
+   "正是如此，这就是语用能力。接下来我们练习向上级传达坏消息，那更难。"
+  ]
+ ],
+ "pts": [
+  [
+   "I'm toast",
+   "我完蛋了",
+   ""
+  ],
+  [
+   "swamped",
+   "忙得不可开交",
+   ""
+  ],
+  [
+   "be upfront with you",
+   "坦诚地告诉你",
+   ""
+  ]
+ ],
+ "source": {
+  "no": null,
+  "file": "Claude AI original",
+  "author": "Claude AI",
+  "keywords": [
+   "register",
+   "politeness",
+   "modality",
+   "audience"
+  ]
+ },
+ "zh_status": "approved",
+ "keys": [
+  [
+   "I'm toast",
+   "我完蛋了",
+   ""
+  ],
+  [
+   "swamped",
+   "忙得不可开交",
+   ""
+  ],
+  [
+   "I owe you a beer",
+   "我欠你一杯啤酒（谢谢你）",
+   ""
+  ],
+  [
+   "be upfront with you",
+   "坦诚地告诉你",
+   ""
+  ],
+  [
+   "Don't shoot the messenger.",
+   "别迁怒于报信的人。",
+   ""
+  ]
+ ]
+}

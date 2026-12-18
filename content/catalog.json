@@ -1,325 +1,4401 @@
 {
- "version": "8.0.0",
- "topics": [
-  {
-   "id": "1",
-   "en": "Greetings & Introductions",
-   "zh": "问候与介绍",
-   "icon": "🤝",
-   "subs": [
-    {
-     "id": "1.1",
-     "en": "Meeting & saying goodbye",
-     "zh": "见面·告别",
-     "scripts": [
-      {
-       "id": "1.1a",
-       "title": "Long Time No See",
-       "zh": "好久不见"
-      }
-     ]
-    },
-    {
-     "id": "1.2",
-     "en": "Introducing yourself",
-     "zh": "自我介绍",
-     "scripts": [
-      {
-       "id": "1.2a",
-       "title": "Nice to Meet You",
-       "zh": "很高兴认识你"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "id": "2",
-   "en": "Social Life",
-   "zh": "社交生活",
-   "icon": "👥",
-   "subs": [
-    {
-     "id": "2.1",
-     "en": "Invitations & gifts",
-     "zh": "邀请·礼物",
-     "scripts": [
-      {
-       "id": "2.1a",
-       "title": "Come to My Party",
-       "zh": "来参加我的聚会"
-      }
-     ]
-    },
-    {
-     "id": "2.2",
-     "en": "Friends & compliments",
-     "zh": "朋友·赞美",
-     "scripts": [
-      {
-       "id": "2.2a",
-       "title": "Nice Sweater!",
-       "zh": "毛衣真好看！"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "id": "3",
-   "en": "Polite Requests & Offers",
-   "zh": "礼貌请求与帮助",
-   "icon": "🙏",
-   "subs": [
-    {
-     "id": "3.1",
-     "en": "Asking for help",
-     "zh": "请求帮助",
-     "scripts": [
-      {
-       "id": "3.1a",
-       "title": "Could You Help Me?",
-       "zh": "你能帮我吗？"
-      }
-     ]
-    },
-    {
-     "id": "3.2",
-     "en": "Offers & permission",
-     "zh": "提供帮助·征求许可",
-     "scripts": [
-      {
-       "id": "3.2a",
-       "title": "May I Sit Here?",
-       "zh": "我可以坐这儿吗？"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "id": "4",
-   "en": "Feelings & Comfort",
-   "zh": "情绪与安慰",
-   "icon": "😊",
-   "subs": [
-    {
-     "id": "4.1",
-     "en": "Comforting a friend",
-     "zh": "安慰朋友",
-     "scripts": [
-      {
-       "id": "4.1a",
-       "title": "I Had a Bad Day",
-       "zh": "我今天过得很糟"
-      }
-     ]
-    },
-    {
-     "id": "4.2",
-     "en": "Apologies & small complaints",
-     "zh": "道歉·小抱怨",
-     "scripts": [
-      {
-       "id": "4.2a",
-       "title": "I'm Sorry I'm Late",
-       "zh": "抱歉我迟到了"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "id": "5",
-   "en": "Telephone",
-   "zh": "电话交流",
-   "icon": "📞",
-   "subs": [
-    {
-     "id": "5.1",
-     "en": "Making a call",
-     "zh": "打电话",
-     "scripts": [
-      {
-       "id": "5.1a",
-       "title": "Making a Phone Call",
-       "zh": "打一个电话"
-      }
-     ]
-    },
-    {
-     "id": "5.2",
-     "en": "Making an appointment",
-     "zh": "预约",
-     "scripts": [
-      {
-       "id": "5.2a",
-       "title": "Making an Appointment",
-       "zh": "预约看诊"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "id": "6",
-   "en": "Shopping",
-   "zh": "购物",
-   "icon": "🛒",
-   "subs": [
-    {
-     "id": "6.1",
-     "en": "Trying on clothes",
-     "zh": "试穿衣服",
-     "scripts": [
-      {
-       "id": "6.1a",
-       "title": "Looking for a Jacket",
-       "zh": "找一件夹克"
-      }
-     ]
-    },
-    {
-     "id": "6.2",
-     "en": "Prices & paying",
-     "zh": "价格·付款",
-     "scripts": [
-      {
-       "id": "6.2a",
-       "title": "How Much Is It?",
-       "zh": "这个多少钱？"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "id": "7",
-   "en": "Eating Out",
-   "zh": "餐饮",
-   "icon": "🍽️",
-   "subs": [
-    {
-     "id": "7.1",
-     "en": "Ordering a meal",
-     "zh": "点餐",
-     "scripts": [
-      {
-       "id": "7.1a",
-       "title": "Ordering Lunch",
-       "zh": "点午餐"
-      }
-     ]
-    },
-    {
-     "id": "7.2",
-     "en": "Paying the bill",
-     "zh": "结账",
-     "scripts": [
-      {
-       "id": "7.2a",
-       "title": "The Check, Please",
-       "zh": "请结账"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "id": "8",
-   "en": "Housing & Neighbors",
-   "zh": "住房与邻里",
-   "icon": "🏠",
-   "subs": [
-    {
-     "id": "8.1",
-     "en": "Renting a place",
-     "zh": "租房",
-     "scripts": [
-      {
-       "id": "8.1a",
-       "title": "Viewing an Apartment",
-       "zh": "看房"
-      }
-     ]
-    },
-    {
-     "id": "8.2",
-     "en": "Meeting the neighbors",
-     "zh": "邻里相处",
-     "scripts": [
-      {
-       "id": "8.2a",
-       "title": "Meet the Neighbor",
-       "zh": "认识邻居"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "id": "9",
-   "en": "Getting Around",
-   "zh": "出行",
-   "icon": "🚌",
-   "subs": [
-    {
-     "id": "9.1",
-     "en": "Asking for directions",
-     "zh": "问路",
-     "scripts": [
-      {
-       "id": "9.1a",
-       "title": "Asking for Directions",
-       "zh": "问路"
-      }
-     ]
-    },
-    {
-     "id": "9.2",
-     "en": "At the airport",
-     "zh": "在机场",
-     "scripts": [
-      {
-       "id": "9.2a",
-       "title": "Checking In at the Airport",
-       "zh": "机场办理登机"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "id": "10",
-   "en": "Health",
-   "zh": "健康",
-   "icon": "🩺",
-   "subs": [
-    {
-     "id": "10.1",
-     "en": "At the doctor",
-     "zh": "看医生",
-     "scripts": [
-      {
-       "id": "10.1a",
-       "title": "At the Doctor",
-       "zh": "看医生"
-      }
-     ]
-    },
-    {
-     "id": "10.2",
-     "en": "At the pharmacy",
-     "zh": "在药店",
-     "scripts": [
-      {
-       "id": "10.2a",
-       "title": "At the Pharmacy",
-       "zh": "在药店"
-      }
-     ]
-    }
-   ]
-  }
- ]
+ "version": "9.0.0",
+ "levels": {
+  "1": [
+   {
+    "id": "T01",
+    "en": "Greetings & Social Life",
+    "zh": "问候与社交",
+    "icon": "🤝",
+    "subs": [
+     {
+      "id": "1.1",
+      "en": "Greetings & farewells",
+      "zh": "问候与告别",
+      "scripts": [
+       {
+        "id": "1.1a",
+        "title": "Long Time No See",
+        "zh": "好久不见",
+        "format": "conv"
+       },
+       {
+        "id": "n001",
+        "title": "A party",
+        "zh": "派对",
+        "format": "conv"
+       },
+       {
+        "id": "n002",
+        "title": "Getting Acquaintance",
+        "zh": "相识",
+        "format": "conv"
+       },
+       {
+        "id": "n003",
+        "title": "I Really Must Be Going",
+        "zh": "我真的该走了",
+        "format": "conv"
+       },
+       {
+        "id": "n004",
+        "title": "Welcoming a Visitor",
+        "zh": "迎接客人",
+        "format": "conv"
+       }
+      ]
+     },
+     {
+      "id": "1.2",
+      "en": "Introductions",
+      "zh": "自我与相互介绍",
+      "scripts": [
+       {
+        "id": "1.2a",
+        "title": "Nice to Meet You",
+        "zh": "很高兴认识你",
+        "format": "conv"
+       },
+       {
+        "id": "L1-1.2-4",
+        "title": "This Is My Friend",
+        "zh": "这是我的朋友",
+        "format": "conv"
+       }
+      ]
+     },
+     {
+      "id": "1.3",
+      "en": "Invitations & gifts",
+      "zh": "邀请与礼物",
+      "scripts": [
+       {
+        "id": "2.1a",
+        "title": "Come to My Party",
+        "zh": "来参加我的聚会",
+        "format": "conv"
+       },
+       {
+        "id": "n006",
+        "title": "Declining an Invitation",
+        "zh": "婉拒邀请",
+        "format": "conv"
+       },
+       {
+        "id": "n007",
+        "title": "Declining an Offer",
+        "zh": "拒绝邀约",
+        "format": "conv"
+       },
+       {
+        "id": "n008",
+        "title": "Dinner Invitation by Phone",
+        "zh": "电话邀请共进晚餐",
+        "format": "conv"
+       },
+       {
+        "id": "n009",
+        "title": "Gift-Exchanging",
+        "zh": "互赠礼物",
+        "format": "conv"
+       },
+       {
+        "id": "n012",
+        "title": "Merry Christmas",
+        "zh": "圣诞快乐",
+        "format": "conv"
+       },
+       {
+        "id": "n013",
+        "title": "The Party",
+        "zh": "聚会",
+        "format": "conv"
+       }
+      ]
+     },
+     {
+      "id": "1.4",
+      "en": "Requests & offers",
+      "zh": "请求与帮助",
+      "scripts": [
+       {
+        "id": "3.1a",
+        "title": "Could You Help Me?",
+        "zh": "你能帮我吗？",
+        "format": "conv"
+       },
+       {
+        "id": "3.2a",
+        "title": "May I Sit Here?",
+        "zh": "我可以坐这儿吗？",
+        "format": "conv"
+       },
+       {
+        "id": "n016",
+        "title": "Offering A Lift",
+        "zh": "提议送一程",
+        "format": "conv"
+       }
+      ]
+     },
+     {
+      "id": "1.5",
+      "en": "Friends & compliments",
+      "zh": "朋友与赞美",
+      "scripts": [
+       {
+        "id": "2.2a",
+        "title": "Nice Sweater!",
+        "zh": "毛衣真好看！",
+        "format": "conv"
+       },
+       {
+        "id": "n019",
+        "title": "Describing a Boss",
+        "zh": "描述老板",
+        "format": "conv"
+       },
+       {
+        "id": "n020",
+        "title": "Talking about our friends",
+        "zh": "谈论我们的朋友",
+        "format": "conv"
+       }
+      ]
+     },
+     {
+      "id": "1.6",
+      "en": "Feelings & comfort",
+      "zh": "情绪与安慰",
+      "scripts": [
+       {
+        "id": "4.1a",
+        "title": "I Had a Bad Day",
+        "zh": "我今天过得很糟",
+        "format": "conv"
+       },
+       {
+        "id": "n022",
+        "title": "After a Driving Test",
+        "zh": "驾照考试之后",
+        "format": "conv"
+       },
+       {
+        "id": "n023",
+        "title": "Complain of the Monotony",
+        "zh": "抱怨单调乏味",
+        "format": "conv"
+       },
+       {
+        "id": "n024",
+        "title": "Complaining about Revealing the Secrets",
+        "zh": "抱怨泄露了秘密",
+        "format": "conv"
+       },
+       {
+        "id": "n025",
+        "title": "Feeling Bad",
+        "zh": "心情不好",
+        "format": "conv"
+       },
+       {
+        "id": "n026",
+        "title": "Girlfriend Leaving",
+        "zh": "女朋友要离开了",
+        "format": "conv"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "T03",
+    "en": "Phone Calls",
+    "zh": "电话交流",
+    "icon": "📞",
+    "subs": [
+     {
+      "id": "3.1",
+      "en": "Calls & appointments",
+      "zh": "通话与预约",
+      "scripts": [
+       {
+        "id": "5.1a",
+        "title": "Making a Phone Call",
+        "zh": "打一个电话",
+        "format": "conv"
+       },
+       {
+        "id": "5.2a",
+        "title": "Making an Appointment",
+        "zh": "预约看诊",
+        "format": "conv"
+       },
+       {
+        "id": "n044",
+        "title": "Looking For MacDougal",
+        "zh": "找麦克杜格尔",
+        "format": "conv"
+       }
+      ]
+     },
+     {
+      "id": "3.2",
+      "en": "Phone enquiries",
+      "zh": "电话咨询",
+      "scripts": [
+       {
+        "id": "L1-3.2-3",
+        "title": "Wrong Number",
+        "zh": "打错电话了",
+        "format": "conv"
+       },
+       {
+        "id": "n049",
+        "title": "Asking for Information",
+        "zh": "询问信息",
+        "format": "conv"
+       },
+       {
+        "id": "n050",
+        "title": "Checking Theatre Schedule by Phone",
+        "zh": "电话查询剧院节目表",
+        "format": "conv"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "T04",
+    "en": "Shopping & Daily Services",
+    "zh": "购物与日常服务",
+    "icon": "🛍️",
+    "subs": [
+     {
+      "id": "4.1",
+      "en": "Shopping",
+      "zh": "购物",
+      "scripts": [
+       {
+        "id": "6.1a",
+        "title": "Looking for a Jacket",
+        "zh": "找一件夹克",
+        "format": "conv"
+       },
+       {
+        "id": "6.2a",
+        "title": "How Much Is It?",
+        "zh": "这个多少钱？",
+        "format": "conv"
+       },
+       {
+        "id": "n052",
+        "title": "At the Stationery Shop",
+        "zh": "在文具店",
+        "format": "conv"
+       },
+       {
+        "id": "n053",
+        "title": "Buying a Bicycle",
+        "zh": "买自行车",
+        "format": "conv"
+       },
+       {
+        "id": "n054",
+        "title": "Going Shopping",
+        "zh": "去购物",
+        "format": "conv"
+       },
+       {
+        "id": "n055",
+        "title": "Window-shopping",
+        "zh": "逛街看橱窗",
+        "format": "conv"
+       }
+      ]
+     },
+     {
+      "id": "4.2",
+      "en": "Restaurants",
+      "zh": "餐厅用餐",
+      "scripts": [
+       {
+        "id": "7.1a",
+        "title": "Ordering Lunch",
+        "zh": "点午餐",
+        "format": "conv"
+       },
+       {
+        "id": "7.2a",
+        "title": "The Check, Please",
+        "zh": "请结账",
+        "format": "conv"
+       },
+       {
+        "id": "n059",
+        "title": "A Hurried Dinner at a Restaurant",
+        "zh": "餐厅里的匆忙晚餐",
+        "format": "conv"
+       },
+       {
+        "id": "n060",
+        "title": "At a Vegetarian Lunch",
+        "zh": "素食午餐",
+        "format": "conv"
+       },
+       {
+        "id": "n061",
+        "title": "In a restaurant",
+        "zh": "在餐厅",
+        "format": "conv"
+       },
+       {
+        "id": "n062",
+        "title": "In a Restaurant",
+        "zh": "在餐厅",
+        "format": "conv"
+       },
+       {
+        "id": "n063",
+        "title": "Ordering Dishes",
+        "zh": "点菜",
+        "format": "conv"
+       },
+       {
+        "id": "n064",
+        "title": "The Snack Bar",
+        "zh": "小吃店",
+        "format": "conv"
+       }
+      ]
+     },
+     {
+      "id": "4.3",
+      "en": "Food & eating habits",
+      "zh": "饮食文化",
+      "scripts": [
+       {
+        "id": "n065",
+        "title": "English Cooking",
+        "zh": "英国烹饪",
+        "format": "conv"
+       },
+       {
+        "id": "n066",
+        "title": "Frozen Foods",
+        "zh": "冷冻食品",
+        "format": "conv"
+       },
+       {
+        "id": "n067",
+        "title": "How to Prepare Food",
+        "zh": "如何准备食物",
+        "format": "conv"
+       },
+       {
+        "id": "n072",
+        "title": "Food Shortage",
+        "zh": "粮食短缺",
+        "format": "conv"
+       }
+      ]
+     },
+     {
+      "id": "4.4",
+      "en": "Banking & money",
+      "zh": "银行与金钱",
+      "scripts": [
+       {
+        "id": "L1-4.4-2",
+        "title": "Changing Some Money",
+        "zh": "换钱",
+        "format": "conv"
+       },
+       {
+        "id": "n073",
+        "title": "How to Cash a Check",
+        "zh": "如何兑现支票",
+        "format": "conv"
+       },
+       {
+        "id": "n074",
+        "title": "Opening a Bank Account",
+        "zh": "开立银行账户",
+        "format": "conv"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "T05",
+    "en": "Housing & Neighbors",
+    "zh": "住房与邻里",
+    "icon": "🏠",
+    "subs": [
+     {
+      "id": "5.1",
+      "en": "Renting",
+      "zh": "租房与看房",
+      "scripts": [
+       {
+        "id": "8.1a",
+        "title": "Viewing an Apartment",
+        "zh": "看房",
+        "format": "conv"
+       },
+       {
+        "id": "n079",
+        "title": "Arranging to Rent a Place",
+        "zh": "安排租房",
+        "format": "conv"
+       },
+       {
+        "id": "n080",
+        "title": "Finding a room",
+        "zh": "找房子",
+        "format": "conv"
+       },
+       {
+        "id": "n081",
+        "title": "Looking for Rooms",
+        "zh": "找房间",
+        "format": "conv"
+       },
+       {
+        "id": "n082",
+        "title": "Looking for Accommodation",
+        "zh": "找住处",
+        "format": "conv"
+       }
+      ]
+     },
+     {
+      "id": "5.2",
+      "en": "Home & moving",
+      "zh": "居家与搬家",
+      "scripts": [
+       {
+        "id": "L1-5.2-1",
+        "title": "Moving Day",
+        "zh": "搬家日",
+        "format": "conv"
+       },
+       {
+        "id": "L1-5.2-3",
+        "title": "A Leaking Sink",
+        "zh": "水槽漏水",
+        "format": "conv"
+       },
+       {
+        "id": "n085",
+        "title": "The House You Live In",
+        "zh": "你住的房子",
+        "format": "conv"
+       }
+      ]
+     },
+     {
+      "id": "5.3",
+      "en": "Neighbors",
+      "zh": "邻里与社区",
+      "scripts": [
+       {
+        "id": "8.2a",
+        "title": "Meet the Neighbor",
+        "zh": "认识邻居",
+        "format": "conv"
+       },
+       {
+        "id": "n087",
+        "title": "A New Neighbor",
+        "zh": "新邻居",
+        "format": "conv"
+       },
+       {
+        "id": "n088",
+        "title": "Making a Complaint",
+        "zh": "投诉",
+        "format": "conv"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "T06",
+    "en": "Travel",
+    "zh": "旅行与交通",
+    "icon": "✈️",
+    "subs": [
+     {
+      "id": "6.1",
+      "en": "Planning & booking",
+      "zh": "计划与预订",
+      "scripts": [
+       {
+        "id": "n090",
+        "title": "A Bus Tour",
+        "zh": "巴士旅游",
+        "format": "conv"
+       },
+       {
+        "id": "n091",
+        "title": "Obtaining Information about Holidays",
+        "zh": "咨询假期信息",
+        "format": "conv"
+       },
+       {
+        "id": "n092",
+        "title": "Phoning the Travel Agency About a Trip",
+        "zh": "打电话给旅行社询问旅行",
+        "format": "conv"
+       }
+      ]
+     },
+     {
+      "id": "6.2",
+      "en": "Hotels",
+      "zh": "酒店住宿",
+      "scripts": [
+       {
+        "id": "n095",
+        "title": "A Complaint about the Noise",
+        "zh": "关于噪音的投诉",
+        "format": "conv"
+       },
+       {
+        "id": "n096",
+        "title": "An Important Video Call to Brussels",
+        "zh": "一个重要的布鲁塞尔视频会议",
+        "format": "conv"
+       },
+       {
+        "id": "n097",
+        "title": "Can I Have Breakfast in My Room?",
+        "zh": "我能在房间里吃早餐吗？",
+        "format": "conv"
+       },
+       {
+        "id": "n098",
+        "title": "Could I See the Manager",
+        "zh": "我能见见经理吗",
+        "format": "conv"
+       },
+       {
+        "id": "n099",
+        "title": "Lost and Found",
+        "zh": "失物招领",
+        "format": "conv"
+       },
+       {
+        "id": "n100",
+        "title": "What Seems to be the Trouble",
+        "zh": "出了什么问题",
+        "format": "conv"
+       }
+      ]
+     },
+     {
+      "id": "6.3",
+      "en": "Transport & directions",
+      "zh": "交通与问路",
+      "scripts": [
+       {
+        "id": "9.1a",
+        "title": "Asking for Directions",
+        "zh": "问路",
+        "format": "conv"
+       },
+       {
+        "id": "9.2a",
+        "title": "Checking In at the Airport",
+        "zh": "机场办理登机",
+        "format": "conv"
+       },
+       {
+        "id": "n101a",
+        "title": "Asking for Directions (1)",
+        "zh": "问路（1）",
+        "format": "conv"
+       },
+       {
+        "id": "n101b",
+        "title": "Asking for Directions (2)",
+        "zh": "问路（2）",
+        "format": "conv"
+       },
+       {
+        "id": "n101c",
+        "title": "Asking for Directions (3)",
+        "zh": "问路（3）",
+        "format": "conv"
+       },
+       {
+        "id": "n101d",
+        "title": "Asking for Directions (4)",
+        "zh": "问路（4）",
+        "format": "conv"
+       },
+       {
+        "id": "n101e",
+        "title": "Asking for Directions (5)",
+        "zh": "问路（5）",
+        "format": "conv"
+       },
+       {
+        "id": "n102",
+        "title": "Finding the Way to the Gymnasium",
+        "zh": "找体育馆",
+        "format": "conv"
+       }
+      ]
+     },
+     {
+      "id": "6.4",
+      "en": "Places & trips",
+      "zh": "地方与见闻",
+      "scripts": [
+       {
+        "id": "n110",
+        "title": "About Canada",
+        "zh": "聊聊加拿大",
+        "format": "conv"
+       },
+       {
+        "id": "n111",
+        "title": "Coming back from America",
+        "zh": "从美国回来",
+        "format": "conv"
+       },
+       {
+        "id": "n112",
+        "title": "Do You Like Traveling?",
+        "zh": "你喜欢旅行吗？",
+        "format": "conv"
+       },
+       {
+        "id": "n113",
+        "title": "Talking About Sightseeing in London",
+        "zh": "聊聊伦敦观光",
+        "format": "conv"
+       },
+       {
+        "id": "n114",
+        "title": "Tell Me About Singapore",
+        "zh": "给我讲讲新加坡",
+        "format": "conv"
+       },
+       {
+        "id": "n115",
+        "title": "The Modern Craze for Travel",
+        "zh": "现代旅行热",
+        "format": "conv"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "T07",
+    "en": "Work",
+    "zh": "职场",
+    "icon": "💼",
+    "subs": [
+     {
+      "id": "7.1",
+      "en": "Job interviews",
+      "zh": "求职面试",
+      "scripts": [
+       {
+        "id": "n117",
+        "title": "A Job Interview",
+        "zh": "求职面试",
+        "format": "conv"
+       },
+       {
+        "id": "n124",
+        "title": "Talking About Job-Hunting",
+        "zh": "谈找工作",
+        "format": "conv"
+       }
+      ]
+     },
+     {
+      "id": "7.2",
+      "en": "Office talk",
+      "zh": "职场沟通",
+      "scripts": [
+       {
+        "id": "L1-7.2-2",
+        "title": "Coffee Break",
+        "zh": "咖啡时间",
+        "format": "conv"
+       },
+       {
+        "id": "n127",
+        "title": "Disagreement with a Supervisor",
+        "zh": "与上司意见不合",
+        "format": "conv"
+       },
+       {
+        "id": "n128",
+        "title": "First-Week Working Experience",
+        "zh": "第一周的工作经历",
+        "format": "conv"
+       }
+      ]
+     },
+     {
+      "id": "7.3",
+      "en": "Careers",
+      "zh": "职业发展",
+      "scripts": [
+       {
+        "id": "L1-7.3-3",
+        "title": "What Job Do You Want?",
+        "zh": "你想做什么工作",
+        "format": "conv"
+       },
+       {
+        "id": "n132",
+        "title": "Career Opportunities",
+        "zh": "职业机会",
+        "format": "conv"
+       },
+       {
+        "id": "n133",
+        "title": "Careers for Women",
+        "zh": "女性的职业",
+        "format": "conv"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "T08",
+    "en": "Business",
+    "zh": "商务",
+    "icon": "📈",
+    "subs": [
+     {
+      "id": "8.1",
+      "en": "Meetings & hosting",
+      "zh": "会谈与接待",
+      "scripts": [
+       {
+        "id": "L1-8.1-2",
+        "title": "Welcome, Please Sit",
+        "zh": "欢迎，请坐",
+        "format": "conv"
+       },
+       {
+        "id": "n139",
+        "title": "A Business Trip Abroad",
+        "zh": "出国出差",
+        "format": "conv"
+       },
+       {
+        "id": "n140",
+        "title": "A Foreign Trade Partner",
+        "zh": "外贸伙伴",
+        "format": "conv"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "T09",
+    "en": "Education",
+    "zh": "教育",
+    "icon": "🎓",
+    "subs": [
+     {
+      "id": "9.1",
+      "en": "Campus life",
+      "zh": "校园生活",
+      "scripts": [
+       {
+        "id": "n147",
+        "title": "Mr. Benson’s Class",
+        "zh": "本森先生的课",
+        "format": "conv"
+       },
+       {
+        "id": "n148",
+        "title": "Physical Exercises",
+        "zh": "体育锻炼",
+        "format": "conv"
+       },
+       {
+        "id": "n149",
+        "title": "Preparing a Speech",
+        "zh": "准备演讲",
+        "format": "conv"
+       },
+       {
+        "id": "n152",
+        "title": "Should Students Have an Allowance?",
+        "zh": "学生该有生活补贴吗？",
+        "format": "conv"
+       }
+      ]
+     },
+     {
+      "id": "9.2",
+      "en": "Education debates",
+      "zh": "教育观点",
+      "scripts": [
+       {
+        "id": "n157",
+        "title": "Saving the Rain Forest",
+        "zh": "拯救雨林",
+        "format": "conv"
+       },
+       {
+        "id": "n159",
+        "title": "Talking about Public Schools and Private Ones",
+        "zh": "谈谈公立学校和私立学校",
+        "format": "conv"
+       }
+      ]
+     },
+     {
+      "id": "9.3",
+      "en": "Learning English",
+      "zh": "英语学习",
+      "scripts": [
+       {
+        "id": "L1-9.3-2",
+        "title": "English Homework",
+        "zh": "英语作业",
+        "format": "conv"
+       },
+       {
+        "id": "n160",
+        "title": "English Learning",
+        "zh": "学英语",
+        "format": "conv"
+       },
+       {
+        "id": "n164",
+        "title": "Personal Experience",
+        "zh": "个人经历",
+        "format": "conv"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "T10",
+    "en": "Health",
+    "zh": "健康",
+    "icon": "🩺",
+    "subs": [
+     {
+      "id": "10.1",
+      "en": "Doctors & illness",
+      "zh": "就医与疾病",
+      "scripts": [
+       {
+        "id": "10.1a",
+        "title": "At the Doctor",
+        "zh": "看医生",
+        "format": "conv"
+       },
+       {
+        "id": "10.2a",
+        "title": "At the Pharmacy",
+        "zh": "在药店",
+        "format": "conv"
+       },
+       {
+        "id": "n165",
+        "title": "A call to a doctor’s office",
+        "zh": "给医生办公室打电话",
+        "format": "conv"
+       },
+       {
+        "id": "n166",
+        "title": "Cut down on Your Drinking",
+        "zh": "少喝点酒",
+        "format": "conv"
+       },
+       {
+        "id": "n167",
+        "title": "Seeing a Doctor",
+        "zh": "看医生",
+        "format": "conv"
+       },
+       {
+        "id": "n168",
+        "title": "What do you do when you have a cold?",
+        "zh": "你感冒时怎么办？",
+        "format": "conv"
+       }
+      ]
+     },
+     {
+      "id": "10.2",
+      "en": "Fitness & diet",
+      "zh": "健身与饮食",
+      "scripts": [
+       {
+        "id": "L1-10.2-1",
+        "title": "Joining the Gym",
+        "zh": "加入健身房",
+        "format": "conv"
+       },
+       {
+        "id": "L1-10.2-2",
+        "title": "What's for Lunch?",
+        "zh": "午饭吃什么",
+        "format": "conv"
+       },
+       {
+        "id": "n170",
+        "title": "The Reasons for Americans Being Overweight",
+        "zh": "美国人超重的原因",
+        "format": "conv"
+       }
+      ]
+     },
+     {
+      "id": "10.3",
+      "en": "Bad habits",
+      "zh": "烟酒与不良习惯",
+      "scripts": [
+       {
+        "id": "L1-10.3-1",
+        "title": "I Want to Quit Smoking",
+        "zh": "我想戒烟",
+        "format": "conv"
+       },
+       {
+        "id": "L1-10.3-2",
+        "title": "Too Late, Too Tired",
+        "zh": "熬夜太累了",
+        "format": "conv"
+       },
+       {
+        "id": "n175",
+        "title": "Getting Rid of Alcoholism",
+        "zh": "戒酒",
+        "format": "conv"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "T11",
+    "en": "Leisure & Sports",
+    "zh": "休闲与体育",
+    "icon": "🎬",
+    "subs": [
+     {
+      "id": "11.1",
+      "en": "Hobbies",
+      "zh": "爱好与业余时间",
+      "scripts": [
+       {
+        "id": "n179",
+        "title": "Colors",
+        "zh": "颜色",
+        "format": "conv"
+       },
+       {
+        "id": "n180",
+        "title": "Sewing and Cooking",
+        "zh": "缝纫与烹饪",
+        "format": "conv"
+       },
+       {
+        "id": "n181",
+        "title": "Hobby",
+        "zh": "爱好",
+        "format": "conv"
+       },
+       {
+        "id": "n182",
+        "title": "Indoor and Outdoor Hobbies",
+        "zh": "室内和户外爱好",
+        "format": "conv"
+       },
+       {
+        "id": "n184",
+        "title": "What do you think of …",
+        "zh": "你觉得……怎么样",
+        "format": "conv"
+       },
+       {
+        "id": "n185",
+        "title": "What's Your Hobby?",
+        "zh": "你的爱好是什么？",
+        "format": "conv"
+       }
+      ]
+     },
+     {
+      "id": "11.2",
+      "en": "Film & music",
+      "zh": "影视与音乐",
+      "scripts": [
+       {
+        "id": "n191",
+        "title": "After the Show",
+        "zh": "看完演出之后",
+        "format": "conv"
+       },
+       {
+        "id": "n192",
+        "title": "At an Art Gallery",
+        "zh": "在美术馆",
+        "format": "conv"
+       },
+       {
+        "id": "n193",
+        "title": "Buying Tickets",
+        "zh": "买票",
+        "format": "conv"
+       },
+       {
+        "id": "n194",
+        "title": "In the Cinema",
+        "zh": "在电影院",
+        "format": "conv"
+       },
+       {
+        "id": "n195",
+        "title": "Music or Money",
+        "zh": "音乐还是金钱",
+        "format": "conv"
+       }
+      ]
+     },
+     {
+      "id": "11.3",
+      "en": "Sports",
+      "zh": "体育运动",
+      "scripts": [
+       {
+        "id": "L1-11.3-1",
+        "title": "Pickup Basketball",
+        "zh": "街头篮球",
+        "format": "conv"
+       },
+       {
+        "id": "L1-11.3-2",
+        "title": "Game Night on TV",
+        "zh": "看比赛的夜晚",
+        "format": "conv"
+       },
+       {
+        "id": "L1-11.3-3",
+        "title": "Join Our Running Club",
+        "zh": "加入跑步俱乐部",
+        "format": "conv"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "T12",
+    "en": "Media & Technology",
+    "zh": "媒体与科技",
+    "icon": "📰",
+    "subs": [
+     {
+      "id": "12.1",
+      "en": "News & media",
+      "zh": "新闻与媒体",
+      "scripts": [
+       {
+        "id": "n206",
+        "title": "The Functions of a Newspaper",
+        "zh": "报纸的功能",
+        "format": "conv"
+       }
+      ]
+     },
+     {
+      "id": "12.3",
+      "en": "Using devices",
+      "zh": "设备使用",
+      "scripts": [
+       {
+        "id": "L1-12.3-3",
+        "title": "Can I Borrow a Charger?",
+        "zh": "可以借个充电器吗",
+        "format": "conv"
+       },
+       {
+        "id": "n216",
+        "title": "How to Record on Your Phone",
+        "zh": "如何用手机录音",
+        "format": "conv"
+       },
+       {
+        "id": "n217",
+        "title": "How to Use a Camera",
+        "zh": "如何使用照相机",
+        "format": "conv"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "T13",
+    "en": "Family, Love & Gender",
+    "zh": "家庭、婚恋与性别",
+    "icon": "👪",
+    "subs": [
+     {
+      "id": "13.1",
+      "en": "Family & generations",
+      "zh": "家庭与代际",
+      "scripts": [
+       {
+        "id": "n221",
+        "title": "Opinions on Family Types (1)",
+        "zh": "对家庭类型的看法（1）",
+        "format": "conv"
+       }
+      ]
+     },
+     {
+      "id": "13.2",
+      "en": "Love & marriage",
+      "zh": "爱情与婚姻",
+      "scripts": [
+       {
+        "id": "L1-13.2-1",
+        "title": "A Second Date",
+        "zh": "第二次约会",
+        "format": "conv"
+       },
+       {
+        "id": "L1-13.2-2",
+        "title": "Meeting the Parents",
+        "zh": "见家长",
+        "format": "conv"
+       },
+       {
+        "id": "L1-13.2-4",
+        "title": "Happy Anniversary",
+        "zh": "结婚纪念日快乐",
+        "format": "conv"
+       }
+      ]
+     },
+     {
+      "id": "13.3",
+      "en": "Men & women",
+      "zh": "男女沟通",
+      "scripts": [
+       {
+        "id": "n230",
+        "title": "Do You Always Have to Cry?",
+        "zh": "你总是非得哭吗？",
+        "format": "conv"
+       },
+       {
+        "id": "n231",
+        "title": "I Can Handle It Myself",
+        "zh": "我自己能处理",
+        "format": "conv"
+       },
+       {
+        "id": "n232",
+        "title": "The Cocktail Party Job Talk",
+        "zh": "鸡尾酒会上的工作交谈",
+        "format": "conv"
+       },
+       {
+        "id": "n233",
+        "title": "The New Haircut",
+        "zh": "新发型",
+        "format": "conv"
+       }
+      ]
+     },
+     {
+      "id": "13.4",
+      "en": "Women's roles",
+      "zh": "女性角色",
+      "scripts": [
+       {
+        "id": "L1-13.4-3",
+        "title": "Mom's New Job",
+        "zh": "妈妈的新工作",
+        "format": "conv"
+       },
+       {
+        "id": "n236",
+        "title": "Women's Liberation",
+        "zh": "妇女解放",
+        "format": "conv"
+       },
+       {
+        "id": "n237",
+        "title": "Women's Place",
+        "zh": "女性的位置",
+        "format": "conv"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "T14",
+    "en": "Society & Culture",
+    "zh": "社会与文化",
+    "icon": "🌏",
+    "subs": [
+     {
+      "id": "14.3",
+      "en": "Values & attitudes",
+      "zh": "人生观与价值观",
+      "scripts": [
+       {
+        "id": "L1-14.3-1",
+        "title": "The Lost Wallet",
+        "zh": "丢失的钱包",
+        "format": "conv"
+       },
+       {
+        "id": "L1-14.3-2",
+        "title": "What Makes You Happy?",
+        "zh": "什么让你快乐",
+        "format": "conv"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "T15",
+    "en": "Law & Safety",
+    "zh": "法律与安全",
+    "icon": "🚓",
+    "subs": [
+     {
+      "id": "15.1",
+      "en": "Crime & police",
+      "zh": "犯罪与警务",
+      "scripts": [
+       {
+        "id": "L1-15.1-1",
+        "title": "My Bike Is Gone",
+        "zh": "我的自行车不见了",
+        "format": "conv"
+       },
+       {
+        "id": "L1-15.1-3",
+        "title": "Watch Your Bag on the Bus",
+        "zh": "公交车上看好包",
+        "format": "conv"
+       },
+       {
+        "id": "n254",
+        "title": "You Saw the Man out of the Bank?",
+        "zh": "你看到那个人从银行出来了？",
+        "format": "conv"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "T16",
+    "en": "Environment & Science",
+    "zh": "环境与科学",
+    "icon": "🌱",
+    "subs": [
+     {
+      "id": "16.1",
+      "en": "Environment",
+      "zh": "环境保护",
+      "scripts": [
+       {
+        "id": "L1-16.1-1",
+        "title": "Sorting the Recycling",
+        "zh": "分类回收",
+        "format": "conv"
+       },
+       {
+        "id": "L1-16.1-2",
+        "title": "Save Water at Home",
+        "zh": "在家节约用水",
+        "format": "conv"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "T17",
+    "en": "Personal Stories",
+    "zh": "个人经历",
+    "icon": "📖",
+    "subs": [
+     {
+      "id": "17.1",
+      "en": "Everyday experiences",
+      "zh": "日常经历",
+      "scripts": [
+       {
+        "id": "n268",
+        "title": "An Unpleasant Experience",
+        "zh": "一次不愉快的经历",
+        "format": "conv"
+       },
+       {
+        "id": "n269",
+        "title": "Back from Vacation",
+        "zh": "度假归来",
+        "format": "conv"
+       },
+       {
+        "id": "n270",
+        "title": "Past Experiences",
+        "zh": "过去的经历",
+        "format": "conv"
+       }
+      ]
+     },
+     {
+      "id": "17.2",
+      "en": "Stories & anecdotes",
+      "zh": "故事与趣闻",
+      "scripts": [
+       {
+        "id": "L1-17.2-1",
+        "title": "My Funny Cat",
+        "zh": "我那只好笑的猫",
+        "format": "conv"
+       },
+       {
+        "id": "L1-17.2-3",
+        "title": "A Surprise at the Party",
+        "zh": "派对上的惊喜",
+        "format": "conv"
+       },
+       {
+        "id": "L1-17.2-5",
+        "title": "My First Day at Work",
+        "zh": "我上班的第一天",
+        "format": "conv"
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "2": [
+   {
+    "id": "T02",
+    "en": "Language Functions",
+    "zh": "语言功能",
+    "icon": "💬",
+    "subs": [
+     {
+      "id": "2.1",
+      "en": "Small talk",
+      "zh": "寒暄闲聊",
+      "scripts": [
+       {
+        "id": "L2-2.1-1",
+        "title": "Laundromat Chat",
+        "zh": "洗衣房闲聊",
+        "format": "conv"
+       },
+       {
+        "id": "L2-2.1-2",
+        "title": "Lost in the Elevator Silence",
+        "zh": "电梯里的寒暄",
+        "format": "conv"
+       },
+       {
+        "id": "n028",
+        "title": "Conversation Techniques",
+        "zh": "交谈技巧",
+        "format": "conv"
+       },
+       {
+        "id": "n029",
+        "title": "Getting People to Do Things",
+        "zh": "让别人做事",
+        "format": "conv"
+       },
+       {
+        "id": "n030",
+        "title": "Talking about Yourself, Starting a Conversation, Making a Date",
+        "zh": "谈谈自己、开始交谈、约会",
+        "format": "conv"
+       }
+      ]
+     },
+     {
+      "id": "2.2",
+      "en": "Asking & offering",
+      "zh": "询问与提供",
+      "scripts": [
+       {
+        "id": "L2-2.2-1",
+        "title": "Directions to the Pharmacy",
+        "zh": "问路去药房",
+        "format": "conv"
+       },
+       {
+        "id": "L2-2.2-2",
+        "title": "The Last Slice",
+        "zh": "最后一块比萨",
+        "format": "conv"
+       },
+       {
+        "id": "L2-2.2-3",
+        "title": "Planning the Potluck",
+        "zh": "筹备聚餐",
+        "format": "discuss"
+       },
+       {
+        "id": "n031",
+        "title": "Asking for Information",
+        "zh": "询问信息",
+        "format": "conv"
+       },
+       {
+        "id": "n032",
+        "title": "Offering to Do Something, Asking for Permission, Giving Reasons",
+        "zh": "主动提供帮助、请求许可、说明理由",
+        "format": "conv"
+       }
+      ]
+     },
+     {
+      "id": "2.3",
+      "en": "Opinions & suggestions",
+      "zh": "观点与建议",
+      "scripts": [
+       {
+        "id": "L2-2.3-1",
+        "title": "Which Laptop Should I Buy?",
+        "zh": "该买哪台电脑",
+        "format": "conv"
+       },
+       {
+        "id": "L2-2.3-2",
+        "title": "Weekend Getaway Debate",
+        "zh": "周末出游之争",
+        "format": "conv"
+       },
+       {
+        "id": "n033",
+        "title": "Giving opinions, Agreeing and Disagreeing, Discussing",
+        "zh": "发表意见、赞同与反对、讨论",
+        "format": "conv"
+       },
+       {
+        "id": "n034",
+        "title": "Making Suggestions and Giving advice, Persuading",
+        "zh": "提出建议、给予劝告、说服",
+        "format": "conv"
+       },
+       {
+        "id": "n035",
+        "title": "Talking about Similarities, Differences, Stating Preferences",
+        "zh": "谈论相似、差异和表明偏好",
+        "format": "conv"
+       }
+      ]
+     },
+     {
+      "id": "2.4",
+      "en": "Describing & explaining",
+      "zh": "描述与说明",
+      "scripts": [
+       {
+        "id": "n036",
+        "title": "Describing things, Instructing, Checking understanding",
+        "zh": "描述事物、给予指导、确认理解",
+        "format": "conv"
+       },
+       {
+        "id": "n037",
+        "title": "Talking about Past Events",
+        "zh": "谈论过去的事",
+        "format": "conv"
+       },
+       {
+        "id": "n038",
+        "title": "Talking About the Future",
+        "zh": "谈论未来",
+        "format": "conv"
+       },
+       {
+        "id": "n039",
+        "title": "Telling a Story",
+        "zh": "讲故事",
+        "format": "conv"
+       },
+       {
+        "id": "n040",
+        "title": "Describing Places, Describing People",
+        "zh": "描述地点，描述人物",
+        "format": "conv"
+       }
+      ]
+     },
+     {
+      "id": "2.5",
+      "en": "Complaints & apologies",
+      "zh": "抱怨与道歉",
+      "scripts": [
+       {
+        "id": "4.2a",
+        "title": "I'm Sorry I'm Late",
+        "zh": "抱歉我迟到了",
+        "format": "conv"
+       },
+       {
+        "id": "L2-2.5-1",
+        "title": "The Cold Soup",
+        "zh": "汤是凉的",
+        "format": "conv"
+       },
+       {
+        "id": "L2-2.5-2",
+        "title": "I'm Sorry I Forgot",
+        "zh": "对不起，我忘了",
+        "format": "conv"
+       },
+       {
+        "id": "n041",
+        "title": "Complaining, Apologizing and Forgiving",
+        "zh": "抱怨、道歉与原谅",
+        "format": "conv"
+       },
+       {
+        "id": "n042",
+        "title": "Dealing with Moods and Feelings",
+        "zh": "应对情绪和感受",
+        "format": "conv"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "T01",
+    "en": "Greetings & Social Life",
+    "zh": "问候与社交",
+    "icon": "🤝",
+    "subs": [
+     {
+      "id": "1.1",
+      "en": "Greetings & farewells",
+      "zh": "问候与告别",
+      "scripts": [
+       {
+        "id": "n005",
+        "title": "Getting Acquaintance",
+        "zh": "认识新朋友",
+        "format": "conv"
+       }
+      ]
+     },
+     {
+      "id": "1.2",
+      "en": "Introductions",
+      "zh": "自我与相互介绍",
+      "scripts": [
+       {
+        "id": "L2-1.2-1",
+        "title": "Meeting the New Neighbor",
+        "zh": "认识新邻居",
+        "format": "conv"
+       },
+       {
+        "id": "L2-1.2-3",
+        "title": "Round the Table",
+        "zh": "围坐自我介绍",
+        "format": "discuss"
+       }
+      ]
+     },
+     {
+      "id": "1.3",
+      "en": "Invitations & gifts",
+      "zh": "邀请与礼物",
+      "scripts": [
+       {
+        "id": "n010",
+        "title": "A Dinner Party Invitation",
+        "zh": "晚宴邀请",
+        "format": "conv"
+       },
+       {
+        "id": "n011",
+        "title": "Buying Birthday Gifts",
+        "zh": "挑选生日礼物",
+        "format": "conv"
+       },
+       {
+        "id": "n014",
+        "title": "What Shall We Bring",
+        "zh": "我们带什么去",
+        "format": "conv"
+       }
+      ]
+     },
+     {
+      "id": "1.4",
+      "en": "Requests & offers",
+      "zh": "请求与帮助",
+      "scripts": [
+       {
+        "id": "n015",
+        "title": "Asking permission",
+        "zh": "请求许可",
+        "format": "conv"
+       },
+       {
+        "id": "n017",
+        "title": "Offering to help",
+        "zh": "主动帮忙",
+        "format": "conv"
+       }
+      ]
+     },
+     {
+      "id": "1.5",
+      "en": "Friends & compliments",
+      "zh": "朋友与赞美",
+      "scripts": [
+       {
+        "id": "L2-1.5-1",
+        "title": "Nice Haircut!",
+        "zh": "发型真不错！",
+        "format": "conv"
+       },
+       {
+        "id": "n021-new",
+        "title": "Thrift Fashion",
+        "zh": "二手时尚",
+        "format": "conv"
+       }
+      ]
+     },
+     {
+      "id": "1.6",
+      "en": "Feelings & comfort",
+      "zh": "情绪与安慰",
+      "scripts": [
+       {
+        "id": "n027",
+        "title": "Having a Problem",
+        "zh": "遇到麻烦",
+        "format": "conv"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "T03",
+    "en": "Phone Calls",
+    "zh": "电话交流",
+    "icon": "📞",
+    "subs": [
+     {
+      "id": "3.1",
+      "en": "Calls & appointments",
+      "zh": "通话与预约",
+      "scripts": [
+       {
+        "id": "n047",
+        "title": "Three telephone calls",
+        "zh": "三通电话",
+        "format": "conv"
+       },
+       {
+        "id": "n048",
+        "title": "When Shall We Meet?",
+        "zh": "我们什么时候见面？",
+        "format": "conv"
+       }
+      ]
+     },
+     {
+      "id": "3.2",
+      "en": "Phone enquiries",
+      "zh": "电话咨询",
+      "scripts": [
+       {
+        "id": "L2-3.2-1",
+        "title": "Calling About a Dentist Appointment",
+        "zh": "打电话约牙医",
+        "format": "conv"
+       },
+       {
+        "id": "L2-3.2-2",
+        "title": "Is the Apartment Still Available?",
+        "zh": "房子还在吗",
+        "format": "conv"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "T04",
+    "en": "Shopping & Daily Services",
+    "zh": "购物与日常服务",
+    "icon": "🛍️",
+    "subs": [
+     {
+      "id": "4.1",
+      "en": "Shopping",
+      "zh": "购物",
+      "scripts": [
+       {
+        "id": "n057-new",
+        "title": "Shopping Online",
+        "zh": "网上购物",
+        "format": "conv"
+       },
+       {
+        "id": "n056",
+        "title": "Retail giants and convenience stores",
+        "zh": "零售巨头与便利店",
+        "format": "conv"
+       },
+       {
+        "id": "n058",
+        "title": "Supermarket and Free Food Markets",
+        "zh": "超市与自由市场",
+        "format": "conv"
+       }
+      ]
+     },
+     {
+      "id": "4.3",
+      "en": "Food & eating habits",
+      "zh": "饮食文化",
+      "scripts": [
+       {
+        "id": "n068",
+        "title": "An Interview about Fast Food",
+        "zh": "关于快餐的采访",
+        "format": "interview"
+       },
+       {
+        "id": "n069",
+        "title": "Chinese Cuisine and American Food",
+        "zh": "中餐与美国食物",
+        "format": "conv"
+       },
+       {
+        "id": "n070",
+        "title": "Fast-food Chains and Traditional Restaurants",
+        "zh": "快餐连锁店与传统餐馆",
+        "format": "conv"
+       },
+       {
+        "id": "n071",
+        "title": "Food in Thailand, Italy and Egypt",
+        "zh": "泰国、意大利和埃及的食物",
+        "format": "conv"
+       }
+      ]
+     },
+     {
+      "id": "4.4",
+      "en": "Banking & money",
+      "zh": "银行与金钱",
+      "scripts": [
+       {
+        "id": "L2-4.4-1",
+        "title": "Opening a Checking Account",
+        "zh": "开支票账户",
+        "format": "conv"
+       },
+       {
+        "id": "n076-new",
+        "title": "How I Think About Money",
+        "zh": "我是怎样看待金钱的",
+        "format": "speech"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "T05",
+    "en": "Housing & Neighbors",
+    "zh": "住房与邻里",
+    "icon": "🏠",
+    "subs": [
+     {
+      "id": "5.1",
+      "en": "Renting",
+      "zh": "租房与看房",
+      "scripts": [
+       {
+        "id": "n083",
+        "title": "Showing around the house",
+        "zh": "带人参观房子",
+        "format": "conv"
+       },
+       {
+        "id": "n084",
+        "title": "Telephone Conversation on House-Renting",
+        "zh": "租房电话交谈",
+        "format": "conv"
+       }
+      ]
+     },
+     {
+      "id": "5.2",
+      "en": "Home & moving",
+      "zh": "居家与搬家",
+      "scripts": [
+       {
+        "id": "L2-5.2-2",
+        "title": "Settling Into the New Place",
+        "zh": "安顿新家",
+        "format": "conv"
+       },
+       {
+        "id": "n086",
+        "title": "Moving into an apartment",
+        "zh": "搬进公寓",
+        "format": "conv"
+       }
+      ]
+     },
+     {
+      "id": "5.3",
+      "en": "Neighbors",
+      "zh": "邻里与社区",
+      "scripts": [
+       {
+        "id": "L2-5.3-1",
+        "title": "The Barking Problem",
+        "zh": "狗叫的烦恼",
+        "format": "conv"
+       },
+       {
+        "id": "L2-5.3-2",
+        "title": "Keeping an Eye on Things",
+        "zh": "帮忙照看一下",
+        "format": "conv"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "T06",
+    "en": "Travel",
+    "zh": "旅行与交通",
+    "icon": "✈️",
+    "subs": [
+     {
+      "id": "6.1",
+      "en": "Planning & booking",
+      "zh": "计划与预订",
+      "scripts": [
+       {
+        "id": "L2-6.1-1",
+        "title": "Booking the Beach Week",
+        "zh": "订海边度假",
+        "format": "conv"
+       },
+       {
+        "id": "n094",
+        "title": "Tour of London",
+        "zh": "伦敦之旅",
+        "format": "conv"
+       }
+      ]
+     },
+     {
+      "id": "6.3",
+      "en": "Transport & directions",
+      "zh": "交通与问路",
+      "scripts": [
+       {
+        "id": "n103",
+        "title": "Air Transport and Travel by Train",
+        "zh": "航空运输与火车旅行",
+        "format": "conv"
+       },
+       {
+        "id": "n106",
+        "title": "Finding the Way",
+        "zh": "问路",
+        "format": "conv"
+       },
+       {
+        "id": "n107",
+        "title": "Interview on Traffic Control",
+        "zh": "关于交通管制的采访",
+        "format": "interview"
+       },
+       {
+        "id": "n108",
+        "title": "Transport by Road, Automobiles and Public Buses",
+        "zh": "公路运输、汽车与公共汽车",
+        "format": "conv"
+       },
+       {
+        "id": "n109",
+        "title": "Traveling and Arriving",
+        "zh": "旅行与抵达",
+        "format": "conv"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "T07",
+    "en": "Work",
+    "zh": "职场",
+    "icon": "💼",
+    "subs": [
+     {
+      "id": "7.1",
+      "en": "Job interviews",
+      "zh": "求职面试",
+      "scripts": [
+       {
+        "id": "n118",
+        "title": "A job interview",
+        "zh": "求职面试",
+        "format": "interview"
+       },
+       {
+        "id": "n119",
+        "title": "A Job Interview",
+        "zh": "求职面试",
+        "format": "conv"
+       },
+       {
+        "id": "n120",
+        "title": "Advice about Job Interviews",
+        "zh": "关于求职面试的建议",
+        "format": "interview"
+       },
+       {
+        "id": "n122",
+        "title": "Looking for a Job",
+        "zh": "找工作",
+        "format": "interview"
+       },
+       {
+        "id": "n125",
+        "title": "Talking about your job",
+        "zh": "谈谈你的工作",
+        "format": "interview"
+       },
+       {
+        "id": "n126",
+        "title": "Who will be offered the job?",
+        "zh": "谁会得到这份工作？",
+        "format": "conv"
+       }
+      ]
+     },
+     {
+      "id": "7.2",
+      "en": "Office talk",
+      "zh": "职场沟通",
+      "scripts": [
+       {
+        "id": "L2-7.2-1",
+        "title": "Can You Cover Friday?",
+        "zh": "周五能顶班吗",
+        "format": "conv"
+       },
+       {
+        "id": "n130",
+        "title": "Introducing Departmental Structure",
+        "zh": "介绍部门结构",
+        "format": "conv"
+       }
+      ]
+     },
+     {
+      "id": "7.3",
+      "en": "Careers",
+      "zh": "职业发展",
+      "scripts": [
+       {
+        "id": "L2-7.3-1",
+        "title": "Asking for a Raise",
+        "zh": "谈加薪",
+        "format": "conv"
+       },
+       {
+        "id": "L2-7.3-2",
+        "title": "Coffee With a Mentor",
+        "zh": "向前辈请教",
+        "format": "conv"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "T08",
+    "en": "Business",
+    "zh": "商务",
+    "icon": "📈",
+    "subs": [
+     {
+      "id": "8.1",
+      "en": "Meetings & hosting",
+      "zh": "会谈与接待",
+      "scripts": [
+       {
+        "id": "L2-8.1-1",
+        "title": "Welcome to Our Office",
+        "zh": "欢迎来到我们公司",
+        "format": "conv"
+       },
+       {
+        "id": "n141",
+        "title": "Trade Exhibition",
+        "zh": "贸易展览会",
+        "format": "conv"
+       }
+      ]
+     },
+     {
+      "id": "8.2",
+      "en": "Markets & advertising",
+      "zh": "市场与广告",
+      "scripts": [
+       {
+        "id": "L2-8.2-1",
+        "title": "Who Will Buy Our Granola?",
+        "zh": "谁会买我们的燕麦脆？",
+        "format": "conv"
+       },
+       {
+        "id": "L2-8.2-2",
+        "title": "Fixing the Ad",
+        "zh": "改进广告",
+        "format": "conv"
+       },
+       {
+        "id": "L2-8.2-3",
+        "title": "Where Should Our Ad Money Go?",
+        "zh": "广告预算花在哪里",
+        "format": "discuss"
+       },
+       {
+        "id": "L2-8.2-4",
+        "title": "How I Found My First Hundred Customers",
+        "zh": "我如何找到最初的一百位顾客",
+        "format": "talk"
+       },
+       {
+        "id": "n142",
+        "title": "A Market Survey",
+        "zh": "市场调查",
+        "format": "interview"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "T09",
+    "en": "Education",
+    "zh": "教育",
+    "icon": "🎓",
+    "subs": [
+     {
+      "id": "9.1",
+      "en": "Campus life",
+      "zh": "校园生活",
+      "scripts": [
+       {
+        "id": "n145",
+        "title": "Asking for Advice",
+        "zh": "征求建议",
+        "format": "conv"
+       },
+       {
+        "id": "n146",
+        "title": "Meeting officials",
+        "zh": "拜见官员",
+        "format": "conv"
+       }
+      ]
+     },
+     {
+      "id": "9.2",
+      "en": "Education debates",
+      "zh": "教育观点",
+      "scripts": [
+       {
+        "id": "n154",
+        "title": "Comparing American Educational System with the English One",
+        "zh": "美国与英国教育制度比较",
+        "format": "conv"
+       },
+       {
+        "id": "n155",
+        "title": "Education in England",
+        "zh": "英国的教育",
+        "format": "conv"
+       },
+       {
+        "id": "n158",
+        "title": "Should One Study a Wide Range of Subjects?",
+        "zh": "应该学习广泛的科目吗？",
+        "format": "conv"
+       }
+      ]
+     },
+     {
+      "id": "9.3",
+      "en": "Learning English",
+      "zh": "英语学习",
+      "scripts": [
+       {
+        "id": "L2-9.3-1",
+        "title": "Language Exchange Night",
+        "zh": "语言交换之夜",
+        "format": "conv"
+       },
+       {
+        "id": "n163",
+        "title": "Learning English",
+        "zh": "学英语",
+        "format": "conv"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "T10",
+    "en": "Health",
+    "zh": "健康",
+    "icon": "🩺",
+    "subs": [
+     {
+      "id": "10.1",
+      "en": "Doctors & illness",
+      "zh": "就医与疾病",
+      "scripts": [
+       {
+        "id": "n169",
+        "title": "Two mothers are talking about their sons",
+        "zh": "两位母亲谈论她们的儿子",
+        "format": "conv"
+       }
+      ]
+     },
+     {
+      "id": "10.2",
+      "en": "Fitness & diet",
+      "zh": "健身与饮食",
+      "scripts": [
+       {
+        "id": "n172",
+        "title": "Couch Potatoes in the Streaming Age",
+        "zh": "流媒体时代的沙发土豆",
+        "format": "conv"
+       },
+       {
+        "id": "n171",
+        "title": "An interview between a reporter and a model",
+        "zh": "记者与模特的访谈",
+        "format": "conv"
+       }
+      ]
+     },
+     {
+      "id": "10.3",
+      "en": "Bad habits",
+      "zh": "烟酒与不良习惯",
+      "scripts": [
+       {
+        "id": "n176",
+        "title": "Rethinking the Drink",
+        "zh": "重新看待喝酒",
+        "format": "conv"
+       },
+       {
+        "id": "n178",
+        "title": "Quitting Smoking",
+        "zh": "戒烟",
+        "format": "conv"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "T11",
+    "en": "Leisure & Sports",
+    "zh": "休闲与体育",
+    "icon": "🎬",
+    "subs": [
+     {
+      "id": "11.1",
+      "en": "Hobbies",
+      "zh": "爱好与业余时间",
+      "scripts": [
+       {
+        "id": "n186",
+        "title": "Interview on What to Do in One's Spare Time",
+        "zh": "采访：业余时间做什么",
+        "format": "interview"
+       },
+       {
+        "id": "n188",
+        "title": "What do you do in your free time?",
+        "zh": "你空闲时做什么？",
+        "format": "conv"
+       },
+       {
+        "id": "n189",
+        "title": "What Shall We Do This Week-end?",
+        "zh": "这个周末我们做什么？",
+        "format": "conv"
+       },
+       {
+        "id": "n190",
+        "title": "What sort of interests do you have?",
+        "zh": "你有什么兴趣爱好？",
+        "format": "conv"
+       }
+      ]
+     },
+     {
+      "id": "11.2",
+      "en": "Film & music",
+      "zh": "影视与音乐",
+      "scripts": [
+       {
+        "id": "n197",
+        "title": "Classical Music and Popular Music",
+        "zh": "古典音乐与流行音乐",
+        "format": "conv"
+       },
+       {
+        "id": "n198",
+        "title": "Movie Buffs",
+        "zh": "电影迷",
+        "format": "conv"
+       },
+       {
+        "id": "n199",
+        "title": "Talking about a movie",
+        "zh": "谈论一部电影",
+        "format": "conv"
+       }
+      ]
+     },
+     {
+      "id": "11.3",
+      "en": "Sports",
+      "zh": "体育运动",
+      "scripts": [
+       {
+        "id": "n200",
+        "title": "The Olympic Games",
+        "zh": "奥林匹克运动会",
+        "format": "conv"
+       },
+       {
+        "id": "n201",
+        "title": "Too old at Twenty",
+        "zh": "二十岁就太老了",
+        "format": "interview"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "T12",
+    "en": "Media & Technology",
+    "zh": "媒体与科技",
+    "icon": "📰",
+    "subs": [
+     {
+      "id": "12.1",
+      "en": "News & media",
+      "zh": "新闻与媒体",
+      "scripts": [
+       {
+        "id": "n204",
+        "title": "Magazines",
+        "zh": "杂志",
+        "format": "conv"
+       },
+       {
+        "id": "n205",
+        "title": "The Effect of TV",
+        "zh": "电视的影响",
+        "format": "conv"
+       },
+       {
+        "id": "n207",
+        "title": "The Problem Panel",
+        "zh": "问题讨论组",
+        "format": "talk"
+       },
+       {
+        "id": "n208",
+        "title": "TV Talk Show",
+        "zh": "电视访谈节目",
+        "format": "talk"
+       },
+       {
+        "id": "n209",
+        "title": "What Newspaper Do You Read?",
+        "zh": "你读哪份报纸？",
+        "format": "conv"
+       }
+      ]
+     },
+     {
+      "id": "12.2",
+      "en": "Internet & phones",
+      "zh": "网络与通信",
+      "scripts": [
+       {
+        "id": "L2-12.2-1",
+        "title": "Wi-Fi Keeps Cutting Out",
+        "zh": "网络总是断线",
+        "format": "conv"
+       },
+       {
+        "id": "L2-12.2-2",
+        "title": "Grandma and the Scam Text",
+        "zh": "奶奶和诈骗短信",
+        "format": "conv"
+       },
+       {
+        "id": "L2-12.2-3",
+        "title": "Phones at the Dinner Table",
+        "zh": "餐桌上的手机",
+        "format": "discuss"
+       },
+       {
+        "id": "n214-new",
+        "title": "A Post That Brought Him Home",
+        "zh": "一条帖子让他回了家",
+        "format": "conv"
+       },
+       {
+        "id": "n211",
+        "title": "Meeting Online",
+        "zh": "网上结识",
+        "format": "conv"
+       }
+      ]
+     },
+     {
+      "id": "12.3",
+      "en": "Using devices",
+      "zh": "设备使用",
+      "scripts": [
+       {
+        "id": "L2-12.3-1",
+        "title": "Setting Up a New Phone",
+        "zh": "设置新手机",
+        "format": "conv"
+       },
+       {
+        "id": "L2-12.3-2",
+        "title": "You're on Mute",
+        "zh": "你静音了",
+        "format": "conv"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "T13",
+    "en": "Family, Love & Gender",
+    "zh": "家庭、婚恋与性别",
+    "icon": "👪",
+    "subs": [
+     {
+      "id": "13.1",
+      "en": "Family & generations",
+      "zh": "家庭与代际",
+      "scripts": [
+       {
+        "id": "n218",
+        "title": "Family in England and Abroad",
+        "zh": "英国和国外的家庭",
+        "format": "conv"
+       },
+       {
+        "id": "n219",
+        "title": "Family Life? Today and Yesterday",
+        "zh": "家庭生活：今与昔",
+        "format": "conv"
+       },
+       {
+        "id": "n222",
+        "title": "Opinions on Family Types (2)",
+        "zh": "对家庭类型的看法（2）",
+        "format": "conv"
+       },
+       {
+        "id": "n223",
+        "title": "Parents and Children: Changing Attitudes",
+        "zh": "父母与子女：态度的变化",
+        "format": "conv"
+       }
+      ]
+     },
+     {
+      "id": "13.2",
+      "en": "Love & marriage",
+      "zh": "爱情与婚姻",
+      "scripts": [
+       {
+        "id": "L2-13.2-3",
+        "title": "Is Living Together First Smart?",
+        "zh": "婚前同居明智吗?",
+        "format": "discuss"
+       },
+       {
+        "id": "n226",
+        "title": "At Perfect Match, a Dating Agency",
+        "zh": "在完美伴侣婚介所",
+        "format": "conv"
+       }
+      ]
+     },
+     {
+      "id": "13.3",
+      "en": "Men & women",
+      "zh": "男女沟通",
+      "scripts": [
+       {
+        "id": "L2-13.3-1",
+        "title": "Listen, Don't Fix",
+        "zh": "倾听,别急着解决",
+        "format": "conv"
+       }
+      ]
+     },
+     {
+      "id": "13.4",
+      "en": "Women's roles",
+      "zh": "女性角色",
+      "scripts": [
+       {
+        "id": "L2-13.4-1",
+        "title": "Back to Work After Baby",
+        "zh": "产假后重返职场",
+        "format": "conv"
+       },
+       {
+        "id": "L2-13.4-2",
+        "title": "Who Does the Dishes?",
+        "zh": "谁来洗碗?",
+        "format": "conv"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "T14",
+    "en": "Society & Culture",
+    "zh": "社会与文化",
+    "icon": "🌏",
+    "subs": [
+     {
+      "id": "14.1",
+      "en": "Festivals & customs",
+      "zh": "节日与习俗",
+      "scripts": [
+       {
+        "id": "n238",
+        "title": "Changing Clothing Styles",
+        "zh": "服装风格的变化",
+        "format": "conv"
+       },
+       {
+        "id": "n239",
+        "title": "Chinese New Year and American Christmas",
+        "zh": "中国春节与美国圣诞节",
+        "format": "conv"
+       },
+       {
+        "id": "n240",
+        "title": "Customs in Australia, France and China",
+        "zh": "澳大利亚、法国和中国的习俗",
+        "format": "conv"
+       },
+       {
+        "id": "n241",
+        "title": "Mid-autumn Festival in China and Thanksgiving in America",
+        "zh": "中国的中秋节和美国的感恩节",
+        "format": "conv"
+       },
+       {
+        "id": "n242",
+        "title": "Thanksgiving Day in the US",
+        "zh": "美国的感恩节",
+        "format": "conv"
+       }
+      ]
+     },
+     {
+      "id": "14.2",
+      "en": "Social issues",
+      "zh": "社会热点",
+      "scripts": [
+       {
+        "id": "L2-14.2-1",
+        "title": "Rent Is Eating My Paycheck",
+        "zh": "房租吃掉了我的工资",
+        "format": "conv"
+       },
+       {
+        "id": "n244",
+        "title": "The Typical American Woman Today",
+        "zh": "当今典型的美国女性",
+        "format": "conv"
+       },
+       {
+        "id": "n245",
+        "title": "Homelessness Today",
+        "zh": "今天的无家可归问题",
+        "format": "conv"
+       },
+       {
+        "id": "n243",
+        "title": "A Street Interview",
+        "zh": "街头采访",
+        "format": "interview"
+       },
+       {
+        "id": "n246",
+        "title": "Would You Emigrate?",
+        "zh": "你会移民吗？",
+        "format": "conv"
+       }
+      ]
+     },
+     {
+      "id": "14.3",
+      "en": "Values & attitudes",
+      "zh": "人生观与价值观",
+      "scripts": [
+       {
+        "id": "n248",
+        "title": "So You Think You’re Honest?",
+        "zh": "你认为自己诚实吗？",
+        "format": "conv"
+       },
+       {
+        "id": "n249",
+        "title": "The Good Old Days",
+        "zh": "美好的旧时光",
+        "format": "conv"
+       },
+       {
+        "id": "n250",
+        "title": "What’s Your Idea of Luxury?",
+        "zh": "你心目中的奢侈是什么？",
+        "format": "conv"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "T15",
+    "en": "Law & Safety",
+    "zh": "法律与安全",
+    "icon": "🚓",
+    "subs": [
+     {
+      "id": "15.1",
+      "en": "Crime & police",
+      "zh": "犯罪与警务",
+      "scripts": [
+       {
+        "id": "L2-15.1-2",
+        "title": "Witness to a Break-In",
+        "zh": "目击汽车被砸",
+        "format": "conv"
+       },
+       {
+        "id": "n253",
+        "title": "A Recent Burglary",
+        "zh": "最近的一起入室盗窃",
+        "format": "conv"
+       }
+      ]
+     },
+     {
+      "id": "15.2",
+      "en": "Safety debates",
+      "zh": "公共安全争论",
+      "scripts": [
+       {
+        "id": "L2-15.2-1",
+        "title": "Cameras on Every Corner?",
+        "zh": "街角都装摄像头吗",
+        "format": "discuss"
+       },
+       {
+        "id": "L2-15.2-2",
+        "title": "Should Kids Walk to School?",
+        "zh": "孩子该自己走路上学吗",
+        "format": "discuss"
+       },
+       {
+        "id": "L2-15.2-3",
+        "title": "Helmet Laws for Everyone?",
+        "zh": "该强制所有人戴头盔吗",
+        "format": "discuss"
+       },
+       {
+        "id": "L2-15.2-4",
+        "title": "Doorbell Cameras and Neighbors",
+        "zh": "门铃摄像头与邻里",
+        "format": "discuss"
+       },
+       {
+        "id": "L2-15.2-5",
+        "title": "Scooters on the Sidewalk",
+        "zh": "人行道上的电动滑板车",
+        "format": "discuss"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "T16",
+    "en": "Environment & Science",
+    "zh": "环境与科学",
+    "icon": "🌱",
+    "subs": [
+     {
+      "id": "16.1",
+      "en": "Environment",
+      "zh": "环境保护",
+      "scripts": [
+       {
+        "id": "n258",
+        "title": "Are Natural Disasters Man-made?",
+        "zh": "自然灾害是人为的吗？",
+        "format": "interview"
+       },
+       {
+        "id": "n259",
+        "title": "Earth Day",
+        "zh": "地球日",
+        "format": "conv"
+       },
+       {
+        "id": "n263",
+        "title": "The Dangers We Face from Air Pollutants",
+        "zh": "空气污染物给我们带来的危害",
+        "format": "interview"
+       }
+      ]
+     },
+     {
+      "id": "16.2",
+      "en": "Science & ethics",
+      "zh": "科学与伦理",
+      "scripts": [
+       {
+        "id": "L2-16.2-1",
+        "title": "Should We Edit Genes?",
+        "zh": "该不该编辑基因?",
+        "format": "discuss"
+       },
+       {
+        "id": "L2-16.2-2",
+        "title": "Can We Trust the Robot Doctor?",
+        "zh": "能信任机器人医生吗?",
+        "format": "discuss"
+       },
+       {
+        "id": "L2-16.2-3",
+        "title": "Animal Testing: Necessary or Cruel?",
+        "zh": "动物实验:必要还是残忍?",
+        "format": "discuss"
+       },
+       {
+        "id": "L2-16.2-4",
+        "title": "Who Owns Your DNA Data?",
+        "zh": "谁拥有你的DNA数据?",
+        "format": "discuss"
+       },
+       {
+        "id": "L2-16.2-5",
+        "title": "Should We Bring Back Extinct Animals?",
+        "zh": "该让灭绝的动物复活吗?",
+        "format": "discuss"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "T17",
+    "en": "Personal Stories",
+    "zh": "个人经历",
+    "icon": "📖",
+    "subs": [
+     {
+      "id": "17.1",
+      "en": "Everyday experiences",
+      "zh": "日常经历",
+      "scripts": [
+       {
+        "id": "L2-17.1-1",
+        "title": "The Great Parking Garage Mix-Up",
+        "zh": "停车场大乌龙",
+        "format": "conv"
+       },
+       {
+        "id": "L2-17.1-2",
+        "title": "A Rainy Morning Commute",
+        "zh": "下雨天的上班路",
+        "format": "conv"
+       }
+      ]
+     },
+     {
+      "id": "17.2",
+      "en": "Stories & anecdotes",
+      "zh": "故事与趣闻",
+      "scripts": [
+       {
+        "id": "L2-17.2-2",
+        "title": "The Day I Missed My Flight",
+        "zh": "我错过航班的那天",
+        "format": "talk"
+       },
+       {
+        "id": "L2-17.2-4",
+        "title": "How I Learned to Swim at Forty",
+        "zh": "四十岁学游泳",
+        "format": "talk"
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "3": [
+   {
+    "id": "A01",
+    "en": "Executive & Leadership",
+    "zh": "高管与领导力沟通",
+    "icon": "🏛️",
+    "subs": [
+     {
+      "id": "A1.1",
+      "en": "High-Stakes Executive & Promotion Interviews",
+      "zh": "高层与晋升面试",
+      "scripts": [
+       {
+        "id": "L3-A1.1-1",
+        "title": "Director Interview: Fixing the Warehouse",
+        "zh": "运营总监面试:整顿仓库",
+        "format": "interview"
+       },
+       {
+        "id": "L3-A1.1-2",
+        "title": "Promotion Panel: Senior Director",
+        "zh": "晋升答辩:高级总监",
+        "format": "discuss"
+       },
+       {
+        "id": "L3-A1.1-3",
+        "title": "Hiring Committee: Head of Engineering",
+        "zh": "工程负责人招聘委员会",
+        "format": "discuss"
+       },
+       {
+        "id": "n121",
+        "title": "How to Be Successful in a Job Interview",
+        "zh": "如何在求职面试中取得成功",
+        "format": "speech"
+       },
+       {
+        "id": "n135",
+        "title": "How Much for Doing What?",
+        "zh": "做什么该拿多少钱？",
+        "format": "discuss"
+       }
+      ]
+     },
+     {
+      "id": "A1.2",
+      "en": "Performance Appraisals & Conflict De-escalation",
+      "zh": "绩效面谈与化解冲突",
+      "scripts": [
+       {
+        "id": "L3-A1.2-1",
+        "title": "When Marketing and Data Collide",
+        "zh": "当市场部与数据部发生冲突",
+        "format": "discuss"
+       },
+       {
+        "id": "L3-A1.2-2",
+        "title": "A Senior Peer Pushes Back",
+        "zh": "资深同事的抵触",
+        "format": "discuss"
+       },
+       {
+        "id": "L3-A1.2-3",
+        "title": "Mid-Year Review: A Rising Star Stalls",
+        "zh": "年中评估:新星停滞",
+        "format": "discuss"
+       },
+       {
+        "id": "L3-A1.2-4",
+        "title": "Support Versus Sales: Who Dropped It?",
+        "zh": "客服与销售:谁漏了这件事?",
+        "format": "discuss"
+       },
+       {
+        "id": "L3-A1.2-5",
+        "title": "Feeling Blamed After the Outage",
+        "zh": "宕机之后感到被责怪",
+        "format": "discuss"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "A02",
+    "en": "Strategy, Negotiation & Commercial Influence",
+    "zh": "战略、谈判与商业影响力",
+    "icon": "💼",
+    "subs": [
+     {
+      "id": "A2.1",
+      "en": "Chairing Cross-Functional & Cross-Border Meetings",
+      "zh": "主持跨部门与跨国会议",
+      "scripts": [
+       {
+        "id": "L3-A2.1-1",
+        "title": "Aligning Three Time Zones",
+        "zh": "对齐三个时区",
+        "format": "discuss"
+       },
+       {
+        "id": "L3-A2.1-2",
+        "title": "Budget Squeeze in Boston",
+        "zh": "波士顿的预算之争",
+        "format": "discuss"
+       },
+       {
+        "id": "L3-A2.1-3",
+        "title": "Where Is the Tokyo Team?",
+        "zh": "东京团队在哪里？",
+        "format": "discuss"
+       },
+       {
+        "id": "L3-A2.1-4",
+        "title": "A Tense Product Review",
+        "zh": "一场紧张的产品评审",
+        "format": "discuss"
+       },
+       {
+        "id": "L3-A2.1-5",
+        "title": "Joint Venture Kickoff",
+        "zh": "合资项目启动会",
+        "format": "discuss"
+       }
+      ]
+     },
+     {
+      "id": "A2.2",
+      "en": "Pitching Strategy, Trade-Offs & Objection Handling",
+      "zh": "战略陈述与应对质疑",
+      "scripts": [
+       {
+        "id": "L3-A2.2-1",
+        "title": "Selling the Subscription Shift",
+        "zh": "推销订阅模式转型",
+        "format": "discuss"
+       },
+       {
+        "id": "L3-A2.2-2",
+        "title": "Hard Questions from an Investor",
+        "zh": "投资人的尖锐提问",
+        "format": "discuss"
+       },
+       {
+        "id": "L3-A2.2-3",
+        "title": "Why We Should Pay More",
+        "zh": "为什么我们该多花钱",
+        "format": "discuss"
+       },
+       {
+        "id": "L3-A2.2-4",
+        "title": "Entering the Brazilian Market",
+        "zh": "进军巴西市场",
+        "format": "discuss"
+       },
+       {
+        "id": "L3-A2.2-5",
+        "title": "Defending the Price Rise",
+        "zh": "为涨价辩护",
+        "format": "discuss"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "A03",
+    "en": "Academic Discourse & Educational Policy",
+    "zh": "学术话语与教育政策",
+    "icon": "🎓",
+    "subs": [
+     {
+      "id": "A3.1",
+      "en": "Seminar Participation, Thesis Defense & Peer Critique",
+      "zh": "研讨会发言与同行评议",
+      "scripts": [
+       {
+        "id": "L3-A3.1-1",
+        "title": "Testing a Claim About Homework",
+        "zh": "检验关于家庭作业的论断",
+        "format": "discuss"
+       },
+       {
+        "id": "L3-A3.1-2",
+        "title": "Defending the Thesis Proposal",
+        "zh": "答辩论文开题",
+        "format": "discuss"
+       },
+       {
+        "id": "L3-A3.1-3",
+        "title": "Policy Roundtable on Class Size",
+        "zh": "班级规模政策圆桌",
+        "format": "discuss"
+       },
+       {
+        "id": "L3-A3.1-4",
+        "title": "Peer Critique of a Draft",
+        "zh": "对论文初稿的同行点评",
+        "format": "discuss"
+       },
+       {
+        "id": "n266",
+        "title": "During the Seminar",
+        "zh": "研讨会期间",
+        "format": "discuss"
+       }
+      ]
+     },
+     {
+      "id": "A3.2",
+      "en": "Metalinguistic Reflection, Pragmatics & Register Shifting",
+      "zh": "语用反思与语体切换",
+      "scripts": [
+       {
+        "id": "L3-A3.2-1",
+        "title": "Same News, Three Audiences",
+        "zh": "同一个消息，三种听众",
+        "format": "discuss"
+       },
+       {
+        "id": "L3-A3.2-2",
+        "title": "Declining an Invitation Gracefully",
+        "zh": "得体地拒绝邀请",
+        "format": "discuss"
+       },
+       {
+        "id": "L3-A3.2-3",
+        "title": "From Boardroom to Barbecue",
+        "zh": "从会议室到烧烤会",
+        "format": "discuss"
+       },
+       {
+        "id": "L3-A3.2-4",
+        "title": "Giving Critical Feedback Three Ways",
+        "zh": "三种方式给出批评意见",
+        "format": "discuss"
+       },
+       {
+        "id": "L3-A3.2-5",
+        "title": "Asking for a Raise in Three Registers",
+        "zh": "三种语域谈加薪",
+        "format": "discuss"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "A04",
+    "en": "Digital Ecosystems, AI & Information Integrity",
+    "zh": "数字生态、人工智能与信息真实性",
+    "icon": "🤖",
+    "subs": [
+     {
+      "id": "A4.1",
+      "en": "Algorithmic Bias, Misinformation & Attention Economics",
+      "zh": "算法偏见、虚假信息与注意力经济",
+      "scripts": [
+       {
+        "id": "L3-A4.1-1",
+        "title": "Does the Feed Shape Us?",
+        "zh": "信息流在塑造我们吗？",
+        "format": "discuss"
+       },
+       {
+        "id": "L3-A4.1-2",
+        "title": "Anatomy of a Viral Rumor",
+        "zh": "一条病毒式谣言的剖析",
+        "format": "discuss"
+       },
+       {
+        "id": "n143",
+        "title": "Radio Program on Television and Tobacco Advertisement",
+        "zh": "电视广播节目与烟草广告",
+        "format": "discuss"
+       },
+       {
+        "id": "n213",
+        "title": "Television and the Internet",
+        "zh": "电视与互联网",
+        "format": "discuss"
+       },
+       {
+        "id": "n251",
+        "title": "Ignorance Is Not Bliss",
+        "zh": "无知并非福",
+        "format": "speech"
+       }
+      ]
+     },
+     {
+      "id": "A4.2",
+      "en": "Translating Technical Architecture to Non-Technical Stakeholders",
+      "zh": "向非技术人员解释技术架构",
+      "scripts": [
+       {
+        "id": "L3-A4.2-1",
+        "title": "The Library Analogy",
+        "zh": "图书馆的比喻",
+        "format": "discuss"
+       },
+       {
+        "id": "L3-A4.2-2",
+        "title": "Why the App Sometimes Lags",
+        "zh": "应用为何偶尔卡顿",
+        "format": "discuss"
+       },
+       {
+        "id": "L3-A4.2-3",
+        "title": "Explaining Encryption to the Board",
+        "zh": "向董事会讲解加密",
+        "format": "discuss"
+       },
+       {
+        "id": "n210-new",
+        "title": "Living with Smart Machines",
+        "zh": "与智能机器共处",
+        "format": "speech"
+       },
+       {
+        "id": "n212",
+        "title": "Telecommunications",
+        "zh": "电信",
+        "format": "discuss"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "A05",
+    "en": "Cultural Nuance, Ethics & Civic Debates",
+    "zh": "文化差异、伦理与公共议题",
+    "icon": "🌏",
+    "subs": [
+     {
+      "id": "A5.1",
+      "en": "Intercultural Pragmatics & Competing Value Systems",
+      "zh": "跨文化语用与价值观冲突",
+      "scripts": [
+       {
+        "id": "L3-A5.1-1",
+        "title": "When Yes Doesn't Mean Yes",
+        "zh": "“是”不一定表示同意",
+        "format": "discuss"
+       },
+       {
+        "id": "L3-A5.1-2",
+        "title": "Cameras at Every Station?",
+        "zh": "每个车站都装摄像头吗？",
+        "format": "discuss"
+       },
+       {
+        "id": "L3-A5.1-3",
+        "title": "The Gift on the Ward",
+        "zh": "病房里的那份礼物",
+        "format": "discuss"
+       },
+       {
+        "id": "n220-new",
+        "title": "Bridging the Generation Gap Takes Two",
+        "zh": "弥合代沟，需要双方共同努力",
+        "format": "speech"
+       },
+       {
+        "id": "n234",
+        "title": "Women in Modern Society",
+        "zh": "现代社会中的女性",
+        "format": "speech"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "A06",
+    "en": "Legal Reasoning, Risk & Governance",
+    "zh": "法律推理、风险与治理",
+    "icon": "⚖️",
+    "subs": [
+     {
+      "id": "A6.1",
+      "en": "Regulatory Trade-Offs, Liability & Crisis Communication",
+      "zh": "监管权衡、责任与危机沟通",
+      "scripts": [
+       {
+        "id": "L3-A6.1-1",
+        "title": "After the Breach",
+        "zh": "数据泄露之后",
+        "format": "interview"
+       },
+       {
+        "id": "L3-A6.1-2",
+        "title": "Why We Ordered the Evacuation",
+        "zh": "我们为何下令疏散",
+        "format": "interview"
+       },
+       {
+        "id": "L3-A6.1-3",
+        "title": "A Recall, Handled Honestly",
+        "zh": "如实处理的一次召回",
+        "format": "interview"
+       },
+       {
+        "id": "L3-A6.1-4",
+        "title": "Who Audits the Algorithm?",
+        "zh": "谁来审计算法？",
+        "format": "interview"
+       },
+       {
+        "id": "L3-A6.1-5",
+        "title": "The Levee Question",
+        "zh": "堤坝问题",
+        "format": "interview"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "A07",
+    "en": "Scientific Inquiry, Climate & Bioethics",
+    "zh": "科学探究、气候与生命伦理",
+    "icon": "🔬",
+    "subs": [
+     {
+      "id": "A7.1",
+      "en": "Communicating Empirical Uncertainty, Climate & Bioethics",
+      "zh": "表达实证不确定性、气候与生命伦理",
+      "scripts": [
+       {
+        "id": "L3-A7.1-1",
+        "title": "Briefing on Sunlight Reflection",
+        "zh": "关于反射阳光技术的简报",
+        "format": "speech"
+       },
+       {
+        "id": "L3-A7.1-2",
+        "title": "Mosquitoes With a Gene Drive",
+        "zh": "带基因驱动的蚊子",
+        "format": "speech"
+       },
+       {
+        "id": "L3-A7.1-3",
+        "title": "Sequencing Every Newborn",
+        "zh": "给每个新生儿做基因测序",
+        "format": "speech"
+       },
+       {
+        "id": "L3-A7.1-4",
+        "title": "A Pig Kidney for Mr. Reyes",
+        "zh": "给Reyes先生的猪肾脏",
+        "format": "speech"
+       },
+       {
+        "id": "n264",
+        "title": "Use Our Natural Resources Wisely",
+        "zh": "明智地利用我们的自然资源",
+        "format": "speech"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "A08",
+    "en": "Occasion Rhetoric & Audience Resonance",
+    "zh": "场合致辞与听众共鸣",
+    "icon": "🎤",
+    "subs": [
+     {
+      "id": "A8.1",
+      "en": "Keynote Openings, Award Citations & Executive Tributes",
+      "zh": "主题演讲开场、颁奖词与致敬",
+      "scripts": [
+       {
+        "id": "n274",
+        "title": "A Speech to Nominate a Candidate",
+        "zh": "提名候选人的演讲",
+        "format": "speech"
+       },
+       {
+        "id": "n275",
+        "title": "A Speech to Present an Award",
+        "zh": "颁奖致辞",
+        "format": "speech"
+       },
+       {
+        "id": "n276",
+        "title": "An Acceptance Speech",
+        "zh": "获奖感言",
+        "format": "speech"
+       },
+       {
+        "id": "n277",
+        "title": "An Installation Speech",
+        "zh": "就职演说",
+        "format": "speech"
+       },
+       {
+        "id": "n278",
+        "title": "Presenting the Governor’s Award",
+        "zh": "颁发理事奖",
+        "format": "speech"
+       },
+       {
+        "id": "n279",
+        "title": "A Birthday Speech (2)",
+        "zh": "生日致辞（2）",
+        "format": "speech"
+       },
+       {
+        "id": "n280",
+        "title": "A Thank Speech",
+        "zh": "感谢致辞",
+        "format": "speech"
+       },
+       {
+        "id": "n281",
+        "title": "A Wedding Toast",
+        "zh": "婚礼祝酒词",
+        "format": "speech"
+       },
+       {
+        "id": "n282",
+        "title": "Speech of Response (to Welcome)",
+        "zh": "答谢词（回应欢迎）",
+        "format": "speech"
+       },
+       {
+        "id": "n283",
+        "title": "A Speech to Introduce a Speaker",
+        "zh": "介绍演讲嘉宾的致辞",
+        "format": "speech"
+       },
+       {
+        "id": "n284",
+        "title": "An Address by Professor Yang Chen Ning",
+        "zh": "杨振宁教授的演讲",
+        "format": "speech"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "A09",
+    "en": "Mini Talks (2–5 Min)",
+    "zh": "微型演讲（2–5分钟）",
+    "icon": "⏱️",
+    "subs": [
+     {
+      "id": "A9.1",
+      "en": "Elevator & Concept Sparks",
+      "zh": "电梯演讲与观点火花",
+      "scripts": [
+       {
+        "id": "n104-new",
+        "title": "The Bicycle Is Back",
+        "zh": "自行车回来了",
+        "format": "speech"
+       },
+       {
+        "id": "n116",
+        "title": "View on Tourism",
+        "zh": "对旅游业的看法",
+        "format": "speech"
+       },
+       {
+        "id": "n136",
+        "title": "International Experience and Career Development",
+        "zh": "国际经历与职业发展",
+        "format": "speech"
+       },
+       {
+        "id": "n137-new",
+        "title": "Choosing a Career in a Changing World",
+        "zh": "在变化的世界里选择职业",
+        "format": "speech"
+       },
+       {
+        "id": "n173-new",
+        "title": "Move a Little, Live a Lot",
+        "zh": "动一动，活得更精彩",
+        "format": "speech"
+       },
+       {
+        "id": "n187",
+        "title": "Talking about the Activities",
+        "zh": "谈谈各种活动",
+        "format": "speech"
+       },
+       {
+        "id": "n247",
+        "title": "Don’t Fear Failure",
+        "zh": "不要害怕失败",
+        "format": "speech"
+       },
+       {
+        "id": "n174",
+        "title": "Stressed Out and No Place to Go",
+        "zh": "压力大却无处可去",
+        "format": "discuss"
+       },
+       {
+        "id": "n229",
+        "title": "Romance in the Classroom",
+        "zh": "教室里的浪漫",
+        "format": "speech"
+       },
+       {
+        "id": "n271",
+        "title": "A Childhood Experience",
+        "zh": "一次童年经历",
+        "format": "speech"
+       }
+      ]
+     },
+     {
+      "id": "A9.2",
+      "en": "Multi-Audience Concept Explainers",
+      "zh": "面向不同听众的概念讲解",
+      "scripts": [
+       {
+        "id": "L3-A9.2-1",
+        "title": "Public-Key Encryption, Three Ways",
+        "zh": "三种听众讲公钥加密",
+        "format": "speech"
+       },
+       {
+        "id": "L3-A9.2-2",
+        "title": "Overfitting for Three Audiences",
+        "zh": "三种听众讲过拟合",
+        "format": "speech"
+       },
+       {
+        "id": "L3-A9.2-3",
+        "title": "Inflation, Explained Up the Ladder",
+        "zh": "从浅入深讲通货膨胀",
+        "format": "speech"
+       },
+       {
+        "id": "L3-A9.2-4",
+        "title": "How mRNA Vaccines Work",
+        "zh": "mRNA疫苗的原理",
+        "format": "speech"
+       },
+       {
+        "id": "L3-A9.2-5",
+        "title": "Content Delivery in Three Registers",
+        "zh": "三种语体讲内容分发网络",
+        "format": "speech"
+       }
+      ]
+     },
+     {
+      "id": "A9.3",
+      "en": "Impromptu & Spontaneity Drills",
+      "zh": "即兴发言训练",
+      "scripts": [
+       {
+        "id": "L3-A9.3-1",
+        "title": "Is the Office Obsolete?",
+        "zh": "办公室过时了吗？",
+        "format": "discuss"
+       },
+       {
+        "id": "L3-A9.3-2",
+        "title": "Downtown Without Cars",
+        "zh": "没有汽车的市中心",
+        "format": "discuss"
+       },
+       {
+        "id": "L3-A9.3-3",
+        "title": "A Failure I'm Glad I Had",
+        "zh": "我庆幸经历过的失败",
+        "format": "discuss"
+       },
+       {
+        "id": "L3-A9.3-4",
+        "title": "Lonelier Online?",
+        "zh": "网络让人更孤独了吗？",
+        "format": "discuss"
+       },
+       {
+        "id": "L3-A9.3-5",
+        "title": "Should Tipping Be Abolished?",
+        "zh": "小费制度该取消吗？",
+        "format": "discuss"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "A10",
+    "en": "Discussions & Collaborative Problem-Solving",
+    "zh": "讨论与协作解决问题",
+    "icon": "💬",
+    "subs": [
+     {
+      "id": "A10.1",
+      "en": "Socratic & Round-Table Seminars",
+      "zh": "苏格拉底式与圆桌研讨",
+      "scripts": [
+       {
+        "id": "n151",
+        "title": "Should School Children Take Part-time Jobs?",
+        "zh": "在校学生该不该打零工？",
+        "format": "discuss"
+       },
+       {
+        "id": "n227",
+        "title": "Early Marriage or More Education?",
+        "zh": "早婚还是多受教育？",
+        "format": "discuss"
+       },
+       {
+        "id": "n255",
+        "title": "A Panel Discussion",
+        "zh": "小组讨论",
+        "format": "discuss"
+       },
+       {
+        "id": "n256",
+        "title": "Drinking and Driving",
+        "zh": "酒后驾车",
+        "format": "discuss"
+       },
+       {
+        "id": "n262",
+        "title": "Talking about Environmental Protection",
+        "zh": "谈论环境保护",
+        "format": "discuss"
+       }
+      ]
+     },
+     {
+      "id": "A10.2",
+      "en": "Case-Study & Root-Cause Diagnostics",
+      "zh": "案例研究与根因分析",
+      "scripts": [
+       {
+        "id": "L3-A10.2-1",
+        "title": "Why Are Subscribers Leaving?",
+        "zh": "用户为什么流失?",
+        "format": "discuss"
+       },
+       {
+        "id": "L3-A10.2-2",
+        "title": "The Late Pharmacy Deliveries",
+        "zh": "药房配送为何延误?",
+        "format": "discuss"
+       },
+       {
+        "id": "L3-A10.2-3",
+        "title": "Where Did the Enrollment Go?",
+        "zh": "生源为什么下滑?",
+        "format": "discuss"
+       },
+       {
+        "id": "L3-A10.2-4",
+        "title": "The Empty Bus Mystery",
+        "zh": "公交客流之谜",
+        "format": "discuss"
+       },
+       {
+        "id": "L3-A10.2-5",
+        "title": "The Missing Brake Parts",
+        "zh": "缺失的刹车零件",
+        "format": "discuss"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "A11",
+    "en": "Debates",
+    "zh": "辩论",
+    "icon": "🗣️",
+    "subs": [
+     {
+      "id": "A11.1",
+      "en": "Formal & Modified Parliamentary Debates",
+      "zh": "正式与改良议会制辩论",
+      "scripts": [
+       {
+        "id": "L3-A11.1-1",
+        "title": "Should Downtowns Ban Cars?",
+        "zh": "市中心该禁行汽车吗?",
+        "format": "discuss"
+       },
+       {
+        "id": "L3-A11.1-2",
+        "title": "Make Voting Mandatory?",
+        "zh": "投票该强制吗?",
+        "format": "discuss"
+       },
+       {
+        "id": "n265",
+        "title": "A Radio Debate: Using Fetal Tissue for Medical Experimentation",
+        "zh": "电台辩论：利用胎儿组织做医学实验",
+        "format": "discuss"
+       },
+       {
+        "id": "n267",
+        "title": "Should we experiment on animals?",
+        "zh": "我们应该拿动物做实验吗？",
+        "format": "discuss"
+       }
+      ]
+     },
+     {
+      "id": "A11.2",
+      "en": "Steel-Manning & Devil's Advocate Rounds",
+      "zh": "强化对方论点与“魔鬼代言人”",
+      "scripts": [
+       {
+        "id": "L3-A11.2-1",
+        "title": "The Four-Day School Week",
+        "zh": "四天制上学周",
+        "format": "discuss"
+       },
+       {
+        "id": "L3-A11.2-2",
+        "title": "Defending Nuclear Power",
+        "zh": "为核能辩护",
+        "format": "discuss"
+       },
+       {
+        "id": "L3-A11.2-3",
+        "title": "Grading Essays by Machine",
+        "zh": "让机器批改作文",
+        "format": "discuss"
+       },
+       {
+        "id": "L3-A11.2-4",
+        "title": "Housing Next Door",
+        "zh": "房子盖到隔壁",
+        "format": "discuss"
+       },
+       {
+        "id": "L3-A11.2-5",
+        "title": "Arguing for Free College",
+        "zh": "为免学费大学辩护",
+        "format": "discuss"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "A12",
+    "en": "Argumentation & Persuasive Monologues",
+    "zh": "论证与说服性独白",
+    "icon": "📣",
+    "subs": [
+     {
+      "id": "A12.1",
+      "en": "Position & Policy Advocacy",
+      "zh": "立场与政策倡导",
+      "scripts": [
+       {
+        "id": "n156",
+        "title": "Quality Education",
+        "zh": "素质教育",
+        "format": "speech"
+       },
+       {
+        "id": "n177-new",
+        "title": "Kicking the Habit",
+        "zh": "戒掉这个习惯",
+        "format": "speech"
+       },
+       {
+        "id": "n224-new",
+        "title": "Why Are Families Getting Smaller?",
+        "zh": "为什么家庭越来越小？",
+        "format": "speech"
+       },
+       {
+        "id": "n228-new",
+        "title": "Love Is the Foundation, Money Is Just the Furniture",
+        "zh": "爱是地基，金钱只是家具",
+        "format": "speech"
+       },
+       {
+        "id": "n235-new",
+        "title": "Equal Means Equal: No Second-Class Citizens",
+        "zh": "平等就是平等：没有二等公民",
+        "format": "speech"
+       },
+       {
+        "id": "n078",
+        "title": "To Spend What You Have Earned or to Overdraw",
+        "zh": "花掉赚来的钱，还是透支？",
+        "format": "speech"
+       }
+      ]
+     },
+     {
+      "id": "A12.2",
+      "en": "Reframing & Fallacy/Premise Challenge",
+      "zh": "重构问题与质疑谬误前提",
+      "scripts": [
+       {
+        "id": "L3-A12.2-1",
+        "title": "Did the New Logo Work?",
+        "zh": "新标志真的有效吗?",
+        "format": "discuss"
+       },
+       {
+        "id": "L3-A12.2-2",
+        "title": "Art or Teachers, Not Both?",
+        "zh": "要艺术课还是要老师?",
+        "format": "discuss"
+       },
+       {
+        "id": "L3-A12.2-3",
+        "title": "The Seventy-Hour Secret",
+        "zh": "每周七十小时的秘密",
+        "format": "discuss"
+       },
+       {
+        "id": "L3-A12.2-4",
+        "title": "The Bike Lane Complaint",
+        "zh": "自行车道的投诉",
+        "format": "discuss"
+       },
+       {
+        "id": "L3-A12.2-5",
+        "title": "Two Million Dollars Deep",
+        "zh": "已经投入两百万了",
+        "format": "discuss"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "A13",
+    "en": "High-Stakes Interviews",
+    "zh": "高规格访谈",
+    "icon": "🎙️",
+    "subs": [
+     {
+      "id": "A13.1",
+      "en": "Media, Press & Broadcast Interviews",
+      "zh": "媒体、新闻与广播采访",
+      "scripts": [
+       {
+        "id": "L3-A13.1-1",
+        "title": "After the Data Breach",
+        "zh": "数据泄露之后",
+        "format": "interview"
+       },
+       {
+        "id": "L3-A13.1-2",
+        "title": "Delays at the Airport",
+        "zh": "机场航班延误",
+        "format": "interview"
+       },
+       {
+        "id": "L3-A13.1-3",
+        "title": "The Layoff Rumor",
+        "zh": "裁员传闻",
+        "format": "interview"
+       },
+       {
+        "id": "L3-A13.1-4",
+        "title": "Food Bank Fifteen Seconds",
+        "zh": "食物银行的十五秒",
+        "format": "interview"
+       },
+       {
+        "id": "n144",
+        "title": "Radio Interview about the Sportswear Industry",
+        "zh": "关于运动服装行业的电台访谈",
+        "format": "interview"
+       }
+      ]
+     },
+     {
+      "id": "A13.2",
+      "en": "Podcast, Panel & Expert Q&A Interviews",
+      "zh": "播客、座谈与专家问答",
+      "scripts": [
+       {
+        "id": "L3-A13.2-1",
+        "title": "What a Flood Taught Me",
+        "zh": "一场洪水教给我的事",
+        "format": "interview"
+       },
+       {
+        "id": "L3-A13.2-2",
+        "title": "Why Gig Work Feels Free",
+        "zh": "零工为何看似自由",
+        "format": "interview"
+       },
+       {
+        "id": "L3-A13.2-3",
+        "title": "Learning English at Forty",
+        "zh": "四十岁学英语",
+        "format": "interview"
+       },
+       {
+        "id": "n272",
+        "title": "A story in the supermarket",
+        "zh": "超市里的故事",
+        "format": "discuss"
+       },
+       {
+        "id": "n273",
+        "title": "Kathy, Ralph and mice",
+        "zh": "凯西、拉尔夫和老鼠",
+        "format": "discuss"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "A14",
+    "en": "Public Speeches & Oratory",
+    "zh": "公众演讲与雄辩",
+    "icon": "🏛",
+    "subs": [
+     {
+      "id": "A14.1",
+      "en": "Persuasive Civic Speeches & Town Halls",
+      "zh": "公民演说与市民大会",
+      "scripts": [
+       {
+        "id": "u001",
+        "title": "Address to the Nation on the Economy",
+        "zh": "关于经济的全国讲话",
+        "format": "speech"
+       },
+       {
+        "id": "u002",
+        "title": "Farewell Address to the Nation",
+        "zh": "告别演讲",
+        "format": "speech"
+       },
+       {
+        "id": "u003",
+        "title": "Selma: A Living Creed",
+        "zh": "塞尔马：活着的信条",
+        "format": "speech"
+       },
+       {
+        "id": "n252",
+        "title": "What Is Your Dream?",
+        "zh": "你的梦想是什么？",
+        "format": "speech"
+       },
+       {
+        "id": "n285",
+        "title": "A Date Which Will Live in Infamy",
+        "zh": "一个将永远蒙羞的日子",
+        "format": "speech"
+       },
+       {
+        "id": "n286",
+        "title": "Abraham Lincoln’s Farewell Speech",
+        "zh": "亚伯拉罕·林肯的告别演说",
+        "format": "speech"
+       },
+       {
+        "id": "n287",
+        "title": "President George H. W. Bush’s Address before a Joint Session of the Congress on the State of the Union (Text)",
+        "zh": "乔治·H·W·布什总统在国会两院联席会议上的国情咨文（文本）",
+        "format": "speech"
+       },
+       {
+        "id": "n289",
+        "title": "President's Message to the Iraqi People",
+        "zh": "总统致伊拉克人民的讲话",
+        "format": "speech"
+       },
+       {
+        "id": "n292",
+        "title": "The World Will Always Remember September 11",
+        "zh": "世界将永远记住9月11日",
+        "format": "speech"
+       },
+       {
+        "id": "n293",
+        "title": "Acceptance Speech",
+        "zh": "获奖感言",
+        "format": "speech"
+       },
+       {
+        "id": "n295",
+        "title": "Blood, Toil, Tears and Sweat",
+        "zh": "热血、辛劳、眼泪和汗水",
+        "format": "speech"
+       },
+       {
+        "id": "n297",
+        "title": "Hillary Clinton Remarks for the United Nations Fourth World Conference on Women (Text)",
+        "zh": "希拉里·克林顿在联合国第四次世界妇女大会上的讲话（文本）",
+        "format": "speech"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "A15",
+    "en": "School & Academic Project Presentations",
+    "zh": "学校与学术项目展示",
+    "icon": "📚",
+    "subs": [
+     {
+      "id": "A15.1",
+      "en": "Capstone & Thesis Project Defenses",
+      "zh": "毕业项目与论文答辩",
+      "scripts": [
+       {
+        "id": "L3-A15.1-1",
+        "title": "Defending the Bike-Share Study",
+        "zh": "为共享单车研究答辩",
+        "format": "discuss"
+       },
+       {
+        "id": "L3-A15.1-2",
+        "title": "Defending Peer Tutoring Results",
+        "zh": "为同伴辅导成果答辩",
+        "format": "discuss"
+       },
+       {
+        "id": "L3-A15.1-3",
+        "title": "Fairness in Resume Screening",
+        "zh": "简历筛选中的公平性",
+        "format": "discuss"
+       },
+       {
+        "id": "L3-A15.1-4",
+        "title": "Interviews on First-Year Loneliness",
+        "zh": "关于大一孤独感的访谈研究",
+        "format": "interview"
+       },
+       {
+        "id": "L3-A15.1-5",
+        "title": "Stream Recovery After Restoration",
+        "zh": "溪流修复后的生态恢复答辩",
+        "format": "discuss"
+       }
+      ]
+     },
+     {
+      "id": "A15.2",
+      "en": "Literature Review & Seminar Briefings",
+      "zh": "文献综述与研讨简报",
+      "scripts": [
+       {
+        "id": "L3-A15.2-1",
+        "title": "Three Views of Remote Work",
+        "zh": "远程办公研究的三种观点",
+        "format": "discuss"
+       },
+       {
+        "id": "L3-A15.2-2",
+        "title": "Why Do Critical Periods Matter",
+        "zh": "语言学习关键期之争",
+        "format": "discuss"
+       },
+       {
+        "id": "L3-A15.2-3",
+        "title": "The Social Media Wellbeing Debate",
+        "zh": "社交媒体与青少年福祉之争",
+        "format": "discuss"
+       },
+       {
+        "id": "L3-A15.2-4",
+        "title": "Explaining the Decline of Local News",
+        "zh": "本地新闻衰落的三种解释",
+        "format": "discuss"
+       },
+       {
+        "id": "L3-A15.2-5",
+        "title": "Competing Theories of Inflation",
+        "zh": "通货膨胀成因的三种理论",
+        "format": "discuss"
+       }
+      ]
+     },
+     {
+      "id": "A15.3",
+      "en": "Academic Poster & Lightning Talks",
+      "zh": "学术海报与闪电演讲",
+      "scripts": [
+       {
+        "id": "L3-A15.3-1",
+        "title": "Cooling the City with Trees",
+        "zh": "用树木给城市降温",
+        "format": "discuss"
+       },
+       {
+        "id": "L3-A15.3-2",
+        "title": "Predicting Missed Appointments",
+        "zh": "预测爽约的闪电演讲",
+        "format": "discuss"
+       },
+       {
+        "id": "L3-A15.3-3",
+        "title": "Picture Books in Two Languages",
+        "zh": "双语绘本与词汇增长",
+        "format": "discuss"
+       },
+       {
+        "id": "L3-A15.3-4",
+        "title": "Teaching a Camera to Spot Cracks",
+        "zh": "让摄像头识别桥梁裂缝",
+        "format": "discuss"
+       },
+       {
+        "id": "L3-A15.3-5",
+        "title": "Sleep Timing and Exam Scores",
+        "zh": "睡眠时间与考试成绩",
+        "format": "discuss"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "A16",
+    "en": "Workplace & Panel Discussions",
+    "zh": "职场与专题座谈",
+    "icon": "👥",
+    "subs": [
+     {
+      "id": "A16.1",
+      "en": "Executive & Board Briefings (BLUF)",
+      "zh": "高管与董事会简报",
+      "scripts": [
+       {
+        "id": "L3-A16.1-1",
+        "title": "Closing the Ohio Warehouse",
+        "zh": "关闭俄亥俄仓库的决策简报",
+        "format": "discuss"
+       },
+       {
+        "id": "L3-A16.1-2",
+        "title": "Should We Buy Northwind?",
+        "zh": "是否收购 Northwind 的简报",
+        "format": "discuss"
+       },
+       {
+        "id": "L3-A16.1-3",
+        "title": "Delaying the App Launch",
+        "zh": "推迟应用发布的简报",
+        "format": "discuss"
+       },
+       {
+        "id": "L3-A16.1-4",
+        "title": "Raising Prices Four Percent",
+        "zh": "提价百分之四的董事会简报",
+        "format": "discuss"
+       },
+       {
+        "id": "L3-A16.1-5",
+        "title": "Switching Cloud Vendors",
+        "zh": "更换云服务商的简报",
+        "format": "discuss"
+       }
+      ]
+     },
+     {
+      "id": "A16.2",
+      "en": "Workplace & Industry Panel Discussions",
+      "zh": "职场与行业座谈",
+      "scripts": [
+       {
+        "id": "L3-A16.2-1",
+        "title": "Hiring in the Age of AI",
+        "zh": "人工智能时代的招聘小组讨论",
+        "format": "discuss"
+       },
+       {
+        "id": "L3-A16.2-2",
+        "title": "The Four-Day Week Debate",
+        "zh": "四天工作制小组讨论",
+        "format": "discuss"
+       },
+       {
+        "id": "L3-A16.2-3",
+        "title": "Bringing Production Back Home",
+        "zh": "制造业回迁小组讨论",
+        "format": "discuss"
+       },
+       {
+        "id": "L3-A16.2-4",
+        "title": "Mentoring New Hires",
+        "zh": "新员工导师制小组讨论",
+        "format": "discuss"
+       },
+       {
+        "id": "n215",
+        "title": "Email vs. Phone Calls",
+        "zh": "电子邮件与打电话",
+        "format": "discuss"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "A17",
+    "en": "International Conferences",
+    "zh": "国际会议",
+    "icon": "🌐",
+    "subs": [
+     {
+      "id": "A17.1",
+      "en": "International Symposium & Paper Talks",
+      "zh": "国际研讨会与论文报告",
+      "scripts": [
+       {
+        "id": "L3-A17.1-1",
+        "title": "Arsenic Strips in Village Wells",
+        "zh": "乡村水井的砷检测试纸",
+        "format": "discuss"
+       },
+       {
+        "id": "L3-A17.1-2",
+        "title": "Why Our Chatbot Misses Dialects",
+        "zh": "为什么我们的聊天机器人听不懂方言",
+        "format": "discuss"
+       },
+       {
+        "id": "L3-A17.1-3",
+        "title": "Pricing Carbon Across Borders",
+        "zh": "跨境碳定价",
+        "format": "discuss"
+       },
+       {
+        "id": "L3-A17.1-4",
+        "title": "Teaching Through Short Videos",
+        "zh": "用短视频教学的研究",
+        "format": "discuss"
+       },
+       {
+        "id": "L3-A17.1-5",
+        "title": "Earthquake Alerts in Crowded Cities",
+        "zh": "拥挤城市里的地震预警",
+        "format": "discuss"
+       }
+      ]
+     },
+     {
+      "id": "A17.2",
+      "en": "Industry Keynotes & Fireside Chats",
+      "zh": "行业主题演讲与炉边谈话",
+      "scripts": [
+       {
+        "id": "L3-A17.2-1",
+        "title": "From One Warehouse to a Shifting Industry",
+        "zh": "从一间仓库看行业变迁",
+        "format": "discuss"
+       },
+       {
+        "id": "L3-A17.2-2",
+        "title": "Clinics on the Screen",
+        "zh": "屏幕上的诊所",
+        "format": "discuss"
+       },
+       {
+        "id": "L3-A17.2-3",
+        "title": "What the Electric Grid Can Carry",
+        "zh": "电网到底承载得了多少",
+        "format": "discuss"
+       },
+       {
+        "id": "L3-A17.2-4",
+        "title": "Fields Without Farmers?",
+        "zh": "没有农民的田野？",
+        "format": "discuss"
+       },
+       {
+        "id": "n196",
+        "title": "Chinese Films Meet New Challenges",
+        "zh": "中国电影面临新挑战",
+        "format": "speech"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "A18",
+    "en": "Discipline-Specific Speaking",
+    "zh": "学科专业表达",
+    "icon": "🧪",
+    "subs": [
+     {
+      "id": "A18.1",
+      "en": "STEM, Engineering & Data Science",
+      "zh": "理工、工程与数据科学",
+      "scripts": [
+       {
+        "id": "L3-A18.1-1",
+        "title": "Defending a Faster Ranker",
+        "zh": "为更快的排序模型辩护",
+        "format": "discuss"
+       },
+       {
+        "id": "L3-A18.1-2",
+        "title": "Is Our Benchmark Telling the Truth?",
+        "zh": "我们的基准测试可信吗？",
+        "format": "discuss"
+       },
+       {
+        "id": "L3-A18.1-3",
+        "title": "Splitting the Orders Database",
+        "zh": "拆分订单数据库",
+        "format": "discuss"
+       },
+       {
+        "id": "L3-A18.1-4",
+        "title": "Reading the Sensor Data Honestly",
+        "zh": "如实解读传感器数据",
+        "format": "discuss"
+       },
+       {
+        "id": "L3-A18.1-5",
+        "title": "Did the New Feature Really Work?",
+        "zh": "新功能真的有效吗？",
+        "format": "discuss"
+       }
+      ]
+     },
+     {
+      "id": "A18.2",
+      "en": "Business, Finance & Consulting",
+      "zh": "商业、金融与咨询",
+      "scripts": [
+       {
+        "id": "L3-A18.2-1",
+        "title": "Sizing a Meal-Kit Expansion",
+        "zh": "餐包业务扩张的市场测算",
+        "format": "discuss"
+       },
+       {
+        "id": "L3-A18.2-2",
+        "title": "Why Our Software Margins Are Slipping",
+        "zh": "软件业务的毛利为何下滑",
+        "format": "discuss"
+       },
+       {
+        "id": "L3-A18.2-3",
+        "title": "Cold Storage in Southeast Asia",
+        "zh": "东南亚冷链仓储投资",
+        "format": "discuss"
+       },
+       {
+        "id": "L3-A18.2-4",
+        "title": "Build, Buy, or Wait?",
+        "zh": "自建、收购还是等待？",
+        "format": "discuss"
+       },
+       {
+        "id": "L3-A18.2-5",
+        "title": "Will Fintech Lending Scale?",
+        "zh": "金融科技借贷能规模化吗？",
+        "format": "discuss"
+       }
+      ]
+     },
+     {
+      "id": "A18.3",
+      "en": "Medicine, Public Health & Life Sciences",
+      "zh": "医学、公共卫生与生命科学",
+      "scripts": [
+       {
+        "id": "L3-A18.3-1",
+        "title": "A Small Drop in Blood Pressure",
+        "zh": "血压的小幅下降",
+        "format": "discuss"
+       },
+       {
+        "id": "L3-A18.3-2",
+        "title": "Screening: Benefit and Harm",
+        "zh": "筛查的获益与危害",
+        "format": "discuss"
+       },
+       {
+        "id": "L3-A18.3-3",
+        "title": "When a Flu Shot Study Meets the Real World",
+        "zh": "流感疫苗研究与现实世界",
+        "format": "discuss"
+       },
+       {
+        "id": "L3-A18.3-4",
+        "title": "Is the Exercise Program Worth Funding?",
+        "zh": "这项运动计划值得资助吗？",
+        "format": "discuss"
+       },
+       {
+        "id": "n134",
+        "title": "A Talk About the Medical Profession",
+        "zh": "关于医疗行业的演讲",
+        "format": "speech"
+       }
+      ]
+     },
+     {
+      "id": "A18.4",
+      "en": "Law, Policy, Governance & Economics",
+      "zh": "法律、政策、治理与经济",
+      "scripts": [
+       {
+        "id": "L3-A18.4-1",
+        "title": "Breach Notification and Small Business",
+        "zh": "数据泄露通报法案与小企业",
+        "format": "discuss"
+       },
+       {
+        "id": "L3-A18.4-2",
+        "title": "Rent Caps and Disappearing Units",
+        "zh": "租金上限与消失的房源",
+        "format": "discuss"
+       },
+       {
+        "id": "L3-A18.4-3",
+        "title": "A Pay Floor for Delivery Drivers",
+        "zh": "外卖骑手最低薪酬门槛",
+        "format": "discuss"
+       },
+       {
+        "id": "L3-A18.4-4",
+        "title": "Price Transparency in Hospital Care",
+        "zh": "医院价格透明化的意外后果",
+        "format": "discuss"
+       },
+       {
+        "id": "L3-A18.4-5",
+        "title": "The Tax Credit Cliff",
+        "zh": "税收抵免的“悬崖”",
+        "format": "discuss"
+       }
+      ]
+     },
+     {
+      "id": "A18.5",
+      "en": "Humanities, Design & Architecture",
+      "zh": "人文、设计与建筑",
+      "scripts": [
+       {
+        "id": "L3-A18.5-1",
+        "title": "Reading Room by the River",
+        "zh": "河边的阅览室：建筑评图",
+        "format": "discuss"
+       },
+       {
+        "id": "L3-A18.5-2",
+        "title": "Who Is the Plaza For?",
+        "zh": "广场是为谁而建？",
+        "format": "discuss"
+       },
+       {
+        "id": "L3-A18.5-3",
+        "title": "Walking Through the Exhibit",
+        "zh": "展览动线评议",
+        "format": "discuss"
+       },
+       {
+        "id": "L3-A18.5-4",
+        "title": "Monuments and Memory",
+        "zh": "纪念碑与记忆：人文研讨",
+        "format": "discuss"
+       },
+       {
+        "id": "L3-A18.5-5",
+        "title": "Finding Your Way in the Hospital",
+        "zh": "医院导视系统设计评审",
+        "format": "discuss"
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ }
 }

@@ -1,0 +1,111 @@
+{
+ "id": "n237",
+ "level": 1,
+ "topic": "T13",
+ "subtopic": "13.4",
+ "format": "conv",
+ "title": "Women's Place",
+ "zh": "女性的位置",
+ "names": [
+  "Alice",
+  "Dan"
+ ],
+ "about": "Alice says men and women are equal. A woman has the right to pursue a career and the husband should share housework. But Dan emphasizes that men and women are different. A wife's first duties are her children and husband.",
+ "tip": "Play once with English hidden. Then role-play in pairs and swap roles.",
+ "lines": [
+  [
+   0,
+   "The idea that a woman's place is in the kitchen is a relic of the feudal past. It's totally out of date. Men and women are equal.",
+   "女人的位置在厨房这种想法，是封建时代的遗物，完全过时了。男人和女人是平等的。"
+  ],
+  [
+   1,
+   "Well, sure, they're equal, but they're different. Women have the babies. Men don't. So it's only natural for the mother to stay home and look after the family and the house.",
+   "嗯，是的，他们是平等的，但不一样。生孩子的是女人，不是男人。所以母亲待在家里照顾家人和房子，是很自然的。"
+  ],
+  [
+   0,
+   "Not forever. There's Grandma, and there's school. They can take care of a lot of it. A woman is just as capable of having a career as a man, and she has every right to!",
+   "也不是一辈子这样。有奶奶，还有学校，很多事他们都能照顾。女人和男人一样有能力干事业，她完全有权这么做！"
+  ],
+  [
+   1,
+   "I don't agree. A wife's first duty is to her children and her husband, just as a husband's first duty is to protect and provide for his family.",
+   "我不同意。妻子的首要责任是对孩子和丈夫，就像丈夫的首要责任是保护并养活家人一样。"
+  ],
+  [
+   0,
+   "Oh, come on! You're so old-fashioned. Men use that argument as an excuse to make women do all the chores! I wasn't born yesterday! Husband and wife should both have careers and share the chores. Many hands make light work!",
+   "哎呀，得了吧！你太老派了。男人拿这种论调当借口，让女人包揽所有家务！我又不是三岁小孩！丈夫和妻子都应该有事业，也都应该分担家务。人多力量大！"
+  ],
+  [
+   1,
+   "You're wasting your breath, Alice. I agree that men should pitch in with the family and the housework. But I believe marriage, a home and a family are a full-time job. If a woman doesn't want that job, then she shouldn't get married or have kids!",
+   "你这是白费口舌，爱丽丝。我同意男人应该帮忙照顾家庭、做家务。但我认为婚姻、家和家人是一份全职工作。如果女人不想要这份工作，那就不该结婚或生孩子！"
+  ]
+ ],
+ "pts": [
+  [
+   "only natural",
+   "再自然不过"
+  ],
+  [
+   "I wasn't born yesterday",
+   "我又不是三岁小孩"
+  ],
+  [
+   "You're wasting your breath.",
+   "你在白费口舌。"
+  ],
+  [
+   "Many hands make light work",
+   "人多力量大"
+  ]
+ ],
+ "source": {
+  "no": 237,
+  "file": "womenpla.doc",
+  "author": "齐伟钧 主编",
+  "keywords": [
+   "giving opinions",
+   "dialogue",
+   "women's place",
+   "husband and wife"
+  ]
+ },
+ "zh_status": "approved",
+ "keys": [
+  [
+   "a woman’s place is in the kitchen",
+   "女人的位置在厨房"
+  ],
+  [
+   "a relic of the feudal past",
+   "封建时代的遗物"
+  ],
+  [
+   "only natural",
+   "再自然不过"
+  ],
+  [
+   "I wasn't born yesterday",
+   "我又不是三岁小孩"
+  ],
+  [
+   "You're wasting your breath.",
+   "你在白费口舌。"
+  ],
+  [
+   "Many hands make light work",
+   "人多力量大"
+  ]
+ ],
+ "qa_flags": [
+  "needs-teacher:gender-roles debate, views are the speakers' own",
+  "woven-528"
+ ],
+ "src528": [
+  7,
+  153
+ ]
+}

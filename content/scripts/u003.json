@@ -1,0 +1,128 @@
+{
+ "id": "u003",
+ "level": 3,
+ "topic": "A14",
+ "subtopic": "A14.1",
+ "format": "speech",
+ "title": "Selma: A Living Creed",
+ "zh": "塞尔马：活着的信条",
+ "names": [
+  "Speaker"
+ ],
+ "about": "In this excerpt from his Selma speech, President Obama tells young Americans that the work of civil rights continues, and closes with the image of those who walked so others could run. These are the speaker's own words and views.",
+ "tip": "Read one paragraph aloud, then retell it in your own words.",
+ "lines": [
+  [
+   0,
+   "And that’s what the young people here today and listening all across the country must take away from this day. You are America. Unconstrained by habit and convention. Unencumbered by what is, because you’re ready to seize what ought to be. For everywhere in this country, there are first steps to be taken, there’s new ground to cover, there are more bridges to be crossed. And it is you, the young and fearless at heart, the most diverse and educated generation in our history, who the nation is waiting to follow.",
+   "这也是今天在场的年轻人，以及全国各地正在收听的年轻人，必须从这一天带走的东西。你们就是美国。不受习惯和惯例的束缚。不被现状所拖累，因为你们已经准备好去把握应该成为的样子。因为在这个国家的每一个地方，都有第一步要迈出，有新的天地要开拓，有更多的桥要跨越。国家正在等待追随的，就是你们，这些心怀无畏的年轻人，我们历史上最多元、受教育程度最高的一代。"
+  ],
+  [
+   0,
+   "Because Selma shows us that America is not the project of any one person. Because the single-most powerful word in our democracy is the word “We.” “We The People.” “We Shall Overcome.” “Yes We Can.” That word is owned by no one. It belongs to everyone. Oh, what a glorious task we are given, to continually try to improve this great nation of ours.",
+   "因为塞尔马告诉我们，美国不是任何一个人的事业。因为在我们的民主中，最有力量的一个词就是“我们”。“我们人民。”“我们必将战胜一切。”“是的，我们能。”这个词不属于任何人。它属于每一个人。哦，我们被赋予了多么光荣的任务，那就是不断努力让我们这个伟大的国家变得更好。"
+  ],
+  [
+   0,
+   "Fifty years from Bloody Sunday, our march is not yet finished, but we’re getting closer. Two hundred and thirty-nine years after this nation’s founding our union is not yet perfect, but we are getting closer. Our job’s easier because somebody already got us through that first mile. Somebody already got us over that bridge.",
+   "从“血腥星期日”到今天已经50年了，我们的游行尚未结束，但我们越来越近了。自建国239年以来，我们的联邦尚不完美，但我们越来越接近了。我们的任务更容易了，因为已经有人带我们走过了第一英里。已经有人带我们越过了那座桥。"
+  ],
+  [
+   0,
+   "When it feels the road is too hard, when the torch we’ve been passed feels too heavy, we will remember these early travelers, and draw strength from their example, and hold firmly the words of the prophet Isaiah: “Those who hope in the Lord will renew their strength. They will soar on wings like eagles. They will run and not grow weary. They will walk and not be faint.”",
+   "当我们觉得前路太艰难，当传到我们手上的火炬感觉太沉重，我们就会记起这些早期的行路人，从他们的榜样中汲取力量，并牢牢记住先知以赛亚的话：“那等候耶和华的，必从新得力。他们必如鹰展翅上腾，奔跑却不困倦，行走却不疲乏。”"
+  ],
+  [
+   0,
+   "We honor those who walked so we could run. We must run so our children soar. And we will not grow weary. For we believe in the power of an awesome God, and we believe in this country’s sacred promise. May He bless those warriors of justice no longer with us, and bless the United States of America. Thank you, everybody.",
+   "我们向那些步行前进的人致敬，是他们让我们得以奔跑。我们必须奔跑，好让我们的孩子能够翱翔。我们不会疲倦。因为我们相信那位伟大上帝的力量，也相信这个国家神圣的承诺。愿祂保佑那些已不在我们身边的正义战士，也保佑美利坚合众国。谢谢大家。"
+  ]
+ ],
+ "keys": [
+  [
+   "draw strength from",
+   "从……汲取力量",
+   ""
+  ],
+  [
+   "walked so we could run",
+   "前人走路，让我们得以奔跑",
+   "contrast structure"
+  ],
+  [
+   "seize what ought to be",
+   "把握应有的未来",
+   "\"what is\" vs \"what ought to be\""
+  ],
+  [
+   "new ground to cover",
+   "有新的天地要开拓",
+   ""
+  ],
+  [
+   "bridges to be crossed",
+   "有待跨越的桥",
+   "literal and figurative (the Selma bridge)"
+  ],
+  [
+   "the torch we’ve been passed",
+   "传到我们手中的火炬",
+   "\"pass the torch\" = hand on responsibility"
+  ],
+  [
+   "grow weary",
+   "感到疲倦",
+   "literary / biblical"
+  ],
+  [
+   "not yet perfect",
+   "尚不完美",
+   "echoes \"a more perfect union\""
+  ]
+ ],
+ "pts": [
+  [
+   "draw strength from",
+   "从……汲取力量",
+   ""
+  ],
+  [
+   "walked so we could run",
+   "前人走路，让我们得以奔跑",
+   "contrast structure"
+  ],
+  [
+   "seize what ought to be",
+   "把握应有的未来",
+   "\"what is\" vs \"what ought to be\""
+  ],
+  [
+   "grow weary",
+   "感到疲倦",
+   "literary / biblical"
+  ]
+ ],
+ "source": {
+  "no": 0,
+  "file": "obama_selma_2015.txt",
+  "author": "Barack Obama",
+  "keywords": [
+   "civil rights",
+   "voting rights",
+   "Selma",
+   "history"
+  ]
+ },
+ "zh_status": "approved",
+ "credit": "Barack Obama · Selma, Alabama · March 7, 2015 (excerpt)",
+ "voice": "m",
+ "para": true,
+ "audio": "Obama_Selma_2015-Excerpts.mp3",
+ "times": [
+  0,
+  45.5,
+  86.2,
+  112.5,
+  138.5
+ ]
+}

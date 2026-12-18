@@ -1,0 +1,124 @@
+{
+ "id": "L3-A9.3-3",
+ "level": 3,
+ "topic": "A09",
+ "subtopic": "A9.3",
+ "format": "discuss",
+ "title": "A Failure I'm Glad I Had",
+ "zh": "我庆幸经历过的失败",
+ "names": [
+  "Coach Dana",
+  "Victor"
+ ],
+ "about": "A coach gives Victor a personal prompt about failure, then asks him to explain the lesson as if to a ten-year-old when sixty seconds have passed.",
+ "tip": "Personal prompts need a concrete story first. Notice how Victor opens with one specific moment, and only later states the lesson. Practice: 'Here's what actually happened...'",
+ "lines": [
+  [
+   0,
+   "Victor, your prompt: 'Describe a failure you're glad you had.' Two minutes, no notes. And I'll throw in a twist at sixty seconds. Go ahead.",
+   "Victor，你的题目：“描述一次你庆幸自己经历过的失败。”两分钟，不看笔记。六十秒时我会加一个变化。开始吧。"
+  ],
+  [
+   1,
+   "Hmm, let me think for a second. Okay. Here's what actually happened. Six years ago, I opened a tiny coffee cart outside a train station. I'd quit my job for it. Four months later, I closed it with eleven thousand dollars of debt.",
+   "嗯，让我想一秒钟。好的。事情是这样的。六年前，我在一个火车站外开了一个小咖啡推车。我为此辞了职。四个月后，我关了摊，背着一万一千美元的债务。"
+  ],
+  [
+   1,
+   "What I noticed afterward is that I'd made a classic mistake. I fell in love with my product and never asked whether commuters wanted it. They wanted speed. My coffee was great, and my line was slow.",
+   "事后我注意到，我犯了一个典型的错误。我爱上了我的产品，却从没问过通勤的人要什么。他们要的是速度。我的咖啡很棒，但我的队伍很慢。"
+  ],
+  [
+   1,
+   "That raises an interesting distinction between failing and being foolish. I failed because I was learning in public. I'd have been foolish only if I'd chosen to ignore the signs. And, to be honest, for two months I did ignore them.",
+   "这引出了一个有趣的区别：失败与愚蠢不同。我失败是因为我在公开地学习。只有当我选择无视那些迹象时，我才算愚蠢。而且说实话，有两个月我确实无视了。"
+  ],
+  [
+   0,
+   "Sixty seconds. Twist: explain the lesson as if you're talking to a ten-year-old.",
+   "六十秒了。变化：把这个教训讲给一个十岁的孩子听。"
+  ],
+  [
+   1,
+   "Ha, okay. Let me simplify. Imagine you set up a lemonade stand. You make the most delicious lemonade in the world, but you put the stand where nobody walks. Delicious doesn't matter if nobody's there.",
+   "哈，好的。让我简化一下。想象你摆了个柠檬水摊。你做的柠檬水是世界上最好喝的，但你把摊子放在没人经过的地方。好喝也没用，如果没人在那儿。"
+  ],
+  [
+   1,
+   "So before you make a lot of lemonade, you ask the kids walking by, 'What do you want?' Then you try a tiny cup first. If you lose a dollar, no big deal. If you lose a thousand dollars, that hurts.",
+   "所以在做一大堆柠檬水之前，你要问路过的小朋友：“你们想要什么？”然后先试一小杯。如果亏了一美元，没什么大不了。如果亏了一千美元，那就心疼了。"
+  ],
+  [
+   1,
+   "And here's the part I'd really want that ten-year-old to hear: when it doesn't work, it doesn't mean you're bad at lemonade. It means you found out one way that doesn't work, and now you can try a better way.",
+   "还有我真正希望那个十岁孩子听到的一点：当事情没成功时，并不意味着你不擅长做柠檬水。它意味着你发现了一种行不通的办法，现在你可以试一种更好的办法。"
+  ],
+  [
+   1,
+   "The implication for my life is that I now test small before I go big. In my current job, I pilot every new idea with ten customers first. That coffee cart cost me eleven thousand dollars, and it's probably saved me ten times that. Failure is the mother of success, they say.",
+   "对我生活的启示是，我现在先小范围测试，再大规模推进。在现在的工作中，每个新想法我都先拿十位客户做试点。那辆咖啡车花了我一万一千美元，但它可能已经为我省下了十倍的钱。有人说，失败是成功之母。"
+  ],
+  [
+   0,
+   "Time. I like that you didn't tidy the story too neatly. What would you fix?",
+   "时间到。我喜欢你没有把故事讲得过于圆满。你想改进什么？"
+  ],
+  [
+   1,
+   "I'd open faster. I spent my first twenty seconds warming up, and that's twenty seconds I could have spent on the story.",
+   "我会更快入题。我头二十秒都在热身，那二十秒本来可以用来讲故事。"
+  ]
+ ],
+ "pts": [
+  [
+   "a classic mistake",
+   "典型的错误",
+   ""
+  ],
+  [
+   "Failure is the mother of success",
+   "失败是成功之母",
+   ""
+  ],
+  [
+   "ignore the signs",
+   "无视征兆/警示",
+   ""
+  ]
+ ],
+ "source": {
+  "no": null,
+  "file": "Claude AI original",
+  "author": "Claude AI",
+  "keywords": [
+   "impromptu",
+   "story",
+   "failure",
+   "simplify",
+   "structure"
+  ]
+ },
+ "zh_status": "approved",
+ "keys": [
+  [
+   "a classic mistake",
+   "典型的错误",
+   ""
+  ],
+  [
+   "ignore the signs",
+   "无视征兆/警示",
+   ""
+  ],
+  [
+   "tidy the story too neatly",
+   "把故事讲得太圆满、太整齐",
+   ""
+  ],
+  [
+   "Failure is the mother of success",
+   "失败是成功之母",
+   ""
+  ]
+ ]
+}

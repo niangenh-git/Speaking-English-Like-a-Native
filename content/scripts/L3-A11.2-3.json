@@ -1,0 +1,146 @@
+{
+ "id": "L3-A11.2-3",
+ "level": 3,
+ "topic": "A11",
+ "subtopic": "A11.2",
+ "format": "discuss",
+ "title": "Grading Essays by Machine",
+ "zh": "让机器批改作文",
+ "names": [
+  "Professor Adeyemi",
+  "Lucia",
+  "Peter",
+  "Jun"
+ ],
+ "about": "In a faculty meeting, the English department chair assigns each member to argue the opposite of their real view about using AI tools to give first-round feedback on student essays.",
+ "tip": "Notice how each speaker restates the other side's best point before replying. Use 'If I understand you correctly...' followed by a charitable summary.",
+ "lines": [
+  [
+   0,
+   "Here's the format. Lucia, you've been outspoken against AI feedback. Today you argue for it. Peter, you're enthusiastic, so you'll argue against. Jun and I will judge whether each of you steel-mans fairly.",
+   "规则是这样的。Lucia,你一直公开反对AI反馈,今天你为它辩护。Peter,你很支持,所以你来反对。Jun和我来评判你们双方是否公平地强化了对方论证。"
+  ],
+  [
+   1,
+   "All right, going against my own instincts. The best case for AI feedback is time. A teacher with a hundred and twenty students can't give detailed comments on every draft. A tool can do the mechanical work so humans focus on ideas.",
+   "好的,我要违背自己的直觉了。支持AI反馈的最佳理由是时间。有一百二十个学生的老师不可能给每份草稿都写详细评语。工具可以承担机械性工作,让人去关注思想。"
+  ],
+  [
+   0,
+   "Please continue, Lucia. Give us the full case.",
+   "请继续,Lucia。把完整的论证说出来。"
+  ],
+  [
+   1,
+   "And students get feedback at midnight, when they're actually writing, not a week later when they've forgotten the assignment. That immediacy is a real pedagogical advantage.",
+   "而且学生半夜写作时就能得到反馈,而不是一周后,那时他们早就忘了作业。这种即时性是真正的教学优势。"
+  ],
+  [
+   2,
+   "If I understand you correctly, Lucia's saying the tool buys teachers time and gives students immediacy. I'll take that seriously. My concern, speaking against my own enthusiasm, is what the tool teaches about writing.",
+   "如果我没理解错,Lucia是说工具为教师争取了时间,并给学生带来即时性。我会认真对待这一点。反对我自己的热情,我担心的是这个工具教给学生关于写作的什么。"
+  ],
+  [
+   1,
+   "Yes, that's the heart of what I'm saying. Please go on.",
+   "对,这正是我想说的核心。请继续。"
+  ],
+  [
+   2,
+   "Writing is thinking. If a machine smooths every sentence, students may learn to polish before they've decided what they mean. The risk is a generation that writes fluently and thinks shallowly.",
+   "写作就是思考。如果机器把每个句子都修顺,学生可能学会了在想清楚自己要说什么之前就先打磨。风险是一代人写得流畅,却想得肤浅。"
+  ],
+  [
+   1,
+   "Let me respond to the strongest version of that. You're right that over-polishing is a danger. But the answer could be design: a tool that asks questions rather than rewriting. 'What's your main claim in this paragraph?' That pushes students to think.",
+   "让我回应这个论点的最强版本。你说得对,过度修饰是一种危险。但答案可能在于设计:一个提问而不是改写的工具,比如“这一段的主要论点是什么?”这会推动学生思考。"
+  ],
+  [
+   3,
+   "I'll jump in as judge. Peter, you've left out the equity angle, which an opponent would stress: students with less home support might rely on the tool more heavily and develop less independence.",
+   "我作为评委插一句。Peter,你漏掉了公平性这个角度,反对者会强调这一点:家庭支持较少的学生可能更依赖工具,独立性发展得更少。"
+  ],
+  [
+   2,
+   "Good catch, Jun. Thank you. That's the better version of my argument. Add to it that feedback from a human also carries encouragement, which no tool can really fake.",
+   "抓得好,Jun,谢谢。这是我论点的更好版本。再补充一点:来自真人的反馈还带有鼓励,这是任何工具都无法真正伪造的。"
+  ],
+  [
+   1,
+   "Then I'd concede that the human voice matters, and say the tool's role is first-round feedback only. The teacher's comments come second, and they matter more.",
+   "那我承认真人的声音很重要,并且会说工具只负责第一轮反馈。教师的评语放在后面,而且更重要。"
+  ],
+  [
+   0,
+   "Both of you did what I hoped. Neither of you attacked a weak version. Jun, how would you score the exchange?",
+   "你们两位都做到了我所期望的。没有人攻击对方的弱化版本。Jun,你怎么给这场交流打分?"
+  ],
+  [
+   3,
+   "High marks. Each restated the other's point before answering, and each conceded something. The only improvement is more evidence. We heard principles but few studies.",
+   "高分。双方都在回应之前复述了对方的观点,而且各自都让了步。唯一的改进是需要更多证据。我们听到了原则,但很少听到研究。"
+  ],
+  [
+   0,
+   "Fair. Let's gather the research and revisit next month, now that we understand each other's arguments better.",
+   "说得对。我们收集研究资料,下个月再讨论,现在我们对彼此的论点有了更好的理解。"
+  ]
+ ],
+ "pts": [
+  [
+   "going against my own instincts",
+   "违背我自己的直觉",
+   ""
+  ],
+  [
+   "If I understand you correctly",
+   "如果我理解正确的话",
+   ""
+  ],
+  [
+   "the heart of what I'm saying",
+   "我所说的核心",
+   ""
+  ]
+ ],
+ "source": {
+  "no": null,
+  "file": "Claude AI original",
+  "author": "Claude AI",
+  "keywords": [
+   "steel-man",
+   "AI feedback",
+   "charitable summary",
+   "concede",
+   "education"
+  ]
+ },
+ "zh_status": "approved",
+ "keys": [
+  [
+   "outspoken against",
+   "公开强烈反对",
+   ""
+  ],
+  [
+   "going against my own instincts",
+   "违背我自己的直觉",
+   ""
+  ],
+  [
+   "If I understand you correctly",
+   "如果我理解正确的话",
+   ""
+  ],
+  [
+   "the heart of what I'm saying",
+   "我所说的核心",
+   ""
+  ],
+  [
+   "left out",
+   "遗漏了",
+   ""
+  ]
+ ]
+}

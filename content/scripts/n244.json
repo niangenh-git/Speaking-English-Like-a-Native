@@ -1,0 +1,206 @@
+{
+ "id": "n244",
+ "level": 2,
+ "topic": "T14",
+ "subtopic": "14.2",
+ "format": "conv",
+ "title": "The Typical American Woman Today",
+ "zh": "当今典型的美国女性",
+ "names": [
+  "Smith Sensei",
+  "Yamada"
+ ],
+ "about": "A teacher and a student chat about the typical American woman today: her age, family, education, work, pay, free time and beliefs. (All figures are rounded and for practice only.)",
+ "tip": "Play once with English hidden. Then role-play in pairs and swap roles.",
+ "lines": [
+  [
+   0,
+   "In today's English class, we'll be talking about the typical American woman. Of course, no one is truly \"average\", but the numbers give us a rough picture.",
+   "今天的英语课，我们来谈谈典型的美国女性。当然，没有人真正是“平均”的，但数据能给我们一个大致的轮廓。"
+  ],
+  [
+   1,
+   "Oh, sounds fun. Let's start with the basics. How many women are there?",
+   "哦，听起来不错。先从基本情况说起，一共有多少女性？"
+  ],
+  [
+   0,
+   "Women make up a little over half of the population, and the typical American is somewhere around forty years old.",
+   "女性占总人口的一半多一点，典型的美国人大约四十岁左右。"
+  ],
+  [
+   1,
+   "Forty? Are you sure? That's older than I expected.",
+   "四十岁？你确定吗？比我想的要大。"
+  ],
+  [
+   0,
+   "People are living longer and having fewer kids, so the country is getting older. Women live about five years longer than men, on average.",
+   "人们寿命更长，孩子生得更少，所以整个国家在变老。平均来说，女性比男性多活大约五年。"
+  ],
+  [
+   1,
+   "And how many kids does she have?",
+   "那她有几个孩子？"
+  ],
+  [
+   0,
+   "Fewer than two. The birth rate has been dropping for years, and many women are waiting until their thirties to start a family.",
+   "不到两个。出生率这些年一直在下降，很多女性要等到三十多岁才考虑成家。"
+  ],
+  [
+   1,
+   "Hmm. What about marriage?",
+   "嗯。婚姻方面呢？"
+  ],
+  [
+   0,
+   "The average woman gets married at around twenty-eight or twenty-nine. That's several years later than her grandmother did. And plenty of women never marry at all.",
+   "普通女性大约二十八九岁结婚，比她的祖母晚了好几年。而且有不少女性根本不结婚。"
+  ],
+  [
+   1,
+   "Uh-huh. Interesting. What about school and work?",
+   "嗯哼。有意思。那上学和工作呢？"
+  ],
+  [
+   0,
+   "Women now earn well over half of all college degrees. Most of them work, and many are the main breadwinner in their household.",
+   "现在女性拿到的大学学位占了一半以上。她们大多数都有工作，很多人还是家里的主要经济支柱。"
+  ],
+  [
+   1,
+   "Do they get paid as much as men?",
+   "她们的薪水和男性一样多吗？"
+  ],
+  [
+   0,
+   "Not quite. On average, women still earn roughly eighty-something cents for every dollar a man makes, though the gap is smaller for younger workers. We'll have to wait and see if it closes completely.",
+   "还差一点。平均而言，女性挣的钱仍然大约是男性每挣一美元的八十几美分，不过年轻一代的差距要小一些。至于能否完全消除，还得等着看。"
+  ],
+  [
+   1,
+   "That's a big gap. I can't believe it still exists. Does she work in an office?",
+   "差距不小。我不敢相信这差距居然还存在。她在办公室上班吗？"
+  ],
+  [
+   0,
+   "Often she works in healthcare, education or an office job, and it's common now to work from home a couple of days a week.",
+   "她常常从事医疗、教育或办公室工作，现在每周在家办公几天也很常见。"
+  ],
+  [
+   1,
+   "And what does she do in her free time?",
+   "那她空闲时间做什么？"
+  ],
+  [
+   0,
+   "She's glued to her phone, like everybody else. She scrolls through social media, streams shows, and texts her friends all day.",
+   "她和其他人一样，手机不离手。刷社交媒体、追剧、整天给朋友发消息。"
+  ],
+  [
+   1,
+   "What about religion?",
+   "宗教呢？"
+  ],
+  [
+   0,
+   "Most American women say they believe in God, but fewer go to church every week than in the past. About three in ten say they have no religion at all.",
+   "大多数美国女性说她们相信上帝，但每周去教堂的人比过去少了。大约十分之三的人说自己没有任何宗教信仰。"
+  ],
+  [
+   1,
+   "Where does she live?",
+   "她住在哪里？"
+  ],
+  [
+   0,
+   "Most likely in a city or suburb. Housing is her biggest expense, and it takes up a large chunk of her paycheck, especially in big cities.",
+   "最有可能住在城市或郊区。住房是她最大的开销，要占去工资的一大块，大城市尤其如此。"
+  ],
+  [
+   1,
+   "Ah, so she's busy, tired and short on cash.",
+   "啊，这么说，她又忙、又累、又缺钱。"
+  ],
+  [
+   0,
+   "Ha, in a nutshell, yes. But she's also better educated and more independent than ever.",
+   "哈哈，简单说，是的。但她受的教育比以往任何时候都好，也更加独立。"
+  ],
+  [
+   1,
+   "Well, I'd say that's progress.",
+   "嗯，我觉得这就是进步。"
+  ]
+ ],
+ "keys": [
+  [
+   "rough picture",
+   "大致的轮廓"
+  ],
+  [
+   "breadwinner",
+   "养家糊口的人"
+  ],
+  [
+   "glued to her phone",
+   "手机不离手"
+  ],
+  [
+   "scrolls through",
+   "刷（社交媒体）"
+  ],
+  [
+   "a large chunk of",
+   "很大一部分"
+  ],
+  [
+   "short on cash",
+   "缺钱"
+  ],
+  [
+   "in a nutshell",
+   "简而言之"
+  ],
+  [
+   "Are you sure?",
+   "你确定吗？"
+  ]
+ ],
+ "pts": [
+  [
+   "breadwinner",
+   "养家糊口的人"
+  ],
+  [
+   "glued to her phone",
+   "手机不离手"
+  ],
+  [
+   "short on cash",
+   "缺钱"
+  ],
+  [
+   "in a nutshell",
+   "简而言之"
+  ]
+ ],
+ "source": {
+  "no": null,
+  "file": "Claude AI original",
+  "author": "Claude AI",
+  "keywords": [
+   "describing people",
+   "dialogue",
+   "American women"
+  ]
+ },
+ "zh_status": "approved",
+ "src528": [
+  108
+ ],
+ "qa_flags": [
+  "woven-528"
+ ]
+}

@@ -1,0 +1,148 @@
+{
+ "id": "L2-13.4-1",
+ "level": 2,
+ "topic": "T13",
+ "subtopic": "13.4",
+ "format": "conv",
+ "title": "Back to Work After Baby",
+ "zh": "产假后重返职场",
+ "names": [
+  "Monica",
+  "Mr. Reyes"
+ ],
+ "about": "Monica meets her boss in Dallas to discuss returning to her job after maternity leave and asks about a flexible schedule.",
+ "tip": "Practice making a polite request and proposing a compromise. Use 'Would it be possible to...?'.",
+ "lines": [
+  [
+   1,
+   "Monica, welcome back! How's the baby?",
+   "Monica,欢迎回来!宝宝怎么样?"
+  ],
+  [
+   0,
+   "Thank you, Mr. Reyes. She's wonderful, but she keeps us up at night. I'm happy to be back, though.",
+   "谢谢您,Reyes先生。她很可爱,不过晚上总吵得我们睡不着。不过我很高兴回来了。"
+  ],
+  [
+   1,
+   "Good to hear. What did you want to talk about?",
+   "很高兴听到这些。你想谈什么?"
+  ],
+  [
+   0,
+   "Um, mostly my schedule. I've got a proposal, and I've thought it through.",
+   "呃，主要是我的日程。我有个提议，而且我已经仔细想过了。"
+  ],
+  [
+   1,
+   "All right. Go ahead.",
+   "好的,请讲。"
+  ],
+  [
+   0,
+   "So here's my idea. Would it be possible to work from home two days a week?",
+   "我是这么想的：能不能每周让我在家办公两天？"
+  ],
+  [
+   1,
+   "Hmm. We've never done that for your position. What's the reason?",
+   "嗯。你这个职位我们从来没有这样安排过。原因是什么?"
+  ],
+  [
+   0,
+   "Daycare is expensive, and it's hard to find an open spot. I'm really stretched thin right now, and two remote days would help me manage both.",
+   "托儿所很贵，也很难找到空位。我现在真的分身乏术，两天远程办公能帮我兼顾两边。"
+  ],
+  [
+   1,
+   "I understand. But I'm worried about team meetings. We need everyone in the office on Mondays.",
+   "我理解。但我担心团队会议。我们需要所有人周一都在办公室。"
+  ],
+  [
+   0,
+   "That's fair. I could come in Mondays, Tuesdays, and Thursdays, and work from home Wednesdays and Fridays.",
+   "有道理。我可以周一、周二、周四来办公室,周三和周五在家办公。"
+  ],
+  [
+   1,
+   "That's workable. Let's try it for three months and see how it goes.",
+   "这样可行。我们先试三个月,看看效果如何。"
+  ],
+  [
+   0,
+   "That sounds fair. I promise my work won't suffer. You have my word. I've already finished the first quarter report.",
+   "听起来合理。我保证工作不会受影响。我向你保证。我已经完成了第一季度的报告。"
+  ],
+  [
+   1,
+   "Well, I believe you. And honestly, I'd rather keep a good employee than lose one.",
+   "嗯，我相信你。说实话，我宁愿留住一位好员工，也不愿失去。"
+  ],
+  [
+   0,
+   "Thank you. I really appreciate your flexibility.",
+   "谢谢您。我真的很感激您的通融。"
+  ],
+  [
+   1,
+   "No problem at all. Send me an email with the schedule as soon as you can. Then I'll make it official.",
+   "没问题。尽快把日程发邮件给我。然后我正式确定。"
+  ]
+ ],
+ "pts": [
+  [
+   "I'd rather keep a good employee than lose one",
+   "我宁愿留住好员工"
+  ],
+  [
+   "thought it through",
+   "仔细考虑过"
+  ],
+  [
+   "work from home",
+   "在家办公"
+  ]
+ ],
+ "source": {
+  "no": null,
+  "file": "Claude AI original",
+  "author": "Claude AI",
+  "keywords": [
+   "working mothers",
+   "schedule",
+   "remote work",
+   "request"
+  ]
+ },
+ "zh_status": "approved",
+ "keys": [
+  [
+   "thought it through",
+   "仔细考虑过"
+  ],
+  [
+   "work from home",
+   "在家办公"
+  ],
+  [
+   "an open spot",
+   "空位"
+  ],
+  [
+   "That's workable.",
+   "这可行。"
+  ],
+  [
+   "I'd rather keep a good employee than lose one",
+   "我宁愿留住好员工"
+  ],
+  [
+   "make it official",
+   "正式确定"
+  ]
+ ],
+ "src528": [],
+ "qa_flags": [
+  "woven-528"
+ ]
+}

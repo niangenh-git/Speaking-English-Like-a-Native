@@ -1,0 +1,137 @@
+{
+ "id": "L1-11.3-2",
+ "level": 1,
+ "topic": "T11",
+ "subtopic": "11.3",
+ "format": "conv",
+ "title": "Game Night on TV",
+ "zh": "看比赛的夜晚",
+ "names": [
+  "Gina",
+  "Hugo"
+ ],
+ "about": "Gina and her friend Hugo watch a football game at Gina's apartment and talk about the teams.",
+ "tip": "Practice reacting to a game: \"Wow!\", \"No way!\" and \"Who are you rooting for?\"",
+ "lines": [
+  [
+   0,
+   "Come in, Hugo! The game starts in five minutes. I made popcorn.",
+   "进来，Hugo！比赛五分钟后开始。我做了爆米花。"
+  ],
+  [
+   1,
+   "Thanks, Gina. I brought some drinks. Who are you rooting for tonight?",
+   "谢谢，Gina。我带了些饮料。你今晚支持谁？"
+  ],
+  [
+   0,
+   "The Eagles, of course. They're my hometown team. How about you?",
+   "当然是老鹰队，他们是我家乡的球队。你呢？"
+  ],
+  [
+   1,
+   "I'm rooting for the Packers. My dad loves them.",
+   "我支持包装工队，我爸爸很喜欢他们。"
+  ],
+  [
+   0,
+   "Oh no. Then we're enemies tonight. Just kidding. Sit down, the kickoff is starting.",
+   "哦不，那今晚我们是对手了。开玩笑的，坐吧，开球了。"
+  ],
+  [
+   1,
+   "Look at that run! Number twelve is so quick.",
+   "看那一下冲刺！十二号太快了。"
+  ],
+  [
+   0,
+   "Wow! Touchdown, Eagles! Seven to zero!",
+   "哇！达阵，老鹰队！七比零！"
+  ],
+  [
+   1,
+   "Already? No way. It's only the first quarter. Every dog has his day. We'll catch up.",
+   "这么快？不可能。才第一节。人人都有得意的时候。我们会追上的。"
+  ],
+  [
+   0,
+   "Maybe. We're ahead for the time being. Do you want more popcorn?",
+   "也许吧。我们暂时领先。你还要爆米花吗？"
+  ],
+  [
+   1,
+   "Yes, please. Hey, that's a good play. They scored. It's tied now!",
+   "要，谢谢。嘿，这球打得好。他们得分了，现在平了！"
+  ],
+  [
+   0,
+   "Okay, this is going to be a close game. I'm getting nervous. I hope we hold on!",
+   "好，这会是一场势均力敌的比赛。我越来越紧张了。希望我们能撑住！"
+  ],
+  [
+   1,
+   "Me too. But it's so much fun to watch with a friend.",
+   "我也是。不过和朋友一起看真有意思。"
+  ]
+ ],
+ "pts": [
+  [
+   "Who are you rooting for tonight?",
+   "你今晚支持谁？"
+  ],
+  [
+   "a close game",
+   "一场胶着的比赛"
+  ],
+  [
+   "hometown team",
+   "家乡球队"
+  ]
+ ],
+ "source": {
+  "no": null,
+  "file": "Claude AI original",
+  "author": "Claude AI",
+  "keywords": [
+   "football",
+   "TV",
+   "game",
+   "friends"
+  ]
+ },
+ "zh_status": "approved",
+ "keys": [
+  [
+   "Who are you rooting for tonight?",
+   "你今晚支持谁？"
+  ],
+  [
+   "hometown team",
+   "家乡球队"
+  ],
+  [
+   "we're enemies tonight",
+   "今晚我们是对手"
+  ],
+  [
+   "We'll catch up.",
+   "我们会追上的。"
+  ],
+  [
+   "It's tied now!",
+   "现在打平了！"
+  ],
+  [
+   "a close game",
+   "一场胶着的比赛"
+  ]
+ ],
+ "src528": [
+  55,
+  185,
+  456
+ ],
+ "qa_flags": [
+  "woven-528"
+ ]
+}

@@ -1,0 +1,177 @@
+{
+ "id": "n172",
+ "level": 2,
+ "topic": "T10",
+ "subtopic": "10.2",
+ "format": "conv",
+ "title": "Couch Potatoes in the Streaming Age",
+ "zh": "流媒体时代的沙发土豆",
+ "names": [
+  "Ted",
+  "Nobuaki"
+ ],
+ "about": "Ted is worn out from binge-watching shows and scrolling on his phone all day. His friend Nobuaki explains how too much screen time and sitting affect health, and suggests small, realistic ways to move more.",
+ "tip": "Play once with English hidden. Then role-play in pairs and swap roles.",
+ "lines": [
+  [
+   0,
+   "Hey, Nobuaki! Great to see you again.",
+   "嘿，信明！又见到你真好。"
+  ],
+  [
+   1,
+   "Yeah, it's been a while. How've you been? You look a little worn out.",
+   "是啊，好久不见了。你最近怎么样？你看起来有点累。"
+  ],
+  [
+   0,
+   "I'm exhausted, honestly. I've been up late binge-watching a new series every night. One more episode, and then it's two in the morning.",
+   "说实话，我累坏了。我每天晚上熬夜刷剧，再看一集，就到凌晨两点了。"
+  ],
+  [
+   1,
+   "Ha, I know that trap. The \"Are you still watching?\" message pops up and you just hit yes.",
+   "哈，那个陷阱我懂。“你还在看吗？”的提示一弹出来，你就点“是”。"
+  ],
+  [
+   0,
+   "Exactly. And then I spend my lunch break scrolling on my phone. My screen time report says seven hours a day. Seven!",
+   "没错。然后午休时间我又在刷手机。我的屏幕使用时间报告显示每天七个小时。七个小时啊！"
+  ],
+  [
+   1,
+   "Well, that's not unusual, actually. Some surveys say a lot of adults spend six or seven hours a day looking at screens, counting phones and laptops.",
+   "嗯，其实这并不稀奇。有些调查说，很多成年人每天看屏幕六七个小时，手机和电脑都算在内。"
+  ],
+  [
+   0,
+   "No wonder I feel so sluggish. I sit all day at work and then sit all night on the couch. I've turned into a total couch potato.",
+   "难怪我觉得这么没精神。我白天上班坐一天，晚上又在沙发上坐一晚。我已经变成十足的沙发土豆了。"
+  ],
+  [
+   1,
+   "You're not alone. Doctors keep saying that sitting too long is bad for your heart and your back. Even a short walk makes a difference.",
+   "你不是一个人。医生一直说，久坐对心脏和后背都不好，就算只是散散步也有帮助。"
+  ],
+  [
+   0,
+   "I know, I know. I got a smartwatch for my birthday, and it nags me to stand up every hour.",
+   "我知道，我知道。我生日时收到一块智能手表，它每小时都唠叨我站起来活动。"
+  ],
+  [
+   1,
+   "Does it work?",
+   "管用吗？"
+  ],
+  [
+   0,
+   "Um, sort of. I stand up, stretch for a minute, and sit right back down.",
+   "呃，算是吧。我站起来，伸个懒腰，然后又立刻坐回去。"
+  ],
+  [
+   1,
+   "Try something bigger. I started taking walking meetings, and I go for a run after work. I'm using a fitness app to keep track of my steps.",
+   "试试更大的改变。我开始开“边走边谈”的会，下班后还去跑步。我用健身App记录自己的步数。"
+  ],
+  [
+   0,
+   "I've never been good at sticking with a routine. I'm making an effort, though.",
+   "我从来都坚持不了固定的习惯。不过我在努力改进。"
+  ],
+  [
+   1,
+   "Start small. Set a time limit on your streaming apps, and turn your phone off an hour before bed. Do it tonight. You'll sleep better, too.",
+   "从小事开始。给流媒体应用设个时间限制，睡前一小时把手机关掉。今晚就做。你也会睡得更好。"
+  ],
+  [
+   0,
+   "Hmm, that sounds doable. What about a gym membership?",
+   "嗯，听起来能做到。那健身房会员呢？"
+  ],
+  [
+   1,
+   "Honestly, you don't need one. A lot of people work out with free videos at home. But if you like the structure, a gym helps keep you accountable.",
+   "说实话不一定需要。很多人跟着免费视频在家锻炼。不过如果你喜欢有规矩的安排，健身房能让你有责任感。"
+  ],
+  [
+   0,
+   "Okay, you've convinced me. Starting tomorrow, I'm walking to work.",
+   "好吧，你说服我了。从明天起，我走路去上班。"
+  ],
+  [
+   1,
+   "Great. It's about time. And tonight, no more than one episode.",
+   "太好了。早该如此了。今晚也别超过一集。"
+  ],
+  [
+   0,
+   "Don't push your luck. Let's say two.",
+   "别得寸进尺了。就两集吧。"
+  ]
+ ],
+ "keys": [
+  [
+   "screen time",
+   "屏幕使用时间"
+  ],
+  [
+   "couch potato",
+   "沙发土豆（整天窝着不动的人）"
+  ],
+  [
+   "makes a difference",
+   "有影响，有帮助"
+  ],
+  [
+   "nags me",
+   "一直唠叨我"
+  ],
+  [
+   "keep track of",
+   "记录，追踪"
+  ],
+  [
+   "sticking with",
+   "坚持"
+  ],
+  [
+   "Don't push your luck.",
+   "别得寸进尺。"
+  ],
+  [
+   "It's about time",
+   "早该如此了"
+  ]
+ ],
+ "pts": [
+  [
+   "couch potato",
+   "沙发土豆（整天窝着不动的人）"
+  ],
+  [
+   "keep track of",
+   "记录，追踪"
+  ],
+  [
+   "screen time",
+   "屏幕使用时间"
+  ]
+ ],
+ "source": {
+  "no": null,
+  "file": "Claude AI original",
+  "author": "Claude AI",
+  "keywords": [
+   "health",
+   "dialogue",
+   "screen time"
+  ]
+ },
+ "zh_status": "approved",
+ "src528": [
+  102
+ ],
+ "qa_flags": [
+  "woven-528"
+ ]
+}

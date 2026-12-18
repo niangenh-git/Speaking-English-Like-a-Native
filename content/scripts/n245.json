@@ -1,0 +1,178 @@
+{
+ "id": "n245",
+ "level": 2,
+ "topic": "T14",
+ "subtopic": "14.2",
+ "format": "conv",
+ "title": "Homelessness Today",
+ "zh": "今天的无家可归问题",
+ "names": [
+  "Keith",
+  "Stan"
+ ],
+ "about": "Stan is collecting donations for the homeless and tells Keith why so many people lose their homes today, mostly because of rising housing costs, and what ordinary people can do. (Figures are rounded.)",
+ "tip": "Play once with English hidden. Then role-play in pairs and swap roles.",
+ "lines": [
+  [
+   0,
+   "Hey Stan, what are you up to?",
+   "嘿，斯坦，你在忙什么呢？"
+  ],
+  [
+   1,
+   "I'm collecting donations for the homeless. Our church is putting together hygiene kits, so we need socks, toothbrushes and soap.",
+   "我在为无家可归的人募捐。我们教会在准备卫生包，需要袜子、牙刷和肥皂。"
+  ],
+  [
+   0,
+   "Sure, I can chip in. How big is the problem around here?",
+   "当然，我可以捐一点。咱们这儿问题有多严重？"
+  ],
+  [
+   1,
+   "In our town, I'd say a few hundred people are sleeping outside or in their cars. Nationwide, recent counts found well over half a million people on a single night, which is the highest in years.",
+   "在咱们镇上，我估计有几百人睡在室外或车里。全国范围内，最近的统计显示一个晚上就有五十多万人，甚至更多，是这些年最多的。"
+  ],
+  [
+   0,
+   "Wow. I thought most of them chose to live that way.",
+   "哇。我还以为他们大多是自己选择这样生活的。"
+  ],
+  [
+   1,
+   "That's a common myth. For most people, it comes down to one thing: housing costs. Rents have shot up, wages haven't kept pace, and one bad month can push a family over the edge.",
+   "这是个常见的误解。对大多数人来说，归根结底是住房成本。房租猛涨，工资却没跟上，一个糟糕的月份就可能把一个家庭逼到绝境。"
+  ],
+  [
+   0,
+   "Hmm. So it could happen to anyone.",
+   "嗯。这么说，这事可能发生在任何人身上。"
+  ],
+  [
+   1,
+   "Pretty much. You can never tell. A layoff, a medical bill, a divorce, and suddenly you're couch surfing at a friend's place. When that runs out, you're on the street.",
+   "差不多。谁也说不准。一次裁员、一张医疗账单、一次离婚，你突然就得借住在朋友家的沙发上。那条路走到头，就只能睡街头了。"
+  ],
+  [
+   0,
+   "Aren't most of them men, though?",
+   "可是，他们大多不是男性吗？"
+  ],
+  [
+   1,
+   "More men than women, yes, but a lot of them are families with kids. And more older adults are ending up homeless because their rent keeps going up on a fixed income.",
+   "男性确实比女性多，但也有很多是带着孩子的家庭。而且因为收入固定、房租一直涨，越来越多的老年人也流落街头。"
+  ],
+  [
+   0,
+   "Do any of them have jobs?",
+   "他们有工作吗？"
+  ],
+  [
+   1,
+   "Plenty do. Many are working full-time or part-time and still can't afford a place. Others struggle with mental illness or addiction, and that makes it even harder to get back on their feet. Without an address, chances are slim of landing a job.",
+   "很多人有。不少人做着全职或兼职，还是租不起房子。另一些人则面临精神疾病或成瘾问题，让他们更难重新站起来。没有固定住址，找到工作的机会就很渺茫。"
+  ],
+  [
+   0,
+   "Oh, I never really thought about it that way. What can ordinary people do?",
+   "哦，我以前真没这么想过。普通人能做些什么？"
+  ],
+  [
+   1,
+   "Giving to local shelters and food banks helps a lot. So does volunteering. And if you meet someone who needs help, you can point them to 211, which connects people with local services.",
+   "捐助当地的收容所和食物银行帮助很大，做志愿者也一样。如果你遇到需要帮助的人，可以告诉他们拨打211，那个号码能把人和当地的服务机构联系起来。"
+  ],
+  [
+   0,
+   "Ah, good to know. Many cities are also arguing about tents and encampments, right?",
+   "啊，知道了。很多城市还在为帐篷和露营地争论不休，对吧？"
+  ],
+  [
+   1,
+   "Yes, and it's a tough debate. Everyone wants clean, safe streets, but kicking people out doesn't solve anything. As far as I'm concerned, the real fix is more affordable housing and support services.",
+   "对，这是个很棘手的争论。人人都想要干净安全的街道，但把人赶走解决不了任何问题。就我而言，真正的办法是增加廉价住房和配套支持服务。"
+  ],
+  [
+   0,
+   "Here, let me give you twenty bucks and a bag of new socks.",
+   "来，我给你二十美元，再捐一袋新袜子。"
+  ],
+  [
+   1,
+   "Thanks a lot. Every little bit helps.",
+   "非常感谢。积少成多嘛。"
+  ]
+ ],
+ "keys": [
+  [
+   "comes down to",
+   "归根结底是"
+  ],
+  [
+   "shot up",
+   "猛涨"
+  ],
+  [
+   "kept pace",
+   "跟上"
+  ],
+  [
+   "push a family over the edge",
+   "把一个家庭逼到绝境"
+  ],
+  [
+   "couch surfing",
+   "借住在朋友家沙发上"
+  ],
+  [
+   "on the street",
+   "流落街头"
+  ],
+  [
+   "get back on their feet",
+   "重新站起来"
+  ],
+  [
+   "Every little bit helps.",
+   "积少成多。"
+  ]
+ ],
+ "pts": [
+  [
+   "comes down to",
+   "归根结底是"
+  ],
+  [
+   "shot up",
+   "猛涨"
+  ],
+  [
+   "couch surfing",
+   "借住在朋友家沙发上"
+  ],
+  [
+   "Every little bit helps.",
+   "积少成多。"
+  ]
+ ],
+ "source": {
+  "no": null,
+  "file": "Claude AI original",
+  "author": "Claude AI",
+  "keywords": [
+   "social issues",
+   "dialogue",
+   "homelessness"
+  ]
+ },
+ "zh_status": "approved",
+ "src528": [
+  120,
+  35,
+  89
+ ],
+ "qa_flags": [
+  "woven-528"
+ ]
+}

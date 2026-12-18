@@ -1,0 +1,164 @@
+{
+ "id": "n091",
+ "level": 1,
+ "topic": "T06",
+ "subtopic": "6.1",
+ "format": "conv",
+ "title": "Obtaining Information about Holidays",
+ "zh": "咨询假期信息",
+ "names": [
+  "Jill",
+  "Wrong Number",
+  "Sam",
+  "Emma"
+ ],
+ "about": "Jill called a travel agency to ask about holidays in North America, after first reaching a wrong number. She asked about the price of a return flight, the weather and hotels, and the agent offered to email her the details.",
+ "tip": "Play once with English hidden. Then role-play in pairs and swap roles.",
+ "lines": [
+  [
+   0,
+   "Okay, Blue Skies Travel… I found them online. I'll just give them a call.",
+   "好，蓝天旅行社……我在网上找到的。我给他们打个电话吧。"
+  ],
+  [
+   1,
+   "Hello?",
+   "你好？"
+  ],
+  [
+   0,
+   "Hi, good morning. Is this Blue Skies Travel?",
+   "你好，早上好。请问是蓝天旅行社吗？"
+  ],
+  [
+   1,
+   "No, you've got the wrong number, I'm afraid.",
+   "不是，恐怕你打错号码了。"
+  ],
+  [
+   0,
+   "Oh, sorry about that! I must've tapped the wrong number.",
+   "哦，不好意思！我一定是点错号码了。"
+  ],
+  [
+   1,
+   "That's all right. It happens all the time.",
+   "没关系，这种事常有。"
+  ],
+  [
+   2,
+   "Blue Skies Travel, this is Sam. How can I help you?",
+   "蓝天旅行社，我是山姆。有什么可以帮您？"
+  ],
+  [
+   0,
+   "Hi, Sam. I was hoping to get some information about holidays in North America.",
+   "你好，山姆。我想了解一下北美的度假行程。"
+  ],
+  [
+   2,
+   "Sure thing. Hang on a sec and I'll get Emma on the line. She's our North America specialist.",
+   "没问题。稍等一下，我让艾玛来接电话，她是我们的北美专员。"
+  ],
+  [
+   3,
+   "Hi, this is Emma. I hear you're thinking about a trip to the States?",
+   "你好，我是艾玛。听说你在考虑去美国玩？"
+  ],
+  [
+   0,
+   "I am! I'm planning my holiday and I'd love some info about New York.",
+   "是的！我正在计划假期，很想了解些纽约的信息。"
+  ],
+  [
+   3,
+   "Great choice. What would you like to know?",
+   "选得好。你想了解些什么？"
+  ],
+  [
+   0,
+   "Well, first, what's the cheapest return flight to New York? And what's the weather like out there?",
+   "嗯，首先，飞纽约最便宜的往返机票多少钱？还有那边天气怎么样？"
+  ],
+  [
+   3,
+   "Okay. When are you thinking of going?",
+   "好的。你打算什么时候去？"
+  ],
+  [
+   0,
+   "Um, in May… and I'd also like to hear about package deals and some decent hotels, and…",
+   "嗯，五月……我还想了解一下套餐优惠和一些不错的酒店，还有……"
+  ],
+  [
+   3,
+   "(jumping in) No problem. I'll handle everything. Just give me your name and email, and I'll send you all the details today.",
+   "（插话）没问题。我来全权处理。把你的名字和邮箱给我，我今天就把所有详情发给你。"
+  ],
+  [
+   0,
+   "Sure. It's Jill Adams, A-D-A-M-S, and my email is…",
+   "好的。我叫吉尔·亚当斯，A-D-A-M-S，我的邮箱是……"
+  ]
+ ],
+ "pts": [
+  [
+   "Hang on a sec",
+   "稍等一下"
+  ],
+  [
+   "give them a call",
+   "给他们打个电话"
+  ],
+  [
+   "you've got the wrong number",
+   "你打错号码了"
+  ]
+ ],
+ "source": {
+  "no": 91,
+  "file": "oral-ltt-17.doc",
+  "author": "（未注明）",
+  "keywords": [
+   "oral English",
+   "dialogue",
+   "travel",
+   "holiday",
+   "vacation",
+   "travel agency"
+  ]
+ },
+ "zh_status": "approved",
+ "keys": [
+  [
+   "give them a call",
+   "给他们打个电话"
+  ],
+  [
+   "you've got the wrong number",
+   "你打错号码了"
+  ],
+  [
+   "How can I help you?",
+   "有什么可以帮您？"
+  ],
+  [
+   "Hang on a sec",
+   "稍等一下"
+  ],
+  [
+   "I'd love some info",
+   "我很想了解一下"
+  ],
+  [
+   "When are you thinking of going?",
+   "你打算什么时候去？"
+  ]
+ ],
+ "qa_flags": [
+  "rewritten",
+  "dated-modernized",
+  "woven-528"
+ ],
+ "src528": []
+}

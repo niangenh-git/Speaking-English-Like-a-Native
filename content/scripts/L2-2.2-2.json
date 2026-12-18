@@ -1,0 +1,132 @@
+{
+ "id": "L2-2.2-2",
+ "level": 2,
+ "topic": "T02",
+ "subtopic": "2.2",
+ "format": "conv",
+ "title": "The Last Slice",
+ "zh": "最后一块比萨",
+ "names": [
+  "Jamal",
+  "Erin"
+ ],
+ "about": "Two roommates are home on a Friday night. One offers food and drinks while the other asks to borrow a few things.",
+ "tip": "Native speakers rarely just say Do you want...? Try Would you like... or Can I get you... for offers, and Mind if I... for asking permission.",
+ "lines": [
+  [
+   0,
+   "Hey, you're home early. Can I get you anything? I just ordered a pizza, and there's way too much.",
+   "嘿，你回来得挺早。要不要来点什么？我刚点了披萨，实在太多了。"
+  ],
+  [
+   1,
+   "Oh, you're a lifesaver. I'm starving! Would it be okay if I had a couple of slices?",
+   "哦，你真是救星。我饿坏了！我吃两块可以吗？"
+  ],
+  [
+   0,
+   "Go for it. Help yourself. There's soda in the fridge too, or I can make tea if you'd rather have that.",
+   "吃吧。别客气。冰箱里还有汽水，或者你想喝茶的话我也可以泡。"
+  ],
+  [
+   1,
+   "Um, soda's fine. Hey, while I'm at it, mind if I borrow your charger tonight? Mine just died on me.",
+   "呃，汽水就行。对了，顺便问一下，今晚我能借你的充电器吗？我的刚坏了。"
+  ],
+  [
+   0,
+   "Sure, it's on my desk. Just don't forget to put it back this time.",
+   "当然，在我桌上。不过这次别忘了还回来。"
+  ],
+  [
+   1,
+   "I promise. Scout's honor. I'll make it up to you for last time. So, how was your day?",
+   "我保证。我以童子军的名誉发誓。上次的事我会补偿你的。那你今天过得怎么样？"
+  ],
+  [
+   0,
+   "Hmm. Long. My boss asked me to cover for a coworker, so I stayed late. Do you need a hand with anything this weekend, by the way?",
+   "嗯。漫长。我老板让我替一位同事顶班，所以我加班了。对了，这个周末你有什么需要我帮忙的吗？"
+  ],
+  [
+   1,
+   "Actually, yes. I'm moving my bookshelf to the other wall on Saturday. Can you give me a hand around ten? I'd really appreciate it.",
+   "正好有。星期六我要把书架搬到另一面墙边。你十点左右能帮个忙吗？我会很感激的。"
+  ],
+  [
+   0,
+   "No problem. I'll even bring the donuts.",
+   "没问题。我甚至会带上甜甜圈。"
+  ],
+  [
+   1,
+   "Now you're talking! Is there any pizza left, or did you eat the last slice?",
+   "这话我爱听！还有披萨剩下吗，还是你把最后一块吃了？"
+  ],
+  [
+   0,
+   "I was saving it for you. You owe me one. Don't say I never do anything for you.",
+   "我是给你留的。你欠我一个人情。别说我从来不为你做事。"
+  ]
+ ],
+ "pts": [
+  [
+   "You owe me one.",
+   "你欠我一个人情。"
+  ],
+  [
+   "you're a lifesaver",
+   "你真是救星"
+  ],
+  [
+   "while I'm at it",
+   "顺便"
+  ]
+ ],
+ "source": {
+  "no": null,
+  "file": "Claude AI original",
+  "author": "Claude AI",
+  "keywords": [
+   "offering food",
+   "borrowing",
+   "roommates",
+   "permission"
+  ]
+ },
+ "zh_status": "approved",
+ "keys": [
+  [
+   "you're a lifesaver",
+   "你真是救星"
+  ],
+  [
+   "while I'm at it",
+   "顺便"
+  ],
+  [
+   "mind if I borrow",
+   "介意我借……吗"
+  ],
+  [
+   "cover for a coworker",
+   "替同事代班"
+  ],
+  [
+   "You owe me one.",
+   "你欠我一个人情。"
+  ],
+  [
+   "Don't say I never do anything for you.",
+   "别说我从来不为你做事。"
+  ]
+ ],
+ "src528": [
+  77,
+  138,
+  402
+ ],
+ "qa_flags": [
+  "woven-528"
+ ]
+}

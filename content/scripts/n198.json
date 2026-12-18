@@ -1,0 +1,257 @@
+{
+ "id": "n198",
+ "level": 2,
+ "topic": "T11",
+ "subtopic": "11.2",
+ "format": "conv",
+ "title": "Movie Buffs",
+ "zh": "电影迷",
+ "names": [
+  "Steve",
+  "Michelle"
+ ],
+ "about": "Two movie buffs, who also love streaming at home, quiz each other on movie trivia: the biggest hits, famous directors, actors and animation firsts.",
+ "tip": "Play once with English hidden. Then role-play in pairs and swap roles.",
+ "lines": [
+  [
+   0,
+   "Seen anything good lately?",
+   "最近看过什么好片吗？"
+  ],
+  [
+   1,
+   "Yeah, I binge-watched a whole series on Netflix last weekend, but I still prefer a good movie. Do you want to play a movie trivia game?",
+   "看了。上周末我在奈飞上一口气刷完了一整部剧，不过我还是更喜欢好电影。你想玩电影冷知识游戏吗？"
+  ],
+  [
+   0,
+   "Sure. I'm in. Let's start with an easy one. What’s your favorite movie of all time?",
+   "好啊，我加入。先从简单的开始。你有史以来最喜欢的电影是哪部？"
+  ],
+  [
+   1,
+   "That’s a good question. It changes from day to day. Maybe \"Forrest Gump\".",
+   "这个问题问得好。这每天都不一样。也许是《阿甘正传》。"
+  ],
+  [
+   0,
+   "Why \"Forrest Gump\"?",
+   "为什么是《阿甘正传》？"
+  ],
+  [
+   1,
+   "Because I love Tom Hanks, and I thought it had a lot of clever tie-ins. It was like a photo album of the country over thirty years.",
+   "因为我喜欢汤姆·汉克斯，而且我觉得它有很多巧妙的串联：就像一本横跨三十年的国家相册。"
+  ],
+  [
+   0,
+   "Great pick. Okay, here’s a little movie trivia for you: what’s the top-grossing film of all time?",
+   "选得好。好，给你出道电影冷知识题：有史以来票房最高的电影是哪部？"
+  ],
+  [
+   1,
+   "Oh, that’s easy. \"Avatar\". It made close to three billion dollars.",
+   "哦，这简单。《阿凡达》。它的票房接近三十亿美元。"
+  ],
+  [
+   0,
+   "That’s right. But when you adjust for inflation, the number one film is \"Gone With the Wind\". Okay, which director made both \"Jaws\" and \"E.T.\"?",
+   "没错。不过按通货膨胀调整后，排第一的是《乱世佳人》。好，哪位导演既拍了《大白鲨》又拍了《E.T.外星人》？"
+  ],
+  [
+   1,
+   "A piece of cake. Steven Spielberg. Give me something that’s challenging.",
+   "小菜一碟。史蒂文·斯皮尔伯格。给我出点有挑战性的。"
+  ],
+  [
+   0,
+   "Okay. Who said \"Go ahead, make my day!\"?",
+   "好。谁说过“来吧，让我今天过得痛快点！”？"
+  ],
+  [
+   1,
+   "Clint Eastwood.",
+   "克林特·伊斯特伍德。"
+  ],
+  [
+   0,
+   "All right. What was Dustin Hoffman’s big breakout movie?",
+   "好的。达斯汀·霍夫曼让他一举成名的电影是哪部？"
+  ],
+  [
+   1,
+   "\"The Graduate\".",
+   "《毕业生》。"
+  ],
+  [
+   0,
+   "What year did it come out?",
+   "是哪一年上映的？"
+  ],
+  [
+   1,
+   "Um, I don’t know. 1970?",
+   "呃，我不知道。1970年？"
+  ],
+  [
+   0,
+   "Not quite. 1967. You gave it your best shot, anyway!",
+   "不太对。是1967年。不管怎样，你已经尽力了！"
+  ],
+  [
+   1,
+   "Okay. Give me another one.",
+   "好吧。再给我来一道。"
+  ],
+  [
+   0,
+   "Okay. Which actress has the most Oscar nominations?",
+   "好。哪位女演员获得奥斯卡提名最多？"
+  ],
+  [
+   1,
+   "I have no idea.",
+   "我完全不知道。"
+  ],
+  [
+   0,
+   "Meryl Streep. She’s been nominated more than twenty times and has won three.",
+   "梅丽尔·斯特里普。她获得过二十多次提名，赢了3次。"
+  ],
+  [
+   1,
+   "Okay. My turn. First of all, what’s your favorite scary movie?",
+   "好。轮到我了。首先，你最喜欢的恐怖片是哪部？"
+  ],
+  [
+   0,
+   "It’s gotta be \"Psycho\". I love that shower scene.",
+   "一定是《惊魂记》。我喜欢那个淋浴的场景。"
+  ],
+  [
+   1,
+   "I hate the screechy violin music they play during that scene.",
+   "我讨厌那场戏里尖厉刺耳的小提琴声。"
+  ],
+  [
+   0,
+   "That’s what makes it so memorable.",
+   "这正是它令人难忘的地方。"
+  ],
+  [
+   1,
+   "Okay. Who directed \"Tootsie\"?",
+   "好。谁导演了《窈窕淑男》？"
+  ],
+  [
+   0,
+   "Easy. Sydney Pollack. He was in it, too, by the way.",
+   "简单。西德尼·波拉克。顺便说一下，他也在里面演了角色。"
+  ],
+  [
+   1,
+   "All right. What was the most popular Robert Redford and Paul Newman movie?",
+   "好的。罗伯特·雷德福和保罗·纽曼合作的电影里，哪部最受欢迎？"
+  ],
+  [
+   0,
+   "\"The Sting\".",
+   "《骗中骗》。"
+  ],
+  [
+   1,
+   "You’re pretty good. Try this one. What was the first full-length animated movie?",
+   "你挺厉害的。试试这个。第一部长篇动画电影是哪部？"
+  ],
+  [
+   0,
+   "I know it’s a Disney. Is it \"Bambi\"?",
+   "我知道是迪士尼的。是《小鹿斑比》吗？"
+  ],
+  [
+   1,
+   "Not quite. It was \"Snow White and the Seven Dwarfs\". Here’s your last question: which studio made the first full-length computer-animated movie?",
+   "不太对。是《白雪公主与七个小矮人》。最后一题：哪家公司制作了第一部长篇电脑动画电影？"
+  ],
+  [
+   0,
+   "Hmm. Is it Pixar? \"Toy Story\"?",
+   "嗯。是皮克斯吗？《玩具总动员》？"
+  ],
+  [
+   1,
+   "Right! It came out in 1995, and my kids still stream it all the time.",
+   "对了！它是1995年上映的，我的孩子们到现在还总是在线上看它。"
+  ],
+  [
+   0,
+   "Wow, that was over thirty years ago? That blows me away. Honestly, I’m not such a great movie buff after all. Let’s stream something tonight!",
+   "哇，那是三十多年前的事了？真让我吃惊。说实话，我还真算不上什么影迷。我们今晚看点什么吧！"
+  ]
+ ],
+ "pts": [
+  [
+   "movie trivia",
+   "电影冷知识/小测验"
+  ],
+  [
+   "movie buff",
+   "影迷"
+  ],
+  [
+   "You gave it your best shot",
+   "你已经尽力了"
+  ]
+ ],
+ "source": {
+  "no": 198,
+  "file": "moviebuff.doc",
+  "author": "肖恩·霍利、隋刚",
+  "keywords": [
+   "giving opinions",
+   "dialogue",
+   "movie buff"
+  ]
+ },
+ "zh_status": "approved",
+ "keys": [
+  [
+   "movie trivia",
+   "电影冷知识/小测验"
+  ],
+  [
+   "movie buff",
+   "影迷"
+  ],
+  [
+   "adjust for inflation",
+   "按通货膨胀调整"
+  ],
+  [
+   "A piece of cake",
+   "小菜一碟"
+  ],
+  [
+   "Give me something that’s challenging",
+   "给我出点有挑战的"
+  ],
+  [
+   "It’s gotta be",
+   "一定是（gotta = got to）"
+  ],
+  [
+   "Not quite",
+   "不太对"
+  ],
+  [
+   "You gave it your best shot",
+   "你已经尽力了"
+  ]
+ ],
+ "src528": [
+  377
+ ],
+ "qa_flags": [
+  "woven-528"
+ ]
+}

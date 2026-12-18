@@ -1,0 +1,163 @@
+{
+ "id": "L3-A16.1-1",
+ "level": 3,
+ "topic": "A16",
+ "subtopic": "A16.1",
+ "format": "discuss",
+ "title": "Closing the Ohio Warehouse",
+ "zh": "关闭俄亥俄仓库的决策简报",
+ "names": [
+  "Erin Castillo",
+  "Mr. Brandt"
+ ],
+ "about": "Erin Castillo, VP of Operations, briefs CEO Mr. Brandt on a proposal to close one regional warehouse. He has ten minutes and no patience for background.",
+ "tip": "Notice the pivot: Erin starts with history, gets interrupted, and then restarts with the recommendation. Practice that restart sentence: 'Let me give you the bottom line first.'",
+ "lines": [
+  [
+   0,
+   "Thanks for the time. I'd like to walk you through how our regional network has evolved over the last five years, starting with the Dayton facility's original lease in--",
+   "谢谢您抽出时间。我想带您回顾一下我们区域网络过去五年的演变，从代顿设施最初的租约开始——"
+  ],
+  [
+   1,
+   "Erin, hold on. What's the bottom line, and what's the ask?",
+   "Erin，等一下。结论是什么，你要我批准什么？"
+  ],
+  [
+   0,
+   "Understood. Let me give you the bottom line first. I recommend we close the Dayton warehouse by June and move its volume to our two neighboring sites. I need your approval today to give the landlord ninety days' notice.",
+   "明白。让我先说结论。我建议在六月前关闭代顿仓库，把业务量转到邻近的两个仓库。我需要您今天批准，以便向房东发出九十天的通知。"
+  ],
+  [
+   1,
+   "Okay. Why?",
+   "好。为什么？"
+  ],
+  [
+   0,
+   "Three numbers. Dayton runs at forty-one percent capacity. It costs us 3.2 million a year. And the other two sites can absorb its volume with a one-time investment of 900,000 dollars. Net savings are about 2.3 million annually, with payback in under five months.",
+   "三个数字。代顿仓库的利用率是百分之四十一。每年花费我们三百二十万美元。另外两个仓库只需一次性投入九十万美元就能吸收它的业务量。每年净节省约二百三十万美元，回本期不到五个月。"
+  ],
+  [
+   1,
+   "What can go wrong?",
+   "会出什么问题？"
+  ],
+  [
+   0,
+   "Two risks. First, delivery times to a few Ohio customers could slip by a day, which affects about six percent of orders. Second, if volume spikes in the fourth quarter, the remaining sites run tight. I'd mitigate with a temporary overflow contract, already quoted at 180,000.",
+   "两个风险。第一，俄亥俄几个客户的送货时间可能晚一天，影响大约百分之六的订单。第二，如果第四季度业务量激增，其余仓库会很吃紧。我会用临时溢出合同来缓解，报价已经拿到，是十八万美元。"
+  ],
+  [
+   1,
+   "And the people?",
+   "那员工呢？"
+  ],
+  [
+   0,
+   "Sixty-two employees. We'd offer transfers to forty of them and severance with job placement support to the rest. HR has a plan and legal has reviewed it.",
+   "六十二名员工。我们会为其中四十人提供调岗，其他人提供遣散费和就业安置支持。人力资源部有方案，法务也审核过了。"
+  ],
+  [
+   1,
+   "What happens if I say no?",
+   "如果我说不呢？"
+  ],
+  [
+   0,
+   "We keep paying about 190,000 a month for space we don't use, and as the saying goes, don't throw good money after bad. The lease renews automatically in September, which would lock us in for three more years. The decision window is really the next two weeks.",
+   "我们每个月继续为用不上的空间支付约十九万美元，俗话说，不要往坏账里再砸钱。而且租约九月会自动续期，会把我们再锁定三年。真正的决策窗口就是接下来的两周。"
+  ],
+  [
+   1,
+   "Fine. What do you need from me besides the approval?",
+   "好。除了批准，你还需要我做什么？"
+  ],
+  [
+   0,
+   "A short note to the regional managers, so they hear it from you first. I can draft it this afternoon.",
+   "给区域经理们的一封简短通知，让他们先从您这里听到消息。我今天下午就可以起草。"
+  ],
+  [
+   1,
+   "How will you tell me it's working?",
+   "我怎么知道这件事做得有成效？"
+  ],
+  [
+   0,
+   "Three metrics, reported monthly: cost per order, on-time delivery rate, and overflow spend. If on-time delivery falls below ninety-five percent for two months running, I'll bring you a rollback option, not an excuse.",
+   "三个指标，按月汇报：每单成本、准时送达率和溢出费用。如果准时送达率连续两个月低于百分之九十五，我会给您带来回退方案，而不是借口。"
+  ],
+  [
+   1,
+   "Approved. Send me the draft by three.",
+   "批准了。三点前把草稿发给我。"
+  ],
+  [
+   0,
+   "Will do. Thank you.",
+   "没问题。谢谢。"
+  ]
+ ],
+ "pts": [
+  [
+   "the bottom line",
+   "底线;最终结论;要点",
+   ""
+  ],
+  [
+   "lock (us) in",
+   "把(我们)锁定在……;无法脱身",
+   ""
+  ],
+  [
+   "two months running",
+   "连续两个月",
+   ""
+  ]
+ ],
+ "source": {
+  "no": null,
+  "file": "Claude AI original",
+  "author": "Claude AI",
+  "keywords": [
+   "BLUF",
+   "board briefing",
+   "recommendation",
+   "risk"
+  ]
+ },
+ "zh_status": "approved",
+ "keys": [
+  [
+   "the bottom line",
+   "底线;最终结论;要点",
+   ""
+  ],
+  [
+   "absorb (its) volume",
+   "消化吸收其业务量",
+   ""
+  ],
+  [
+   "run tight",
+   "(产能、预算等)吃紧",
+   ""
+  ],
+  [
+   "lock (us) in",
+   "把(我们)锁定在……;无法脱身",
+   ""
+  ],
+  [
+   "two months running",
+   "连续两个月",
+   ""
+  ],
+  [
+   "Don't throw good money after bad.",
+   "不要往坏账里再砸钱(别越陷越深)",
+   ""
+  ]
+ ]
+}

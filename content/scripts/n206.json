@@ -1,0 +1,118 @@
+{
+ "id": "n206",
+ "level": 1,
+ "topic": "T12",
+ "subtopic": "12.1",
+ "format": "conv",
+ "title": "The Functions of a Newspaper",
+ "zh": "报纸的功能",
+ "names": [
+  "Shala",
+  "Peter"
+ ],
+ "about": "Peter explains to Shala what British newspapers are for: to inform, to instruct and to entertain. Papers now cater for different tastes, in print and online, and the days when they existed only for the news are long gone.",
+ "tip": "Play once with English hidden. Then role-play in pairs and swap roles.",
+ "lines": [
+  [
+   0,
+   "You’ve got so many different newspapers in Britain. What are they all trying to do?",
+   "你们英国有这么多不同的报纸。它们都想做什么？"
+  ],
+  [
+   1,
+   "Well, to provide a service and cater for different tastes. It’s a competitive business like any other.",
+   "嗯，提供一种服务，满足不同的口味。这和任何其他行业一样，是个竞争激烈的行业。"
+  ],
+  [
+   0,
+   "But apart from giving the news, sometimes in a rather sensational way, if you don’t mind my saying so, what kind of service does your press provide?",
+   "可是除了报道新闻——如果你不介意我这么说，有时还相当耸人听闻——你们的报刊还提供什么服务？"
+  ],
+  [
+   1,
+   "Well, the purpose of any newspaper is first of all to inform as accurately as possible; secondly, to instruct through its articles; and thirdly, of course, to entertain in various ways. And that’s what most of our papers try to do.",
+   "嗯，任何报纸的目的首先是尽可能准确地提供信息；其次，通过文章进行教育；第三，当然是以各种方式提供娱乐。这正是我们大多数报纸所努力做的。"
+  ],
+  [
+   0,
+   "But in your popular papers the emphasis is on entertainment, isn’t it?",
+   "但是你们的大众报纸侧重于娱乐，是吗？"
+  ],
+  [
+   1,
+   "Yes, that's true. But even \"quality\" papers like The Times know how important it is to entertain their readers. That’s why they run articles on sport and travel, and go in for pictures, puzzles and even cartoons. Of course, you have to read between the lines.",
+   "是的，确实如此。不过即使像《泰晤士报》这样的“高品质”报纸也深知取悦读者的重要性。所以他们刊登体育和旅游文章，还配上图片、字谜甚至漫画。当然，你得读出字里行间的意思。"
+  ],
+  [
+   0,
+   "Mm. I can see that. And I suppose they have sections on cooking and fashion to attract more readers. Do people still buy the paper, though, now that so much news is online?",
+   "嗯，我明白。我想他们还设有烹饪和时尚版面来吸引更多读者。不过，现在这么多新闻都在网上，还有人买报纸吗？"
+  ],
+  [
+   1,
+   "Fewer do, yes. That’s why most papers now have websites and apps, too, and they all compete for readers’ attention. You see, at one time papers were published only for the sake of the news. But those days have long since passed.",
+   "买的人少了，是的。所以现在大多数报纸也都有网站和应用，大家都在争夺读者的注意力。你看，从前报纸出版只是为了新闻。但那样的日子早已过去了。"
+  ]
+ ],
+ "pts": [
+  [
+   "cater for",
+   "迎合"
+  ],
+  [
+   "if you don't mind my saying so",
+   "恕我直言"
+  ],
+  [
+   "read between the lines",
+   "读出弦外之音"
+  ]
+ ],
+ "source": {
+  "no": 206,
+  "file": "oral-syt-20.doc",
+  "author": "J. F. de Freitas",
+  "keywords": [
+   "oral English",
+   "dialogue",
+   "media",
+   "press",
+   "newspaper",
+   "news"
+  ]
+ },
+ "zh_status": "approved",
+ "keys": [
+  [
+   "cater for",
+   "迎合"
+  ],
+  [
+   "if you don't mind my saying so",
+   "恕我直言"
+  ],
+  [
+   "the emphasis is on",
+   "重点在于"
+  ],
+  [
+   "for the sake of",
+   "为了"
+  ],
+  [
+   "as accurately as possible",
+   "尽可能准确"
+  ],
+  [
+   "read between the lines",
+   "读出弦外之音"
+  ]
+ ],
+ "qa_flags": [
+  "dated-modernized",
+  "woven-528"
+ ],
+ "src528": [
+  457
+ ]
+}

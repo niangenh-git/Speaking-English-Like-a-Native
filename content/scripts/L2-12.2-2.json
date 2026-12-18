@@ -1,0 +1,146 @@
+{
+ "id": "L2-12.2-2",
+ "level": 2,
+ "topic": "T12",
+ "subtopic": "12.2",
+ "format": "conv",
+ "title": "Grandma and the Scam Text",
+ "zh": "奶奶和诈骗短信",
+ "names": [
+  "Jake",
+  "Grandma Rose"
+ ],
+ "about": "Jake is visiting his grandmother when she shows him a strange text message on her phone. He helps her understand why it is a scam.",
+ "tip": "Read Jake's explanations slowly and kindly. Practice the warning phrases, such as 'too good to be true', until they sound natural.",
+ "lines": [
+  [
+   1,
+   "Jake, honey, look at this. I got a text saying I won a free cruise. Isn't that wonderful?",
+   "杰克，乖孙，你看这个。我收到一条短信，说我赢了一次免费邮轮旅行。是不是太棒了？"
+  ],
+  [
+   0,
+   "Hmm, let me see. Grandma, this looks fishy. It says you have to click this link in the next hour.",
+   "嗯，我看看。奶奶，这个看着可疑。它说你必须在一小时内点这个链接。"
+  ],
+  [
+   1,
+   "Uh, but it says I was chosen. Out of thousands of people!",
+   "呃，可它说我被选中了。从成千上万人里选的！"
+  ],
+  [
+   0,
+   "That's the trick. Scammers send the same message to everybody and hope somebody bites.",
+   "这就是套路。骗子给所有人发同样的短信，希望有人上钩。"
+  ],
+  [
+   1,
+   "Oh dear. What would happen if I clicked it?",
+   "哎呀。我要是点了会怎么样？"
+  ],
+  [
+   0,
+   "They could steal your passwords, or ask for your credit card number. If it sounds too good to be true, it probably is.",
+   "他们可能偷你的密码，或者要你的信用卡号。如果听起来好得不真实，那多半就是假的。"
+  ],
+  [
+   1,
+   "Well, I'm glad you're here. Last week a man called and said my bank account was in trouble. I think he is a con man.",
+   "嗯，我很高兴你在这儿。上周有个男人打电话来，说我的银行账户有问题。我觉得他是个骗子。"
+  ],
+  [
+   0,
+   "Did you give him any information?",
+   "你给他什么信息了吗？"
+  ],
+  [
+   1,
+   "No, I told him, \"I don't buy your story,\" and I hung up on him. Your grandfather always said never trust a stranger on the phone.",
+   "没有，我对他说：“我不信你的说法”，然后挂了电话。你爷爷总说，别相信电话里的陌生人。"
+  ],
+  [
+   0,
+   "Good for you! Your bank would never ask for your password over the phone. If you're worried, call the number on your card.",
+   "做得好！银行绝不会在电话里问你密码。要是担心，就打你银行卡背面的电话。"
+  ],
+  [
+   1,
+   "All right. So what should I do with this text?",
+   "好吧。那这条短信该怎么处理？"
+  ],
+  [
+   0,
+   "Don't click anything. No exceptions. Just delete it and block the number. Here, I'll show you how.",
+   "什么都别点。没有例外。删掉它，拉黑这个号码。来，我教你怎么做。"
+  ],
+  [
+   1,
+   "Ah, you make it look so easy. These phones are too complicated for me.",
+   "啊，你做起来这么简单。这些手机对我来说太复杂了。"
+  ],
+  [
+   0,
+   "You're doing great, Grandma. And if you ever get something strange, just send me a screenshot first.",
+   "你做得很好，奶奶。以后再收到奇怪的东西，先给我发个截图。"
+  ]
+ ],
+ "pts": [
+  [
+   "too good to be true",
+   "好得不像真的"
+  ],
+  [
+   "hung up on him",
+   "对他挂了电话"
+  ],
+  [
+   "he is a con man",
+   "他是个骗子"
+  ]
+ ],
+ "source": {
+  "no": null,
+  "file": "Claude AI original",
+  "author": "Claude AI",
+  "keywords": [
+   "scam",
+   "text message",
+   "phone safety",
+   "family"
+  ]
+ },
+ "zh_status": "approved",
+ "keys": [
+  [
+   "hope somebody bites",
+   "希望有人上钩"
+  ],
+  [
+   "too good to be true",
+   "好得不像真的"
+  ],
+  [
+   "hung up on him",
+   "对他挂了电话"
+  ],
+  [
+   "he is a con man",
+   "他是个骗子"
+  ],
+  [
+   "call the number on your card",
+   "打卡上的号码"
+  ],
+  [
+   "send me a screenshot",
+   "给我发截图"
+  ]
+ ],
+ "src528": [
+  121,
+  431
+ ],
+ "qa_flags": [
+  "woven-528"
+ ]
+}

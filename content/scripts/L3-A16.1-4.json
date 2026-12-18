@@ -1,0 +1,169 @@
+{
+ "id": "L3-A16.1-4",
+ "level": 3,
+ "topic": "A16",
+ "subtopic": "A16.1",
+ "format": "discuss",
+ "title": "Raising Prices Four Percent",
+ "zh": "提价百分之四的董事会简报",
+ "names": [
+  "Sofia Marchetti",
+  "Mr. Okonkwo",
+  "Dr. Lund"
+ ],
+ "about": "Sofia Marchetti, Chief Commercial Officer, briefs board chair Mr. Okonkwo and director Dr. Lund on a proposed four percent price increase. The chair keeps cutting in.",
+ "tip": "Practice leading with the decision and giving a range of outcomes with probabilities. Notice how Sofia answers a challenge with one fact, then one implication.",
+ "lines": [
+  [
+   0,
+   "Good morning. To set the context, I'd like to review how our pricing has evolved since 2019 and the broader inflation trends that affected--",
+   "早上好。为了介绍背景，我想回顾一下我们自2019年以来的定价演变，以及影响——的整体通胀趋势。"
+  ],
+  [
+   1,
+   "Sofia, I'll stop you there. What's the bottom line? What do you want from us?",
+   "Sofia，我打断你一下。结论是什么？你想要我们做什么？"
+  ],
+  [
+   0,
+   "I recommend a four percent price increase across our core plans, effective October 1. I'm asking the board to approve it today, so we can notify customers sixty days in advance.",
+   "我建议从十月一日起，对核心套餐整体提价百分之四。我请求董事会今天批准，这样我们就能提前六十天通知客户。"
+  ],
+  [
+   1,
+   "What does it deliver?",
+   "这能带来什么？"
+  ],
+  [
+   0,
+   "About 9 million in additional annual revenue, nearly all of it profit. That would lift our operating margin by almost two points.",
+   "每年大约增加九百万美元收入，几乎全是利润。这将使我们的营业利润率提高近两个百分点。"
+  ],
+  [
+   2,
+   "Customers will leave. How many?",
+   "客户会流失。会流失多少？"
+  ],
+  [
+   0,
+   "We modeled three scenarios. Most likely, churn rises by half a point, costing 1.1 million. In the downside case, it rises by two points, costing 4.4 million, and we still come out ahead by about 4.6 million. I put the probability of the downside at roughly one in five.",
+   "我们模拟了三种情形。最可能的情况是，流失率上升半个百分点，损失一百一十万美元。在下行情形下上升两个百分点，损失四百四十万美元，我们仍然净赚约四百六十万美元。我把下行情形的概率定为大约五分之一。"
+  ],
+  [
+   1,
+   "Have competitors raised prices?",
+   "竞争对手涨价了吗？"
+  ],
+  [
+   0,
+   "Two of our three main competitors raised theirs by five to six percent this year. We'd still be the lowest-priced of the four.",
+   "我们三家主要竞争对手中有两家今年涨价了百分之五到六。我们仍然是四家中价格最低的。"
+  ],
+  [
+   2,
+   "What about our lower-income customers? The press could make this a story.",
+   "我们的低收入客户呢？媒体可能会把这当成一个新闻。"
+  ],
+  [
+   0,
+   "Fair concern. You can't have your cake and eat it too, so I'd propose we keep the plan frozen for basic customers at the current price. It's only twelve percent of revenue, and it protects us from the worst headline.",
+   "合理的担忧。鱼与熊掌不可兼得，所以我建议基础套餐的价格保持冻结，维持现价。它只占收入的百分之十二，却能让我们避开最糟糕的新闻标题。"
+  ],
+  [
+   1,
+   "Any reason to wait until January?",
+   "有什么理由等到一月吗？"
+  ],
+  [
+   0,
+   "Waiting costs about 2.2 million in foregone revenue, and a January increase lands right after the holiday season, when customers are most sensitive. October is the better window.",
+   "等待要损失约二百二十万美元的收入，而且一月提价正好落在假期之后，那时客户最敏感。十月是更好的时机。"
+  ],
+  [
+   2,
+   "What should we say if a customer calls to complain?",
+   "如果有客户打电话来投诉，我们该怎么说？"
+  ],
+  [
+   0,
+   "We'd say what's true: costs have risen, we held prices as long as we could, and we've added two features this year that customers asked for. I'd also give account managers authority to offer a one-time discount to our biggest accounts.",
+   "我们会说实话：成本上升了，我们尽可能长时间地保持了价格，而且今年新增了两项客户要求的功能。我还会授权客户经理向最大的客户提供一次性折扣。"
+  ],
+  [
+   2,
+   "How do we know in three months whether it worked?",
+   "三个月后我们怎么知道这样做是否有效？"
+  ],
+  [
+   0,
+   "I'll bring you three numbers each month: churn, new sign-ups, and average revenue per account. If churn passes two percent, I'll recommend a partial rollback, and I'll tell you that on day one of the trend, not day sixty.",
+   "我每月给您三个数字：流失率、新增注册和每账户平均收入。如果流失率超过百分之二，我会建议部分回退，并且会在趋势出现的第一天告诉您，而不是第六十天。"
+  ],
+  [
+   1,
+   "I'm persuaded. Call the vote.",
+   "我被说服了。请投票。"
+  ]
+ ],
+ "pts": [
+  [
+   "come out ahead",
+   "最终占优;净赚",
+   ""
+  ],
+  [
+   "Call the vote.",
+   "请付诸表决",
+   ""
+  ],
+  [
+   "I'll stop you there.",
+   "我先打断你一下",
+   ""
+  ]
+ ],
+ "source": {
+  "no": null,
+  "file": "Claude AI original",
+  "author": "Claude AI",
+  "keywords": [
+   "BLUF",
+   "pricing",
+   "scenarios",
+   "board"
+  ]
+ },
+ "zh_status": "approved",
+ "keys": [
+  [
+   "I'll stop you there.",
+   "我先打断你一下",
+   ""
+  ],
+  [
+   "come out ahead",
+   "最终占优;净赚",
+   ""
+  ],
+  [
+   "keep (the plan) frozen",
+   "(价格)冻结不变",
+   ""
+  ],
+  [
+   "foregone revenue",
+   "放弃的收入;损失的潜在收入",
+   ""
+  ],
+  [
+   "Call the vote.",
+   "请付诸表决",
+   ""
+  ],
+  [
+   "You can't have your cake and eat it too.",
+   "鱼与熊掌不可兼得",
+   ""
+  ]
+ ]
+}

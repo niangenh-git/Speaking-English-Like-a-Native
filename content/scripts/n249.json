@@ -1,0 +1,151 @@
+{
+ "id": "n249",
+ "level": 2,
+ "topic": "T14",
+ "subtopic": "14.3",
+ "format": "conv",
+ "title": "The Good Old Days",
+ "zh": "美好的旧时光",
+ "names": [
+  "Martin",
+  "Ruth",
+  "Helen",
+  "Robert",
+  "Gordon"
+ ],
+ "about": "Five people are discussing the good old days, in particular the time before the industrial revolution. They are asking whether the life in the past was really better.",
+ "tip": "Play once with English hidden. Then role-play in pairs and swap roles.",
+ "lines": [
+  [
+   0,
+   "Don't you think it would've been really nice to live in the nineteenth century?",
+   "你不觉得生活在十九世纪会特别美好吗？"
+  ],
+  [
+   1,
+   "Well, depends who you were. We always picture ourselves as the \"haves.\"",
+   "嗯，这要看你是谁。我们总是想象自己属于“有钱人”那一边。"
+  ],
+  [
+   2,
+   "Whoever you picture yourself as, I think the crucial thing about the past is that they didn't have this terrible stress and pace that we have.",
+   "不管你想象自己是谁，我觉得过去最关键的一点是，他们没有我们现在这种可怕的压力和快节奏。"
+  ],
+  [
+   1,
+   "Yes, I know, but what did they do with that slow pace? Most people only had to worry about where their next meal was coming from.",
+   "是，我知道，但他们拿那种慢节奏做了什么？大多数人只用担心下一顿饭从哪儿来。"
+  ],
+  [
+   3,
+   "So what are people thinking of when they say \"the good old days\"?",
+   "那人们说“美好的旧时光”时，到底在想什么呢？"
+  ],
+  [
+   4,
+   "Hmm. Aren't they thinking of the days before the industrial revolution?",
+   "嗯。他们想的不就是工业革命之前的日子吗？"
+  ],
+  [
+   2,
+   "I think they're talking about a loss of innocence. When you say \"the good old days\" with a sigh, you're thinking of twelve-year-old girls today who've already grown up. At least we had our childhood.",
+   "我想他们说的是纯真的丧失。你叹着气说“美好的旧时光”，想到的是如今十二岁就已经长大了的小女孩。至少我们有过童年。"
+  ],
+  [
+   1,
+   "But don't you think we always manage to forget the unpleasant stuff, looking back through rose-tinted glasses? Like the weather. If you read novels about the past, they're always going on about the...",
+   "可你不觉得我们总是会忘掉不愉快的事，戴着玫瑰色眼镜回望过去吗？比如天气。如果你读关于过去的小说，里面总是在讲……"
+  ],
+  [
+   0,
+   "Oh yes, the long, sunny...",
+   "哦，对，漫长的、阳光明媚的……"
+  ],
+  [
+   1,
+   "Long summer afternoons. Meanwhile the weather today always seems so much worse than in the good old days.",
+   "漫长的夏日午后。可现在的天气似乎总是比美好的旧时光糟糕得多。"
+  ],
+  [
+   2,
+   "Um, yes, but don't you think kids growing up today face a kind of corruption, with social media, with the internet, with problems like...",
+   "嗯，是，但你不觉得今天成长的孩子面临着一种腐蚀吗？有社交媒体，有网络，还有像……这样的问题"
+  ],
+  [
+   1,
+   "But the infant mortality rate in the good old days...",
+   "可美好的旧时光里的婴儿死亡率……"
+  ],
+  [
+   4,
+   "Right. That's exactly my point. And if they did survive, what kind of future did they have? How could you possibly make a case for the good old days?",
+   "对。这正是我的意思。而且就算他们活下来了，又有什么样的未来？你怎么可能为“美好的旧时光”辩护？"
+  ],
+  [
+   3,
+   "We'll just have to wait and see, I suppose. But do you think these are the good old days, and things are only going to get worse?",
+   "我想只能等着瞧了。但你觉得现在就是美好的旧时光，以后只会越来越糟吗？"
+  ]
+ ],
+ "pts": [
+  [
+   "the haves",
+   "有钱人"
+  ],
+  [
+   "a loss of innocence",
+   "纯真的丧失"
+  ],
+  [
+   "make a case for",
+   "为……辩护"
+  ],
+  [
+   "rose-tinted glasses",
+   "玫瑰色眼镜；美化过去"
+  ]
+ ],
+ "source": {
+  "no": 249,
+  "file": "goodold.doc",
+  "author": "L. G. Alexander et al.",
+  "keywords": [
+   "talking about past events",
+   "dialogue",
+   "the old days",
+   "industrial revolution"
+  ]
+ },
+ "zh_status": "approved",
+ "keys": [
+  [
+   "the haves",
+   "有钱人"
+  ],
+  [
+   "the crucial thing about",
+   "……的关键点"
+  ],
+  [
+   "where their next meal was coming from",
+   "下一顿饭从哪来(生计无着)"
+  ],
+  [
+   "a loss of innocence",
+   "纯真的丧失"
+  ],
+  [
+   "make a case for",
+   "为……辩护"
+  ],
+  [
+   "rose-tinted glasses",
+   "玫瑰色眼镜；美化过去"
+  ]
+ ],
+ "qa_flags": [
+  "dated-modernized",
+  "woven-528"
+ ],
+ "src528": []
+}

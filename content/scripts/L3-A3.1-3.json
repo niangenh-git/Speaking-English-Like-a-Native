@@ -1,0 +1,166 @@
+{
+ "id": "L3-A3.1-3",
+ "level": 3,
+ "topic": "A03",
+ "subtopic": "A3.1",
+ "format": "discuss",
+ "title": "Policy Roundtable on Class Size",
+ "zh": "班级规模政策圆桌",
+ "names": [
+  "Prof. Greene",
+  "Latoya",
+  "Stefan",
+  "Ayumi",
+  "Prof. Mehta"
+ ],
+ "about": "Five scholars in an education policy seminar debate whether reducing class size is the best use of limited school funds.",
+ "tip": "This lesson is rich in citing frameworks and in positioning ('I'd situate this within...'). Choose one phrase to use in your next academic discussion.",
+ "lines": [
+  [
+   0,
+   "Today's question is whether lowering class size is the best use of marginal funding. Latoya, would you open with the evidence?",
+   "今天的问题是，降低班级规模是否是边际经费的最佳用途。Latoya，你先从证据开始好吗？"
+  ],
+  [
+   1,
+   "Sure. The Tennessee STAR experiment is the usual starting point. It found meaningful gains for small classes in the early grades, especially for disadvantaged students. It's among the few randomized studies in this field, so the findings carry weight.",
+   "好的。田纳西STAR实验是常见的起点。它发现低年级的小班有明显的提升，对弱势学生尤其如此。这是该领域为数不多的随机研究之一，所以结论分量较重。"
+  ],
+  [
+   2,
+   "I'd qualify that. While STAR holds true for the conditions studied, it overlooks what happens at scale. When California expanded class-size reduction statewide, it had to hire thousands of new teachers quickly, and the average quality of teachers fell.",
+   "我要加个限定。STAR在所研究的条件下成立，但它忽略了大规模推行时的情况。加州在全州推行缩班时，必须迅速聘用成千上万新教师，教师的平均质量下降了。"
+  ],
+  [
+   3,
+   "That's the general-equilibrium problem. A small trial doesn't reproduce the labor market effect. And, if I may add, the cost: roughly speaking, cutting class size by a third is far more expensive than, say, investing in tutoring, and we could end up having to rob Peter to pay Paul.",
+   "这是一般均衡问题。小规模试验无法重现劳动力市场的影响。而且，我想补充一下成本：大致来说，把班级规模减少三分之一，比如投入辅导要昂贵得多，我们可能不得不拆东墙补西墙。"
+  ],
+  [
+   4,
+   "Let me introduce a different lens. Using a cost-effectiveness framework, you compare gains per dollar. By that measure, high-dosage tutoring often outperforms class-size reduction. But I'd add a caveat: tutoring effects can fade when funding stops, whereas a smaller class changes the environment.",
+   "我引入一个不同的视角。用成本效益框架，比较每一美元带来的收益。以此衡量，高频次辅导往往优于缩小班级。但我要加一个保留意见：资金停止后辅导效果可能消退，而小班会改变整个环境。"
+  ],
+  [
+   1,
+   "I take that point, Professor Mehta, but I'm not sure the 'environment' effect is demonstrated. It may be the teachers' relationships, which tutoring can also deliver.",
+   "这一点我接受，Mehta教授，但我不确定『环境』效应已被证明。也许是师生关系，而辅导同样能提供。"
+  ],
+  [
+   2,
+   "Or consider teacher workload. Smaller classes might mainly reduce burnout, which then improves retention. That's an indirect pathway the test scores wouldn't capture.",
+   "或者想想教师工作量。小班可能主要减轻倦怠，进而提高留任率。这是考试分数无法捕捉的间接路径。"
+  ],
+  [
+   0,
+   "So, we have a measurement problem as well as a policy problem. Ayumi, you've been listening carefully. Where do you land?",
+   "这样看来，我们既有测量问题，也有政策问题。Ayumi，你一直在认真听。你怎么看？"
+  ],
+  [
+   3,
+   "I'd tentatively say that targeting is the key. Reduce class size where it matters most, for young children and high-poverty schools, and fund tutoring elsewhere. One size does not fit all, so a blanket policy seems hard to justify.",
+   "我倾向于认为关键是精准定位。在最需要的地方缩班，比如幼儿和高贫困学校，其他地方投入辅导。一种方法不能适用于所有情况，所以全面一刀切的政策似乎难以自圆其说。"
+  ],
+  [
+   4,
+   "I'd situate that within the literature on targeted universalism. It's a sensible middle path, although defining 'high-poverty' will be politically contested.",
+   "我会把它放在『目标性普惠主义』的文献脉络中。这是个合理的中间路线，不过如何界定『高贫困』在政治上会有争议。"
+  ],
+  [
+   1,
+   "Still, it's worth saying that the evidence base is uneven. We have strong data from the United States and thin data from low-income countries, where class sizes of sixty are common.",
+   "不过值得一提的是，证据基础是不均衡的。美国的数据很强，而低收入国家的数据很薄，那里六十人的班级很常见。"
+  ],
+  [
+   2,
+   "Which is why a policy conclusion from one context can mislead in another. We should be wary of exporting a result.",
+   "这正是为什么从一个情境得出的政策结论在另一个情境可能误导。我们应当警惕输出某项结论。"
+  ],
+  [
+   3,
+   "Well put. I'd even say the more honest answer is 'it depends', provided we specify on what.",
+   "说得好。我甚至认为更诚实的答案是『视情况而定』，前提是我们说清楚取决于什么。"
+  ],
+  [
+   1,
+   "Agreed, as long as 'it depends' leads to a decision rule rather than a shrug.",
+   "同意，只要『视情况而定』导向的是决策规则，而不是耸耸肩。"
+  ],
+  [
+   0,
+   "A good place to pause. For next week, please bring one study that complicates the position you took today.",
+   "这是个暂停的好地方。下周请各自带一项使你今天立场复杂化的研究。"
+  ]
+ ],
+ "pts": [
+  [
+   "I'd qualify that",
+   "我要对此加以限定",
+   ""
+  ],
+  [
+   "at scale",
+   "大规模推行时",
+   ""
+  ],
+  [
+   "a blanket policy",
+   "一刀切的政策",
+   ""
+  ],
+  [
+   "One size does not fit all.",
+   "一种方法不能适用于所有情况。",
+   ""
+  ]
+ ],
+ "source": {
+  "no": null,
+  "file": "Claude AI original",
+  "author": "Claude AI",
+  "keywords": [
+   "policy",
+   "evidence",
+   "class size",
+   "roundtable"
+  ]
+ },
+ "zh_status": "approved",
+ "keys": [
+  [
+   "I'd qualify that",
+   "我要对此加以限定",
+   ""
+  ],
+  [
+   "carry weight",
+   "有分量、有说服力",
+   ""
+  ],
+  [
+   "at scale",
+   "大规模推行时",
+   ""
+  ],
+  [
+   "Where do you land?",
+   "你最后倾向哪一边？",
+   ""
+  ],
+  [
+   "a blanket policy",
+   "一刀切的政策",
+   ""
+  ],
+  [
+   "One size does not fit all.",
+   "一种方法不能适用于所有情况。",
+   ""
+  ],
+  [
+   "rob Peter to pay Paul",
+   "拆东墙补西墙",
+   ""
+  ]
+ ]
+}

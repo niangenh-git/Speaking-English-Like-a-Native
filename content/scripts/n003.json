@@ -1,0 +1,247 @@
+{
+ "id": "n003",
+ "level": 1,
+ "topic": "T01",
+ "subtopic": "1.1",
+ "format": "conv",
+ "title": "I Really Must Be Going",
+ "zh": "我真的该走了",
+ "names": [
+  "Dan",
+  "Paul",
+  "Angela"
+ ],
+ "about": "Paul’s party has been a great success. Two guests are making excuses and trying to leave. The host tries to persuade them to stay. Dan finally decides to stay, while Angela will go home.",
+ "tip": "Play once with English hidden. Then role-play in pairs and swap roles.",
+ "lines": [
+  [
+   0,
+   "Well, I think I'd better go, too, Paul. I mean, if everybody's—",
+   "嗯，保罗，我想我也该走了。我是说，要是大家都……"
+  ],
+  [
+   1,
+   "No, no, no! Come on, Dan!",
+   "不，不，不！来嘛，丹！"
+  ],
+  [
+   0,
+   "No, no! No, no, no, no, no!",
+   "不，不！不，不，不，不，不！"
+  ],
+  [
+   1,
+   "Not quite so soon!",
+   "别这么早走！"
+  ],
+  [
+   0,
+   "I can't stay when everybody else has gone, you know. I mean, they're all leaving.",
+   "别人都走了，我可不能留下，你知道的。我是说，他们都在离开。"
+  ],
+  [
+   1,
+   "Come on, Dan. We can sit down. We can chat for another hour at least.",
+   "来嘛，丹。我们可以坐下来，至少再聊上一个小时。"
+  ],
+  [
+   0,
+   "Well, I mean, who else is staying? You know, that's the question…",
+   "嗯，我是说，还有谁留下来呢？你知道，问题就在这儿……"
+  ],
+  [
+   1,
+   "Well, I should think Tony and Kath'll stay.",
+   "嗯，我想托尼和凯丝会留下来。"
+  ],
+  [
+   0,
+   "Well…",
+   "嗯……"
+  ],
+  [
+   1,
+   "Come on. We can sit down for an hour.",
+   "来嘛。我们可以坐一个小时。"
+  ],
+  [
+   0,
+   "Yes, well, I suppose it doesn't matter if I'm a bit late tomorrow morning, does it, really? It's not…",
+   "是啊，好吧，我想明天早上晚一点也没关系，真的没关系吧。其实……"
+  ],
+  [
+   1,
+   "Well, I'll be up late anyway, and I've got to wash up and tidy everything once everybody's gone. You can stay and give me a hand. (laughs)",
+   "嗯，反正我要熬夜，而且别人都走后，我还得洗碗收拾。你可以留下来帮我一把。（笑）"
+  ],
+  [
+   0,
+   "Yes. All right. All right. I'll stay.",
+   "好吧。好吧。我留下。"
+  ],
+  [
+   1,
+   "Is that OK? Thank you. Good. Dan.",
+   "好吗？谢谢。太好了，丹。"
+  ],
+  [
+   0,
+   "Can you put me up for the night if it gets a bit late, you know?",
+   "要是太晚了，你能留我过夜吗？"
+  ],
+  [
+   1,
+   "Yes, surely. Yes, yes. You can have the spare room. That'll be fine.",
+   "当然可以，当然。你可以睡客房。没问题。"
+  ],
+  [
+   0,
+   "Fine! Lovely!",
+   "太好了！真棒！"
+  ],
+  [
+   1,
+   "We can drive in together in the morning.",
+   "明天早上我们可以一起开车过去。"
+  ],
+  [
+   0,
+   "OK.",
+   "好的。"
+  ],
+  [
+   2,
+   "Right. Well, it's really late. I really must be going now. I'm ever so tired. Thanks very much for the party, though. It was smashing!",
+   "好了。嗯，真的很晚了。我真得走了。我累极了。不过多谢你的派对，太棒了！"
+  ],
+  [
+   1,
+   "Are you sure?",
+   "你确定吗？"
+  ],
+  [
+   2,
+   "Yes, I really must be going. I've got a long way to get home.",
+   "是的，我真的得走了。我回家的路还很远。"
+  ],
+  [
+   1,
+   "Well, you don't look tired!",
+   "可是你看起来并不累呀！"
+  ],
+  [
+   2,
+   "I feel it! (laughs)",
+   "我感觉累了！（笑）"
+  ],
+  [
+   1,
+   "Oh, come along! What's the rush? Stay a while!",
+   "哎呀，来嘛！急什么？再待一会儿！"
+  ],
+  [
+   2,
+   "Oh, I wish I could, but…",
+   "哦，我也想留下，可是……"
+  ],
+  [
+   1,
+   "Dan's staying. Tony and Kath are staying…",
+   "丹留下来，托尼和凯丝也留下来……"
+  ],
+  [
+   2,
+   "No, I really can't. I must go.",
+   "不，我真的不行。我必须走了。"
+  ],
+  [
+   1,
+   "You've got to be on your way?",
+   "你得上路了吗？"
+  ],
+  [
+   2,
+   "Yes.",
+   "是的。"
+  ],
+  [
+   1,
+   "OK. Well, take care. And let's keep in touch.",
+   "好吧。那么路上保重。保持联系吧。"
+  ],
+  [
+   2,
+   "Thanks very much. Let's get together one of these days. Bye!",
+   "多谢！找个时间聚聚吧。再见！"
+  ],
+  [
+   1,
+   "Bye, bye.",
+   "再见，再见。"
+  ]
+ ],
+ "pts": [
+  [
+   "I really must be going",
+   "我真的得走了"
+  ],
+  [
+   "give me a hand",
+   "帮我个忙"
+  ],
+  [
+   "put me up for the night",
+   "留我过一夜"
+  ],
+  [
+   "What's the rush?",
+   "急什么？"
+  ]
+ ],
+ "source": {
+  "no": 3,
+  "file": "going.doc",
+  "author": "L. G. Alexander et al.",
+  "keywords": [
+   "meeting people",
+   "dialogue",
+   "good-bye"
+  ]
+ },
+ "zh_status": "approved",
+ "keys": [
+  [
+   "I really must be going",
+   "我真的得走了"
+  ],
+  [
+   "give me a hand",
+   "帮我个忙"
+  ],
+  [
+   "put me up for the night",
+   "留我过一夜"
+  ],
+  [
+   "It was smashing",
+   "太棒了（英式）"
+  ],
+  [
+   "What's the rush?",
+   "急什么？"
+  ],
+  [
+   "I wish I could.",
+   "我也想（可惜不行）。"
+  ]
+ ],
+ "src528": [
+  128,
+  127,
+  27,
+  91
+ ],
+ "qa_flags": [
+  "woven-528"
+ ]
+}

@@ -1,0 +1,120 @@
+{
+ "id": "n096",
+ "level": 1,
+ "topic": "T06",
+ "subtopic": "6.2",
+ "format": "conv",
+ "title": "An Important Video Call to Brussels",
+ "zh": "一个重要的布鲁塞尔视频会议",
+ "names": [
+  "A",
+  "B"
+ ],
+ "about": "A hotel guest needs the Wi-Fi to work for an important video call with his Brussels office, but the connection keeps dropping out. He calls the manager to complain, and the manager promises to fix it right away.",
+ "tip": "Play once with English hidden. Then role-play in pairs and swap roles.",
+ "lines": [
+  [
+   0,
+   "Hi, is this the manager?",
+   "你好，是经理吗？"
+  ],
+  [
+   1,
+   "Speaking. How can I help you?",
+   "我就是。有什么可以帮您的吗？"
+  ],
+  [
+   0,
+   "Could you do something about the Wi-Fi, please? It drives me crazy. I've been trying to get online for a good twenty minutes and it keeps dropping out.",
+   "你能想想办法处理一下无线网络吗？它把我逼得快疯了。我已经试了整整二十分钟想上网，可它老是断线。"
+  ],
+  [
+   1,
+   "I'm sorry about that. It might just be busy right now. A lot of guests are online around this time of day.",
+   "很抱歉。可能只是现在人多，这个时间很多客人都在上网。"
+  ],
+  [
+   0,
+   "Uh, I get that, but I've got an important video call with our Brussels office at nine, and I can't afford to miss it. I need it working before then.",
+   "嗯，我明白，但我九点要和布鲁塞尔办事处开一个重要的视频会议，我可错不起。我需要在那之前恢复正常。"
+  ],
+  [
+   1,
+   "Have you tried the other network, the one called Guest-5G? It's usually faster.",
+   "您试过另一个网络吗？叫Guest-5G的那个，通常更快。"
+  ],
+  [
+   0,
+   "I have, and it's just as bad. Um, I'd hate to use my phone as a hotspot, but I will if I have to.",
+   "试过了，一样糟。嗯，我不想用手机当热点，但必要时我会用。"
+  ],
+  [
+   1,
+   "Don't panic. I'll handle it. I'll get our tech guy to check the router right away, and I'll call your room as soon as it's fixed. In the meantime, I can set you up in the business center if you like.",
+   "别慌。我来处理。我马上让技术员检查路由器，修好后我立刻打电话到您房间。在此期间，如果您愿意，我可以带您去商务中心。"
+  ]
+ ],
+ "pts": [
+  [
+   "do something about",
+   "设法处理"
+  ],
+  [
+   "a good twenty minutes",
+   "整整二十分钟"
+  ],
+  [
+   "keeps dropping out",
+   "老是断线"
+  ]
+ ],
+ "source": {
+  "no": 96,
+  "file": "oral-ltt-16.doc",
+  "author": "（未注明）",
+  "keywords": [
+   "oral English",
+   "dialogue",
+   "call",
+   "complain",
+   "apologize",
+   "hotel"
+  ]
+ },
+ "zh_status": "approved",
+ "keys": [
+  [
+   "do something about",
+   "设法处理"
+  ],
+  [
+   "a good twenty minutes",
+   "整整二十分钟"
+  ],
+  [
+   "keeps dropping out",
+   "老是断线"
+  ],
+  [
+   "I get that",
+   "我明白"
+  ],
+  [
+   "can't afford to miss",
+   "错不起"
+  ],
+  [
+   "just as bad",
+   "一样糟"
+  ]
+ ],
+ "qa_flags": [
+  "rewritten",
+  "dated-modernized",
+  "woven-528"
+ ],
+ "src528": [
+  20,
+  311
+ ]
+}

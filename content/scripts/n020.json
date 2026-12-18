@@ -1,0 +1,199 @@
+{
+ "id": "n020",
+ "level": 1,
+ "topic": "T01",
+ "subtopic": "1.5",
+ "format": "conv",
+ "title": "Talking about our friends",
+ "zh": "谈论我们的朋友",
+ "names": [
+  "A",
+  "B"
+ ],
+ "about": "Two friends are talking about other friends and their personalities: Ted, Jenny, Doug, Rose, Bob and Julia.",
+ "tip": "Play once with English hidden. Then role-play in pairs and swap roles.",
+ "lines": [
+  [
+   0,
+   "Gosh, look at Ted. Daydreaming again.",
+   "天哪，看看特德，又在做白日梦。"
+  ],
+  [
+   1,
+   "Yes, he's always like that. He looks but does not see; he hears but does not listen. His mind is off somewhere in the clouds.",
+   "是啊，他总是这样。他视而不见，听而不闻，思绪早飘到九霄云外了。"
+  ],
+  [
+   0,
+   "I know. It's really annoying, isn't it?",
+   "就是。真的很烦，不是吗？"
+  ],
+  [
+   1,
+   "Yes, it drives me crazy at times.",
+   "是啊，有时候真把我逼疯。"
+  ],
+  [
+   0,
+   "There's Jenny, on time as usual.",
+   "珍妮来了，一如既往地准时。"
+  ],
+  [
+   1,
+   "Yes, that's something I like about her. She's never late.",
+   "是啊，这是我喜欢她的一点。她从不迟到。"
+  ],
+  [
+   0,
+   "Yeah. If she says she'll meet you at twelve, you can be sure she'll be there at exactly twelve.",
+   "对。如果她说十二点见，你可以肯定她十二点整就会到。"
+  ],
+  [
+   1,
+   "Mm. She hates to keep people waiting. Not like me! I'm always late.",
+   "嗯，她最不愿意让人等。不像我，我总是迟到。"
+  ],
+  [
+   0,
+   "Well, I'm really glad I talked to Doug about the problem I was having with my girlfriend. He gave me some excellent advice.",
+   "嗯，我真高兴跟道格聊了我和女朋友之间的问题，他给了我很好的建议。"
+  ],
+  [
+   1,
+   "Ah, great. That's what I like about Doug. He's a really good listener, and he's always ready to drop what he's doing and help you out when you need it.",
+   "啊，太好了。这正是我喜欢道格的地方。他真的很会倾听，而且你需要的时候，他总是愿意放下手头的事来帮你。"
+  ],
+  [
+   0,
+   "Yeah. It's great to have a friend like that.",
+   "是啊，有这样的朋友真好。"
+  ],
+  [
+   1,
+   "I hear Rose is in love.",
+   "听说罗丝恋爱了。"
+  ],
+  [
+   0,
+   "Oh, again? Who is it this time?",
+   "哦，又来？这次是谁？"
+  ],
+  [
+   1,
+   "Someone she met on a dating app, I think.",
+   "我想是她在交友软件上认识的人。"
+  ],
+  [
+   0,
+   "She's always falling in love with people she hardly knows.",
+   "她总是爱上自己几乎不认识的人。"
+  ],
+  [
+   1,
+   "Look at Bob. He's really put on weight. Maybe he should try to lose a little.",
+   "看鲍勃，他胖了好多。也许他该减掉一点。"
+  ],
+  [
+   0,
+   "Yes, he should, but he's just too lazy to exercise.",
+   "是啊，他是该减，可他太懒，不愿运动。"
+  ],
+  [
+   1,
+   "Yeah, it's kind of sad, isn't it?",
+   "是啊，有点可悲，不是吗？"
+  ],
+  [
+   0,
+   "Really. He should get out and go running or something.",
+   "就是。他应该出去跑跑步什么的。"
+  ],
+  [
+   1,
+   "You've got a point there.",
+   "你说得挺有道理。"
+  ],
+  [
+   0,
+   "Have you noticed that Julia always checks herself out whenever there's a mirror around?",
+   "你有没有注意到，只要附近有镜子，朱莉娅总要照一照自己？"
+  ],
+  [
+   1,
+   "I know. She seems to be fascinated with the way she looks.",
+   "我知道。她好像对自己的外表着了迷。"
+  ],
+  [
+   0,
+   "Yeah. She spends far too much time and money on clothes, and she's always fishing for compliments on her outfits. Honestly, she gives me a headache.",
+   "是啊，她在衣服上花的时间和钱太多了，还总是变着法子让人夸她的穿搭。说实话，她让我头疼。"
+  ]
+ ],
+ "pts": [
+  [
+   "off somewhere in the clouds",
+   "心不在焉，神游天外"
+  ],
+  [
+   "drives me crazy",
+   "把我逼疯"
+  ],
+  [
+   "fishing for compliments",
+   "变着法子求夸奖"
+  ],
+  [
+   "She gives me a headache.",
+   "她让我头疼。"
+  ]
+ ],
+ "source": {
+  "no": 20,
+  "file": "oral-pls-08.doc",
+  "author": "何福胜",
+  "keywords": [
+   "speaking",
+   "dialogue",
+   "friend",
+   "personality",
+   "character"
+  ]
+ },
+ "zh_status": "approved",
+ "keys": [
+  [
+   "off somewhere in the clouds",
+   "心不在焉，神游天外"
+  ],
+  [
+   "drives me crazy",
+   "把我逼疯"
+  ],
+  [
+   "fishing for compliments",
+   "变着法子求夸奖"
+  ],
+  [
+   "He looks but does not see; he hears but does not listen.",
+   "他视而不见，听而不闻。"
+  ],
+  [
+   "She gives me a headache.",
+   "她让我头疼。"
+  ],
+  [
+   "You've got a point there.",
+   "你说得挺有道理。"
+  ]
+ ],
+ "qa_flags": [
+  "dated-modernized",
+  "woven-528"
+ ],
+ "src528": [
+  20,
+  144,
+  422,
+  394
+ ]
+}

@@ -1,0 +1,124 @@
+{
+ "id": "n098",
+ "level": 1,
+ "topic": "T06",
+ "subtopic": "6.2",
+ "format": "conv",
+ "title": "Could I See the Manager",
+ "zh": "我能见见经理吗",
+ "names": [
+  "A",
+  "B"
+ ],
+ "about": "A lady was complaining to the manager about the bad service in her room. The manager apologized to her very politely and promised to attend to it right away.",
+ "tip": "Play once with English hidden. Then role-play in pairs and swap roles.",
+ "lines": [
+  [
+   0,
+   "Could I see the Manager, please? I have a complaint.",
+   "请问我能见见经理吗？我要投诉。"
+  ],
+  [
+   1,
+   "Can I help you, madam?",
+   "女士，有什么可以帮您的吗？"
+  ],
+  [
+   0,
+   "Yes. Did anyone even check this room before we checked in? There isn't a scrap of toilet paper, the toilet doesn't flush properly, the shower won't drain, and I'd like an extra pillow. It's very annoying. What do you have to say to that?",
+   "是的。我们入住前有人检查过这个房间吗？一点卫生纸都没有，马桶冲不干净，淋浴排水不畅，我还想要一个多余的枕头。真烦人。你有什么要说的？"
+  ],
+  [
+   1,
+   "I'm extremely sorry to hear that. I'll see to it right away. The housekeeper usually checks every room before new guests check in. We've been extremely busy with a large conference.",
+   "听到这些我非常抱歉。我马上负责处理。客房管家通常会在新客人入住前检查每个房间。我们这边因为一场大型会议一直特别忙。"
+  ],
+  [
+   0,
+   "Don't give me any excuses. That's no way to run a hotel. You don't expect this sort of thing at a well-run hotel.",
+   "不要给我任何借口。这可不是经营酒店的方式。在管理良好的酒店里不该出这种事。"
+  ],
+  [
+   1,
+   "No, madam. I do apologize. It's most unusual. We do try to check the rooms as thoroughly as possible. Just the one extra pillow, was it? Is there anything else?",
+   "是的，女士。我向您道歉。这非常少见。我们一向尽量彻底检查房间。只要多一个枕头，是吗？还有别的吗？"
+  ],
+  [
+   0,
+   "Well, the air conditioning doesn't seem to be working too well, either. It's boiling in there.",
+   "嗯，空调好像也不太管用。房间里热得要命。"
+  ],
+  [
+   1,
+   "Um, I'll just adjust the thermostat for you, and I think you'll find it a little cooler shortly. I'll also send someone along right away to look at the toilet and shower.",
+   "嗯，我这就为您调一下恒温器，我想您很快会觉得凉快一些。我也会马上派人过去看看马桶和淋浴。"
+  ]
+ ],
+ "pts": [
+  [
+   "It's very annoying.",
+   "真烦人。"
+  ],
+  [
+   "Don't give me any excuses.",
+   "不要给我任何借口。"
+  ],
+  [
+   "That's no way to run a hotel.",
+   "这不是经营酒店的方式。"
+  ],
+  [
+   "send someone along",
+   "派人过去"
+  ]
+ ],
+ "source": {
+  "no": 98,
+  "file": "oral-ltt-15.doc",
+  "author": "（未注明）",
+  "keywords": [
+   "oral English",
+   "dialogue",
+   "complain",
+   "apologizing",
+   "hotel",
+   "service"
+  ]
+ },
+ "zh_status": "approved",
+ "keys": [
+  [
+   "It's very annoying.",
+   "真烦人。"
+  ],
+  [
+   "What do you have to say to that?",
+   "你对此有什么要说的？"
+  ],
+  [
+   "I'm extremely sorry to hear that.",
+   "听到这些我非常抱歉。"
+  ],
+  [
+   "Don't give me any excuses.",
+   "不要给我任何借口。"
+  ],
+  [
+   "That's no way to run a hotel.",
+   "这不是经营酒店的方式。"
+  ],
+  [
+   "send someone along",
+   "派人过去"
+  ]
+ ],
+ "qa_flags": [
+  "dated-modernized",
+  "woven-528"
+ ],
+ "src528": [
+  145,
+  186,
+  368
+ ]
+}

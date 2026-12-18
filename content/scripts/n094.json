@@ -1,0 +1,166 @@
+{
+ "id": "n094",
+ "level": 2,
+ "topic": "T06",
+ "subtopic": "6.1",
+ "format": "conv",
+ "title": "Tour of London",
+ "zh": "伦敦之旅",
+ "names": [
+  "Woman",
+  "Man"
+ ],
+ "about": "A mother visiting London with two children asks a man at a visitor information desk how to plan their four days. He explains how to pay for the Tube with a contactless card, which sights to book ahead, and how to find a family show in the evening.",
+ "tip": "Play once with English hidden. Then role-play in pairs and swap roles.",
+ "lines": [
+  [
+   0,
+   "Hi, we're in London for four days with two kids, and we're still trying to work out what to do. Could you run through the options for us?",
+   "你好，我们带着两个孩子在伦敦待四天，还在琢磨该怎么安排。你能给我们大致介绍一下有哪些选择吗？"
+  ],
+  [
+   1,
+   "Sure. How old are the kids?",
+   "当然。孩子们多大了？"
+  ],
+  [
+   0,
+   "Nine and twelve.",
+   "九岁和十二岁。"
+  ],
+  [
+   1,
+   "Great ages for it. I'd start with the Tower of London, then take a river boat from Westminster down to Greenwich.",
+   "正是合适的年纪。我建议先去伦敦塔，然后在威斯敏斯特坐游船去格林尼治。"
+  ],
+  [
+   0,
+   "Hmm. Won't that be a lot of walking? We don't want them worn out by lunchtime.",
+   "嗯。那不是要走很多路吗？我们不想让他们中午就累垮了。"
+  ],
+  [
+   1,
+   "A bit, but the boat is a good way to rest your legs. Enjoy the ride, I always say. And it's cheaper if you book ahead online.",
+   "有一点，但坐船是让腿休息的好办法。我总说，好好享受这一程。而且在网上提前预订更便宜。"
+  ],
+  [
+   0,
+   "Good to know. How do we get around? Do we need to buy paper tickets for the Tube?",
+   "好的。我们怎么出行？地铁要买纸质票吗？"
+  ],
+  [
+   1,
+   "No, don't bother. Just tap in and out with your contactless card or your phone. It caps your fare each day, so you never pay more than the daily limit.",
+   "不用麻烦。直接用感应银行卡或手机刷进刷出就行。它每天有封顶价，所以你付的钱不会超过当天的上限。"
+  ],
+  [
+   0,
+   "That's a lifesaver. What about the children?",
+   "那可太省心了。孩子们呢？"
+  ],
+  [
+   1,
+   "Mm, younger kids often travel free with an adult, but it's worth checking the transport website for the current rules.",
+   "嗯，年幼的孩子通常可以免费跟随成人乘车，不过最好查一下交通网站上的现行规定。"
+  ],
+  [
+   0,
+   "Okay. And for the evening? We'd love to see a show that the kids will enjoy.",
+   "好的。那晚上呢？我们想看一场孩子们会喜欢的演出。"
+  ],
+  [
+   1,
+   "There are plenty of family-friendly shows in the West End. If you're flexible, you can often pick up last-minute tickets on an app.",
+   "西区有很多适合全家看的演出。如果时间灵活，通常可以在手机应用上抢到临时的余票。"
+  ],
+  [
+   0,
+   "Um, is there anything we should book in advance?",
+   "嗯，有什么需要提前预订的吗？"
+  ],
+  [
+   1,
+   "The London Eye, definitely. Book as early as you can, or you'll end up queuing for ages. The big museums are free, but it's worth reserving a time slot online.",
+   "当然是伦敦眼。尽早预订，不然你得排上很久的队。大型博物馆是免费的，但最好在网上预约时段。"
+  ],
+  [
+   0,
+   "Free? That's brilliant. Anything else?",
+   "免费？太棒了。还有别的吗？"
+  ],
+  [
+   1,
+   "Check the forecast before you set off. It can rain at the drop of a hat here, so take an umbrella, just to be on the safe side.",
+   "出发前看看天气预报。这里说下雨就下雨，所以带把伞，以防万一。"
+  ],
+  [
+   0,
+   "Ha, I'll pack the umbrellas. Thanks, you've been a huge help.",
+   "哈哈，我会带上雨伞。谢谢，你帮了大忙。"
+  ],
+  [
+   1,
+   "Happy to help. Enjoy your trip!",
+   "乐意帮忙。祝你们旅途愉快！"
+  ]
+ ],
+ "keys": [
+  [
+   "run through",
+   "大致介绍一遍"
+  ],
+  [
+   "tap in and out",
+   "刷卡进出站"
+  ],
+  [
+   "a lifesaver",
+   "救星"
+  ],
+  [
+   "book ahead",
+   "提前预订"
+  ],
+  [
+   "queuing for ages",
+   "排队排很久"
+  ],
+  [
+   "at the drop of a hat",
+   "说来就来"
+  ]
+ ],
+ "source": {
+  "no": null,
+  "file": "Claude AI original",
+  "author": "Claude AI",
+  "keywords": [
+   "travel",
+   "London",
+   "Tube",
+   "tourism",
+   "everyday English"
+  ]
+ },
+ "zh_status": "approved",
+ "pts": [
+  [
+   "a lifesaver",
+   "救星"
+  ],
+  [
+   "at the drop of a hat",
+   "说来就来"
+  ],
+  [
+   "run through",
+   "大致介绍一遍"
+  ]
+ ],
+ "src528": [
+  96
+ ],
+ "qa_flags": [
+  "woven-528"
+ ]
+}

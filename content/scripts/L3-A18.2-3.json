@@ -1,0 +1,155 @@
+{
+ "id": "L3-A18.2-3",
+ "level": 3,
+ "topic": "A18",
+ "subtopic": "A18.2",
+ "format": "discuss",
+ "title": "Cold Storage in Southeast Asia",
+ "zh": "东南亚冷链仓储投资",
+ "names": [
+  "Mei Lin",
+  "Committee Chair Okonkwo",
+  "Pedro",
+  "Hannah"
+ ],
+ "about": "Mei Lin presents an investment case for building cold-storage warehouses in Vietnam and Thailand. The committee challenges demand forecasts, currency risk and the capital plan.",
+ "tip": "Practice the 'bull, base, bear' structure with a number and a trigger for each. Phrase risks as 'what has to be true for this to work'.",
+ "lines": [
+  [
+   0,
+   "Thank you, Chair. I'll present the market, the economics of one facility, three scenarios, and a capital recommendation. We're asking for sixty million dollars to build four cold-storage facilities over three years.",
+   "谢谢主席。我会介绍市场、单个设施的经济性、三种情景和资金建议。我们申请六千万美元，在三年内建设四座冷库。"
+  ],
+  [
+   0,
+   "First, the market. Cold-chain capacity in the two countries is about one-point-two million pallet positions. Demand is growing at nine percent a year, driven by online grocery and exported seafood, and supply grows only at five. That gap is our opportunity.",
+   "首先是市场。两国的冷链容量约为一百二十万个托盘位。需求每年增长百分之九，主要由网上生鲜和出口水产驱动，而供给仅增长百分之五。这个缺口就是我们的机会。"
+  ],
+  [
+   1,
+   "Gap between what and what? Where's your source?",
+   "缺口是在什么和什么之间？你的来源是什么？"
+  ],
+  [
+   0,
+   "Industry association data, cross-checked with port throughput figures and interviews with fourteen operators. I'd call the nine percent defensible within a range of seven to eleven.",
+   "行业协会的数据，并与港口吞吐量数字和对十四位运营商的访谈交叉核对。我认为百分之九在七到十一的范围内是站得住的。"
+  ],
+  [
+   2,
+   "Unit economics?",
+   "单位经济呢？"
+  ],
+  [
+   0,
+   "One facility holds eight thousand pallet positions. At eighty-five percent occupancy and a monthly rate of eleven dollars per position, revenue is about one-point-one million a year. Power is our biggest cost, around thirty-five percent of revenue, and EBITDA margin settles near forty-two percent.",
+   "一座设施可容纳八千个托盘位。在百分之八十五的入住率和每个托盘位每月十一美元的价格下，年收入约一百一十万美元。电力是最大的成本，约占收入的百分之三十五，EBITDA 利润率稳定在约百分之四十二。"
+  ],
+  [
+   1,
+   "Show me what happens if occupancy is lower.",
+   "给我看看入住率较低时会怎样。"
+  ],
+  [
+   0,
+   "That's the main sensitivity. Every five points of occupancy changes EBITDA by about eight percent. At seventy percent, the return on invested capital falls from fourteen to nine percent, which is roughly our cost of capital.",
+   "这是主要的敏感度。入住率每变动五个点，EBITDA 变动约百分之八。在百分之七十时，投入资本回报率从百分之十四降到九，大致就是我们的资金成本。"
+  ],
+  [
+   0,
+   "The scenarios. Bull: occupancy hits ninety percent by year three, and the return is nineteen percent. Base: eighty-five percent, return fourteen. Bear: seventy percent, return nine. The bear case is triggered if two anchor customers delay contracts.",
+   "情景如下。乐观：第三年入住率达到百分之九十，回报率为百分之十九。基准：百分之八十五，回报率十四。悲观：百分之七十，回报率九。如果两家核心客户推迟签约，就会触发悲观情景。"
+  ],
+  [
+   3,
+   "Currency worries me. Your revenue is in local currency and our debt is in dollars.",
+   "汇率让我担心。你的收入是当地货币，而我们的债务是美元。"
+  ],
+  [
+   0,
+   "Right. A ten percent depreciation would cut dollar returns by about two points. We propose financing half the cost with local-currency loans, which reduces that exposure by roughly half, at a slightly higher interest rate.",
+   "没错。当地货币贬值百分之十，会使美元回报率下降约两个点。我们提议用本币贷款为一半成本融资，这能把风险敞口减少大约一半，利率则略高一点。"
+  ],
+  [
+   1,
+   "What has to be true for this to work?",
+   "要让这个项目成功，哪些条件必须成立？"
+  ],
+  [
+   0,
+   "Three things. Occupancy above seventy-five percent by year two, power prices staying within twenty percent of today's, and at least two anchor customers signing five-year contracts before we pour concrete.",
+   "三件事。第二年入住率超过百分之七十五，电价保持在今天的百分之二十浮动范围内，以及在动工之前至少有两家核心客户签署五年合同。"
+  ],
+  [
+   1,
+   "Then my condition is simple: sign the contracts first, build second.",
+   "那么我的条件很简单：先签合同，再动工。"
+  ],
+  [
+   0,
+   "Understood. I'll restructure the release of capital that way.",
+   "明白。我会据此重新安排资金的拨付。"
+  ]
+ ],
+ "pts": [
+  [
+   "anchor customers",
+   "核心客户",
+   ""
+  ],
+  [
+   "pour concrete",
+   "浇筑混凝土（开始施工）",
+   ""
+  ],
+  [
+   "defensible",
+   "站得住脚的；有依据的",
+   ""
+  ]
+ ],
+ "source": {
+  "no": null,
+  "file": "Claude AI original",
+  "author": "Claude AI",
+  "keywords": [
+   "investment case",
+   "scenario modeling",
+   "currency risk",
+   "capital allocation"
+  ]
+ },
+ "zh_status": "approved",
+ "keys": [
+  [
+   "anchor customers",
+   "核心客户",
+   ""
+  ],
+  [
+   "pour concrete",
+   "浇筑混凝土（开始施工）",
+   ""
+  ],
+  [
+   "cross-checked",
+   "交叉验证",
+   ""
+  ],
+  [
+   "defensible",
+   "站得住脚的；有依据的",
+   ""
+  ],
+  [
+   "the main sensitivity",
+   "主要的敏感因素",
+   ""
+  ],
+  [
+   "That gap is our opportunity",
+   "这个缺口就是我们的机会",
+   ""
+  ]
+ ]
+}

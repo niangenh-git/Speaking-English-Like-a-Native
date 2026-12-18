@@ -1,0 +1,135 @@
+{
+ "id": "L3-A17.2-3",
+ "level": 3,
+ "topic": "A17",
+ "subtopic": "A17.2",
+ "format": "discuss",
+ "title": "What the Electric Grid Can Carry",
+ "zh": "电网到底承载得了多少",
+ "names": [
+  "Host Naomi Fischer",
+  "Gareth Lloyd",
+  "Ana Beltran",
+  "Dr. Kenji Mori"
+ ],
+ "about": "At an energy conference, a host leads a three-person fireside discussion on whether electric vehicles and heat pumps will overload the power grid.",
+ "tip": "Pay attention to how speakers move from a local story to a national pattern with phrases like 'zoom out' and 'what that signals'. Use them in your own short talks.",
+ "lines": [
+  [
+   0,
+   "Thanks for joining us. I'm Naomi Fischer. Our guests are Gareth Lloyd, who plans power networks for a utility, Ana Beltran, an electric-vehicle charging entrepreneur, and Dr. Kenji Mori, a grid researcher. The popular headline is that electric cars will crash the grid. Gareth, is that fear justified?",
+   "感谢各位到场。我是娜奥米·费舍尔。我们的嘉宾有：为电力公司规划电网的加雷斯·劳埃德、电动车充电创业者安娜·贝尔特兰，以及电网研究者森健二博士。流行的头条是电动车会让电网崩溃。加雷斯，这种担忧有道理吗？"
+  ],
+  [
+   1,
+   "Partly. Let me start with one street in a suburb of Denver. Six neighbors bought electric cars in the same year. All six plugged in at six in the evening. The local transformer overheated within weeks. That's a real failure.",
+   "有一部分有道理。我从丹佛郊区的一条街说起。同一年里有六户邻居买了电动车，六户都在傍晚六点插上充电。当地的变压器几周内就过热了。这是一次真实的故障。"
+  ],
+  [
+   1,
+   "But when you zoom out, the national picture is different. Charging can be shifted to midnight, and when it is, the system handles far more cars than people expect. So the problem is timing, not total capacity.",
+   "但放眼全国，情况就不同了。充电可以挪到午夜，一旦这样做，系统能承载的汽车比人们预想的多得多。所以问题在于时间，而不是总容量。"
+  ],
+  [
+   0,
+   "Ana, you sell the chargers. Isn't that convenient for you to say?",
+   "安娜，充电桩是你卖的。这个说法对你来说是不是太方便了？"
+  ],
+  [
+   2,
+   "Fair challenge. I'll give you a number that doesn't flatter me. Roughly a third of our charging stations sit idle most of the day, because we put them where the investors wanted, not where drivers needed them. That tells us the industry built infrastructure before it understood behavior.",
+   "这个质疑公平。我给你一个对我不太有利的数字：我们大约三分之一的充电站大部分时间闲置，因为我们把它们建在投资人想要的地方，而不是司机需要的地方。这说明行业是在弄懂行为之前就先建了设施。"
+  ],
+  [
+   3,
+   "If I may add some evidence. In our simulations, smart charging, which means the car waits for cheap, available power, cuts the peak load by up to forty percent. But it only works if drivers trust it and if the tariffs reward them.",
+   "容我补充一些证据。在我们的模拟中，智能充电，也就是汽车等待便宜且充足的电力再充，可以把峰值负荷降低多达百分之四十。但这只有在司机信任它、电价又奖励他们的前提下才奏效。"
+  ],
+  [
+   0,
+   "Let me turn that around. Kenji, what's the biggest gap between the conference-stage story and the control-room reality?",
+   "我换个角度问。健二，会议舞台上的故事和控制室里的现实之间，最大的差距是什么？"
+  ],
+  [
+   3,
+   "Speed. On stage we talk about transformation. In the control room, a new substation takes seven to ten years to permit and build. Demand can double faster than the wires can be installed.",
+   "速度。在台上我们谈论变革。在控制室里，新建一座变电站从审批到建成要七到十年。需求翻一番的速度，可能比架线的速度还快。"
+  ],
+  [
+   1,
+   "Which is exactly why we shouldn't only build more. We should also use what we have better. Think of it as the difference between widening a road and fixing the traffic lights.",
+   "这恰恰是为什么我们不应该只是多建，也应该把现有的设施用得更好。可以把它想成拓宽道路与调整红绿灯之间的差别。"
+  ],
+  [
+   0,
+   "Ana, last question for you. If you could ask regulators for one change, what would it be?",
+   "安娜，最后一个问题问你。如果能向监管者提一项改变，会是什么？"
+  ],
+  [
+   2,
+   "Let customers be paid for flexibility. If my customer's car can help the grid at seven o'clock and charge at two in the morning, she should earn money for that.",
+   "让客户因为灵活性而获得报酬。如果我的客户的车能在晚上七点帮助电网，到凌晨两点再充电，她就应该为此赚到钱。"
+  ],
+  [
+   0,
+   "A good note to end on: smarter, not just bigger. Thank you all.",
+   "这是个很好的收尾：更聪明，而不仅仅是更大。谢谢大家。"
+  ]
+ ],
+ "pts": [
+  [
+   "zoom out",
+   "把视野拉远；放眼全局",
+   ""
+  ],
+  [
+   "a number that doesn't flatter me",
+   "一个对我不太好看的数字（对我不利的数据）",
+   ""
+  ],
+  [
+   "Let me turn that around",
+   "让我把这个问题反过来问",
+   ""
+  ]
+ ],
+ "source": {
+  "no": null,
+  "file": "Claude AI original",
+  "author": "Claude AI",
+  "keywords": [
+   "energy grid",
+   "electric vehicles",
+   "fireside chat",
+   "case to trend"
+  ]
+ },
+ "zh_status": "approved",
+ "keys": [
+  [
+   "zoom out",
+   "把视野拉远；放眼全局",
+   ""
+  ],
+  [
+   "crash the grid",
+   "使电网崩溃",
+   ""
+  ],
+  [
+   "a number that doesn't flatter me",
+   "一个对我不太好看的数字（对我不利的数据）",
+   ""
+  ],
+  [
+   "sit idle",
+   "闲置",
+   ""
+  ],
+  [
+   "Let me turn that around",
+   "让我把这个问题反过来问",
+   ""
+  ]
+ ]
+}

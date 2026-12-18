@@ -1,0 +1,163 @@
+{
+ "id": "n112",
+ "level": 1,
+ "topic": "T06",
+ "subtopic": "6.4",
+ "format": "conv",
+ "title": "Do You Like Traveling?",
+ "zh": "你喜欢旅行吗？",
+ "names": [
+  "Jack",
+  "Jill"
+ ],
+ "about": "Jill likes traveling for pleasure but not traveling to work. Jack used to love backpacking when he was a student and now likes flying best. Jill prefers traveling by rail and road, and even by sea, but she hates flying.",
+ "tip": "Play once with English hidden. Then role-play in pairs and swap roles.",
+ "lines": [
+  [
+   0,
+   "Do you like traveling?",
+   "你喜欢旅行吗？"
+  ],
+  [
+   1,
+   "Well, I like traveling for pleasure, like getting to places when I'm on holiday. But I don't like the commute: waiting for buses and being squashed into the tube at rush hour. And I'm sick and tired of living out of a suitcase on work trips.",
+   "嗯，我喜欢为消遣而旅行，比如度假时去各个地方。但我不喜欢通勤：等公交，高峰时挤在地铁里。而且我厌烦了出差时长期居无定所、靠行李箱过日子。"
+  ],
+  [
+   0,
+   "Or getting stuck in traffic jams when you’re driving.",
+   "或者开车时堵在车流里。"
+  ],
+  [
+   1,
+   "I couldn't agree more.",
+   "我完全同意。"
+  ],
+  [
+   0,
+   "I used to love backpacking when I was a student. It's a really cheap way to see a country, if you've got the time and energy.",
+   "我上学的时候特别喜欢背包旅行。如果你有时间和精力，这是看一个国家非常便宜的方式。"
+  ],
+  [
+   1,
+   "I used to enjoy road trips and staying in cheap B&Bs, or even camping in the summer. A nice break from city life, I always thought.",
+   "我过去喜欢自驾游，住便宜的民宿，夏天甚至露营。我一直觉得，这是对城市生活的一种愉快调剂。"
+  ],
+  [
+   0,
+   "These days I think I like flying best. I love getting to different places fast and feeling the sudden change in atmosphere and climate. Don't you?",
+   "如今我觉得最喜欢坐飞机。我喜欢快速到达不同的地方，也喜欢感受氛围和气候的骤然变化。你不喜欢吗？"
+  ],
+  [
+   1,
+   "Hmm, no, I like to feel the ground under my feet. Trains and road trips are my favorite ways to travel. They let you stop and smell the roses. I quite enjoy going by sea, too, but nobody's getting me on a plane, thank you very much! Where would you go if time and money were no object?",
+   "嗯，不，我喜欢脚踏实地的感觉。火车和自驾游是我最喜欢的出行方式，能让你慢下来享受沿途风景。我也挺喜欢坐船，但谁也别想让我上飞机，谢谢啦！如果时间和金钱都不成问题，你会去哪儿？"
+  ],
+  [
+   0,
+   "If I were rich and had loads of free time, I'd go to the Caribbean in the winter, to Scandinavia in the summer, travel around Britain in the spring and stay at home in London in the autumn.",
+   "如果我很有钱，又有大把空闲时间，我冬天去加勒比海，夏天去斯堪的纳维亚，春天在英国各地转转，秋天待在伦敦的家里。"
+  ],
+  [
+   1,
+   "How would you travel?",
+   "你怎么去呢？"
+  ],
+  [
+   0,
+   "By private jet, of course! And you?",
+   "当然是坐私人飞机！那你呢？"
+  ],
+  [
+   1,
+   "I’d like to go on a world-wide cruise calling at all the exciting ports of the world.",
+   "我想去环球游轮旅行，停靠世界上所有令人兴奋的港口。"
+  ],
+  [
+   0,
+   "How would you travel?",
+   "你怎么去呢？"
+  ],
+  [
+   1,
+   "By private yacht, of course!",
+   "当然是坐私人游艇！"
+  ],
+  [
+   0,
+   "But wouldn’t you get rather bored cruising round the world for so long?",
+   "可是你这样环游世界这么久，不会觉得很无聊吗？"
+  ],
+  [
+   1,
+   "Certainly not. And then once I’d seen the world I’d be quite content to settle down at home in England. After all, it’s got some of the loveliest scenery in the world.",
+   "当然不会。等我看遍了世界，我会很乐意回到英国的家里安顿下来。毕竟，英国有世界上最可爱的一些风景。"
+  ]
+ ],
+ "pts": [
+  [
+   "getting stuck in traffic jams",
+   "堵在路上"
+  ],
+  [
+   "a nice break from",
+   "暂时摆脱……的好机会"
+  ],
+  [
+   "if time and money were no object",
+   "假如时间和金钱都不成问题"
+  ],
+  [
+   "nobody's getting me on a plane",
+   "谁也别想让我上飞机"
+  ]
+ ],
+ "source": {
+  "no": 112,
+  "file": "oral-syt-2.doc",
+  "author": "J. F. de Freitas",
+  "keywords": [
+   "oral English",
+   "dialogue",
+   "travel",
+   "likes and dislikes",
+   "holiday"
+  ]
+ },
+ "zh_status": "approved",
+ "keys": [
+  [
+   "getting stuck in traffic jams",
+   "堵在路上"
+  ],
+  [
+   "a nice break from",
+   "暂时摆脱……的好机会"
+  ],
+  [
+   "if time and money were no object",
+   "假如时间和金钱都不成问题"
+  ],
+  [
+   "loads of free time",
+   "大把空闲时间"
+  ],
+  [
+   "nobody's getting me on a plane",
+   "谁也别想让我上飞机"
+  ],
+  [
+   "I'm sick and tired of living out of a suitcase",
+   "我厌烦了长期在外奔波、居无定所的日子"
+  ]
+ ],
+ "qa_flags": [
+  "dated-modernized",
+  "woven-528"
+ ],
+ "src528": [
+  130,
+  405,
+  24
+ ]
+}

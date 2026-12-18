@@ -1,0 +1,147 @@
+{
+ "id": "L2-2.1-1",
+ "level": 2,
+ "topic": "T02",
+ "subtopic": "2.1",
+ "format": "conv",
+ "title": "Laundromat Chat",
+ "zh": "洗衣房闲聊",
+ "names": [
+  "Dana",
+  "Marcus"
+ ],
+ "about": "Two neighbors run into each other at a laundromat on a rainy Saturday and chat while their clothes wash.",
+ "tip": "Small talk is about being friendly, not giving information. Practice keeping the ball rolling by adding one detail and then asking a question back.",
+ "lines": [
+  [
+   0,
+   "Oh, hey! Marcus, right? From the third floor?",
+   "哦，嗨！你是马库斯，对吧？住三楼的那个？"
+  ],
+  [
+   1,
+   "Yeah, that's me. Dana? I think we met at the building barbecue last summer.",
+   "对，是我。你是黛娜吧？我记得去年夏天楼里烧烤聚会上见过你。"
+  ],
+  [
+   0,
+   "That's right! It's been a long time. I can't believe it's already been a year. How's it going?",
+   "没错！好久不见了。真不敢相信已经一年了。最近怎么样？"
+  ],
+  [
+   1,
+   "Can't complain. Busy, but good. I'd be even better if it would stop raining, though.",
+   "还不错，没什么可抱怨的。挺忙，但挺好。不过要是雨能停就更好了。"
+  ],
+  [
+   0,
+   "Tell me about it. It's been pouring since Thursday. I only came here because I ran out of clean socks.",
+   "可不是嘛。从周四一直下到现在。我是因为没干净袜子了才来的。"
+  ],
+  [
+   1,
+   "Ha! Same here. I usually do laundry on weekdays, but work has been crazy lately. I'm just keeping my head above water.",
+   "哈！我也是。我平时在工作日洗衣服，但最近工作忙翻了。我只是勉强应付得过来。"
+  ],
+  [
+   0,
+   "Oh yeah? What do you do again?",
+   "是吗？你是做什么的来着？"
+  ],
+  [
+   1,
+   "Well, I'm a nurse at the children's hospital downtown. I've been picking up extra shifts, so I'm pretty worn out.",
+   "嗯，我在市中心的儿童医院当护士。我一直在多排班，所以累坏了。"
+  ],
+  [
+   0,
+   "Wow, that sounds exhausting. Do you have any plans to unwind this weekend?",
+   "哇，听起来真累人。这个周末你有什么放松的计划吗？"
+  ],
+  [
+   1,
+   "Honestly, I'm just going to stay in and binge a show. Maybe order some pizza. How about you?",
+   "说实话，我就打算待在家里刷剧，也许叫份披萨。你呢？"
+  ],
+  [
+   0,
+   "My sister's in town, so we're going to a dumpling place in Chinatown tonight. You should come along if you're free!",
+   "我姐姐来了，所以我们今晚去唐人街一家饺子馆。你要是有空就一起来吧！"
+  ],
+  [
+   1,
+   "Um, that's really kind of you, but I don't want to crash your family time. Maybe another time?",
+   "呃，你人真好，不过我不想打扰你们家人团聚。改天吧？"
+  ],
+  [
+   0,
+   "Sure, no pressure. Another time, then. Oh, my dryer just buzzed. It was great running into you.",
+   "好的，不勉强。那就改天吧。哦，我的烘干机刚响了。能碰到你真好。"
+  ],
+  [
+   1,
+   "You too, Dana. Take care. Stay dry out there!",
+   "你也是，Dana。多保重。外面别淋湿了！"
+  ]
+ ],
+ "pts": [
+  [
+   "Can't complain.",
+   "还不错，没什么好抱怨的。"
+  ],
+  [
+   "picking up extra shifts",
+   "多接几个班"
+  ],
+  [
+   "worn out",
+   "筋疲力尽"
+  ]
+ ],
+ "source": {
+  "no": null,
+  "file": "Claude AI original",
+  "author": "Claude AI",
+  "keywords": [
+   "small talk",
+   "weather",
+   "weekend",
+   "neighbors"
+  ]
+ },
+ "zh_status": "approved",
+ "keys": [
+  [
+   "Can't complain.",
+   "还不错，没什么好抱怨的。"
+  ],
+  [
+   "picking up extra shifts",
+   "多接几个班"
+  ],
+  [
+   "worn out",
+   "筋疲力尽"
+  ],
+  [
+   "unwind",
+   "放松"
+  ],
+  [
+   "crash your family time",
+   "打扰你们家人的相聚"
+  ],
+  [
+   "no pressure",
+   "不勉强"
+  ]
+ ],
+ "src528": [
+  99,
+  272,
+  329
+ ],
+ "qa_flags": [
+  "woven-528"
+ ]
+}

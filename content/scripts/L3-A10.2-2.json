@@ -1,0 +1,171 @@
+{
+ "id": "L3-A10.2-2",
+ "level": 3,
+ "topic": "A10",
+ "subtopic": "A10.2",
+ "format": "discuss",
+ "title": "The Late Pharmacy Deliveries",
+ "zh": "药房配送为何延误?",
+ "names": [
+  "Dana",
+  "Wei",
+  "Carlos",
+  "Ms. Okafor"
+ ],
+ "about": "An operations director and her team investigate why on-time delivery at a regional pharmacy chain fell from 96 to 84 percent in six weeks.",
+ "tip": "Listen for how Dana separates symptoms from causes. Try rephrasing each hypothesis as 'If X is true, we should also see Y.'",
+ "lines": [
+  [
+   0,
+   "Let's get started. On-time delivery has dropped twelve points in six weeks. Rather than blame the drivers, let's break the delivery chain into stages: order intake, picking, dispatch, and the last mile.",
+   "我们开始吧。准时送达率六周内下降了十二个百分点。与其责怪司机,不如把配送链拆成几个环节:接单、拣货、派发和最后一公里。"
+  ],
+  [
+   1,
+   "That works. I've pulled timestamps for each stage. The honest headline is that intake and picking look flat. The slippage is between dispatch and delivery.",
+   "可以。我调出了每个环节的时间戳。坦白说,接单和拣货基本没变,延误出在派发到送达之间。"
+  ],
+  [
+   0,
+   "So we can park the first two branches for now. What are our candidate causes for the last stretch?",
+   "那前两个分支我们先搁置。最后这一段有哪些可能的原因?"
+  ],
+  [
+   2,
+   "Three I can think of. We added two new suburbs in March, routes got longer, and we lost four experienced drivers to a competitor.",
+   "我能想到三个。三月我们新增了两个郊区,路线变长了,还有四名老司机跳槽到了竞争对手那里。"
+  ],
+  [
+   3,
+   "If I may add something from the pharmacy side: we also switched to a new refrigerated packaging protocol. Cold-chain items now need a sign-off before the van leaves.",
+   "容我从药房这边补充一点:我们还换了新的冷藏包装流程。冷链药品现在要先签字确认,货车才能出发。"
+  ],
+  [
+   0,
+   "That's helpful, Ms. Okafor. So hypothesis four is a process bottleneck at dispatch. How would we tell it apart from the route-length theory, Wei?",
+   "这很有帮助,Okafor女士。所以假设四是派发环节的流程瓶颈。Wei,我们怎么把它和路线变长的说法区分开?"
+  ],
+  [
+   1,
+   "If it's the sign-off, vans will sit in the lot. We'd see long gaps between 'loaded' and 'departed.' If it's route length, the gap shows up after departure instead.",
+   "如果是签字确认的问题,货车会停在场里,我们会看到“装车完成”和“出发”之间的间隔很长。如果是路线变长,间隔则出现在出发之后。"
+  ],
+  [
+   0,
+   "Interesting. Is that gap consistent across all the stores?",
+   "有意思。这个间隔在所有门店里都一样吗?"
+  ],
+  [
+   1,
+   "Mostly, yes. And I checked: the median wait in the lot went from nine minutes to thirty-one.",
+   "基本一致。我查过了:货车在场内的等待时间中位数从九分钟升到了三十一分钟。"
+  ],
+  [
+   2,
+   "Okay, that's striking. But new suburbs would still compound it. A late van can't make up time on a longer route.",
+   "好,这很明显。但新增郊区还是会放大影响。晚出发的车在更长的路线上追不回时间。"
+  ],
+  [
+   0,
+   "Agreed, they interact. A chain is only as strong as its weakest link, so here's how I'd prioritize: the sign-off delay is the biggest single driver, and it's fully within our control. Driver attrition is real but slower to fix.",
+   "同意,它们会相互作用。链条的强度取决于最薄弱的一环,所以我的优先级是这样的:签字确认的延误是最大的单一因素,而且完全在我们掌控之中。司机流失确实存在,但解决得慢些。"
+  ],
+  [
+   3,
+   "I'd be careful about loosening the sign-off. It exists for patient safety, so we can't simply remove it. Could we do it at the packing stage instead of at the van?",
+   "我会谨慎对待放宽签字。它是为患者安全设立的,不能直接取消。能不能改在打包环节而不是在货车旁完成?"
+  ],
+  [
+   0,
+   "That's a sensible trade-off: same safeguard, earlier in the sequence. Let's pilot it at two stores for two weeks.",
+   "这是个合理的取舍:同样的保障,只是提前到流程前端。我们先在两家门店试行两周。"
+  ],
+  [
+   2,
+   "For the longer-term piece, I'd propose a retention bonus for drivers, plus a review of whether the farthest suburb is worth serving on current terms.",
+   "长期方面,我建议给司机设留任奖金,同时评估最远的那个郊区按现有条件是否值得继续服务。"
+  ],
+  [
+   0,
+   "Right. So phase one is the pilot, phase two is driver retention, and phase three is the route review. Wei, please set up the dashboards so we can see lot wait times daily.",
+   "好。第一阶段试点,第二阶段留住司机,第三阶段检视路线。Wei,请搭好看板,让我们每天都能看到场内等待时间。"
+  ]
+ ],
+ "pts": [
+  [
+   "park the first",
+   "先搁置前面的(环节)",
+   ""
+  ],
+  [
+   "tell it apart from",
+   "把它与……区分开",
+   ""
+  ],
+  [
+   "within our control",
+   "在我们掌控之内",
+   ""
+  ],
+  [
+   "A chain is only as strong as its weakest link.",
+   "链条的强度取决于最薄弱的一环。",
+   ""
+  ]
+ ],
+ "source": {
+  "no": null,
+  "file": "Claude AI original",
+  "author": "Claude AI",
+  "keywords": [
+   "root cause",
+   "delivery",
+   "bottleneck",
+   "prioritize",
+   "pilot"
+  ]
+ },
+ "zh_status": "approved",
+ "keys": [
+  [
+   "pulled timestamps",
+   "调取时间戳",
+   ""
+  ],
+  [
+   "park the first",
+   "先搁置前面的(环节)",
+   ""
+  ],
+  [
+   "candidate causes",
+   "候选原因",
+   ""
+  ],
+  [
+   "tell it apart from",
+   "把它与……区分开",
+   ""
+  ],
+  [
+   "compound it",
+   "使问题更严重",
+   ""
+  ],
+  [
+   "make up time",
+   "把耽误的时间追回来",
+   ""
+  ],
+  [
+   "within our control",
+   "在我们掌控之内",
+   ""
+  ],
+  [
+   "A chain is only as strong as its weakest link.",
+   "链条的强度取决于最薄弱的一环。",
+   ""
+  ]
+ ]
+}

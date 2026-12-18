@@ -1,0 +1,151 @@
+{
+ "id": "L3-A18.5-3",
+ "level": 3,
+ "topic": "A18",
+ "subtopic": "A18.5",
+ "format": "discuss",
+ "title": "Walking Through the Exhibit",
+ "zh": "展览动线评议",
+ "names": [
+  "Hana",
+  "Dr. Whitaker",
+  "Mr. Duarte",
+  "Ms. Boateng"
+ ],
+ "about": "A museum studies seminar critiques a student's proposed exhibition on immigrant kitchens. The student, Hana, explains her spatial and curatorial choices.",
+ "tip": "Hana links each design decision to a visitor experience. Practice 'I wanted the visitor to feel..., so I...'",
+ "lines": [
+  [
+   1,
+   "Hana, you've given us the floor plan. Tell us the story you want a visitor to experience.",
+   "Hana，你给了我们平面图。请告诉我们，你希望参观者经历怎样的故事。"
+  ],
+  [
+   0,
+   "Thank you, Dr. Whitaker. The exhibition is called Kitchen Table, and its premise is that migration is remembered less through documents than through food. I wanted the visitor to feel like a guest, not an observer, so I replaced display cases with real tables.",
+   "谢谢Whitaker博士。展览名为“厨房餐桌”，前提是：移民的记忆更多通过食物而非文件被记住。我希望参观者感觉自己是客人而不是旁观者，所以用真实的餐桌取代了展柜。"
+  ],
+  [
+   0,
+   "Each of the six tables belongs to one family, with objects, recipes and an audio recording in their own voice. The route is deliberately non-linear, so people can choose which table to sit at.",
+   "六张桌子各属于一个家庭，配有物品、食谱和他们自己声音的录音。动线有意设计成非线性，这样人们可以选择坐在哪张桌旁。"
+  ],
+  [
+   2,
+   "I like the intimacy, but I want to test the flow. Visitors in a museum are often in groups. Six tables, six audio tracks. Won't that become noisy and chaotic?",
+   "我喜欢这种亲密感，但想检验一下动线。博物馆里的参观者经常是成群的。六张桌子，六条音轨，难道不会变得嘈杂混乱吗？"
+  ],
+  [
+   0,
+   "That was my concern too, Mr. Duarte. I specified directional speakers, so sound is audible only within each table's footprint. I haven't prototyped it, so I'd flag that as an assumption.",
+   "这也是我的担忧，Duarte先生。我指定了定向扬声器，所以声音只在各桌范围内可听见。我还没有做原型，所以会把它标注为一个假设。"
+  ],
+  [
+   3,
+   "May I raise a different issue? Accessibility. Sitting at a table works for some visitors. For a wheelchair user, a fixed bench is an obstacle, and for a child, the table may be too high.",
+   "我能提另一个问题吗？无障碍。坐在桌旁对一些参观者适用。对轮椅使用者来说，固定长凳是障碍，对孩子来说，桌子可能太高。"
+  ],
+  [
+   0,
+   "You're right, Ms. Boateng. I specified fixed benches for stability and for the feeling of a shared meal. Replacing them with movable stools would solve it, though I'd lose a little of the formality.",
+   "你说得对，Boateng女士。我指定固定长凳，是为了稳定，也为了共餐的感觉。换成可移动的凳子可以解决，不过会损失一点仪式感。"
+  ],
+  [
+   1,
+   "I'd say you'd gain more than you'd lose. Now, a curatorial question. Whose voices are these? Did the families shape the narrative, or did you?",
+   "我认为得大于失。再问一个策展问题。这些是谁的声音？是这些家庭塑造了叙事，还是你？"
+  ],
+  [
+   0,
+   "I interviewed each family, but I selected the excerpts, which is itself an act of authorship. In the next phase, I'd invite them to review the text and approve the objects displayed.",
+   "我采访了每个家庭，但选取节选的是我，这本身就是一种作者行为。在下一阶段，我会邀请他们审阅文字并批准所展出的物品。"
+  ],
+  [
+   2,
+   "One more design critique. Your lighting plan is warm and low, which is atmospheric, but the labels will be hard to read, especially for older visitors.",
+   "再提一个设计批评。你的灯光方案温暖而低亮，很有氛围，但标签会很难读，尤其对老年参观者。"
+  ],
+  [
+   0,
+   "That's a trade-off I underestimated. I could use a pool of brighter light directly over the text panels, so the atmosphere is preserved while the information stays legible.",
+   "这是个我低估了的权衡。我可以在文字面板正上方用一束更亮的光，既保留氛围，又让信息清晰可读。"
+  ],
+  [
+   3,
+   "That's the kind of solution a visitor will never notice, which is exactly the point of good design.",
+   "这正是参观者永远不会察觉的那种解决办法，而这恰恰是好设计的意义。"
+  ],
+  [
+   0,
+   "Thank you. I'll revise the stools, the lighting and the family review process, and bring a prototype of the directional sound to the next critique.",
+   "谢谢。我会修改凳子、灯光和家庭审阅流程，并在下次评图时带来定向声音的原型。"
+  ],
+  [
+   1,
+   "Well said. Thank you, Hana. They say the way to a man's heart is through his stomach, and your project has a strong heart; now it needs rigor in the details.",
+   "说得好。谢谢Hana。俗话说，要抓住一个人的心，先抓住他的胃；你的项目有一颗强大的心，现在需要在细节上严谨。"
+  ]
+ ],
+ "pts": [
+  [
+   "flag that as an assumption",
+   "把它标明为一项假设",
+   ""
+  ],
+  [
+   "an act of authorship",
+   "一种作者行为（意味着做了选择与取舍）",
+   ""
+  ],
+  [
+   "a trade-off I underestimated",
+   "我低估了的一个取舍",
+   ""
+  ]
+ ],
+ "source": {
+  "no": null,
+  "file": "Claude AI original",
+  "author": "Claude AI",
+  "keywords": [
+   "exhibition",
+   "visitor experience",
+   "curation",
+   "accessibility",
+   "critique"
+  ]
+ },
+ "zh_status": "approved",
+ "keys": [
+  [
+   "flag that as an assumption",
+   "把它标明为一项假设",
+   ""
+  ],
+  [
+   "a trade-off I underestimated",
+   "我低估了的一个取舍",
+   ""
+  ],
+  [
+   "an act of authorship",
+   "一种作者行为（意味着做了选择与取舍）",
+   ""
+  ],
+  [
+   "test the flow",
+   "检验动线是否顺畅",
+   ""
+  ],
+  [
+   "you'd gain more than you'd lose",
+   "得大于失",
+   ""
+  ],
+  [
+   "The way to a man's heart is through his stomach.",
+   "要抓住一个人的心，先抓住他的胃。",
+   ""
+  ]
+ ]
+}

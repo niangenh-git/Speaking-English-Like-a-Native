@@ -1,0 +1,139 @@
+{
+ "id": "n265",
+ "level": 3,
+ "topic": "A11",
+ "subtopic": "A11.1",
+ "format": "discuss",
+ "title": "A Radio Debate: Using Fetal Tissue for Medical Experimentation",
+ "zh": "电台辩论：利用胎儿组织做医学实验",
+ "names": [
+  "Host",
+  "Dr. Farnazeh",
+  "Reverend Cooper"
+ ],
+ "about": "This is a radio debate on the moral and medical implications of using aborted human fetal tissue for medical experimentation.",
+ "tip": "Play once with English hidden. Then role-play in pairs and swap roles.",
+ "lines": [
+  [
+   0,
+   "Good morning, and welcome to today’s broadcast of Seeing Both Sides. Today we have something very interesting for you – a very controversial topic. Is it a moral use of technology to take advantage of aborted fetal tissue for medical experimentation? Our guests today are Dr. Jasmine Farnazeh, head of the Organization of Physicians for Responsible Research, and the Reverend William Cooper. They’re here to discuss the moral and medical implications of this new area of research. Good morning, Doctor and Reverend. Dr. Farnazeh, let’s begin by hearing the arguments in favor.",
+   "早上好，欢迎收听今天的《兼听则明》节目。今天我们为您带来一个非常有趣的话题——一个极具争议的话题。利用被堕掉的胎儿组织进行医学实验，是对技术的道德运用吗？今天的嘉宾是负责任研究医师组织的负责人茉莉·法尔纳泽博士，以及威廉·库珀牧师。他们将在此讨论这一新研究领域的道德和医学含义。早上好，博士，早上好，牧师。法尔纳泽博士，让我们先听听赞成的论据。"
+  ],
+  [
+   1,
+   "Well, scientifically speaking, it’s clear that aborted fetal tissue is quite a gold mine. It’s been proven to be extremely successful in grafting new tissue for use with burn victims. Research is being done into other potential uses as well.",
+   "嗯，从科学角度说，很明显，被堕掉的胎儿组织是个相当丰富的宝库。事实证明，它在为烧伤患者移植新组织方面极其成功。目前也在研究其他可能的用途。"
+  ],
+  [
+   0,
+   "Reverend Cooper, how do you respond to that? What about these benefits?",
+   "库珀牧师，您对此有何回应？这些好处怎么说？"
+  ],
+  [
+   2,
+   "Well, of course I see the doctor’s point, and it is extremely important to do everything possible in terms of research to alleviate human suffering; however, you can’t ignore the fact that fetal tissue is a product of abortion, which many consider to be an act of murder. Just as we hope you would not kill another person to benefit yourself, it is immoral to use the life of a fetus in this way.",
+   "嗯，我当然理解博士的观点，为减轻人类痛苦而尽一切可能做研究极其重要；然而，您不能忽视这样一个事实：胎儿组织是堕胎的产物，而许多人认为堕胎是谋杀行为。正如我们希望您不会为了自己的利益而杀害另一个人，以这种方式利用胎儿的生命是不道德的。"
+  ],
+  [
+   1,
+   "Yes, Reverend Cooper, I suppose some people could say abortion is an act of murder, but it’s really important to clearly separate issues here. You can’t ignore the fact that abortion is legal in this country at this time. Certainly, while we can recognize that as a grave human tragedy, it’s a fact that it happens all the time, thousands of times every day. If this is the case, it makes good medical sense to derive any benefit from it that we can. Isn’t the tragedy at least lessened if this tissue can be used to further human life? And, indeed, in terms of using this tissue to create new, living healthy skin for burn victims, are we not in some small way allowing that life to continue?",
+   "是的，库珀牧师，我想有些人会说堕胎是谋杀，但在这里清楚地区分问题真的很重要。您不能忽视，目前在这个国家堕胎是合法的。当然，虽然我们可以承认这是一场严重的人类悲剧，但事实是它时时都在发生，每天数以千计。既然如此，从中获取我们能获得的任何益处，在医学上是很合理的。如果这些组织能用来延续人类的生命，这场悲剧不是至少能减轻一些吗？而且，的确，就用这种组织为烧伤患者培育新的、活的健康皮肤而言，我们不是在某种微小的程度上让那个生命得以延续吗？"
+  ],
+  [
+   2,
+   "That’s one way of looking at it. However, another way of looking at it is to say that the life of that fetus deserves every opportunity to grow and develop as an individual – that using this tissue is simply adding insult to injury. And really, Dr. Farnazeh, can you seriously mean to imply that the benefit this tissue provides for skin grafts for burn victims balances the fact that a human life and all its potential has been taken without its consent?",
+   "这是一种看法。然而，另一种看法是，那个胎儿的生命应当拥有成长并发展为一个个体的一切机会——利用这些组织只是雪上加霜。而且，法尔纳泽博士，您真的是认真地暗示，这种组织为烧伤患者植皮所提供的益处，足以抵消一个人的生命及其全部潜能未经其同意就被夺走的事实吗？"
+  ],
+  [
+   1,
+   "Maybe you have a point there, and I’m sure many people would agree with you, but the flip side of the issue is that our greatest moral obligation is to the living. As long as abortion is legal, as long as those fetuses are not developing into full-fledged human life, it seems we must devote our energies to concentrating on and helping in every way possible those who are alive and suffering.",
+   "也许您在这一点上有道理，我相信许多人会同意您，但这个问题的另一面是，我们最大的道德义务是对活着的人。只要堕胎是合法的，只要那些胎儿没有发育成完整的人类生命，似乎我们就必须把精力集中在以一切可能的方式帮助那些活着并正在受苦的人身上。"
+  ],
+  [
+   2,
+   "What exactly do you mean, Dr. Farnazeh? Are you condoning abortion? Because “the end justifies the means” is a dangerous argument.",
+   "法尔纳泽博士，您究竟是什么意思？您是在纵容堕胎吗？因为“为达目的可以不择手段”是个危险的论点。"
+  ],
+  [
+   1,
+   "It doesn’t matter whether or not I condone it. On one hand, we could spend a great deal of time arguing about the moral implications of abortion. On the other hand, this would be a waste of time since our opinions don’t change the fact that it’s legal. We may as well simply accept the legality and go from there.",
+   "我是否纵容并不重要。一方面，我们可以花大量时间争论堕胎的道德含义。另一方面，这会浪费时间，因为我们的意见改变不了它合法的事实。我们不妨直接接受其合法性，并由此出发。"
+  ],
+  [
+   0,
+   "You’ve both raised a number of very interesting points. I’m sure you’ve given our listeners a lot of food for thought about this complex and controversial issue. Let’s take a short break now, and when we return we’ll take some calls from our listeners.",
+   "你们两位都提出了许多非常有趣的观点。我相信你们已经为我们的听众就这个复杂而有争议的问题提供了大量思考的素材。现在让我们休息片刻，回来后我们将接听听众的来电。"
+  ]
+ ],
+ "pts": [
+  [
+   "a gold mine",
+   "金矿、宝贵的资源",
+   ""
+  ],
+  [
+   "add insult to injury",
+   "雪上加霜、伤口上撒盐",
+   ""
+  ],
+  [
+   "the flip side",
+   "另一面、反面",
+   ""
+  ],
+  [
+   "The end justifies the means.",
+   "为达目的可以不择手段。",
+   ""
+  ]
+ ],
+ "source": {
+  "no": 265,
+  "file": "fetal.doc",
+  "author": "Karen Carlisi & Susana Christie",
+  "keywords": [
+   "giving opinions",
+   "radio debate",
+   "controversial",
+   "fetal tissue",
+   "medical",
+   "moral",
+   "implication",
+   "experimentation",
+   "abort"
+  ]
+ },
+ "zh_status": "approved",
+ "keys": [
+  [
+   "a gold mine",
+   "金矿、宝贵的资源",
+   ""
+  ],
+  [
+   "alleviate human suffering",
+   "减轻人类痛苦",
+   ""
+  ],
+  [
+   "add insult to injury",
+   "雪上加霜、伤口上撒盐",
+   ""
+  ],
+  [
+   "the flip side",
+   "另一面、反面",
+   ""
+  ],
+  [
+   "food for thought",
+   "值得深思的东西",
+   ""
+  ],
+  [
+   "The end justifies the means.",
+   "为达目的可以不择手段。",
+   ""
+  ]
+ ]
+}

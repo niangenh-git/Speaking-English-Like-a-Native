@@ -1,0 +1,184 @@
+{
+ "id": "n058",
+ "level": 2,
+ "topic": "T04",
+ "subtopic": "4.1",
+ "format": "conv",
+ "title": "Supermarket and Free Food Markets",
+ "zh": "超市与自由市场",
+ "names": [
+  "Zhang",
+  "Bob",
+  "Wu",
+  "Qian"
+ ],
+ "about": "Bob, Zhang, Wu and Qian are talking about grocery shopping in China and America. They compare the price and quality of the products sold in different places, including supermarkets, farmer’ market, grocery stores, etc.",
+ "tip": "Play once with English hidden. Then role-play in pairs and swap roles.",
+ "lines": [
+  [
+   0,
+   "Bob, do you think grocery shopping in China is different from that in the U.S.?",
+   "鲍勃，你认为在中国买食品杂货和美国有什么不同吗？"
+  ],
+  [
+   1,
+   "Well, I don’t think so. But it seems to me that most Americans get groceries at supermarkets, whereas people in China go to little grocery stores and food markets more often.",
+   "嗯，我想没有。不过在我看来，大多数美国人在超市买食品杂货，而中国人更常去小杂货店和菜市场。"
+  ],
+  [
+   2,
+   "That's true, because going to supermarkets has become a way of life for you, but it's still new here. We don't have as many supermarkets as you do in America.",
+   "没错，因为逛超市已经成了你们的生活方式，但在这里还是新鲜事。我们的超市没有你们美国那么多。"
+  ],
+  [
+   3,
+   "Honestly, even if there are lots of supermarkets, many people still may choose to shop at grocery stores and vegetable markets. The prices are lower there.",
+   "说实话，即使超市很多，许多人仍可能选择在杂货店和菜市场买东西。那里价格更低。"
+  ],
+  [
+   1,
+   "Is that right? In the U.S., it’s just the other way round. Things at supermarkets are less expensive than other stores. Farmers sometimes bring farm produce to certain locations to sell, but it’s more expensive than the food on supermarket shelves.",
+   "是吗？在美国，情况正好相反。超市里的东西比别的商店便宜。农民有时把农产品带到某些地点出售，但比超市货架上的食品贵。"
+  ],
+  [
+   3,
+   "Hmm. I guess that's partly true, but isn't the food at the supermarket highly processed, preservative-laden? I thought that costs a lot.",
+   "嗯。我想这有一部分是对的，但超市的食品不是高度加工、含大量防腐剂吗？我以为那样成本很高。"
+  ],
+  [
+   1,
+   "True enough. But don't forget the products at supermarkets are mass-produced. To compete with other stores, they can cut prices.",
+   "确实。但别忘了超市的商品是大批量生产的。为了和其他商店竞争，它们可以降价。"
+  ],
+  [
+   0,
+   "Do a lot of people shop at farmers’ markets even if the food there is more expensive?",
+   "很多人即使农贸市场的食品更贵，也会在那里购物吗？"
+  ],
+  [
+   1,
+   "Oh, yeah, because more and more people are conscious about health food now. They prefer to pay more for fresh and naturally grown farm produce.",
+   "哦，是的，因为现在越来越多的人关注健康食品。他们更愿意多花钱买新鲜、天然种植的农产品。"
+  ],
+  [
+   2,
+   "That's exactly what I was thinking. When I was in Virginia last summer, I ate corn on the cob a friend of mine bought at the farmer's market. Oh, it was the freshest corn I've ever tasted, even though it's more expensive than that at a supermarket.",
+   "我正是这么想的。去年夏天我在弗吉尼亚时，吃了朋友在农贸市场买的玉米棒。哦，那是我吃过的最新鲜的玉米，尽管比超市里的贵。"
+  ],
+  [
+   3,
+   "But the food at vegetable markets here is not pesticide-free. So much chemical fertilizer is used that we have to soak the vegetables for hours before we cook them.",
+   "但这里菜市场的食品不是无农药的。用的化肥太多，我们做菜前得把蔬菜泡上好几个小时。"
+  ],
+  [
+   1,
+   "Really?",
+   "真的吗？"
+  ],
+  [
+   0,
+   "That’s absolutely true. You must be careful when you eat the food bought at the free market. Actually, I don’t recommend that you buy food there. It’s a little risky.",
+   "绝对是真的。你在吃自由市场上买的食品时必须小心。实际上，我不建议你在那里买食品。有点冒险。"
+  ],
+  [
+   1,
+   "I didn’t realize that. But I’ll give it some serious thought.",
+   "我没意识到这一点。不过我会认真考虑。"
+  ],
+  [
+   3,
+   "If so many people go to supermarkets and food markets in the U.S., what happens to the little grocery stores? Can they survive?",
+   "如果美国那么多人都去超市和菜市场，小杂货店会怎么样呢？它们能生存下去吗？"
+  ],
+  [
+   1,
+   "That's a good question. Nobody can say for sure.",
+   "这个问题问得好。没人能说得准。"
+  ],
+  [
+   2,
+   "I saw lots of little stores in large cities like New York, but in suburban areas I saw more supermarkets and large retail stores than convenience stores.",
+   "我在纽约这样的大城市看到很多小商店，但在郊区，我看到的超市和大型零售店比便利店多。"
+  ],
+  [
+   0,
+   "Bob, do you have any idea about the ratio of supermarkets to convenience stores in the U.S.?",
+   "鲍勃，你知道美国超市和便利店的比例大概是多少吗？"
+  ],
+  [
+   1,
+   "Sorry, I have no idea. I need to look it up.",
+   "对不起，我不知道。我得查一查。"
+  ],
+  [
+   0,
+   "Don’t worry about it. I’m just curious.",
+   "别担心。我只是好奇。"
+  ]
+ ],
+ "pts": [
+  [
+   "just the other way round",
+   "恰恰相反"
+  ],
+  [
+   "a way of life",
+   "一种生活方式"
+  ],
+  [
+   "give it some serious thought",
+   "认真考虑一下"
+  ]
+ ],
+ "source": {
+  "no": 58,
+  "file": "oral-bsc-6.doc",
+  "author": "左焕琪",
+  "keywords": [
+   "oral English",
+   "conversation",
+   "shopping",
+   "supermarket",
+   "grocery"
+  ]
+ },
+ "zh_status": "approved",
+ "keys": [
+  [
+   "just the other way round",
+   "恰恰相反"
+  ],
+  [
+   "mass-produced",
+   "批量生产的"
+  ],
+  [
+   "cut prices",
+   "降价"
+  ],
+  [
+   "preservative-laden",
+   "含大量防腐剂的"
+  ],
+  [
+   "conscious about",
+   "关注；有意识"
+  ],
+  [
+   "a way of life",
+   "一种生活方式"
+  ],
+  [
+   "give it some serious thought",
+   "认真考虑一下"
+  ],
+  [
+   "look it up",
+   "查一查"
+  ]
+ ],
+ "src528": [],
+ "qa_flags": [
+  "woven-528"
+ ]
+}

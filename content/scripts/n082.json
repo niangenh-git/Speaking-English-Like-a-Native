@@ -1,0 +1,155 @@
+{
+ "id": "n082",
+ "level": 1,
+ "topic": "T05",
+ "subtopic": "5.1",
+ "format": "conv",
+ "title": "Looking for Accommodation",
+ "zh": "找住处",
+ "names": [
+  "John",
+  "David"
+ ],
+ "about": "A student calls about a share-house ad he saw online. After asking about the room, he sets up a time to go and see it.",
+ "tip": "Play once with English hidden. Then role-play in pairs and swap roles.",
+ "lines": [
+  [
+   0,
+   "Hello, John speaking.",
+   "你好，我是约翰。"
+  ],
+  [
+   1,
+   "Hi, John. It's David. I'm calling about your share-house ad online. The rent sounds fine, but I'd like to know how many people I'd be sharing with.",
+   "你好，约翰。我是戴维。我是为你们网上登的合租广告打来的。租金还可以，但我想知道我要跟几个人合住。"
+  ],
+  [
+   0,
+   "Well, there are three of us in a four-bedroom place, so we've got a spare room.",
+   "嗯，我们三个人住四居室，所以有一间空房。"
+  ],
+  [
+   1,
+   "How big is the room?",
+   "房间有多大？"
+  ],
+  [
+   0,
+   "About 15 square metres. Are you a student?",
+   "大约15平方米。你是学生吗？"
+  ],
+  [
+   1,
+   "Yes, but I've got a part-time job too. Um, another thing: is there a deposit?",
+   "是的，不过我也有一份兼职。呃，还有一件事：要付押金吗？"
+  ],
+  [
+   0,
+   "Sure. As we share, we split the deposit too. You'd only pay a quarter of it.",
+   "要的。因为是合租，押金也是大家分摊，你只需付四分之一。"
+  ],
+  [
+   1,
+   "Mm, that sounds pretty reasonable. All right, when can I come and have a look?",
+   "嗯，听起来相当合理。好的，我什么时候可以来看看？"
+  ],
+  [
+   0,
+   "Let me see. You could come this Sunday between 1 and 3. Is that all right with you?",
+   "我看看。你这个星期天一点到三点之间可以来。你方便吗？"
+  ],
+  [
+   1,
+   "Could we make it this Friday afternoon? Something's come up on Sunday.",
+   "我们能约在这个星期五下午吗？星期天临时有点事。"
+  ],
+  [
+   0,
+   "Oh, sorry, but I've got class on Friday afternoon. Could you come on Sunday evening?",
+   "哦，抱歉，我周五下午有课。你周日晚上能来吗？"
+  ],
+  [
+   1,
+   "Sunday evening works. I'll be there around 6. But hang on, I nearly forgot. Could you text me the address?",
+   "周日晚上可以。我六点左右到。不过等一下，我差点忘了。你能发短信把地址给我吗？"
+  ],
+  [
+   0,
+   "Of course. It's 25 Victoria Street, Lewisham. I'll send it to you right now.",
+   "当然。是刘易舍姆维多利亚街25号。我马上发给你。"
+  ],
+  [
+   1,
+   "Great. Thanks a lot. See you then.",
+   "太好了。多谢。到时候见。"
+  ],
+  [
+   0,
+   "Thanks for calling. Bye.",
+   "谢谢你打来。再见。"
+  ]
+ ],
+ "pts": [
+  [
+   "split the deposit",
+   "分摊押金"
+  ],
+  [
+   "Something's come up.",
+   "临时有点事。"
+  ],
+  [
+   "calling about",
+   "打电话是关于"
+  ]
+ ],
+ "source": {
+  "no": 82,
+  "file": "syz06.doc",
+  "author": "（未注明）",
+  "keywords": [
+   "oral English",
+   "dialogue",
+   "phone call",
+   "housing",
+   "accommodation",
+   "deposit",
+   "rent"
+  ]
+ },
+ "zh_status": "approved",
+ "keys": [
+  [
+   "calling about",
+   "打电话是关于"
+  ],
+  [
+   "split the deposit",
+   "分摊押金"
+  ],
+  [
+   "pretty reasonable",
+   "相当合理"
+  ],
+  [
+   "Could we make it",
+   "我们能不能约在"
+  ],
+  [
+   "Something's come up.",
+   "临时有点事。"
+  ],
+  [
+   "I nearly forgot",
+   "我差点忘了"
+  ]
+ ],
+ "qa_flags": [
+  "rewritten",
+  "dated-modernized",
+  "woven-528"
+ ],
+ "src528": [
+  30
+ ]
+}

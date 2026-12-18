@@ -1,0 +1,196 @@
+{
+ "id": "n014",
+ "level": 2,
+ "topic": "T01",
+ "subtopic": "1.3",
+ "format": "conv",
+ "title": "What Shall We Bring",
+ "zh": "我们带什么去",
+ "names": [
+  "Li",
+  "Gao"
+ ],
+ "about": "Gao and Li have been invited to their advisor's house for dinner. Li doesn't know what would be an appropriate gift. Gao suggests something small and inexpensive. In the end they decide to cook a Chinese dish for their advisor.",
+ "tip": "Play once with English hidden. Then role-play in pairs and swap roles.",
+ "lines": [
+  [
+   0,
+   "You remember I told you we were invited to my advisor's house for dinner next week?",
+   "你还记得我跟你说过，我们下周被邀请去我导师家吃晚饭吗？"
+  ],
+  [
+   1,
+   "Yes.",
+   "记得。"
+  ],
+  [
+   0,
+   "Um, what should we bring?",
+   "呃，我们该带什么？"
+  ],
+  [
+   1,
+   "Hmm. Bring?",
+   "嗯。带什么？"
+  ],
+  [
+   0,
+   "I mean what's an appropriate gift?",
+   "我是说，什么礼物合适？"
+  ],
+  [
+   1,
+   "It's absolutely unnecessary to bring anything.",
+   "完全没必要带任何东西。"
+  ],
+  [
+   0,
+   "Really? But we couldn't go empty-handed. I wouldn't feel right.",
+   "真的吗？可是我们不能空着手去。我会觉得不妥。"
+  ],
+  [
+   1,
+   "If you really want to bring something, it should be a small, inexpensive item. We could bring some candy or toys for the kids, or something from China.",
+   "如果你真想带点什么，应该是便宜的小东西。我们可以给孩子们带点糖果或玩具，或者带点中国的东西。"
+  ],
+  [
+   0,
+   "Like what?",
+   "比如什么？"
+  ],
+  [
+   1,
+   "We could bring some Chinese paper cuts or bookmarks, things like that. It's a small thing, but it's the thought that counts.",
+   "我们可以带些中国剪纸或书签之类的。东西不大，但贵在心意。"
+  ],
+  [
+   0,
+   "You can't be serious. Such a small gift?",
+   "你不是认真的吧？这么小的礼物？"
+  ],
+  [
+   1,
+   "Are you a millionaire or something? You can't give Americans expensive gifts every time you go to dinner. Besides, if you spent ten yuan on something, that's an expensive gift to you. But most Americans we meet wouldn't think of it as a big deal. The idea is to bring a nice token gift that says \"I thought of you,\" not a gift that says \"Look how much money I spent.\"",
+   "你是百万富翁还是怎么的？你不能每次去吃饭都送美国人贵重的礼物。再说，如果你花了十块钱买东西，对你来说那就是贵重的礼物。但我们遇到的大多数美国人不会把它当回事。关键是带一份表示 \"我想着你\" 的小礼物，而不是表示 \"看我花了多少钱\" 的礼物。"
+  ],
+  [
+   0,
+   "Ah, I see what you mean. How about Chinese tea?",
+   "啊，我明白你的意思了。带中国茶怎么样？"
+  ],
+  [
+   1,
+   "That's wonderful.",
+   "太好了。"
+  ],
+  [
+   0,
+   "But Americans can buy Chinese tea here in America.",
+   "可是美国人在美国也能买到中国茶。"
+  ],
+  [
+   1,
+   "But the fact that you chose it and brought it all the way from China with you makes it very special.",
+   "可你选了它、还从中国一路带来这一事实，让它变得很特别。"
+  ],
+  [
+   0,
+   "You know what might be the nicest thing we can bring?",
+   "你知道我们能带的最好的东西可能是什么吗？"
+  ],
+  [
+   1,
+   "What?",
+   "什么？"
+  ],
+  [
+   0,
+   "We could cook a Chinese dish and bring it. That's something special and something that says \"We thought of you\" and even says \"We put some effort into it, too.\"",
+   "我们可以做一道中国菜带去。这很特别，说明“我们想着你”，甚至说明“我们也花了心思”。"
+  ],
+  [
+   1,
+   "That's a great idea.",
+   "这主意太好了。"
+  ],
+  [
+   0,
+   "Good. That's settled.",
+   "好。就这么定了。"
+  ],
+  [
+   1,
+   "No, it's not. What dish shall we bring?",
+   "还没定呢。我们带什么菜？"
+  ],
+  [
+   0,
+   "Let's talk about that tomorrow, okay? I need to buy some time to look up some recipes tonight.",
+   "这个我们明天再谈，好吗？我需要争取点时间今晚查查食谱。"
+  ],
+  [
+   1,
+   "Okay.",
+   "好的。"
+  ]
+ ],
+ "pts": [
+  [
+   "go empty-handed",
+   "空着手去"
+  ],
+  [
+   "token gift",
+   "小礼品，心意"
+  ],
+  [
+   "put some effort into it",
+   "花了些心思"
+  ]
+ ],
+ "source": {
+  "no": 14,
+  "file": "syz46.doc",
+  "author": "（未注明）",
+  "keywords": [
+   "oral English",
+   "dialogue",
+   "advice",
+   "gift-giving",
+   "dinner invitation"
+  ]
+ },
+ "zh_status": "approved",
+ "keys": [
+  [
+   "go empty-handed",
+   "空着手去"
+  ],
+  [
+   "token gift",
+   "小礼品，心意"
+  ],
+  [
+   "put some effort into it",
+   "花了些心思"
+  ],
+  [
+   "Are you a millionaire or something?",
+   "你是百万富翁还是怎么的？"
+  ],
+  [
+   "absolutely unnecessary",
+   "完全没必要"
+  ],
+  [
+   "It's the thought that counts.",
+   "心意最重要。"
+  ]
+ ],
+ "src528": [
+  517
+ ],
+ "qa_flags": [
+  "woven-528"
+ ]
+}

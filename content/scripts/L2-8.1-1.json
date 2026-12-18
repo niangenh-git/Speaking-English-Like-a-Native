@@ -1,0 +1,146 @@
+{
+ "id": "L2-8.1-1",
+ "level": 2,
+ "topic": "T08",
+ "subtopic": "8.1",
+ "format": "conv",
+ "title": "Welcome to Our Office",
+ "zh": "欢迎来到我们公司",
+ "names": [
+  "Gloria",
+  "Mr. Tanaka"
+ ],
+ "about": "Gloria, a sales director, hosts Mr. Tanaka, a client visiting from Osaka, at her company's office for the first time.",
+ "tip": "Pay attention to the hosting steps: greeting, small talk about the trip, offering a drink, and moving to the agenda. Practice the phrase \"Let me show you around.\"",
+ "lines": [
+  [
+   0,
+   "Mr. Tanaka, welcome! Everyone here speaks so highly of you! It's wonderful to finally meet you in person.",
+   "田中先生，欢迎！这里每个人都对您赞不绝口！终于能当面见到您，真是太好了。"
+  ],
+  [
+   1,
+   "Thank you, Ms. Rivera. I'm glad to be here. Please, call me Hiro.",
+   "谢谢您，里维拉女士。我很高兴来到这里。请叫我弘就好。"
+  ],
+  [
+   0,
+   "Then please call me Gloria. How was your flight from Osaka?",
+   "那请叫我Gloria。您从大阪过来的航班怎么样？"
+  ],
+  [
+   1,
+   "Um, long, but smooth. I slept a little. The hotel you booked is very comfortable, thank you.",
+   "呃，漫长但平稳。我睡了一会儿。您订的酒店很舒服，谢谢。"
+  ],
+  [
+   0,
+   "I'm glad to hear it. Please settle in. Let's take a break and have some coffee. Or would you prefer tea, or water?",
+   "很高兴听到这个。请先安顿一下。我们休息一下，喝点咖啡吧。或者您想喝茶或水？"
+  ],
+  [
+   1,
+   "Green tea, if you have it. Otherwise, water is fine.",
+   "如果有的话，要绿茶，没有的话水就行。"
+  ],
+  [
+   0,
+   "We do. I stocked up just for you. Let me show you around first. This is our main floor, and that's the design team over there.",
+   "有的，我特意为您备了些。我先带您参观一下。这是我们的主楼层，那边是设计团队。"
+  ],
+  [
+   1,
+   "Ah, it's very bright and open. I like it.",
+   "啊，很明亮开阔，我很喜欢。"
+  ],
+  [
+   0,
+   "Thanks. We took down a few walls last year. Now, I thought we could start at ten in the conference room, then break for lunch.",
+   "谢谢，去年我们拆了几面墙。我想我们十点在会议室开始，然后休息吃午饭。"
+  ],
+  [
+   1,
+   "That sounds good. Would you mind if I take a few notes during the presentation?",
+   "可以。介绍的时候我做些笔记，您介意吗？"
+  ],
+  [
+   0,
+   "Not at all. Go right ahead. We'll also send you the slides afterward so you don't have to write everything down.",
+   "当然不介意。请随意记。我们之后也会把幻灯片发给您，这样您就不用把所有内容都写下来了。"
+  ],
+  [
+   1,
+   "That's very thoughtful. We appreciate your hospitality and kindness. I brought a small gift from Osaka for your team, too.",
+   "您想得真周到。感谢你们的款待和好意。我还给你们团队带了一份来自大阪的小礼物。"
+  ],
+  [
+   0,
+   "You shouldn't have! That's so kind. We'll open it together over lunch. Shall we head to the conference room?",
+   "您太客气了！真贴心。午饭时我们一起拆开。我们去会议室吧？"
+  ],
+  [
+   1,
+   "Yes, let's get started.",
+   "好，我们开始吧。"
+  ]
+ ],
+ "pts": [
+  [
+   "You shouldn't have!",
+   "您太客气了（不必破费）！"
+  ],
+  [
+   "call me Hiro",
+   "叫我Hiro就好"
+  ],
+  [
+   "Long, but smooth.",
+   "漫长但顺利。"
+  ]
+ ],
+ "source": {
+  "no": null,
+  "file": "Claude AI original",
+  "author": "Claude AI",
+  "keywords": [
+   "business",
+   "hosting",
+   "client visit",
+   "agenda"
+  ]
+ },
+ "zh_status": "approved",
+ "keys": [
+  [
+   "call me Hiro",
+   "叫我Hiro就好"
+  ],
+  [
+   "Long, but smooth.",
+   "漫长但顺利。"
+  ],
+  [
+   "I stocked up",
+   "我备足了货"
+  ],
+  [
+   "break for lunch",
+   "休息吃午饭"
+  ],
+  [
+   "You shouldn't have!",
+   "您太客气了（不必破费）！"
+  ],
+  [
+   "Let's take a break",
+   "我们休息一下"
+  ]
+ ],
+ "src528": [
+  270,
+  499
+ ],
+ "qa_flags": [
+  "woven-528"
+ ]
+}

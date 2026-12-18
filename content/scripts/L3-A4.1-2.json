@@ -1,0 +1,150 @@
+{
+ "id": "L3-A4.1-2",
+ "level": 3,
+ "topic": "A04",
+ "subtopic": "A4.1",
+ "format": "discuss",
+ "title": "Anatomy of a Viral Rumor",
+ "zh": "一条病毒式谣言的剖析",
+ "names": [
+  "Moderator Lowe",
+  "Farah",
+  "Dr. Chen",
+  "Marcus"
+ ],
+ "about": "A media-literacy panel reviews how a false story about a local water supply spread online. Farah is a fact-checker, Dr. Chen a communications researcher, and Marcus a city official.",
+ "tip": "Listen for source evaluation (who said it first? what evidence?) and for incentives. Practice the phrase 'That's plausible, but what's the evidence?'",
+ "lines": [
+  [
+   0,
+   "Thanks for joining. We're looking at a rumor that spread through our county last month, claiming the water was contaminated. It reached nearly two hundred thousand views in two days. Farah, how did it begin?",
+   "感谢各位。我们来看上个月在县里流传的一则谣言，称水源被污染。两天内浏览量近二十万。Farah，它是怎么开始的？"
+  ],
+  [
+   1,
+   "We were able to trace it back to a post from an anonymous account showing a brown glass of water. The photo was real, but it came from a different city, two years earlier. So the evidence was genuine, and the context was false.",
+   "我们能把它追溯到一个匿名账号发的帖子，里面是一杯棕色水的照片。照片是真的，但来自另一个城市、两年前。所以证据是真实的，背景是虚假的。"
+  ],
+  [
+   2,
+   "That's a classic pattern. A true detail can lend credibility to a false claim. And notice the emotional design: children, safety, a cover-up. Content with those ingredients travels faster.",
+   "这是典型模式。一个真实细节能让虚假主张显得可信。再看情感设计：孩子、安全、掩盖。包含这些要素的内容传播更快。"
+  ],
+  [
+   3,
+   "From the city's side, we responded within six hours with water test results. But honestly, our correction reached maybe a tenth of the people the rumor did.",
+   "从市政一方，我们六小时内就发布了水质检测结果。但说实话，我们的更正大概只触达了谣言受众的十分之一。"
+  ],
+  [
+   2,
+   "That asymmetry is well documented. Jonathan Swift put it centuries ago: 'Falsehood flies, and the Truth comes limping after it.' Corrections rarely travel as far as the original, partly because they're less surprising.",
+   "这种不对称有大量记录。斯威夫特几百年前就说过：『谎言飞奔，真相一瘸一拐地跟在后面。』更正很少传得和原文一样远，部分原因是它们没那么令人惊讶。"
+  ],
+  [
+   0,
+   "Farah, how do you decide whether a source is credible? Many viewers assumed the original account was local.",
+   "Farah，你如何判断来源可信？很多观众以为最初的账号是本地的。"
+  ],
+  [
+   1,
+   "Four checks. How old is the account? Does it have a history of posting about this topic? Does it cite a verifiable primary source? And does anyone credible corroborate? This account was three weeks old, with no history, and the story had no named sources.",
+   "四项核查。账号多久了？是否有发布此类话题的历史？是否引用可核实的原始来源？是否有可信的人佐证？这个账号才三周，没有历史，故事里也没有具名来源。"
+  ],
+  [
+   3,
+   "I'd add that people trusted it because it confirmed an existing worry. A neighboring town had a real contamination issue years ago.",
+   "我补充一点，人们相信它，是因为它印证了既有的担忧。邻镇几年前确实发生过污染事件。"
+  ],
+  [
+   2,
+   "That's confirmation bias at work, and it's a reminder that people aren't passive. They share what fits their story. So, correlation again: lots of shares doesn't mean lots of belief.",
+   "这就是确认偏误在起作用，也提醒我们人们并非被动的。他们分享符合自己叙事的内容。再说相关性：分享多，并不代表相信的人多。"
+  ],
+  [
+   1,
+   "True. Some shares were people asking, 'Is this real?' Platforms count those as engagement the same as any other.",
+   "没错。有些分享是人们在问『这是真的吗？』平台把这些与其他互动同等计算。"
+  ],
+  [
+   0,
+   "So, systemically, the platform rewards the question as much as the lie. Marcus, what should officials do differently?",
+   "所以，从系统上看，平台对疑问和谎言一视同仁地给予奖励。Marcus，官员该怎么做不同？"
+  ],
+  [
+   3,
+   "Be faster, and be where people are. We're now building relationships with local community pages before a crisis, not during one.",
+   "更快，并且出现在人们所在的地方。我们现在在危机之前而不是危机之中，就与本地社区页面建立联系。"
+  ],
+  [
+   2,
+   "And pre-bunking, teaching people the tricks in advance, appears to help more than debunking afterward.",
+   "预先破解，就是提前教人识别伎俩，似乎比事后辟谣更有帮助。"
+  ],
+  [
+   0,
+   "A practical place to end. Thank you all.",
+   "在务实的地方结束。谢谢大家。"
+  ]
+ ],
+ "pts": [
+  [
+   "lend credibility to",
+   "使显得可信",
+   ""
+  ],
+  [
+   "confirmation bias",
+   "确认偏误（只信符合自己想法的信息）",
+   ""
+  ],
+  [
+   "Falsehood flies, and the Truth comes limping after it.",
+   "谎言飞奔，真相一瘸一拐地跟在后面",
+   "Jonathan Swift"
+  ]
+ ],
+ "source": {
+  "no": null,
+  "file": "Claude AI original",
+  "author": "Claude AI",
+  "keywords": [
+   "misinformation",
+   "source credibility",
+   "viral",
+   "media literacy"
+  ]
+ },
+ "zh_status": "approved",
+ "keys": [
+  [
+   "trace it back to",
+   "追溯到",
+   ""
+  ],
+  [
+   "lend credibility to",
+   "使显得可信",
+   ""
+  ],
+  [
+   "a cover-up",
+   "掩盖真相，欲盖弥彰",
+   ""
+  ],
+  [
+   "confirmation bias",
+   "确认偏误（只信符合自己想法的信息）",
+   ""
+  ],
+  [
+   "Where there's smoke, there's fire.",
+   "无风不起浪",
+   ""
+  ],
+  [
+   "Falsehood flies, and the Truth comes limping after it.",
+   "谎言飞奔，真相一瘸一拐地跟在后面",
+   "Jonathan Swift"
+  ]
+ ]
+}

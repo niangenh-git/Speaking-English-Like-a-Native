@@ -1,0 +1,159 @@
+{
+ "id": "L3-A13.1-2",
+ "level": 3,
+ "topic": "A13",
+ "subtopic": "A13.1",
+ "format": "interview",
+ "title": "Delays at the Airport",
+ "zh": "机场航班延误",
+ "names": [
+  "Reporter Naomi Banks",
+  "Terrence Cole"
+ ],
+ "about": "A local TV reporter presses an airport operations director after a holiday weekend of cancellations. He answers briefly, bridges to the airport's priorities, and avoids blaming the airlines.",
+ "tip": "Notice 'I can't speak for the airlines, but what I can tell you is...' It's a clean way to decline and pivot. Prepare two sentences you'd always return to.",
+ "lines": [
+  [
+   0,
+   "Mr. Cole, thousands of travelers were stranded this weekend. Passengers slept on the floor. Isn't this a failure of your leadership?",
+   "Cole先生,这个周末数千名旅客滞留。乘客睡在地板上。这难道不是你们领导层的失职吗?"
+  ],
+  [
+   1,
+   "Naomi, I know how hard this weekend was for travelers, and I'm sorry. What I want people to understand is that our priority was getting everyone safely home, and our teams worked around the clock to do it.",
+   "Naomi,我知道这个周末对旅客有多艰难,我很抱歉。我想让大家明白的是,我们的首要任务是让每个人安全回家,我们的团队通宵达旦地工作。"
+  ],
+  [
+   0,
+   "But passengers say the airport had no cots, no blankets, no plan. Did you have a plan?",
+   "但乘客说机场没有行军床、没有毯子、没有预案。你们有预案吗?"
+  ],
+  [
+   1,
+   "We have a plan for weather events, and this weekend exceeded it. We've since added emergency supplies for up to four thousand people, and we're reviewing the plan with our partners.",
+   "我们有应对天气事件的预案,而这个周末超出了预案的范围。此后我们已增加了可供四千人使用的应急物资,并正与合作方一起审查预案。"
+  ],
+  [
+   0,
+   "The airlines point the finger at the airport, and the airport points the finger at the airlines. Who's responsible?",
+   "航空公司指责机场,机场又指责航空公司。到底谁负责?"
+  ],
+  [
+   1,
+   "I can't speak for the airlines, and I won't pass the buck, but what I can tell you is what we control: the terminals, the staffing, the supplies. On those, we own our part, and we'll do better.",
+   "我不能代表航空公司发言,我也不会推卸责任,但我能告诉你的是我们掌控的部分:航站楼、人员配置、物资。在这些方面,我们承担自己的那部分责任,而且会做得更好。"
+  ],
+  [
+   0,
+   "Will you resign if it happens again?",
+   "如果再次发生,您会辞职吗?"
+  ],
+  [
+   1,
+   "I'm not going to get into hypotheticals. I'm focused on this: making sure that next time, no family sleeps on a terminal floor.",
+   "我不打算讨论假设。我关注的是:确保下次没有一个家庭睡在航站楼的地板上。"
+  ],
+  [
+   0,
+   "Reports say the airport cut ground crew staffing by fifteen percent last year to save money. Is that true?",
+   "有报道说机场去年为省钱削减了15%的地勤人员。这是真的吗?"
+  ],
+  [
+   1,
+   "Staffing levels shifted last year, and I want to give you the full picture rather than one number. Today we're hiring ninety new ground staff and offering retention bonuses, because that's what resilience requires.",
+   "去年人员配置有调整,我想给你完整的情况,而不是一个数字。今天我们正在招聘九十名新地勤,并提供留任奖金,因为这是提高韧性所必需的。"
+  ],
+  [
+   0,
+   "Mr. Cole, you keep saying what you're doing now. People want to know what went wrong.",
+   "Cole先生,您总说现在在做什么。人们想知道的是哪里出了问题。"
+  ],
+  [
+   1,
+   "That's fair. Three things went wrong. Our staffing was too lean, our supplies were too few, and our communication to passengers was too slow. We've already begun fixing all three.",
+   "这说得有理。出了三个问题。我们人手太紧,物资太少,对乘客的沟通太慢。这三项我们都已开始整改。"
+  ],
+  [
+   0,
+   "Travelers want compensation. Will they get it?",
+   "旅客想要补偿。他们能得到吗?"
+  ],
+  [
+   1,
+   "Refunds and rebooking are for the airlines to handle, but at our terminals we'll provide free meals and rest areas during any future disruption. That's a commitment I can make today.",
+   "退款和改签由航空公司处理,但今后任何中断期间,我们的航站楼将提供免费餐食和休息区。这是我今天就能作出的承诺。"
+  ],
+  [
+   0,
+   "If travelers from this weekend are watching, what do you want to say to them?",
+   "如果这个周末的旅客正在收看,您想对他们说什么?"
+  ],
+  [
+   1,
+   "I'm sorry. You deserved better. We're changing how we prepare, and you can read our full plan on our website this Friday.",
+   "对不起,你们本应得到更好的对待。我们正在改变准备方式,本周五你们可以在我们的网站上读到完整方案。"
+  ]
+ ],
+ "pts": [
+  [
+   "own our part",
+   "承担我们自己的那份责任",
+   ""
+  ],
+  [
+   "get into hypotheticals",
+   "纠缠于假设性问题",
+   ""
+  ],
+  [
+   "the full picture",
+   "全貌,完整情况",
+   ""
+  ],
+  [
+   "pass the buck",
+   "推卸责任",
+   ""
+  ]
+ ],
+ "source": {
+  "no": null,
+  "file": "Claude AI original",
+  "author": "Claude AI",
+  "keywords": [
+   "bridging",
+   "declining speculation",
+   "television",
+   "accountability",
+   "message"
+  ]
+ },
+ "zh_status": "approved",
+ "keys": [
+  [
+   "own our part",
+   "承担我们自己的那份责任",
+   ""
+  ],
+  [
+   "get into hypotheticals",
+   "纠缠于假设性问题",
+   ""
+  ],
+  [
+   "the full picture",
+   "全貌,完整情况",
+   ""
+  ],
+  [
+   "pass the buck",
+   "推卸责任",
+   ""
+  ],
+  [
+   "point the finger at",
+   "指责,归咎于",
+   ""
+  ]
+ ]
+}

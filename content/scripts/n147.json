@@ -1,0 +1,133 @@
+{
+ "id": "n147",
+ "level": 1,
+ "topic": "T09",
+ "subtopic": "9.1",
+ "format": "conv",
+ "title": "Mr. Benson’s Class",
+ "zh": "本森先生的课",
+ "names": [
+  "Dick",
+  "Roy"
+ ],
+ "about": "Two students are commenting on a foreign teacher’s class. One student doesn’t like being told funny stories most of the time and thinks it’s a waste of time, the other student says he enjoys the class and thinks the teacher is good.",
+ "tip": "Play once with English hidden. Then role-play in pairs and swap roles.",
+ "lines": [
+  [
+   0,
+   "Well, that lesson was a waste of time, wasn’t it? Roy?",
+   "嗯，那节课真是浪费时间，不是吗？罗伊？"
+  ],
+  [
+   1,
+   "Hmm, do you think so? I rather enjoyed it.",
+   "嗯，你这么想吗？我倒挺喜欢的。"
+  ],
+  [
+   0,
+   "But we didn't learn anything. Mr. Benson spent most of the time telling funny stories. It doesn't make any sense!",
+   "可我们什么也没学到。本森先生大部分时间都在讲笑话。这太说不通了！"
+  ],
+  [
+   1,
+   "There’s something in what you say, but the funny stories were about what he was teaching us. He was just trying to make the lesson interesting.",
+   "你说的有一点道理，不过那些笑话是围绕他教我们的内容的。他只是想让课堂有趣一些。"
+  ],
+  [
+   0,
+   "I can’t say I agree with you. He was wasting time.",
+   "我不能说同意你的看法。他在浪费时间。"
+  ],
+  [
+   1,
+   "Perhaps you don’t need to take notes in his lessons. It’s easy to remember what he tells you.",
+   "也许你在他的课上不需要记笔记。他讲的东西很容易记住。"
+  ],
+  [
+   0,
+   "I’m afraid you are wrong here. It’s easy to remember because he doesn’t teach us very much.",
+   "恐怕你错了。容易记住是因为他教得不多。"
+  ],
+  [
+   1,
+   "Calm down, Dick. I'm not sure if that's quite true. Mr. Benson's covering the syllabus.",
+   "冷静点，迪克。我不确定这是否完全属实。本森先生是在讲授教学大纲的内容。"
+  ],
+  [
+   0,
+   "That’s not the point. He wastes time.",
+   "这不是重点。他浪费时间。"
+  ],
+  [
+   1,
+   "Well, I suppose it depends on how you look at it. Personally, I think he’s a good teacher.",
+   "嗯，我想这要看你怎么看。就我个人而言，我认为他是个好老师。"
+  ],
+  [
+   0,
+   "That's fair, but I don't think much of him.",
+   "这话公平，不过我对他评价不高。"
+  ]
+ ],
+ "pts": [
+  [
+   "a waste of time",
+   "浪费时间"
+  ],
+  [
+   "There's something in what you say",
+   "你说的有些道理"
+  ],
+  [
+   "I can't say I agree with you",
+   "恕我不能苟同"
+  ],
+  [
+   "That's not the point.",
+   "这不是重点。"
+  ]
+ ],
+ "source": {
+  "no": 147,
+  "file": "class.doc",
+  "author": "齐伟钧 主编",
+  "keywords": [
+   "agree and disagree",
+   "dialogue",
+   "talking about a teacher"
+  ]
+ },
+ "zh_status": "approved",
+ "keys": [
+  [
+   "a waste of time",
+   "浪费时间"
+  ],
+  [
+   "There's something in what you say",
+   "你说的有些道理"
+  ],
+  [
+   "I can't say I agree with you",
+   "恕我不能苟同"
+  ],
+  [
+   "That's not the point.",
+   "这不是重点。"
+  ],
+  [
+   "it depends on how you look at it",
+   "要看你怎么看"
+  ],
+  [
+   "I'm not sure if that's quite true",
+   "我不确定这是否完全属实"
+  ]
+ ],
+ "src528": [
+  73
+ ],
+ "qa_flags": [
+  "woven-528"
+ ]
+}

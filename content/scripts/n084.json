@@ -1,0 +1,192 @@
+{
+ "id": "n084",
+ "level": 2,
+ "topic": "T05",
+ "subtopic": "5.1",
+ "format": "conv",
+ "title": "Telephone Conversation on House-Renting",
+ "zh": "租房电话交谈",
+ "names": [
+  "Landlady",
+  "Student"
+ ],
+ "about": "A student phones a landlady to ask about a room she has to let: the rent, the furniture, the kitchen and how to get there.",
+ "tip": "Play once with English hidden. Then role-play in pairs and swap roles.",
+ "lines": [
+  [
+   0,
+   "Hello?",
+   "喂？"
+  ],
+  [
+   1,
+   "Hello. Is that Mrs. Davies?",
+   "你好。是戴维斯太太吗？"
+  ],
+  [
+   0,
+   "Speaking.",
+   "我就是。"
+  ],
+  [
+   1,
+   "Good afternoon. I hope this isn't a bad time. My name's Stephen Brent. I got your number from the student housing office. I understand you have a room to let.",
+   "下午好。希望现在打电话不打扰您。我叫斯蒂芬·布伦特。我是从学生住房办公室拿到您的号码的。我听说您有一间房出租。"
+  ],
+  [
+   0,
+   "Yes, that’s right. I’ve just got one room still vacant. It’s an attic room, on the second floor. It’s rather small, but I’m sure you’ll find it’s very comfortable.",
+   "是的，没错。我刚好还有一间空房。是二楼的一间阁楼房间。它相当小，不过我相信你会觉得很舒服。"
+  ],
+  [
+   1,
+   "I see. Um, and how much do you charge for it?",
+   "我明白了。嗯，您收多少钱？"
+  ],
+  [
+   0,
+   "The rent's a hundred and eighty pounds a week, and that includes all the bills: electricity, gas and Wi-Fi.",
+   "租金每周一百八十英镑，包含所有费用：电费、煤气费和无线网。"
+  ],
+  [
+   1,
+   "Does the room have central heating?",
+   "房间有集中供暖吗？"
+  ],
+  [
+   0,
+   "Yes, there's a radiator in the room, and the whole house is heated, so it's always warm.",
+   "有的，房间里有暖气片，整栋房子都供暖，所以一直很暖和。"
+  ],
+  [
+   1,
+   "Mm, I see ... And what about furniture? It is furnished, isn’t it?",
+   "嗯，我明白了……那家具呢？有家具，对吧？"
+  ],
+  [
+   0,
+   "Oh yes... Er... There's a single bed in the corner with a new mattress on it. Er... let me see... There's a small wardrobe, an armchair, a coffee table, a bookshelf...",
+   "哦，是的……呃……角落里有一张单人床，上面有新床垫。呃……让我想想……有一个小衣柜、一把扶手椅、一张咖啡桌、一个书架……"
+  ],
+  [
+   1,
+   "Is there a desk?",
+   "有书桌吗？"
+  ],
+  [
+   0,
+   "Yes, there’s one under the window. It’s got plenty of drawers and there’s a lamp on it.",
+   "有，窗下有一张。它有很多抽屉，上面还有一盏台灯。"
+  ],
+  [
+   1,
+   "Oh good ... Is there a washbasin in the room.",
+   "哦，好……房间里有洗手盆吗？"
+  ],
+  [
+   0,
+   "No, I’m afraid there isn’t a washbasin. But there’s a bathroom just across the corridor, and that’s got a washbasin and a shower as well as a bath. You share the bathroom with the people in the other rooms. The toilet is separate, but unfortunately it’s on the floor below.",
+   "没有，恐怕没有洗手盆。不过走廊对面有一间浴室，那里有洗手盆、淋浴和浴缸。你和其他房间的人共用浴室。厕所是单独的，但不巧在下面一层。"
+  ],
+  [
+   1,
+   "Oh, good, that's no problem! ... What about cooking? Can I cook my own meals?",
+   "哦，太好了，那没问题！……做饭呢？我可以自己做饭吗？"
+  ],
+  [
+   0,
+   "Well, there's a little kitchenette next to your room. There's a microwave, a two-ring hob and an electric kettle by the sink. I find my students tend to eat on campus, though.",
+   "嗯，你的房间旁边有个小厨房。里面有微波炉、双头灶和水槽旁的电水壶。不过我发现我的学生们大多在校园里吃饭。"
+  ],
+  [
+   1,
+   "Mm, I figured as much. And is the room fairly quiet?",
+   "嗯，我也猜到了。房间还算安静吧？"
+  ],
+  [
+   0,
+   "Oh yes. It’s at the back of the house. It looks onto the garden and it faces south, so it’s bright and sunny, too. It’s very attractive, really. And it’s just under the roof, so it’s got a low sloping ceiling. Would you like to come and see it? I’ll be in for the rest of the day.",
+   "哦，是的。在房子的后面。它面向花园，朝南，所以也明亮向阳。真的非常吸引人。而且它就在屋顶下面，所以有一个低矮的倾斜天花板。您想来看看吗？我今天剩下的时间都在家。"
+  ],
+  [
+   1,
+   "Yes. I'm very interested. It sounds like just what I'm looking for. Could you send me the address and tell me how to get there?",
+   "好的。我很感兴趣。听起来正是我在找的那种房间。您能把地址发给我，再告诉我怎么去吗？"
+  ],
+  [
+   0,
+   "Of course. I'll text it to you in a second. It's very easy to find: the house is only five minutes' walk from Finchley Road tube station. Turn right outside the station, and then it's the third street on the left. You can't miss it. It's got the number on the gate, and it's right opposite the cemetery.",
+   "当然。我马上发短信给你。很容易找：房子离芬奇利路地铁站只有五分钟的步行路程。出站后向右转，然后是左边第三条街。你不会找不到的。大门上有门牌号，就在公墓的正对面。"
+  ],
+  [
+   1,
+   "Thanks very much, Mrs. Davies. I'll see you soon.",
+   "非常感谢，戴维斯太太。回头见。"
+  ]
+ ],
+ "pts": [
+  [
+   "a room to let",
+   "出租的房间"
+  ],
+  [
+   "still vacant",
+   "仍然空着"
+  ],
+  [
+   "How much do you charge for it?",
+   "你收多少钱？"
+  ]
+ ],
+ "source": {
+  "no": 84,
+  "file": "syz28.doc",
+  "author": "（未注明）",
+  "keywords": [
+   "oral English",
+   "dialogue",
+   "phone",
+   "housing",
+   "landlady",
+   "rent",
+   "room",
+   "accommodation"
+  ]
+ },
+ "zh_status": "approved",
+ "keys": [
+  [
+   "a room to let",
+   "出租的房间"
+  ],
+  [
+   "still vacant",
+   "仍然空着"
+  ],
+  [
+   "How much do you charge for it?",
+   "你收多少钱？"
+  ],
+  [
+   "that includes all the bills",
+   "包含所有费用"
+  ],
+  [
+   "tend to eat on campus",
+   "往往在校园里吃饭"
+  ],
+  [
+   "looks onto the garden",
+   "面向花园"
+  ],
+  [
+   "just what I'm looking for",
+   "正是我想找的"
+  ]
+ ],
+ "qa_flags": [
+  "dated-modernized",
+  "woven-528"
+ ],
+ "src528": []
+}

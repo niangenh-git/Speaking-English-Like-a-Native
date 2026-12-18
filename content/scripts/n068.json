@@ -1,0 +1,193 @@
+{
+ "id": "n068",
+ "level": 2,
+ "topic": "T04",
+ "subtopic": "4.3",
+ "format": "interview",
+ "title": "An Interview about Fast Food",
+ "zh": "关于快餐的采访",
+ "names": [
+  "A",
+  "B"
+ ],
+ "about": "A asks B a few questions on his eating habit, mainly on fast food. A wants to know what kind of fast food B eats, what time he eats, and what he thinks of fast food, etc.",
+ "tip": "Play once with English hidden. Then role-play in pairs and swap roles.",
+ "lines": [
+  [
+   0,
+   "Excuse me, do you mind answering a few questions?",
+   "打扰一下，您介意回答几个问题吗？"
+  ],
+  [
+   1,
+   "No.",
+   "不介意。"
+  ],
+  [
+   0,
+   "Firstly, do you ever eat fast food?",
+   "首先，您吃快餐吗？"
+  ],
+  [
+   1,
+   "Um, yes, I do.",
+   "嗯，吃。"
+  ],
+  [
+   0,
+   "What kind of fast food do you normally eat?",
+   "您通常吃哪种快餐？"
+  ],
+  [
+   1,
+   "Burgers, sandwiches, sometimes a pizza or a kebab.",
+   "汉堡、三明治，有时是比萨或烤肉串。"
+  ],
+  [
+   0,
+   "Oh, right. And how often do you eat fast food: every day, more than once a week or less than once a week?",
+   "哦，好的。那您多久吃一次快餐：每天、一周多于一次，还是一周少于一次？"
+  ],
+  [
+   1,
+   "Monday to Friday when I’m working but not usually at the weekends.",
+   "周一到周五上班的时候吃，周末一般不吃。"
+  ],
+  [
+   0,
+   "And what time of day do you eat fast food?",
+   "您一天中什么时候吃快餐？"
+  ],
+  [
+   1,
+   "Well, at work as I said, at lunchtime. For example, when I go out, I get a hamburger or a sandwich. Once in a blue moon, if I'm going out and I'm in a hurry in the evenings, then I'll order a pizza on an app.",
+   "嗯，就像我说的，在工作的时候，午饭时间。比如我出去时，会买个汉堡或三明治。偶尔，如果晚上要出门又很赶时间，我就在应用上点个披萨。"
+  ],
+  [
+   0,
+   "Mm-hm. Do you only eat it as a main meal or do you snack between meals?",
+   "嗯哼。你只把它当正餐吃，还是正餐之间也会当零食吃？"
+  ],
+  [
+   1,
+   "No, only as a main meal, lunch or in the evening.",
+   "不，只当正餐，午饭或晚饭。"
+  ],
+  [
+   0,
+   "And what do you think of fast food? Which statements do you think are true? Either “It’s convenient”?",
+   "您怎么看快餐？下面哪些说法您认为是对的？先说“它很方便”？"
+  ],
+  [
+   1,
+   "Oh, definitely. That’s sort of the main reason that I eat it.",
+   "哦，当然。这基本上就是我吃它的主要原因。"
+  ],
+  [
+   0,
+   "Right. How about “It tastes good”?",
+   "好。那“它味道好”呢？"
+  ],
+  [
+   1,
+   "Yeah, but not as good as food in a good restaurant. A soggy kebab, for example? I can't stand it. But overall it's not bad.",
+   "嗯，但不如好餐厅的饭菜好吃。比如发软的烤肉串？我可受不了。不过总的来说还不错。"
+  ],
+  [
+   0,
+   "“It’s good for you”?",
+   "“它对身体有益”？"
+  ],
+  [
+   1,
+   "No. Eating quickly and standing up is bad for you. The food isn't very good for you. There's not enough greens. I sometimes add a side salad. It's better than nothing.",
+   "不。又快又站着吃对身体不好。食物本身也不太健康，蔬菜不够。我有时会加一份配菜沙拉，总比什么都没有强。"
+  ],
+  [
+   0,
+   "How about “It’s an expensive way of eating”? What do you think of that?",
+   "“它是一种昂贵的饮食方式”，您怎么看？"
+  ],
+  [
+   1,
+   "Oh, yes, it is, but you're paying for the convenience, the speed of it. Hmm, I can't put an exact number on it, but I certainly think that it's cheaper than cooking your own food.",
+   "哦，是的，是贵，但你付的是方便和快捷的钱。嗯，我说不出确切数字，但我肯定觉得它比自己做饭便宜。"
+  ],
+  [
+   0,
+   "What about lastly “It creates litter”? Do you think that’s true?",
+   "最后一条，“它制造垃圾”，您认为对吗？"
+  ],
+  [
+   1,
+   "Yes, it does. Uh, I always put mine in a litter bin, but unfortunately a lot of people don't, but in the packaging there is a lot of paper involved and plastic and sometimes polystyrene.",
+   "是的。呃，我总是把垃圾扔进垃圾桶，但可惜很多人不这样，而且包装里有很多纸和塑料，有时还有泡沫塑料。"
+  ]
+ ],
+ "pts": [
+  [
+   "better than nothing",
+   "总比什么都没有强"
+  ],
+  [
+   "paying for the convenience",
+   "为方便付费"
+  ],
+  [
+   "do you mind answering a few questions?",
+   "你介意回答几个问题吗？"
+  ]
+ ],
+ "source": {
+  "no": 68,
+  "file": "syz12.doc",
+  "author": "（未注明）",
+  "keywords": [
+   "oral English",
+   "dialogue",
+   "interview",
+   "food",
+   "fast food",
+   "snack"
+  ]
+ },
+ "zh_status": "approved",
+ "keys": [
+  [
+   "do you mind answering a few questions?",
+   "你介意回答几个问题吗？"
+  ],
+  [
+   "snack between meals",
+   "正餐之间吃零食"
+  ],
+  [
+   "it's not bad",
+   "还不错"
+  ],
+  [
+   "not enough greens",
+   "蔬菜不够"
+  ],
+  [
+   "better than nothing",
+   "总比什么都没有强"
+  ],
+  [
+   "paying for the convenience",
+   "为方便付费"
+  ],
+  [
+   "Once in a blue moon",
+   "偶尔；千载难逢"
+  ]
+ ],
+ "qa_flags": [
+  "dated-modernized",
+  "woven-528"
+ ],
+ "src528": [
+  50,
+  403
+ ]
+}

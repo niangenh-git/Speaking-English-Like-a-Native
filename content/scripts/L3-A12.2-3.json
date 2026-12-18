@@ -1,0 +1,151 @@
+{
+ "id": "L3-A12.2-3",
+ "level": 3,
+ "topic": "A12",
+ "subtopic": "A12.2",
+ "format": "discuss",
+ "title": "The Seventy-Hour Secret",
+ "zh": "每周七十小时的秘密",
+ "names": [
+  "Janelle",
+  "Victor",
+  "Dr. Moss",
+  "Ingrid"
+ ],
+ "about": "In a business-school study group, a student argues that long working hours cause success because the most successful founders she interviewed all worked seventy-hour weeks. Her peers gently test the evidence.",
+ "tip": "Notice how Ingrid reframes the evidence with a story about 'who we didn't interview.' Try asking 'Who's missing from this sample?' when someone cites success stories.",
+ "lines": [
+  [
+   0,
+   "I think I've found the key. I interviewed twelve founders who built million-dollar companies, and every single one worked seventy hours a week. So long hours are the secret.",
+   "我想我找到了关键。我采访了十二位创办了百万美元公司的创始人,每一位每周都工作七十小时。所以长时间工作就是秘诀。"
+  ],
+  [
+   1,
+   "That's a striking pattern, Janelle. Could I ask a question about the sample? How did you find those twelve?",
+   "这个规律很惊人,Janelle。我能问一个关于样本的问题吗?你是怎么找到这十二个人的?"
+  ],
+  [
+   0,
+   "From a magazine list of successful founders. They were all happy to talk.",
+   "从一份杂志的成功创始人名单上。他们都很乐意交谈。"
+  ],
+  [
+   1,
+   "Okay. So everyone you spoke to had already succeeded. I'm wondering what we'd see if we also interviewed founders who worked seventy hours and failed.",
+   "好。那么你谈过的每个人都已经成功了。我在想,如果我们也采访那些每周工作七十小时却失败了的创始人,会看到什么。"
+  ],
+  [
+   0,
+   "Well, I guess they'd be harder to find. Nobody writes magazine profiles about failed companies.",
+   "嗯,我想他们更难找到。没人为失败的公司写杂志专访。"
+  ],
+  [
+   3,
+   "Exactly, and that's the point. There's a famous story from World War Two about where to add armor on bombers. The planes that came back were riddled with holes in certain places, and the instinct was to armor those spots. A statistician said to armor the places with no holes, because planes hit there never returned.",
+   "没错,这就是关键。二战时有个著名的故事,是关于在轰炸机的哪些部位加装装甲。返航的飞机某些部位弹孔累累,直觉是给那些位置加装甲。一位统计学家说应该给没有弹孔的部位加装甲,因为那里中弹的飞机没能返航。"
+  ],
+  [
+   0,
+   "So the missing data is the planes that didn't make it. Meaning, failed founders.",
+   "所以缺失的数据就是没能返航的飞机,也就是失败的创始人。"
+  ],
+  [
+   3,
+   "Right. And survivors are always the loudest voices, because they're the ones invited to speak.",
+   "对。而且幸存者总是声音最大的,因为他们才是被邀请发言的人。"
+  ],
+  [
+   2,
+   "That's the idea, though I'd add a caveat. It doesn't mean your finding is false. It means we can't tell yet whether hours cause success, or whether lots of people work long hours and only some succeed.",
+   "就是这个意思,不过我要加个提醒。这并不意味着你的发现是错的。它的意思是,我们还不能判断是工作时长导致了成功,还是很多人都工作很长时间而只有一部分成功。"
+  ],
+  [
+   1,
+   "There's also the reverse possibility. Maybe success makes people work more, because the company is exciting and growing. The arrow might point the other way.",
+   "还有反向的可能。也许是成功让人工作更久,因为公司令人兴奋并在成长。因果箭头可能指向另一边。"
+  ],
+  [
+   0,
+   "Okay, I see it. I started with a conclusion and went looking for support. As Sherlock Holmes said, \"It is a capital mistake to theorize before one has data.\" How would I fix the study?",
+   "好,我明白了。我是先有结论再去找支持。正如福尔摩斯所说:“在掌握数据之前就建立理论是大错特错。”我该怎样改进这项研究?"
+  ],
+  [
+   2,
+   "Let me suggest a reframe. Instead of asking 'Do successful people work long hours?' ask 'Among people who start companies, do those who work longer succeed more often?' That needs a sample that includes failures.",
+   "我建议换一种提问方式。不要问“成功的人是否工作时间长?”,而是问“在创业的人当中,工作更久的人是否更常成功?”这需要包含失败案例的样本。"
+  ],
+  [
+   1,
+   "You could use public startup registries and survey founders regardless of outcome. It's harder, but your result would hold up.",
+   "你可以利用公开的创业登记名录,不论结果如何都向创始人做问卷。更难一些,但你的结论会站得住脚。"
+  ],
+  [
+   2,
+   "One more tip: write down your hypothesis before you collect data, so it can't quietly shape what you notice.",
+   "再给你一个建议:在收集数据之前先写下你的假设,免得它悄悄影响你注意到什么。"
+  ],
+  [
+   0,
+   "Thanks, all. That was humbling, but I'd rather learn it here than in front of an investor.",
+   "谢谢大家。这让人汗颜,但我宁愿在这里学到,也不愿在投资人面前才发现。"
+  ]
+ ],
+ "pts": [
+  [
+   "the arrow might point the other way",
+   "因果方向可能是反的(反向因果)",
+   ""
+  ],
+  [
+   "hold up",
+   "经得起检验,站得住脚",
+   ""
+  ],
+  [
+   "It is a capital mistake to theorize before one has data.",
+   "在掌握数据之前就建立理论是大错特错。",
+   "Arthur Conan Doyle (Sherlock Holmes)"
+  ]
+ ],
+ "source": {
+  "no": null,
+  "file": "Claude AI original",
+  "author": "Claude AI",
+  "keywords": [
+   "survivorship bias",
+   "sample",
+   "causation",
+   "reframing",
+   "study"
+  ]
+ },
+ "zh_status": "approved",
+ "keys": [
+  [
+   "the arrow might point the other way",
+   "因果方向可能是反的(反向因果)",
+   ""
+  ],
+  [
+   "hold up",
+   "经得起检验,站得住脚",
+   ""
+  ],
+  [
+   "riddled with holes",
+   "千疮百孔,布满弹孔",
+   ""
+  ],
+  [
+   "went looking for support",
+   "先有结论再找证据(确认偏误)",
+   ""
+  ],
+  [
+   "It is a capital mistake to theorize before one has data.",
+   "在掌握数据之前就建立理论是大错特错。",
+   "Arthur Conan Doyle (Sherlock Holmes)"
+  ]
+ ]
+}

@@ -1,0 +1,155 @@
+{
+ "id": "L3-A18.2-5",
+ "level": 3,
+ "topic": "A18",
+ "subtopic": "A18.2",
+ "format": "discuss",
+ "title": "Will Fintech Lending Scale?",
+ "zh": "金融科技借贷能规模化吗？",
+ "names": [
+  "Victoria",
+  "Committee Chair Mendes",
+  "Kofi",
+  "Tara"
+ ],
+ "about": "Victoria presents a growth plan for a small-business lending platform. The committee presses her on loan losses, funding costs and what happens in a downturn.",
+ "tip": "Practice describing a sensitivity out loud: 'If X moves by one point, Y moves by...'. Use scenario names and always say what would trigger each one.",
+ "lines": [
+  [
+   0,
+   "Thank you. We're requesting forty million dollars of additional capital to grow our loan book from one hundred twenty to three hundred million over three years. I'll cover the market, the economics per loan, and three scenarios, with a focus on credit losses.",
+   "谢谢。我们申请四千万美元的追加资本，在三年内把贷款余额从一亿两千万增加到三亿。我会介绍市场、每笔贷款的经济性和三种情景，重点放在信用损失上。"
+  ],
+  [
+   0,
+   "The market first. There are about six million small businesses in our target segments that are underserved by banks. If we reach one percent of those with an average loan of fifty thousand, that's three billion dollars, so our three-hundred-million target is a tenth of that. I don't think demand is the constraint.",
+   "先说市场。在我们的目标细分市场中，有约六百万家银行服务不足的小企业。如果我们触达其中的百分之一，平均贷款五万美元，就是三十亿美元，所以我们三亿美元的目标只是其十分之一。我不认为需求是制约因素。"
+  ],
+  [
+   1,
+   "Then what is?",
+   "那制约因素是什么？"
+  ],
+  [
+   0,
+   "Credit quality and funding cost. We charge an average of fourteen percent. Our funding costs six percent, operating costs two-point-five, and expected losses are four-point-five. That leaves a net spread of one percent. It's a thin spread, and every point matters.",
+   "信贷质量和资金成本。我们平均收取百分之十四。资金成本是六，运营成本二点五，预期损失四点五。这样净利差只剩百分之一。利差很薄，每一个点都很重要。"
+  ],
+  [
+   2,
+   "So the whole business depends on that four-point-five percent loss assumption.",
+   "所以整个业务取决于那个百分之四点五的损失假设。"
+  ],
+  [
+   0,
+   "Yes, and that's the sensitivity I'd ask you to focus on. If losses rise by one point, the net spread goes to zero and the business stops earning anything on the new loans. If losses fall by one point, the spread doubles to two percent.",
+   "是的，这正是我请各位关注的敏感度。如果损失率上升一个点，净利差归零，新贷款不再赚钱。如果损失率下降一个点，利差翻倍到百分之二。"
+  ],
+  [
+   3,
+   "What evidence do you have for four-point-five?",
+   "你们有什么证据支持百分之四点五？"
+  ],
+  [
+   0,
+   "Four years of data, but only one of them includes a mild slowdown. In that year, losses were five-point-eight. I'd call four-point-five the base case in normal conditions, not a forecast for a recession.",
+   "四年的数据，但其中只有一年包含轻度放缓。在那一年，损失率是五点八。我认为四点五是正常情况下的基准，不是衰退时期的预测。"
+  ],
+  [
+   0,
+   "So here are the scenarios. Bull: losses at three-point-five, spread two percent, return on equity near twenty. Base: losses at four-point-five, return on equity eleven. Bear: a recession pushes losses to seven percent, we lose money on new loans, and equity falls by about one-fifth.",
+   "情景如下。乐观：损失率三点五，利差百分之二，股本回报率接近二十。基准：损失率四点五，股本回报率十一。悲观：衰退将损失率推到百分之七，新贷款亏钱，股本下降约五分之一。"
+  ],
+  [
+   1,
+   "One-fifth is serious. How do you protect against that?",
+   "五分之一很严重。你如何防范？"
+  ],
+  [
+   0,
+   "Three ways. We save for a rainy day: we hold a loss reserve equal to six percent of the book. We cap any one industry at fifteen percent of loans. And we'd stop new lending automatically if the thirty-day delinquency rate passes four percent. That would slow growth, but it would limit damage.",
+   "三种方式。我们未雨绸缪：持有相当于贷款余额百分之六的损失准备金。任何一个行业的贷款不得超过百分之十五。而且如果三十天逾期率超过百分之四，就自动停止新增放贷。这会放慢增长，但可以限制损失。"
+  ],
+  [
+   2,
+   "I'd prefer to see growth to two hundred million first, not three hundred.",
+   "我更希望先增长到两亿，而不是三亿。"
+  ],
+  [
+   0,
+   "That's a reasonable alternative. It halves the capital ask to twenty million, and we can release the second tranche once we have a full year of loss data at the larger scale.",
+   "这是个合理的替代方案。资金申请减半到两千万美元，等拿到更大规模下完整一年的损失数据后，再发放第二批。"
+  ],
+  [
+   1,
+   "Let's take that version to a vote.",
+   "我们把这个版本拿去表决。"
+  ]
+ ],
+ "pts": [
+  [
+   "loan book",
+   "贷款组合；贷款余额",
+   ""
+  ],
+  [
+   "every point matters",
+   "每个百分点都要紧",
+   ""
+  ],
+  [
+   "Save for a rainy day",
+   "未雨绸缪；以备不时之需",
+   ""
+  ]
+ ],
+ "source": {
+  "no": null,
+  "file": "Claude AI original",
+  "author": "Claude AI",
+  "keywords": [
+   "lending",
+   "credit losses",
+   "sensitivity",
+   "downside scenario"
+  ]
+ },
+ "zh_status": "approved",
+ "keys": [
+  [
+   "loan book",
+   "贷款组合；贷款余额",
+   ""
+  ],
+  [
+   "a thin spread",
+   "利差很薄",
+   ""
+  ],
+  [
+   "every point matters",
+   "每个百分点都要紧",
+   ""
+  ],
+  [
+   "limit damage",
+   "限制损失",
+   ""
+  ],
+  [
+   "take that version to a vote",
+   "把这个版本拿去表决",
+   ""
+  ],
+  [
+   "underserved",
+   "服务不足的",
+   ""
+  ],
+  [
+   "Save for a rainy day",
+   "未雨绸缪；以备不时之需",
+   ""
+  ]
+ ]
+}

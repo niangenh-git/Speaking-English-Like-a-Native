@@ -1,0 +1,153 @@
+{
+ "id": "n188",
+ "level": 2,
+ "topic": "T11",
+ "subtopic": "11.1",
+ "format": "conv",
+ "title": "What do you do in your free time?",
+ "zh": "你空闲时做什么？",
+ "names": [
+  "Interviewer",
+  "Christopher",
+  "Sheila"
+ ],
+ "about": "Christopher and Sheila are being interviewed. They are asked what they usually do in their free time. Christopher says he likes to read and work on computers. He also likes to go to the gym and bird-watching. Sheila  says she likes sports and making jewelry. She enjoys the sense of freedom and the feeling of meditation very much.",
+ "tip": "Play once with English hidden. Then role-play in pairs and swap roles.",
+ "lines": [
+  [
+   0,
+   "Hi, Christopher, what do you do in your free time? What sort of hobbies do you have?",
+   "嗨，克里斯托弗，你空闲时做什么？你有什么爱好？"
+  ],
+  [
+   1,
+   "Well, I have a lot of hobbies. I like having lots of different things to do! I like to read, and I like to work on computers. Probably my two favorites, though, are going to the gym and bird-watching. They’re both two hobbies that balance each other well because one is inside and one is outside, so it doesn’t matter what the weather’s like, I can always do one.",
+   "嗯，我有很多爱好。我喜欢做各种各样的事！我喜欢读书，喜欢玩电脑。不过我最喜欢的两个可能是去健身房和观鸟。这两个爱好可以很好地互补，因为一个在室内，一个在室外，所以不管天气如何，我总能做其中一个。"
+  ],
+  [
+   0,
+   "And what do you enjoy most about each activity?",
+   "你最喜欢每项活动的什么？"
+  ],
+  [
+   1,
+   "Well, when I go to the gym... I usually go in the morning. So when I do, it makes the rest of the day feel much better. I feel healthy, and I feel good, and I also have a lot of friends at the gym, and so I enjoy being with them. Bird-watching —well, it’s the most relaxing thing I do during my week. It’s how I slow down and enjoy life. I enjoy classifying birds, and I keep lists and compile lists of where I’ve seen the birds and... and... and what birds I’ve seen.",
+   "嗯，我去健身房的时候……我通常早上去。所以去了之后，这一天剩下的时间都感觉好多了。我觉得健康，感觉良好，而且我在健身房也有很多朋友，所以我喜欢和他们在一起。观鸟——嗯，这是我一周中做的最放松的事。这是我放慢脚步、享受生活的方式。我喜欢给鸟类分类，我记录并整理名单，记下我在哪儿看到了鸟，还有……还有……我看到了哪些鸟。"
+  ],
+  [
+   0,
+   "How long do you spend on each activity?",
+   "你在每项活动上花多长时间？"
+  ],
+  [
+   1,
+   "When I go to the gym, I try to go for an hour and a half or two hours. I try to go about four times a week. And bird-watching, I go... I try to always go twice a week when I can, and I try to spend at least three or four hours when I do that.",
+   "我去健身房时，尽量去一个半小时或两个小时。我尽量每周去大约四次。观鸟呢，我去……只要有可能，我总是尽量每周去两次，去的时候我尽量至少待三四个小时。"
+  ],
+  [
+   0,
+   "Sheila, what do you do with your free time? Uh... What are your interests?",
+   "希拉，你空闲时间做什么？呃……你有什么兴趣？"
+  ],
+  [
+   2,
+   "I love sports. Whenever I can, I like to, uh, to go out with my bike, take a nice bike ride. When I can’t get outdoors and when I’m, uh, in... in the house, uh, I... I love to make jewelry. I have a hobby of, uh, bead making with, uh, semiprecious gems that I... I spend a lot of time at that as well.",
+   "我热爱运动。只要可能，我就喜欢……呃……骑着我的自行车出去，好好骑一圈。当我不能到户外去，当我……呃……在……在家里时，……呃……我……我喜欢做首饰。我有个爱好是……呃……用……呃……半宝石做串珠，我……我也花很多时间在这上面。"
+  ],
+  [
+   0,
+   "And what would you say that, uh, that you enjoy most about each of those activities?",
+   "你会说你……呃……你最喜欢这些活动的什么？"
+  ],
+  [
+   2,
+   "Oh, boy, um, riding a bike is, uh, great exercise. Whenever I really need to blow off some steam, a hard ride does it. I love the sense of freedom and... and the, uh, it’s almost like moving meditation. Um... I love the feeling I get after a hard bike ride, and, uh, and I love being able to get somewhere by my own steam. It’s a wonderful feeling. Um, the jewelry making is... a wonderful, uh, a wonderful meditation in that it’s very tranquil, it’s very calming, and at the end of your time, you have a beautiful necklace or a beautiful pair of earrings to show for it. It’s very... it’s very concrete. It’s very “hands on”. That’s what I love about jewelry making.",
+   "哦，天哪，……嗯……骑自行车是……呃……很棒的锻炼。每当我真的需要发泄一下压力时，骑一趟狠的就管用。我喜欢那种自由的感觉，还有……还有……呃，它几乎像是运动中的冥想。嗯……我喜欢艰苦骑行之后的感觉，还有……呃……还有我喜欢能靠自己的力量到达某个地方。这是一种美妙的感觉。（嗯哼。）嗯，做首饰是……一种美妙的……呃……一种美妙的冥想，因为它非常宁静、非常平和，而在你的时间结束时，你有一条漂亮的项链或一副漂亮的耳环作为成果。它非常……非常具体。非常“亲手做”。这就是我喜欢做首饰的原因。"
+  ],
+  [
+   0,
+   "How long would you say you spend on each of those activities?",
+   "你会说你在每项活动上花多长时间？"
+  ],
+  [
+   2,
+   "I would say, um, I’m on the bike every day probably between two and three hours, uh, more on the weekends. And for the jewelry making... probably spend between five and eight hours a week, whenever I have the time.",
+   "我会说……嗯……我几乎每天骑车大概两三个小时……呃……周末更多。（嗯哼。）至于做首饰……大概每周花五到八个小时，只要我有时间。"
+  ]
+ ],
+ "pts": [
+  [
+   "whenever I can",
+   "只要有可能"
+  ],
+  [
+   "by my own steam",
+   "凭自己的力气"
+  ],
+  [
+   "I really need to blow off some steam",
+   "我得发泄一下压力"
+  ]
+ ],
+ "source": {
+  "no": 188,
+  "file": "oral-pls-05.doc",
+  "author": "何福胜",
+  "keywords": [
+   "speaking",
+   "dialogue",
+   "leisure",
+   "free time",
+   "hobby"
+  ]
+ },
+ "zh_status": "approved",
+ "keys": [
+  [
+   "whenever I can",
+   "只要有可能"
+  ],
+  [
+   "by my own steam",
+   "凭自己的力气"
+  ],
+  [
+   "moving meditation",
+   "动态冥想"
+  ],
+  [
+   "to show for it",
+   "作为成果"
+  ],
+  [
+   "hands on",
+   "亲手实践的"
+  ],
+  [
+   "balance each other well",
+   "互相平衡得很好"
+  ],
+  [
+   "take a nice bike ride",
+   "骑一趟车"
+  ],
+  [
+   "get outdoors",
+   "到户外去"
+  ],
+  [
+   "spend a lot of time at",
+   "在……花很多时间"
+  ],
+  [
+   "I really need to blow off some steam",
+   "我得发泄一下压力"
+  ]
+ ],
+ "src528": [
+  294
+ ],
+ "qa_flags": [
+  "woven-528"
+ ]
+}

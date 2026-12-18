@@ -1,0 +1,137 @@
+{
+ "id": "n222",
+ "level": 2,
+ "topic": "T13",
+ "subtopic": "13.1",
+ "format": "conv",
+ "title": "Opinions on Family Types (2)",
+ "zh": "对家庭类型的看法（2）",
+ "names": [
+  "Interviewer",
+  "B"
+ ],
+ "about": "A woman is discussing some aspects of her family to an interviewer. She thinks a nuclear family is better than an extended one. In a nuclear family, there are no clashes between in-laws, and it’s easier to plan the family budget and one can do whatever one wants to.",
+ "tip": "Play once with English hidden. Then role-play in pairs and swap roles.",
+ "lines": [
+  [
+   0,
+   "Good morning, ma'am. Pardon the interruption. Would you mind if I asked you a few questions about your family life? It's for a research project, and we'd really appreciate your help.",
+   "早上好，女士。打扰一下。您介意我问几个关于您家庭生活的问题吗？这是一个研究项目，我们非常希望得到您的配合。"
+  ],
+  [
+   1,
+   "My family life? Um...",
+   "我的家庭生活？嗯……"
+  ],
+  [
+   0,
+   "Yes. I know it's a bit personal, so feel free to skip any question you'd rather not answer. There's no rush.",
+   "是的。我知道这有点私人，所以您不想回答的问题可以随便跳过。不用着急。"
+  ],
+  [
+   1,
+   "Well, I don't mind, I guess. Go ahead.",
+   "嗯，我想我不介意。问吧。"
+  ],
+  [
+   0,
+   "Is yours a nuclear family or an extended family?",
+   "您家是核心家庭还是大家庭？"
+  ],
+  [
+   1,
+   "Nuclear, just my husband, my daughter and me.",
+   "核心家庭，就我丈夫、我女儿和我。"
+  ],
+  [
+   0,
+   "Which type of family do you think is better?",
+   "您认为哪种家庭类型更好？"
+  ],
+  [
+   1,
+   "Hmm. A nuclear family, by far.",
+   "嗯。核心家庭，好得多。"
+  ],
+  [
+   0,
+   "Why's that?",
+   "为什么这么说？"
+  ],
+  [
+   1,
+   "A nuclear family has more advantages. For one thing, there are no clashes between in-laws over the generation gap. And it's easier to plan the family budget. Besides, with only three or four of you living together, you can do whatever you want. You can play chess or invite friends over for a party, and nobody butts in. A crowded house of six? I couldn't stand it. What's more, children in a nuclear family are more independent, whereas in an extended family the grandparents tend to spoil the kids.",
+   "核心家庭优点更多。首先，不会因为代沟而和公婆、岳父母产生冲突。而且更容易规划家庭预算。另外，家里只有三四口人，想做什么就做什么。你可以下棋，也可以请朋友来家里聚会，没人插嘴。一屋子六口人？我可受不了。更重要的是，核心家庭的孩子更独立，而在大家庭里，祖辈往往会宠坏孩子。"
+  ],
+  [
+   0,
+   "Who looks after your daughter while you're at work?",
+   "您上班的时候谁照看您女儿？"
+  ],
+  [
+   1,
+   "She's in kindergarten. I drop her off at 7:30 in the morning and pick her up at 4:30. It's right near our place, so it's really convenient.",
+   "她上幼儿园。我早上七点半送她去，下午四点半接她。幼儿园就在我家附近，所以特别方便。"
+  ],
+  [
+   0,
+   "Well, thank you very much. Here's a little something for you. It's been really interesting talking to you.",
+   "好的，非常感谢。这是给您的一点小心意。和您聊天真的很有意思。"
+  ]
+ ],
+ "pts": [
+  [
+   "butts in",
+   "插嘴、打断"
+  ],
+  [
+   "drop her off",
+   "送她过去"
+  ],
+  [
+   "Would you mind if I asked",
+   "您介意我问……吗"
+  ]
+ ],
+ "source": {
+  "no": 222,
+  "file": "famitype2.doc",
+  "author": "严诚忠、朱妙南 编",
+  "keywords": [
+   "giving opinions",
+   "dialogue",
+   "family"
+  ]
+ },
+ "zh_status": "approved",
+ "keys": [
+  [
+   "Would you mind if I asked",
+   "您介意我问……吗"
+  ],
+  [
+   "For one thing,",
+   "首先，一方面"
+  ],
+  [
+   "butts in",
+   "插嘴、打断"
+  ],
+  [
+   "drop her off",
+   "送她过去"
+  ],
+  [
+   "invite friends over",
+   "请朋友来家里"
+  ],
+  [
+   "the generation gap",
+   "代沟"
+  ]
+ ],
+ "src528": [],
+ "qa_flags": [
+  "woven-528"
+ ]
+}

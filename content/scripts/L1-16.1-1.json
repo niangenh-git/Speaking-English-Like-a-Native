@@ -1,0 +1,152 @@
+{
+ "id": "L1-16.1-1",
+ "level": 1,
+ "topic": "T16",
+ "subtopic": "16.1",
+ "format": "conv",
+ "title": "Sorting the Recycling",
+ "zh": "分类回收",
+ "names": [
+  "Grace",
+  "Tom"
+ ],
+ "about": "Grace and her roommate Tom are cleaning the kitchen and trying to sort the trash into the right bins.",
+ "tip": "Practice the pattern \"Does this go in the...?\" with other items, like a box, a can, or a bag. Say each answer out loud.",
+ "lines": [
+  [
+   0,
+   "Tom, where does this bottle go?",
+   "Tom,这个瓶子扔哪儿?"
+  ],
+  [
+   1,
+   "Is it plastic or glass?",
+   "是塑料的还是玻璃的?"
+  ],
+  [
+   0,
+   "Um, it's plastic. Does it go in the blue bin?",
+   "嗯，是塑料的。放蓝色垃圾桶吗?"
+  ],
+  [
+   1,
+   "Yes. The blue bin is for recycling.",
+   "对。蓝色的是回收桶。"
+  ],
+  [
+   0,
+   "What about this pizza box?",
+   "这个披萨盒呢?"
+  ],
+  [
+   1,
+   "Hmm, it's greasy. Put it in the trash.",
+   "嗯,上面有油。扔进普通垃圾桶。"
+  ],
+  [
+   0,
+   "Really? I thought paper was recyclable.",
+   "真的吗?我还以为纸都能回收。"
+  ],
+  [
+   1,
+   "Clean paper is fine. Dirty paper is not.",
+   "干净的纸可以。脏的不行。"
+  ],
+  [
+   0,
+   "Okay. And the food scraps?",
+   "好吧。那剩饭剩菜呢?"
+  ],
+  [
+   1,
+   "Those go in the green bin for compost.",
+   "那些放进绿色的堆肥桶。"
+  ],
+  [
+   0,
+   "This is harder than I thought!",
+   "这比我想的难多了!"
+  ],
+  [
+   1,
+   "It's nothing to be surprised about. Sooner or later, you'll get the hang of it.",
+   "没什么好大惊小怪的。你迟早会掌握窍门的。"
+  ],
+  [
+   0,
+   "Is there a list somewhere? I need help.",
+   "哪里有清单吗?我需要帮助。"
+  ],
+  [
+   1,
+   "Yes, there's a chart on the fridge. Let's read it together.",
+   "有,冰箱上贴着一张表。我们一起看吧。"
+  ],
+  [
+   0,
+   "Great. Next time I'll ask less and sort much faster. I mean it!",
+   "太好了。下次我会少问点，分得快得多。我是认真的！"
+  ]
+ ],
+ "pts": [
+  [
+   "This is harder than I thought!",
+   "这比我想的难！"
+  ],
+  [
+   "Sooner or later",
+   "迟早"
+  ],
+  [
+   "get the hang of it",
+   "掌握窍门"
+  ]
+ ],
+ "source": {
+  "no": null,
+  "file": "Claude AI original",
+  "author": "Claude AI",
+  "keywords": [
+   "recycling",
+   "trash",
+   "bins",
+   "compost"
+  ]
+ },
+ "zh_status": "approved",
+ "keys": [
+  [
+   "the blue bin",
+   "蓝色回收桶"
+  ],
+  [
+   "food scraps",
+   "剩饭菜"
+  ],
+  [
+   "This is harder than I thought!",
+   "这比我想的难！"
+  ],
+  [
+   "Sooner or later",
+   "迟早"
+  ],
+  [
+   "get the hang of it",
+   "掌握窍门"
+  ],
+  [
+   "a chart on the fridge",
+   "冰箱上的图表"
+  ]
+ ],
+ "src528": [
+  65,
+  111,
+  319
+ ],
+ "qa_flags": [
+  "woven-528"
+ ]
+}

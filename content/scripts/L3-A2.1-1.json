@@ -1,0 +1,156 @@
+{
+ "id": "L3-A2.1-1",
+ "level": 3,
+ "topic": "A02",
+ "subtopic": "A2.1",
+ "format": "discuss",
+ "title": "Aligning Three Time Zones",
+ "zh": "对齐三个时区",
+ "names": [
+  "Renata",
+  "Lukas",
+  "Wei",
+  "Dana"
+ ],
+ "about": "Renata chairs a video call about a product launch date with Lukas in Berlin, Wei in Shenzhen and Dana in Austin. Each has a different priority.",
+ "tip": "Practice the chair's signposts out loud: 'Let's move on to...', 'Before we do, ...'. Notice how Renata invites Wei in by name and asks an open question instead of 'Do you agree?'",
+ "lines": [
+  [
+   0,
+   "Good morning, good evening, and good afternoon, everyone. We have forty minutes and one decision to make: do we launch on March third or not. Let me quickly run through the agenda, then we'll take each view in turn.",
+   "各位早上好、晚上好、下午好。我们有四十分钟，要做一个决定：是否在三月三日发布。我先快速过一下议程，然后依次听取各方意见。"
+  ],
+  [
+   1,
+   "Thanks, Renata. From Berlin, I'll be blunt. Our compliance review isn't finished, and if we ship early and get it wrong, we'll be explaining it to regulators for a year. I'd say we simply need another three weeks, and I really think that's non-negotiable.",
+   "谢谢，Renata。我在柏林就直说了。我们的合规审查还没完成，如果提前发布又出错，我们得向监管机构解释一整年。我认为还需要三周，而且这一点没有商量余地。"
+  ],
+  [
+   0,
+   "That's a clear position, Lukas, and I want to come back to it. Before we do, I'd like to hear from Wei, because manufacturing is the other half of this. Wei, what does the timeline look like from Shenzhen?",
+   "这个立场很明确，Lukas，我稍后会回到这一点。在此之前，我想先听听Wei的看法，因为生产是另一半。Wei，从深圳看，时间表是怎样的？"
+  ],
+  [
+   2,
+   "Well, it's, um, tight but possible. The first batch is ready on the twentieth. But if the date moves, we lose our slot on the shipping line, and the next one is, uh, five weeks later.",
+   "嗯，很紧，但有可能。第一批货二十号准备好。但如果日期推迟，我们就会失去船期，下一班要晚五周。"
+  ],
+  [
+   0,
+   "Thank you, Wei. That's an important constraint, and I don't think it came up in our last meeting. Dana, you've been waiting patiently. What are sales hearing from customers?",
+   "谢谢，Wei。这是个重要的限制，我觉得上次会议没提到。Dana，你已经耐心等了很久。销售那边从客户那里听到什么？"
+  ],
+  [
+   3,
+   "Honestly, customers don't care about March third. They care that it works. But our biggest account has a budget cycle that closes in April, so if we miss spring, we miss the year. And can I just say, Lukas, three weeks sounds like a guess to me, because last time...",
+   "说实话，客户并不在乎三月三日，他们在乎的是产品好用。但我们最大的客户四月份预算周期结束，所以如果错过春季，就等于错过全年。Lukas，我想说，三周听起来像是猜的，因为上次……"
+  ],
+  [
+   0,
+   "Sorry to jump in, Dana, but I want to keep us on the facts rather than the history. Lukas, could you give us the actual dependencies behind the three weeks, so everyone's working from the same numbers?",
+   "不好意思打断一下，Dana，但我想让我们讨论事实，而不是旧账。Lukas，你能说说这三周背后具体依赖哪些事项吗？这样大家用的是同一组数字。"
+  ],
+  [
+   1,
+   "Fair enough. There are two items: the data-privacy audit, which is about ten days, and the labeling review, which could run in parallel. So, realistically, perhaps two weeks if the auditors cooperate.",
+   "说得对。有两项：数据隐私审计，大约十天；标签审查可以并行。所以现实一点，如果审计方配合，也许两周。"
+  ],
+  [
+   0,
+   "That's helpful, because it shifts the picture. As Voltaire said, the best is the enemy of the good, and two weeks gets us to roughly March seventeenth. Wei, if we ship by air for a portion of the first batch, could that protect the date?",
+   "这很有帮助，因为情况变了。正如伏尔泰所说，求全反害好，两周的话大约是三月十七日。Wei，如果第一批有一部分走空运，能保住日期吗？"
+  ],
+  [
+   2,
+   "Yes, I think so, actually. Air freight for maybe thirty percent would be expensive, but it avoids the five-week gap. I'd need finance to approve the extra cost by Friday.",
+   "可以，我想行得通。大约三成走空运会比较贵，但能避免那五周的空档。我需要财务在周五前批准额外费用。"
+  ],
+  [
+   3,
+   "I can live with a mid-March launch if the big account gets a preview first. That would keep them warm. Maybe I'm being optimistic, but I'd rather ship late and solid than on time and shaky.",
+   "如果大客户能先拿到预览版，我可以接受三月中旬发布。这能稳住他们。也许我太乐观了，但我宁愿晚一点稳妥发布，也不要准点却不牢靠。"
+  ],
+  [
+   0,
+   "Let me check I've got this right. We're not launching on the third. We're aiming for the seventeenth, with Lukas's audit running in parallel, Wei pricing the air-freight option, and Dana arranging an early preview. Is that a fair summary?",
+   "我确认一下我理解得对不对。我们不在三号发布，而是瞄准十七号，Lukas的审计并行进行，Wei核算空运方案，Dana安排提前预览。这样总结公平吗？"
+  ],
+  [
+   1,
+   "Yes, with one condition: if the audit slips past the tenth, we revisit.",
+   "对，但有一个条件：如果审计拖过十号，我们要重新讨论。"
+  ],
+  [
+   0,
+   "Agreed, and I'll put that checkpoint in the notes. To wrap up: Wei sends costs Wednesday, Dana confirms the preview Thursday, and I'll circulate actions tonight. Thanks, everyone, and enjoy the rest of your day or night.",
+   "同意，我会把这个检查点写进纪要。最后总结：Wei周三发成本，Dana周四确认预览，我今晚发出行动清单。谢谢大家，祝你们今天或今晚愉快。"
+  ]
+ ],
+ "pts": [
+  [
+   "non-negotiable",
+   "没有商量余地的",
+   ""
+  ],
+  [
+   "Sorry to jump in",
+   "抱歉打断一下",
+   ""
+  ],
+  [
+   "The best is the enemy of the good.",
+   "求全反害好（追求完美往往妨碍做好）。",
+   "Voltaire"
+  ]
+ ],
+ "source": {
+  "no": null,
+  "file": "Claude AI original",
+  "author": "Claude AI",
+  "keywords": [
+   "chairing",
+   "agenda",
+   "turn-taking",
+   "summary",
+   "cross-border"
+  ]
+ },
+ "zh_status": "approved",
+ "keys": [
+  [
+   "run through the agenda",
+   "把议程过一遍",
+   ""
+  ],
+  [
+   "I'll be blunt",
+   "我就直说了",
+   ""
+  ],
+  [
+   "non-negotiable",
+   "没有商量余地的",
+   ""
+  ],
+  [
+   "Sorry to jump in",
+   "抱歉打断一下",
+   ""
+  ],
+  [
+   "keep them warm",
+   "让他们保持热度（维护好关系）",
+   ""
+  ],
+  [
+   "tight but possible",
+   "紧张但有可能",
+   ""
+  ],
+  [
+   "The best is the enemy of the good.",
+   "求全反害好（追求完美往往妨碍做好）。",
+   "Voltaire"
+  ]
+ ]
+}

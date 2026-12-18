@@ -1,0 +1,150 @@
+{
+ "id": "n019",
+ "level": 1,
+ "topic": "T01",
+ "subtopic": "1.5",
+ "format": "conv",
+ "title": "Describing a Boss",
+ "zh": "描述老板",
+ "names": [
+  "Maggie",
+  "Joe"
+ ],
+ "about": "Maggie wants to get a part-time at Mr. Wilson’s store. She’s asking Joe about him. According to Joe, Mr. Wilson is fairly tall, has a big nose and a square chin. He’s patient and understanding and he’s rarely dressed casually.",
+ "tip": "Play once with English hidden. Then role-play in pairs and swap roles.",
+ "lines": [
+  [
+   0,
+   "Hi, Joe, it's Maggie.",
+   "嗨，乔，我是玛吉。"
+  ],
+  [
+   1,
+   "Hi, Maggie. How are you?",
+   "嗨，玛吉。你好吗？"
+  ],
+  [
+   0,
+   "I'm fine. How are you?",
+   "我很好。你呢？"
+  ],
+  [
+   1,
+   "Fine.",
+   "很好。"
+  ],
+  [
+   0,
+   "Listen, I want to ask you a few questions about Alex Wilson. You know him, don't you?",
+   "听着，我想问你几个关于亚历克斯·威尔逊的问题。你认识他，对吧？"
+  ],
+  [
+   1,
+   "Mm-hm. Sure. Why are you asking?",
+   "嗯哼，当然认识。你为什么问？"
+  ],
+  [
+   0,
+   "Well, I want to try and get a part-time job at his store. What kind of person would you say he is?",
+   "嗯，我想试着在他的店里找一份兼职工作。你觉得他是个什么样的人？"
+  ],
+  [
+   1,
+   "If I were in your shoes, I would take the job. He is a shrewd businessman, but he's patient and understanding. I mean, he'll give you decent hours, decent pay and plenty of breaks.",
+   "如果我是你，我会接受这份工作。他是个精明的生意人，但很有耐心，也很体谅人。我是说，他会给你合理的工作时间、不错的报酬和充足的休息时间。"
+  ],
+  [
+   0,
+   "That sounds good. And what does he look like?",
+   "听起来不错。那他长什么样？"
+  ],
+  [
+   1,
+   "He's fairly tall and well-built. He has a big nose and a square chin. He's about fifty. He is a down-to-earth person, too.",
+   "他个子挺高，身材壮实。大鼻子，方下巴。大约五十岁。他还是个很实在的人。"
+  ],
+  [
+   0,
+   "Does he dress casually?",
+   "他穿着随意吗？"
+  ],
+  [
+   1,
+   "Um, he hardly ever dresses casually.",
+   "呃，他几乎从不穿得很随意。"
+  ],
+  [
+   0,
+   "Oh, I see. I'd better dress up, then. OK, thanks a lot. Keep your fingers crossed for me! Bye!",
+   "哦，明白了。那我最好穿正式点。好的，多谢啦。祝我好运！再见！"
+  ],
+  [
+   1,
+   "Bye! Good luck!",
+   "再见！祝你好运！"
+  ]
+ ],
+ "pts": [
+  [
+   "patient and understanding",
+   "有耐心又体谅人"
+  ],
+  [
+   "decent hours",
+   "合理的工时"
+  ],
+  [
+   "Keep your fingers crossed.",
+   "祝我好运。"
+  ],
+  [
+   "If I were in your shoes, I would take the job.",
+   "如果我是你，我会接受这份工作。"
+  ]
+ ],
+ "source": {
+  "no": 19,
+  "file": "boss.doc",
+  "author": "齐伟钧 主编",
+  "keywords": [
+   "describing people",
+   "dialogue"
+  ]
+ },
+ "zh_status": "approved",
+ "keys": [
+  [
+   "What kind of person would you say he is?",
+   "你觉得他是什么样的人？"
+  ],
+  [
+   "patient and understanding",
+   "有耐心又体谅人"
+  ],
+  [
+   "decent hours",
+   "合理的工时"
+  ],
+  [
+   "Keep your fingers crossed.",
+   "祝我好运。"
+  ],
+  [
+   "If I were in your shoes, I would take the job.",
+   "如果我是你，我会接受这份工作。"
+  ],
+  [
+   "He is a shrewd businessman.",
+   "他是个精明的生意人。"
+  ]
+ ],
+ "src528": [
+  74,
+  262,
+  424,
+  434
+ ],
+ "qa_flags": [
+  "woven-528"
+ ]
+}

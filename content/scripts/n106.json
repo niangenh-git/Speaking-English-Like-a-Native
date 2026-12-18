@@ -1,0 +1,204 @@
+{
+ "id": "n106",
+ "level": 2,
+ "topic": "T06",
+ "subtopic": "6.3",
+ "format": "conv",
+ "title": "Finding the Way",
+ "zh": "问路",
+ "names": [
+  "Bing",
+  "Student",
+  "Traffic Warden"
+ ],
+ "about": "Bing is asking the way to a pub. He gets help from a student then from a traffic warden who shows him the way on the city map.",
+ "tip": "Play once with English hidden. Then role-play in pairs and swap roles.",
+ "lines": [
+  [
+   0,
+   "Ah. Excuse me. Ma'am! Er, ma'am.",
+   "啊，打扰一下。女士！呃，女士。"
+  ],
+  [
+   1,
+   "Yes?",
+   "什么事？"
+  ],
+  [
+   0,
+   "I'm trying to find a pub called Greyfriars Bobby. It's around here somewhere, but I can't find it. I wonder if you could help me?",
+   "我想找一家叫“格雷弗里亚斯·鲍比”的酒吧。它就在这附近某个地方，但我找不到。不知您能不能帮帮我？"
+  ],
+  [
+   1,
+   "I've heard of it, but I've never been there myself. Er, I think you have to go up the Mound.",
+   "我听说过，不过我自己没去过。呃，我想你得上“土丘路”。"
+  ],
+  [
+   0,
+   "The what?",
+   "什么？"
+  ],
+  [
+   1,
+   "The Mound. Er, it's a turning… Let me see. This is Princes Street. It's a turning off this street, I'm sure, but I'm not exactly sure where.",
+   "土丘路。呃，那是一条岔路……让我想想。这里是王子街。我肯定它是从这条街岔出去的，不过我不太确定具体在哪儿。"
+  ],
+  [
+   0,
+   "Uh-huh. No rush. Do you know which direction it is, or anything?",
+   "嗯哼。不急。你知道是哪个方向吗，或者别的什么线索？"
+  ],
+  [
+   1,
+   "Sorry, I can't help you. No.",
+   "对不起，我帮不上忙。不知道。"
+  ],
+  [
+   0,
+   "The Mound. Okay, that's a start. If I ask around for the Mound, I'll probably find it. Thanks a lot.",
+   "The Mound。好吧，这算是个线索。我四处问问the Mound，大概能找到。多谢了。"
+  ],
+  [
+   0,
+   "(five minutes later) Oh, excuse me. Er, ma'am!",
+   "（五分钟后）哦，打扰一下。呃，女士！"
+  ],
+  [
+   2,
+   "Yes?",
+   "什么事？"
+  ],
+  [
+   0,
+   "Um, could you point me in the right direction? I'm trying to find a pub called Greyfriars Bobby. It's on the Mound somewhere down this – off this street.",
+   "嗯，您能给我指指路吗？我想找一家叫格雷弗里亚斯·鲍比的酒吧。它在the Mound上，就在这条——离开这条街的某个地方。"
+  ],
+  [
+   2,
+   "Well, that's right. Um, have you got a map on your phone? We can have a look at it.",
+   "嗯，没错。嗯，你手机上有地图吗？我们可以看一看。"
+  ],
+  [
+   0,
+   "Yes, ma'am. Right here.",
+   "有，女士。就在这儿。"
+  ],
+  [
+   2,
+   "Sure, no problem. I'll just show you on it. It's quite easy. Now you're just here on Princes Street. What you have to do is walk along a little bit and then turn right, and you go up the Mound. You see up the hill there? There's a buil-…",
+   "当然，没问题。我在上面指给你看。很容易。你现在就在王子街上。你要做的是往前走一小段，然后右转，再上the Mound。你看到山坡上那边了吗？有一栋建——…"
+  ],
+  [
+   0,
+   "Oh, yeah. The Mound. The Mound is the name of a road, is it? I see. Uh-huh.",
+   "哦，对。土丘路。土丘路是一条路的名字，是吗？我明白了。嗯哼。"
+  ],
+  [
+   2,
+   "That's right, and you walk past the Assembly Hall. Can you see it up on the hill, if you just look up to your right?",
+   "没错，然后你走过大会堂。你看得见吗，在山上那边，你朝右边一看就是。"
+  ],
+  [
+   0,
+   "That big building up there? OK.",
+   "那边那座大建筑？好的。"
+  ],
+  [
+   2,
+   "That's right. You just keep on walking past, and you go across the High Street, or the Royal Mile, as we call it…",
+   "没错。你只管继续往前走，穿过高街，也就是我们说的“皇家一英里”……"
+  ],
+  [
+   0,
+   "Cross it? You cross over it?",
+   "穿过它？要穿过去？"
+  ],
+  [
+   2,
+   "That's right. You just keep going, and up on your right-hand side you'll see a little monument, and that's the monument to Greyfriars Bobby. You know, there was a wee dog…",
+   "没错。你继续往前走，右手边你会看到一座小纪念碑，那就是格雷弗里亚斯·鲍比的纪念碑。你知道，有一只小狗……"
+  ],
+  [
+   0,
+   "Oh, yeah. The dog.",
+   "哦，对。那只狗。"
+  ],
+  [
+   2,
+   "Well, if you go in there, the pub is just next door. I think you'll find it quite easily.",
+   "嗯，你走进那里，酒吧就在隔壁，我想你很容易就能找到。"
+  ],
+  [
+   0,
+   "Great. I really appreciate it. Thanks very much.",
+   "太好了。真的非常感谢。多谢。"
+  ],
+  [
+   2,
+   "OK. Bye now.",
+   "好的。再见。"
+  ],
+  [
+   0,
+   "Bye, bye.",
+   "再见。"
+  ]
+ ],
+ "pts": [
+  [
+   "I wonder if you could help me",
+   "不知您能不能帮我一下"
+  ],
+  [
+   "ask around",
+   "四处打听"
+  ],
+  [
+   "keep on walking",
+   "一直走"
+  ]
+ ],
+ "source": {
+  "no": 106,
+  "file": "findway.doc",
+  "author": "L. G. Alexander et al.",
+  "keywords": [
+   "asking for information",
+   "dialogue",
+   "asking directions"
+  ]
+ },
+ "zh_status": "approved",
+ "keys": [
+  [
+   "I wonder if you could help me",
+   "不知您能不能帮我一下"
+  ],
+  [
+   "Let me see",
+   "让我想想"
+  ],
+  [
+   "ask around",
+   "四处打听"
+  ],
+  [
+   "keep on walking",
+   "一直走"
+  ],
+  [
+   "next door",
+   "隔壁"
+  ],
+  [
+   "I can't help you",
+   "我帮不上忙"
+  ]
+ ],
+ "qa_flags": [
+  "dated-modernized",
+  "woven-528"
+ ],
+ "src528": []
+}

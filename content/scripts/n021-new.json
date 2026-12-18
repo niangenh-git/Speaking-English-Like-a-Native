@@ -1,0 +1,143 @@
+{
+ "id": "n021-new",
+ "level": 2,
+ "topic": "T01",
+ "subtopic": "1.5",
+ "format": "conv",
+ "title": "Thrift Fashion",
+ "zh": "二手时尚",
+ "names": [
+  "Ava",
+  "Leo"
+ ],
+ "about": "Ava is getting ready for a friend's wedding. Leo helps her find an outfit at a thrift store and on a resale app instead of buying something new.",
+ "tip": "Play once with English hidden. Then role-play in pairs and swap roles.",
+ "lines": [
+  [
+   0,
+   "Leo, I have a wedding next Saturday and absolutely nothing to wear.",
+   "利奥，我下周六要参加婚礼，却完全没有衣服可穿。"
+  ],
+  [
+   1,
+   "Mm. You say that every time. Your closet is full.",
+   "嗯。你每次都这么说。你的衣柜明明是满的。"
+  ],
+  [
+   0,
+   "Full of stuff I've worn to death. I'm on a shoestring budget, and I don't want to spend a fortune on a dress I'll wear once.",
+   "全是我穿烂了的东西。我的预算很紧，而且不想花一大笔钱买一条只穿一次的裙子。"
+  ],
+  [
+   1,
+   "Then let's go thrifting. I found a great jacket at the shop on Main Street for next to nothing.",
+   "那我们去逛二手店吧。我在主街那家店淘到一件很棒的夹克，几乎不要钱。"
+  ],
+  [
+   0,
+   "Um, isn't it hit or miss, though? Sometimes I spend hours there and walk out empty-handed.",
+   "呃，不过不是全靠运气吗？有时我在那儿逛几个小时，最后空手而归。"
+  ],
+  [
+   1,
+   "Mm. It can be. That's why I also check the resale apps. You can filter by size, color and brand, so you don't have to dig through the racks.",
+   "嗯。有时是。所以我也会看二手转售应用。你可以按尺码、颜色和品牌筛选，不用在衣架里翻来翻去。"
+  ],
+  [
+   0,
+   "Oh, that's handy. Look at this green dress. It's the latest fashion, and it's only a third of the original price.",
+   "哦，这很方便。看这条绿裙子，是最流行的款式，而且只有原价的三分之一左右。"
+  ],
+  [
+   1,
+   "It looks brand new. Check the photos and the seller's reviews before you buy, though.",
+   "看起来像全新的。不过买之前要看看照片和卖家的评价。"
+  ],
+  [
+   0,
+   "Good thinking. Hmm, it says \"worn once.\" Can I try it on first?",
+   "想得周到。嗯，上面写着 \"只穿过一次\"。我可以先试穿一下吗？"
+  ],
+  [
+   1,
+   "Not online, but most sellers take returns. Or we can pop into the store and look for something similar to try on.",
+   "网上不行，不过大多数卖家接受退货。或者我们可以去店里找类似的试穿。"
+  ],
+  [
+   0,
+   "Let's do both. And I'll take the dress to a tailor if it doesn't fit quite right.",
+   "两个都做吧。如果不太合身，我就拿去裁缝那儿改。"
+  ],
+  [
+   1,
+   "Now you're talking. A penny saved is a penny earned, and it's good for the planet.",
+   "这才对嘛。省一分就是赚一分，而且对地球也好。"
+  ],
+  [
+   0,
+   "And nobody else at the wedding will be wearing the same thing. Let's go!",
+   "而且婚礼上不会有别人穿同样的衣服。我们走吧！"
+  ]
+ ],
+ "keys": [
+  [
+   "spend a fortune",
+   "花一大笔钱"
+  ],
+  [
+   "go thrifting",
+   "逛二手店淘货"
+  ],
+  [
+   "for next to nothing",
+   "几乎不花钱"
+  ],
+  [
+   "hit or miss",
+   "时灵时不灵，靠运气"
+  ],
+  [
+   "walk out empty-handed",
+   "空手而归"
+  ],
+  [
+   "a third of the original price",
+   "原价的三分之一"
+  ]
+ ],
+ "pts": [
+  [
+   "go thrifting",
+   "逛二手店淘货"
+  ],
+  [
+   "hit or miss",
+   "时灵时不灵，靠运气"
+  ],
+  [
+   "spend a fortune",
+   "花一大笔钱"
+  ]
+ ],
+ "source": {
+  "no": null,
+  "file": "Claude AI original",
+  "author": "Claude AI",
+  "keywords": [
+   "oral English",
+   "dialogue",
+   "fashion",
+   "thrift",
+   "resale apps"
+  ]
+ },
+ "zh_status": "approved",
+ "src528": [
+  420,
+  227,
+  303
+ ],
+ "qa_flags": [
+  "woven-528"
+ ]
+}

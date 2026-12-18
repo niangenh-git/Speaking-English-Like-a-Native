@@ -1,0 +1,137 @@
+{
+ "id": "L1-10.3-2",
+ "level": 1,
+ "topic": "T10",
+ "subtopic": "10.3",
+ "format": "conv",
+ "title": "Too Late, Too Tired",
+ "zh": "熬夜太累了",
+ "names": [
+  "Olivia",
+  "Dad"
+ ],
+ "about": "A father notices that his daughter Olivia stays up late on her phone and is tired every morning.",
+ "tip": "Practice the sentence \"You should...\" and the question \"Why are you so tired?\" Say them in a caring tone.",
+ "lines": [
+  [
+   0,
+   "Good morning, Dad.",
+   "早上好，爸爸。"
+  ],
+  [
+   1,
+   "Morning, Olivia. You look tired. Why are you so tired?",
+   "早上好，Olivia。你看起来很累。怎么这么累？"
+  ],
+  [
+   0,
+   "I didn't sleep much. I was on my phone until two.",
+   "我没怎么睡，我玩手机玩到两点。"
+  ],
+  [
+   1,
+   "Two in the morning? You have school at eight.",
+   "早上两点？你八点要上学。"
+  ],
+  [
+   0,
+   "I know, I know. I couldn't help it. One video led to another.",
+   "我知道，我知道。我实在忍不住。一个视频接着一个视频。"
+  ],
+  [
+   1,
+   "That happens to everyone. But it's a bad habit. You've got to do something about it. Put the phone away at ten.",
+   "谁都会这样。但这是个坏习惯。你一定要想想办法。十点就把手机收起来。"
+  ],
+  [
+   0,
+   "But I use it as my alarm clock.",
+   "可是我用手机当闹钟。"
+  ],
+  [
+   1,
+   "Then buy a real alarm clock. I'll pay for it. Leave your phone in the kitchen at night.",
+   "那就买个真闹钟，我出钱。晚上把手机放在厨房。"
+  ],
+  [
+   0,
+   "Hmm. That's hard. What if I want to check something?",
+   "嗯。这很难。如果我想查点东西怎么办？"
+  ],
+  [
+   1,
+   "It can wait until morning. Try it for one week. Let's see what happens. If you feel better, keep going.",
+   "可以等到早上。试一周。看看会怎样。如果你感觉好些，就继续。"
+  ],
+  [
+   0,
+   "Okay, one week. Let's make a deal: if I'm still tired, you owe me breakfast.",
+   "好吧，一周。我们做个交易：如果我还是很累，你就欠我一顿早餐。"
+  ],
+  [
+   1,
+   "That's a deal! Now eat something. You'll feel better.",
+   "一言为定！现在吃点东西。你会感觉好些的。"
+  ]
+ ],
+ "pts": [
+  [
+   "One video led to another.",
+   "一个视频接着一个视频。"
+  ],
+  [
+   "You've got to do something about it.",
+   "你一定要想想办法。"
+  ],
+  [
+   "Let's make a deal",
+   "我们做个交易"
+  ]
+ ],
+ "source": {
+  "no": null,
+  "file": "Claude AI original",
+  "author": "Claude AI",
+  "keywords": [
+   "sleep",
+   "phone",
+   "habits",
+   "family"
+  ]
+ },
+ "zh_status": "approved",
+ "keys": [
+  [
+   "Why are you so tired?",
+   "你为什么这么累？"
+  ],
+  [
+   "I was on my phone until two.",
+   "我玩手机玩到两点。"
+  ],
+  [
+   "One video led to another.",
+   "一个视频接着一个视频。"
+  ],
+  [
+   "You've got to do something about it.",
+   "你一定要想想办法。"
+  ],
+  [
+   "It can wait until morning.",
+   "可以等到早上。"
+  ],
+  [
+   "Let's make a deal",
+   "我们做个交易"
+  ]
+ ],
+ "src528": [
+  29,
+  162,
+  250
+ ],
+ "qa_flags": [
+  "woven-528"
+ ]
+}

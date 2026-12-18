@@ -1,0 +1,167 @@
+{
+ "id": "n122",
+ "level": 2,
+ "topic": "T07",
+ "subtopic": "7.1",
+ "format": "interview",
+ "title": "Looking for a Job",
+ "zh": "找工作",
+ "names": [
+  "A",
+  "B"
+ ],
+ "about": "A candidate has a short interview for a job opening and asks about the salary and chances of promotion.",
+ "tip": "Play once with English hidden. Then role-play in pairs and swap roles.",
+ "lines": [
+  [
+   0,
+   "Hi, thanks for coming in. Have a seat. So, uh, tell me a little about yourself.",
+   "你好，谢谢你过来。请坐。那么，呃，先简单介绍一下你自己吧。"
+  ],
+  [
+   1,
+   "Sure. Um, I'm a front-end developer. I've been doing it for a little over two years, and I interned at a big tech company before that. Right now I'm at a media startup.",
+   "好的。嗯，我是前端开发人员。做了两年多，在那之前我在一家大型科技公司实习过。目前我在一家媒体创业公司。"
+  ],
+  [
+   0,
+   "Okay. And why are you looking to move on from your current job?",
+   "好。那你为什么想离开现在的工作？"
+  ],
+  [
+   1,
+   "I think I'm ready for a change. I like working on different kinds of projects and meeting new people, and I'd like to grow my skills in the field.",
+   "我觉得我准备好换个环境了。我喜欢做不同类型的项目、认识新的人，也想在这个领域提升自己的技能。"
+  ],
+  [
+   0,
+   "I see. What's your educational background?",
+   "明白了。你的教育背景是怎样的？"
+  ],
+  [
+   1,
+   "I got a master's in computer science.",
+   "我拿了计算机科学硕士学位。"
+  ],
+  [
+   0,
+   "Great. Hmm, one more thing. Are you okay with working overtime now and then?",
+   "好。嗯，还有一件事。你可以接受偶尔加班吗？"
+  ],
+  [
+   1,
+   "Yeah, that's fine.",
+   "可以，没问题。"
+  ],
+  [
+   0,
+   "Perfect. The position is for a software developer, Monday to Friday, nine to five, with an hour for lunch. And we're hybrid, so two days a week at home.",
+   "太好了。这个职位是软件开发，周一到周五，九点到五点，午休一小时。我们是混合办公，每周两天在家。"
+  ],
+  [
+   1,
+   "Sounds good to me! Mind if I ask about the salary?",
+   "听起来不错！我能问一下薪水吗？"
+  ],
+  [
+   0,
+   "It's $85,000 a year, plus benefits.",
+   "年薪85,000美元，另有福利。"
+  ],
+  [
+   1,
+   "And is there room to move up?",
+   "有晋升空间吗？"
+  ],
+  [
+   0,
+   "Definitely. We promote from within, so the prospects are pretty good.",
+   "当然有。我们内部提拔，所以前景相当不错。"
+  ],
+  [
+   1,
+   "Great. I'm really excited about this.",
+   "太好了。我对这个机会真的很期待。"
+  ],
+  [
+   0,
+   "Glad to hear it. Could you start a week from Monday?",
+   "很高兴听到这个。你能从下下周一开始上班吗？"
+  ],
+  [
+   1,
+   "Absolutely! I'll give my notice tomorrow. Thanks so much!",
+   "当然！我明天就提出辞职。非常感谢！"
+  ],
+  [
+   0,
+   "Welcome aboard. I'll email you the offer details this afternoon.",
+   "欢迎加入。我今天下午把录用详情用邮件发给你。"
+  ]
+ ],
+ "pts": [
+  [
+   "tell me a little about yourself",
+   "简单介绍一下你自己"
+  ],
+  [
+   "I'm ready for a change",
+   "我想换换环境"
+  ],
+  [
+   "now and then",
+   "偶尔"
+  ],
+  [
+   "room to move up",
+   "晋升空间"
+  ]
+ ],
+ "source": {
+  "no": 122,
+  "file": "syz19.doc",
+  "author": "（未注明）",
+  "keywords": [
+   "oral English",
+   "dialogue",
+   "job",
+   "interview",
+   "vacancy",
+   "promotion",
+   "salary"
+  ]
+ },
+ "zh_status": "approved",
+ "keys": [
+  [
+   "tell me a little about yourself",
+   "简单介绍一下你自己"
+  ],
+  [
+   "I'm ready for a change",
+   "我想换换环境"
+  ],
+  [
+   "now and then",
+   "偶尔"
+  ],
+  [
+   "Mind if I ask about",
+   "能问问……吗"
+  ],
+  [
+   "room to move up",
+   "晋升空间"
+  ],
+  [
+   "give my notice",
+   "提出辞职"
+  ]
+ ],
+ "qa_flags": [
+  "rewritten",
+  "dated-modernized",
+  "woven-528"
+ ],
+ "src528": []
+}

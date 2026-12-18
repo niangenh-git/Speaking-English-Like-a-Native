@@ -1,0 +1,120 @@
+{
+ "id": "L3-A7.1-4",
+ "level": 3,
+ "topic": "A07",
+ "subtopic": "A7.1",
+ "format": "speech",
+ "title": "A Pig Kidney for Mr. Reyes",
+ "zh": "给Reyes先生的猪肾脏",
+ "names": [
+  "Dr. Priyanka Nair"
+ ],
+ "about": "A transplant surgeon briefs a hospital review board on whether to begin a small trial of pig-kidney transplants for patients unlikely to receive a human organ in time.",
+ "tip": "Practice describing small samples honestly: 'only eleven patients', 'the confidence interval is wide.' Use 'we cannot rule out...' for risks you cannot exclude.",
+ "lines": [
+  [
+   0,
+   "Thank you, members of the board. I'm requesting approval for a trial of ten pig-kidney transplants. I'll tell you what the evidence supports, what it doesn't, and where I believe the decision really lies. The need is stark. Over ninety thousand Americans are waiting for a kidney, and many will die first. Dialysis keeps people alive, but five-year survival on it is only about forty percent for some groups.",
+   "谢谢各位委员。我申请批准一项十例猪肾脏移植的试验。我会告诉你们证据支持什么，不支持什么，以及我认为决定真正取决于什么。需求是严峻的。九万多美国人在等待肾脏，其中许多人会在等到之前去世。透析能维持生命，但对某些人群来说，透析五年的存活率只有大约百分之四十。"
+  ],
+  [
+   0,
+   "The pigs in question carry ten gene edits designed to prevent immediate rejection. In primate studies, the kidneys functioned for up to two years. In humans, we have only a handful of cases, and the longest lasted a few months. So the human evidence is thin.",
+   "这里所说的猪带有十处基因编辑，目的是防止立即排斥。在灵长类研究中，肾脏功能最长维持了两年。在人类身上，我们只有少数病例，最长的持续了几个月。所以人类的证据很薄弱。"
+  ],
+  [
+   0,
+   "Statistically, with so few patients, the confidence interval around any survival estimate is very wide. If someone tells you they know the one-year success rate, they're claiming more than the data can support. Now to the risks. The first is rejection, which we can monitor and treat. The second is infection. Pigs carry viruses embedded in their DNA. We screen for the ones we know, and the chance of a cross-species infection is likely low, but we cannot rule out the possibility, and a new infection could, in theory, spread beyond the patient.",
+   "从统计上看，患者这么少，任何存活率估计的置信区间都非常宽。如果有人告诉你他们知道一年成功率，那是在宣称超出数据所能支持的结论。现在谈风险。第一是排斥，我们可以监测并治疗。第二是感染。猪的DNA中嵌有病毒。我们对已知的病毒做筛查，跨物种感染的可能性大概很低，但我们不能排除这种可能性，理论上新的感染可能扩散到患者之外。"
+  ],
+  [
+   0,
+   "That second point matters ethically, because the risk isn't only the patient's. It falls on family, staff, and the public. So participants would agree to long-term monitoring, and that follows them for life. There's the question of consent. These are desperate patients. People say desperate times call for desperate measures, but desperation can make a risky offer look like a rescue. We must make sure that people understand the odds, and that no one feels they're choosing between this and nothing.",
+   "第二点在伦理上很重要，因为这个风险不只属于患者，还会落到家人、医务人员和公众身上。所以参与者要同意长期监测，而且终身如此。还有同意的问题。这些是绝望的患者。人们常说非常时期需要非常手段，但绝望会让一个有风险的提议看起来像一次救援。我们必须确保大家理解成功几率，没有人觉得自己是在这个方案和一无所有之间选择。"
+  ],
+  [
+   0,
+   "Then there's the animal welfare question. These pigs are raised in sterile facilities for a human benefit. Some members will find that unacceptable. Others will compare it with how we already treat animals for food. I'd just ask that we name this tension openly.",
+   "此外还有动物福利问题。这些猪在无菌设施中饲养，是为了人类的利益。一些委员觉得这不可接受。另一些人会拿它与我们已经对待食用动物的方式相比。我只请求我们公开地指出这一矛盾。"
+  ],
+  [
+   0,
+   "When I weigh up the two sides, the potential benefit is a life saved or extended, with a real but probably small risk to others, and the cost of waiting is measured in deaths. My view, held with moderate confidence, is that a small, tightly monitored trial is ethically justified for patients who are unlikely to get a human kidney in time.",
+   "当我权衡两方面时，潜在的好处是挽救或延长一条生命，对他人有真实但可能很小的风险，而等待的代价是以死亡来计算的。我的观点，把握中等，是对于不太可能及时得到人类肾脏的患者，进行一项小规模、严密监测的试验在伦理上是合理的。"
+  ],
+  [
+   0,
+   "I'd propose three safeguards: an independent data-safety committee with the power to halt the trial, public reporting of every outcome including failures, and an exit plan, a way back to dialysis, for every participant. I'll end with this. Medicine has advanced through trials that were uncertain and uncomfortable, but also through those that were stopped in time. I'm asking for your approval, and for your oversight.",
+   "我建议三项保障：一个有权中止试验的独立数据安全委员会，公开报告每一例结果，包括失败的，以及为每位参与者准备一个退出方案，即回到透析的途径。最后我想说，医学是通过不确定而令人不安的试验进步的，但同样也是通过及时叫停的试验进步的。我请求你们批准，也请求你们监督。"
+  ]
+ ],
+ "pts": [
+  [
+   "rule out",
+   "排除（可能性）",
+   ""
+  ],
+  [
+   "weigh up",
+   "权衡",
+   ""
+  ],
+  [
+   "pull the plug on",
+   "叫停，终止",
+   ""
+  ],
+  [
+   "Desperate times call for desperate measures.",
+   "非常时期需要非常手段",
+   ""
+  ]
+ ],
+ "source": {
+  "no": null,
+  "file": "Claude AI original",
+  "author": "Claude AI",
+  "keywords": [
+   "transplant",
+   "trial",
+   "consent",
+   "risk",
+   "evidence"
+  ]
+ },
+ "zh_status": "approved",
+ "keys": [
+  [
+   "rule out",
+   "排除（可能性）",
+   ""
+  ],
+  [
+   "weigh up",
+   "权衡",
+   ""
+  ],
+  [
+   "a handful of",
+   "少数几个",
+   ""
+  ],
+  [
+   "pull the plug on",
+   "叫停，终止",
+   ""
+  ],
+  [
+   "Desperate times call for desperate measures.",
+   "非常时期需要非常手段",
+   ""
+  ],
+  [
+   "the lesser of two evils",
+   "两害相权取其轻",
+   ""
+  ]
+ ],
+ "voice": "f",
+ "para": true
+}

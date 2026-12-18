@@ -1,0 +1,219 @@
+{
+ "id": "n029",
+ "level": 2,
+ "topic": "T02",
+ "subtopic": "2.1",
+ "format": "conv",
+ "title": "Getting People to Do Things",
+ "zh": "让别人做事",
+ "names": [
+  "Bob",
+  "Mary",
+  "Waitress"
+ ],
+ "about": "Bob and Mary went into a restaurant. They first asked the waitress whether they could change their table. Then they asked the waitress to recommend some dishes. In this dialogue, useful ways of requesting, attracting attention, agreeing and refusing are provided.",
+ "tip": "Play once with English hidden. Then role-play in pairs and swap roles.",
+ "lines": [
+  [
+   0,
+   "Well, what do you think of this, Mary? Do you like this restaurant? I'm paying tonight.",
+   "嗯，你觉得这儿怎么样，玛丽？喜欢这家餐厅吗？今晚我来付账。"
+  ],
+  [
+   1,
+   "Oh, honey, it looks very nice. Oh, look, let's see if we can sit over there by the window so we can look at the water!",
+   "哦，亲爱的，看起来很不错。哦，看，我们看看能不能坐在那边靠窗的位子，这样就能看到海水了！"
+  ],
+  [
+   0,
+   "Oh yeah, sure. Uh, excuse me, miss, could we have a table over there by the window?",
+   "好啊，当然。呃，打扰一下，小姐，我们能坐那边靠窗的桌子吗？"
+  ],
+  [
+   2,
+   "Uh, I'm sorry, we're closing that section. Would you mind sitting over here?",
+   "呃，抱歉，那个区域要关了。你们介意坐这边吗？"
+  ],
+  [
+   1,
+   "Oh, oh, all right, sure.",
+   "哦，哦，好的，当然可以。"
+  ],
+  [
+   0,
+   "Mm. Well, OK, I wonder what's on the menu.",
+   "嗯，好吧，不知道菜单上有什么。"
+  ],
+  [
+   1,
+   "I'm starving. I can't wait to eat.",
+   "我饿坏了，等不及要吃饭了。"
+  ],
+  [
+   0,
+   "There's no menu. There isn't one on this table.",
+   "没有菜单，这张桌子上没有。"
+  ],
+  [
+   1,
+   "Oh.",
+   "哦。"
+  ],
+  [
+   0,
+   "Mary, do you think you could, uh, ask those people over there…",
+   "玛丽，你觉得你能不能，呃，去问问那边那些人……"
+  ],
+  [
+   1,
+   "Oh sure, honey. Just a minute. Um, excuse me, I wonder if we could ... oh, I'm sorry honey, they don't have one either.",
+   "哦，当然，亲爱的。稍等一下。嗯，打扰一下，我想问问我们能不能……哦，对不起，亲爱的，他们也没有。"
+  ],
+  [
+   0,
+   "Oh?",
+   "哦？"
+  ],
+  [
+   1,
+   "Oh, I'll ask the waitress. Waitress! Um, we'd like a menu please.",
+   "哦，我去问服务员。服务员！嗯，我们想要一份菜单。"
+  ],
+  [
+   2,
+   "Oh, I'm sorry. Yes, of course, here you are.",
+   "哦，对不起。好的，当然，给您。"
+  ],
+  [
+   1,
+   "Thank you.",
+   "谢谢。"
+  ],
+  [
+   0,
+   "Thanks. Ah, miss, could you tell me what the soup of the day is?",
+   "谢谢。呃，小姐，能告诉我今日例汤是什么吗？"
+  ],
+  [
+   2,
+   "Well, the soup of the day is cream of asparagus.",
+   "嗯，“今日例汤”是奶油芦笋汤。"
+  ],
+  [
+   1,
+   "Oh.",
+   "哦。"
+  ],
+  [
+   0,
+   "Ah. Well, could you tell me about your specials?",
+   "啊，那你们的特色菜是什么？"
+  ],
+  [
+   2,
+   "Oh. Well, the special today is spaghetti.",
+   "哦。今天的“特色菜”是意大利面。"
+  ],
+  [
+   0,
+   "Uh-huh. Well, if you were going to eat here yourself, what would you have? What's really good?",
+   "嗯。那如果你自己在这儿吃，你会点什么？什么菜特别好吃？"
+  ],
+  [
+   2,
+   "Mm… I'd recommend the steak.",
+   "嗯……我推荐牛排。"
+  ],
+  [
+   0,
+   "Steak.",
+   "牛排。"
+  ],
+  [
+   2,
+   "…we have really good beef here, yeah.",
+   "……我们这儿的牛肉真的很好，是的……"
+  ],
+  [
+   1,
+   "OK. Well, give me a couple of minutes to think about it, OK?",
+   "好的。那请给我几分钟考虑一下，好吗？"
+  ],
+  [
+   2,
+   "OK. Can I get you something to drink while you decide? And the bread is free, it's on the house. I'll be right back.",
+   "好的。您决定的时候，要先来点喝的吗？面包是免费的，店里送的。我马上回来。"
+  ],
+  [
+   1,
+   "OK.",
+   "好的。"
+  ],
+  [
+   0,
+   "Thanks.",
+   "谢谢。"
+  ]
+ ],
+ "pts": [
+  [
+   "could we have a table",
+   "我们能要张桌子吗"
+  ],
+  [
+   "I'd recommend",
+   "我推荐"
+  ],
+  [
+   "Would you mind sitting over here?",
+   "您介意坐这边吗？"
+  ]
+ ],
+ "source": {
+  "no": 29,
+  "file": "oral-foe-3.doc",
+  "author": "Leo Jones, C. von Baeyer",
+  "keywords": [
+   "oral English",
+   "dialogue",
+   "conversation techniques",
+   "requesting",
+   "attracting attention",
+   "agreeing",
+   "refusing"
+  ]
+ },
+ "zh_status": "approved",
+ "keys": [
+  [
+   "could we have a table",
+   "我们能要张桌子吗"
+  ],
+  [
+   "Would you mind sitting over here?",
+   "您介意坐这边吗？"
+  ],
+  [
+   "I wonder what's on the menu",
+   "不知道菜单上有什么"
+  ],
+  [
+   "do you think you could",
+   "你能不能"
+  ],
+  [
+   "I'd recommend",
+   "我推荐"
+  ],
+  [
+   "give me a couple of minutes",
+   "给我几分钟"
+  ]
+ ],
+ "src528": [
+  345
+ ],
+ "qa_flags": [
+  "woven-528"
+ ]
+}

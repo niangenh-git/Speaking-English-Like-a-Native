@@ -1,0 +1,195 @@
+{
+ "id": "L3-A1.1-2",
+ "level": 3,
+ "topic": "A01",
+ "subtopic": "A1.1",
+ "format": "discuss",
+ "title": "Promotion Panel: Senior Director",
+ "zh": "晋升答辩:高级总监",
+ "names": [
+  "Aisha Rahman",
+  "Greg Lindholm",
+  "Helen Park",
+  "Tomás Rivera"
+ ],
+ "about": "Aisha, an internal candidate for Senior Director of Product, faces a panel that includes the VP, the CFO, and an HR business partner. They test her under pressure.",
+ "tip": "Study how Aisha stays calm when challenged. She uses phrases like \"Let me push on that a little\" and \"What I'd propose is...\". Practice answering a tough question without becoming defensive, then ask for what you want.",
+ "lines": [
+  [
+   1,
+   "Aisha, thanks for being here. Our committee has read your packet. I want to start with the launch that didn't land. What happened?",
+   "Aisha,谢谢你到场。我们的委员会已经看过你的材料。我想先从那次没成功的发布说起。发生了什么?"
+  ],
+  [
+   0,
+   "Happy to be direct about it. Last spring, I led a launch of our scheduling tool for small clinics. We targeted twelve thousand sign-ups and reached about four thousand.",
+   "我很乐意坦率地谈。去年春天,我带领团队发布了面向小诊所的排班工具。我们的目标是一万两千名用户注册,实际约四千。"
+  ],
+  [
+   2,
+   "That's a thirty-three percent hit. Why?",
+   "那只达到了目标的三分之一。为什么?"
+  ],
+  [
+   0,
+   "Two reasons. We underestimated how slowly clinics adopt new software, and I trusted a forecast without stress-testing it. That was my call, and I should have pushed for a pilot.",
+   "有两个原因。我们低估了诊所采用新软件的速度,而且我没有对预测做压力测试就相信了它。那是我的决定,我本应该推动做一次试点。"
+  ],
+  [
+   2,
+   "What did you change afterward?",
+   "之后你改变了什么?"
+  ],
+  [
+   0,
+   "I rebuilt our planning process. As Eisenhower said, \"Plans are worthless, but planning is everything.\" Every launch now has a small pilot, a kill switch, and a threshold review at day thirty. In the next two launches, we beat forecast by fourteen and twenty-two percent.",
+   "我重建了我们的规划流程。正如艾森豪威尔所说:“计划本身没用,但制定计划的过程至关重要。”现在每次发布都有小规模试点、紧急停止机制和第三十天的阈值复盘。接下来的两次发布,我们分别超出预测百分之十四和百分之二十二。"
+  ],
+  [
+   3,
+   "This role has a lot of ambiguity. The strategy for next year isn't set. How do you operate without a map?",
+   "这个职位有很多不确定性。明年的战略还没确定。没有地图的情况下你怎么工作?"
+  ],
+  [
+   0,
+   "I'd say I'm comfortable with ambiguity, but not with drift. When the map is missing, I draw a rough one, name my assumptions, and ask the team to challenge it. Then we revisit it every two weeks.",
+   "我会说,我能适应不确定性,但不能容忍漫无目的。没有地图时,我会画一张粗略的,说明我的假设,请团队来质疑它。然后每两周回顾一次。"
+  ],
+  [
+   1,
+   "Let me push on that a little. What if the CEO changes direction in March?",
+   "让我再追问一下。如果首席执行官三月份改变方向呢?"
+  ],
+  [
+   0,
+   "Then I'd want to understand the reasoning before reacting. I'd bring options, with costs, and a recommendation. What I wouldn't do is keep building something we've stopped believing in.",
+   "那么我会先想弄清楚原因,而不是急于反应。我会带来几个方案,附上成本和我的建议。我不会做的是继续建设一个我们已经不再相信的东西。"
+  ],
+  [
+   2,
+   "Fair. Let's talk about the offer side. If we move forward, what would you want in terms of scope?",
+   "说得对。我们谈谈待遇方面。如果推进,你希望职责范围是怎样的?"
+  ],
+  [
+   0,
+   "I'd like to own the full product line, including pricing, rather than just features. That's where the revenue impact sits, and it's where I can add the most.",
+   "我希望负责整条产品线,包括定价,而不只是功能。收入影响就在那里,也是我能贡献最大价值的地方。"
+  ],
+  [
+   1,
+   "Pricing currently sits with finance.",
+   "定价目前归财务部负责。"
+  ],
+  [
+   2,
+   "And I'd want to keep a say in it.",
+   "我也希望保留发言权。"
+  ],
+  [
+   0,
+   "Of course. What I'd propose is shared ownership: I lead the analysis, and Helen's team signs off on anything above a set threshold. That way, we both stay accountable.",
+   "当然。我的建议是共同负责:我主导分析,超过一定额度的事项由Helen的团队签字批准。这样我们双方都承担责任。"
+  ],
+  [
+   2,
+   "I can work with that.",
+   "这个我可以接受。"
+  ],
+  [
+   3,
+   "Thank you, Aisha. We'll be in touch by Friday.",
+   "谢谢你,Aisha。我们周五前联系你。"
+  ],
+  [
+   0,
+   "Thank you all. Before I go, may I ask one question? If I'm selected, what would you want to see from me in the first quarter?",
+   "谢谢大家。离开前我可以问一个问题吗?如果我被选中,你们希望在第一个季度看到我做什么?"
+  ],
+  [
+   1,
+   "A clear product plan, and two quick wins we can point to.",
+   "一份清晰的产品规划,以及两个我们可以拿出来说的快速成果。"
+  ],
+  [
+   0,
+   "Understood. I'll bring a draft plan to our first meeting.",
+   "明白。我会在第一次会议上带来一份计划草案。"
+  ]
+ ],
+ "pts": [
+  [
+   "didn't land",
+   "(发布/方案)没有达到预期效果",
+   ""
+  ],
+  [
+   "comfortable with ambiguity",
+   "能适应模糊不确定的局面",
+   ""
+  ],
+  [
+   "Let me push on that a little.",
+   "容我就此再追问几句。",
+   ""
+  ],
+  [
+   "Plans are worthless, but planning is everything.",
+   "计划本身没用,但制定计划的过程至关重要。",
+   "Dwight D. Eisenhower"
+  ]
+ ],
+ "source": {
+  "no": null,
+  "file": "Claude AI original",
+  "author": "Claude AI",
+  "keywords": [
+   "promotion",
+   "failure",
+   "ambiguity",
+   "scope negotiation"
+  ]
+ },
+ "zh_status": "approved",
+ "keys": [
+  [
+   "didn't land",
+   "(发布/方案)没有达到预期效果",
+   ""
+  ],
+  [
+   "stress-testing",
+   "压力测试;严格检验",
+   ""
+  ],
+  [
+   "a kill switch",
+   "紧急终止开关;止损机制",
+   ""
+  ],
+  [
+   "comfortable with ambiguity",
+   "能适应模糊不确定的局面",
+   ""
+  ],
+  [
+   "Let me push on that a little.",
+   "容我就此再追问几句。",
+   ""
+  ],
+  [
+   "signs off on",
+   "批准;签字同意",
+   ""
+  ],
+  [
+   "keep a say in it",
+   "保留发言权/参与决定的权利",
+   ""
+  ],
+  [
+   "Plans are worthless, but planning is everything.",
+   "计划本身没用,但制定计划的过程至关重要。",
+   "Dwight D. Eisenhower"
+  ]
+ ]
+}

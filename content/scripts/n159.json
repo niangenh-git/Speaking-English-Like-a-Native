@@ -1,0 +1,135 @@
+{
+ "id": "n159",
+ "level": 1,
+ "topic": "T09",
+ "subtopic": "9.2",
+ "format": "conv",
+ "title": "Talking about Public Schools and Private Ones",
+ "zh": "谈谈公立学校和私立学校",
+ "names": [
+  "Tom",
+  "Ann"
+ ],
+ "about": "Tom asks Ann which kind of school is better, public or private. Ann prefers private schools, but Tom is not fully convinced.",
+ "tip": "Play once with English hidden. Then role-play in pairs and swap roles.",
+ "lines": [
+  [
+   0,
+   "What kind of school did you go to, Ann?",
+   "安，你上的是哪种学校？"
+  ],
+  [
+   1,
+   "Well, I went to a public primary school and then to a private high school.",
+   "嗯，我上的是公立小学，然后是私立中学。"
+  ],
+  [
+   0,
+   "So which do you think is better?",
+   "那你认为哪种更好？"
+  ],
+  [
+   1,
+   "Honestly, I prefer private schools, because the classes are smaller and you usually have a wider choice of subjects.",
+   "说实话，我更喜欢私立学校，因为班级小，而且通常科目选择更多。"
+  ],
+  [
+   0,
+   "Yeah, I suppose that's true.",
+   "是啊，我想这倒是真的。"
+  ],
+  [
+   1,
+   "And they usually have better sports facilities. For example, the school I went to had a swimming pool and a huge gym.",
+   "而且它们的体育设施通常更好。比如，我上的那所学校有游泳池和一个巨大的体育馆。"
+  ],
+  [
+   0,
+   "Yeah... well, the public high school I went to had great sports facilities. And private schools are really expensive, though.",
+   "是啊……嗯，我上的公立中学体育设施也很棒。而且私立学校真的很贵。"
+  ],
+  [
+   1,
+   "Yeah, but I think they're worth it.",
+   "是啊，但我觉得值得。"
+  ],
+  [
+   0,
+   "I don't know. Every school is different. I think you have to judge each school individually, whether it's public or private.",
+   "我不知道。每所学校都不一样。我觉得你得逐校评判，不管是公立还是私立。"
+  ],
+  [
+   1,
+   "That may be true... but kids generally get a better, more, um, well-rounded education at a private school.",
+   "也许没错……但孩子们在私立学校通常能受到更好的、更，呃，全面的教育。"
+  ],
+  [
+   0,
+   "I see what you mean, but I'm not totally convinced. By the way, Ann, were you on the debate team in high school, by any chance?",
+   "我明白你的意思，但我不完全信服。顺便问一下，安，你在高中时是不是辩论队的，碰巧？"
+  ],
+  [
+   1,
+   "I sure was! I was the captain!",
+   "当然是！我还是队长呢！"
+  ]
+ ],
+ "pts": [
+  [
+   "by any chance",
+   "碰巧；是否"
+  ],
+  [
+   "worth it",
+   "值得"
+  ],
+  [
+   "well-rounded education",
+   "全面的教育"
+  ]
+ ],
+ "source": {
+  "no": 159,
+  "file": "syz56.doc",
+  "author": "（未注明）",
+  "keywords": [
+   "oral English",
+   "dialogue",
+   "argument",
+   "education",
+   "public school",
+   "private school"
+  ]
+ },
+ "zh_status": "approved",
+ "keys": [
+  [
+   "by any chance",
+   "碰巧；是否"
+  ],
+  [
+   "worth it",
+   "值得"
+  ],
+  [
+   "well-rounded education",
+   "全面的教育"
+  ],
+  [
+   "I'm not totally convinced",
+   "我还不完全信服"
+  ],
+  [
+   "I suppose that's true",
+   "我想这倒是真的"
+  ],
+  [
+   "wider choice of",
+   "更多的选择"
+  ]
+ ],
+ "src528": [],
+ "qa_flags": [
+  "woven-528"
+ ]
+}

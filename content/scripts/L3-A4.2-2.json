@@ -1,0 +1,139 @@
+{
+ "id": "L3-A4.2-2",
+ "level": 3,
+ "topic": "A04",
+ "subtopic": "A4.2",
+ "format": "discuss",
+ "title": "Why the App Sometimes Lags",
+ "zh": "应用为何偶尔卡顿",
+ "names": [
+  "Mei-Ling",
+  "Director Burns",
+  "Sunil"
+ ],
+ "about": "Mei-Ling, an architect, explains to a director and a finance manager why the checkout app slows down during sales, and what the options cost.",
+ "tip": "Notice the restaurant analogy and how she turns a technical choice into three options with prices. Try explaining something you know well in only three sentences.",
+ "lines": [
+  [
+   0,
+   "I'll try to keep this simple. Think of our app as a restaurant. On a normal evening, ten tables, three cooks, no problem. During a big sale, a hundred tables show up at once.",
+   "我尽量讲得简单。把我们的应用想成一家餐厅。平常的晚上，十张桌子，三个厨师，没问题。大促期间，一百张桌子同时涌来。"
+  ],
+  [
+   1,
+   "And the app freezes because the cooks can't keep up.",
+   "所以应用卡住是因为厨师忙不过来。"
+  ],
+  [
+   0,
+   "Exactly. We have three options, and none is free. Option one: hire more cooks permanently. Customers never wait, but we pay all year for a rush that happens five days a year.",
+   "没错。我们有三个选项，没有一个是免费的。选项一：永久雇更多厨师。客户永远不用等，但我们为一年只有五天的高峰全年付费。"
+  ],
+  [
+   2,
+   "How much would that cost?",
+   "那要多少钱？"
+  ],
+  [
+   0,
+   "About forty thousand dollars a month. Option two: hire temporary cooks only during sales. That's what we call auto-scaling. It costs about eight thousand a month on average, but there's a delay of a minute or two while the extra staff arrive.",
+   "每月大约四万美元。选项二：只在促销时雇临时厨师，这叫自动扩容。平均每月约八千美元，但在额外人手到位前有一两分钟的延迟。"
+  ],
+  [
+   1,
+   "And during that minute, customers lose patience.",
+   "那一分钟里，客户会失去耐心。"
+  ],
+  [
+   0,
+   "Some will. Option three is a waiting room: when the restaurant is full, we politely ask people to queue up. It's the cheapest, about two thousand a month, but some customers dislike waiting and may leave.",
+   "有些会。选项三是等候室：餐厅满了，我们礼貌地让人排队。最便宜，每月约两千美元，但有些客户不喜欢等待，可能会离开。"
+  ],
+  [
+   2,
+   "So really it's a choice between spending money and losing patience. You get what you pay for.",
+   "所以其实是在花钱和失去耐心之间做选择。一分钱一分货。"
+  ],
+  [
+   0,
+   "That's a good way to put it, Sunil. There's also a hybrid: auto-scaling plus a short waiting room. It covers most of the risk at around ten thousand a month.",
+   "这个说法很好，Sunil。还有个混合方案：自动扩容加一个短暂的等候室。覆盖大部分风险，每月约一万美元。"
+  ],
+  [
+   1,
+   "What do our competitors do?",
+   "我们的竞争对手怎么做？"
+  ],
+  [
+   0,
+   "Most large retailers use the hybrid. Smaller ones use the waiting room. I'd recommend the hybrid, because one failed sale day would cost us more than a year of the extra spend.",
+   "大多数大型零售商用混合方案，小的用等候室。我建议混合方案，因为一次大促日故障的损失会超过一年的额外支出。"
+  ],
+  [
+   2,
+   "I can budget ten thousand. Can you put that in a one-page summary with the sale-day loss estimate?",
+   "我可以预算一万。你能写一页摘要，附上大促日的损失估算吗？"
+  ],
+  [
+   1,
+   "And before you go, in your own words, can you tell me what 'auto-scaling' means? I want to be sure I can repeat it upstairs.",
+   "你走之前，请用你自己的话告诉我『自动扩容』是什么意思。我想确保我能向上级转述。"
+  ],
+  [
+   0,
+   "It means temporary cooks who show up automatically when the restaurant gets busy, and leave when it's quiet.",
+   "就是餐厅忙起来时自动到场、安静时离开的临时厨师。"
+  ]
+ ],
+ "pts": [
+  [
+   "can't keep up",
+   "跟不上，应付不过来",
+   ""
+  ],
+  [
+   "You get what you pay for.",
+   "一分钱一分货",
+   ""
+  ],
+  [
+   "lose patience",
+   "失去耐心",
+   ""
+  ]
+ ],
+ "source": {
+  "no": null,
+  "file": "Claude AI original",
+  "author": "Claude AI",
+  "keywords": [
+   "scaling",
+   "trade-off",
+   "analogy",
+   "cost"
+  ]
+ },
+ "zh_status": "approved",
+ "keys": [
+  [
+   "can't keep up",
+   "跟不上，应付不过来",
+   ""
+  ],
+  [
+   "lose patience",
+   "失去耐心",
+   ""
+  ],
+  [
+   "queue up",
+   "排队",
+   ""
+  ],
+  [
+   "You get what you pay for.",
+   "一分钱一分货",
+   ""
+  ]
+ ]
+}

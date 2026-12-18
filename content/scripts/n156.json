@@ -1,0 +1,104 @@
+{
+ "id": "n156",
+ "level": 3,
+ "topic": "A12",
+ "subtopic": "A12.1",
+ "format": "speech",
+ "title": "Quality Education",
+ "zh": "素质教育",
+ "names": [
+  "Speaker"
+ ],
+ "about": "A speaker argues that education should go beyond exam scores and develop critical thinking, creativity and well-being, and suggests practical steps schools, families and communities can take.",
+ "tip": "Read aloud once, then have learners repeat it sentence by sentence. Discuss the occasion and the audience.",
+ "voice": "f",
+ "lines": [
+  [
+   0,
+   "Good morning, everyone. Today I'd like to share some thoughts on what quality education really means. Most of us would agree that schools have come a long way. More students than ever have access to good teachers, digital classrooms and online resources. Even so, many parents and teachers still worry that education focuses too much on exams. Students spend long hours memorizing facts and practicing test questions, and they have little time left to explore their own interests.",
+   "大家早上好。今天我想谈谈我对素质教育真正含义的一些想法。我们大多数人都会同意，学校已经有了长足的进步。比以往任何时候都有更多的学生能接触到优秀的老师、数字化课堂和在线资源。即便如此，许多家长和老师仍然担心教育过于侧重考试。学生花大量时间背诵知识点、刷题，几乎没有时间去探索自己的兴趣。"
+  ],
+  [
+   0,
+   "This matters more than ever. Today, a phone can answer almost any factual question in a second. What a phone cannot do is think critically, ask good questions or work well with other people. Nelson Mandela once said, \"Education is the most powerful weapon which you can use to change the world.\" But a weapon is only useful if you learn how to use it wisely.",
+   "这一点比以往任何时候都更重要。如今，一部手机几乎能在一秒钟内回答任何事实性问题。但手机做不到的，是批判性思考、提出好问题，以及与他人良好合作。纳尔逊·曼德拉曾说：“教育是你可以用来改变世界的最强大的武器。”但一件武器只有在你学会明智使用时才有用。"
+  ],
+  [
+   0,
+   "The ancient writer Plutarch put it another way: the mind is not a vessel to be filled, but a fire to be kindled. Good teachers light that fire. So what can we do? First, we need to stop treating students as if one size fits all. Some children love art, some love coding and some love sport. Each of them deserves a chance to shine.",
+   "古代作家普鲁塔克换了一种说法：头脑不是一只等待装满的容器，而是一团等待点燃的火。好老师会点燃这团火。那么我们能做些什么呢？首先，我们不能再把学生当成一个模子里刻出来的。有的孩子热爱艺术，有的热爱编程，有的热爱运动。每个孩子都值得有机会发光。"
+  ],
+  [
+   0,
+   "Second, we should teach skills, not just facts. As the proverb says, give a man a fish and you feed him for a day; teach a man to fish and you feed him for a lifetime. Third, we must look after students' well-being. A child who is anxious and exhausted cannot learn well, no matter how good the school is.",
+   "第二，我们应该教授技能，而不仅仅是知识。正如谚语所说，授人以鱼，只够一日之食；授人以渔，则可享用一生。第三，我们必须关心学生的身心健康。一个焦虑又疲惫的孩子，不管学校多好，也无法学好。"
+  ],
+  [
+   0,
+   "Fourth, we have to create a level playing field. Children in small towns and rural areas should have the same chances as children in big cities, and technology can help with that. Finally, change will not come from schools alone. It takes a village to raise a child, so parents, communities and employers all have a role to play.",
+   "第四，我们必须营造公平的竞争环境。小城镇和农村的孩子应该与大城市的孩子拥有同样的机会，而技术可以在这方面提供帮助。最后，改变不会仅靠学校就实现。养育一个孩子需要整个村落的力量，所以家长、社区和雇主都应当出一份力。"
+  ],
+  [
+   0,
+   "None of this means giving up on hard work. Practice makes perfect, and a strong foundation matters. But hard work should lead to understanding, not just to a good score. If we get this right, our students will leave school not only with knowledge, but with curiosity and confidence.",
+   "这一切并不意味着放弃努力。熟能生巧，扎实的基础也很重要。但努力应当带来理解，而不仅仅是一个好分数。如果我们做对了这一点，学生离开学校时，带走的将不只是知识，还有好奇心和自信。"
+  ],
+  [
+   0,
+   "Thank you for listening.",
+   "谢谢大家的聆听。"
+  ]
+ ],
+ "keys": [
+  [
+   "a fire to be kindled",
+   "一团等待点燃的火",
+   "Plutarch (paraphrased)"
+  ],
+  [
+   "one size fits all",
+   "一刀切；千篇一律",
+   ""
+  ],
+  [
+   "give a man a fish and you feed him for a day",
+   "授人以鱼，只够一日之食",
+   "Proverb"
+  ],
+  [
+   "It takes a village to raise a child",
+   "养育一个孩子需要整个村落的力量",
+   "African proverb"
+  ]
+ ],
+ "source": {
+  "no": null,
+  "file": "Claude AI original",
+  "author": "Claude AI",
+  "keywords": [
+   "giving opinions",
+   "speech",
+   "education",
+   "school"
+  ]
+ },
+ "zh_status": "approved",
+ "pts": [
+  [
+   "give a man a fish and you feed him for a day",
+   "授人以鱼，只够一日之食",
+   "Proverb"
+  ],
+  [
+   "It takes a village to raise a child",
+   "养育一个孩子需要整个村落的力量",
+   "African proverb"
+  ],
+  [
+   "a fire to be kindled",
+   "一团等待点燃的火",
+   "Plutarch (paraphrased)"
+  ]
+ ],
+ "para": true
+}

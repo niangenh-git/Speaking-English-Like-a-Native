@@ -1,0 +1,232 @@
+{
+ "id": "n063",
+ "level": 1,
+ "topic": "T04",
+ "subtopic": "4.2",
+ "format": "conv",
+ "title": "Ordering Dishes",
+ "zh": "点菜",
+ "names": [
+  "Waiter",
+  "Mr. Blackmore",
+  "Mrs. Blackmore"
+ ],
+ "about": "Mr. and Mrs. Blackmore is ordering food in a restaurant.",
+ "tip": "Play once with English hidden. Then role-play in pairs and swap roles.",
+ "lines": [
+  [
+   0,
+   "Good afternoon.",
+   "下午好。"
+  ],
+  [
+   1,
+   "Good afternoon. We have a reservation for two under the name of Blackmore.",
+   "下午好。我们订了两个人的位子，姓布莱克莫尔。"
+  ],
+  [
+   0,
+   "Yes, sir. Would you like to come this way?",
+   "好的，先生。请这边走。"
+  ],
+  [
+   1,
+   "Thank you.",
+   "谢谢。"
+  ],
+  [
+   0,
+   "Can I take your coat, madam?",
+   "夫人，我帮您拿外套好吗？"
+  ],
+  [
+   2,
+   "Thank you.",
+   "谢谢。"
+  ],
+  [
+   0,
+   "Will this table do for you?",
+   "这张桌子可以吗？"
+  ],
+  [
+   1,
+   "That will be fine, thanks.",
+   "很好，谢谢。"
+  ],
+  [
+   0,
+   "Would you like a drink before your meal?",
+   "用餐前您想喝点什么吗？"
+  ],
+  [
+   2,
+   "Yes. A dry sherry, please.",
+   "好的。请来一杯干雪利酒。"
+  ],
+  [
+   1,
+   "Half of bitter for me.",
+   "我要半品脱苦啤酒。"
+  ],
+  [
+   0,
+   "Are you ready to order?",
+   "您准备好点菜了吗？"
+  ],
+  [
+   1,
+   "Yes, I think so. Order what you like, dear. It's my treat.",
+   "是的，我想好了。你想吃什么就点，亲爱的，这次我请客。"
+  ],
+  [
+   0,
+   "What would you like for starters, madam?",
+   "夫人，开胃菜您想吃什么？"
+  ],
+  [
+   2,
+   "Um, I can't decide. What's the house favorite?",
+   "嗯，我拿不定主意。招牌菜是什么？"
+  ],
+  [
+   0,
+   "Well, the prawns are always popular. The pâté is very good ...",
+   "嗯，虾一直很受欢迎。肉酱也非常好……"
+  ],
+  [
+   2,
+   "The prawns then please, for me.",
+   "那么请给我来大虾。"
+  ],
+  [
+   0,
+   "And for you, sir?",
+   "先生您呢？"
+  ],
+  [
+   1,
+   "Mm, I think I’ll try the soup.",
+   "嗯，我想试试汤。"
+  ],
+  [
+   0,
+   "Very good, sir. And to follow?",
+   "很好，先生。接着呢？"
+  ],
+  [
+   2,
+   "Rack of lamb, I think.",
+   "我想要羊排。"
+  ],
+  [
+   0,
+   "And for you, Sir?",
+   "先生您呢？"
+  ],
+  [
+   1,
+   "I'm famished. I'll have the steak.",
+   "我饿坏了。我要牛排。"
+  ],
+  [
+   0,
+   "How would you like your steak done, sir?",
+   "先生，您的牛排要几分熟？"
+  ],
+  [
+   1,
+   "Medium rare, please.",
+   "请做三分熟。"
+  ],
+  [
+   0,
+   "Thank you. Would you like to see the wine list?",
+   "谢谢。您想看看酒单吗？"
+  ],
+  [
+   1,
+   "Do you have house wine?",
+   "你们有餐厅自酿酒吗？"
+  ],
+  [
+   0,
+   "Yes, sir. Red or white?",
+   "有的，先生。红的还是白的？"
+  ],
+  [
+   1,
+   "Do you have half bottles or half carafes?",
+   "你们有半瓶装或者半壶装的吗？"
+  ],
+  [
+   0,
+   "Yes, sir.",
+   "有的，先生。"
+  ],
+  [
+   1,
+   "One of each, please.",
+   "请各来一份。"
+  ]
+ ],
+ "pts": [
+  [
+   "for starters",
+   "作为开胃菜"
+  ],
+  [
+   "And to follow?",
+   "接下来（主菜）要什么？"
+  ],
+  [
+   "medium rare",
+   "五分熟"
+  ]
+ ],
+ "source": {
+  "no": 63,
+  "file": "syz29.doc",
+  "author": "（未注明）",
+  "keywords": [
+   "oral English",
+   "dialogue",
+   "meals",
+   "order",
+   "restaurant"
+  ]
+ },
+ "zh_status": "approved",
+ "keys": [
+  [
+   "a reservation for two under the name of",
+   "以……的名字订了两人位"
+  ],
+  [
+   "Will this table do for you?",
+   "这张桌子可以吗？"
+  ],
+  [
+   "for starters",
+   "作为开胃菜"
+  ],
+  [
+   "And to follow?",
+   "接下来（主菜）要什么？"
+  ],
+  [
+   "How would you like your steak done?",
+   "牛排要几成熟？"
+  ],
+  [
+   "medium rare",
+   "五分熟"
+  ]
+ ],
+ "src528": [
+  10
+ ],
+ "qa_flags": [
+  "woven-528"
+ ]
+}

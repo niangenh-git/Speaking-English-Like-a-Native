@@ -1,0 +1,159 @@
+{
+ "id": "n165",
+ "level": 1,
+ "topic": "T10",
+ "subtopic": "10.1",
+ "format": "conv",
+ "title": "A call to a doctor’s office",
+ "zh": "给医生办公室打电话",
+ "names": [
+  "Receptionist",
+  "Jerry",
+  "Nurse"
+ ],
+ "about": "Jerry Katz calls Dr. Cabrini's office because his wife is sick. The nurse asks about her symptoms and tells him what to do: lots of hot drinks, cough medicine, and something to bring the fever down.",
+ "tip": "Play once with English hidden. Then role-play in pairs and swap roles.",
+ "lines": [
+  [
+   0,
+   "Dr. Cabrini's office, how can I help you?",
+   "卡布里尼医生诊所，请问有什么可以帮您？"
+  ],
+  [
+   1,
+   "Hi, this is Jerry Katz. My wife, Beth, is a patient of Dr. Cabrini's.",
+   "你好，我是杰瑞·卡茨。我妻子贝丝是卡布里尼医生的病人。"
+  ],
+  [
+   0,
+   "Okay.",
+   "好的。"
+  ],
+  [
+   1,
+   "Um, I hope you don't mind my calling, but she's under the weather, and I was hoping to talk to the doctor, if that's possible.",
+   "呃，希望您不介意我打电话来，她身体不太舒服，我想跟医生谈谈，不知道方不方便。"
+  ],
+  [
+   0,
+   "The doctor's with a patient right now, but let me grab the nurse for you. One moment.",
+   "医生现在正在看诊，我去叫护士来接，请稍等。"
+  ],
+  [
+   2,
+   "Hi, Mr. Katz, this is the nurse. I hear your wife isn't feeling well.",
+   "您好，卡茨先生，我是护士。听说您太太不舒服。"
+  ],
+  [
+   1,
+   "Yeah, she has a bad sore throat and a terrible cough. I took her temperature a little while ago, and it was just over 102.",
+   "是的，她嗓子很疼，咳嗽得厉害。我刚才给她量了体温，102度出头。"
+  ],
+  [
+   2,
+   "How long has she had the cough?",
+   "她咳嗽多久了？"
+  ],
+  [
+   1,
+   "Since yesterday morning.",
+   "从昨天早上开始。"
+  ],
+  [
+   2,
+   "It's probably just a virus going around. Have her drink lots of hot liquids, and give her some cough medicine every four hours.",
+   "很可能只是最近流行的病毒。让她多喝热饮，每四小时吃一次止咳药。"
+  ],
+  [
+   1,
+   "And what about the fever?",
+   "那发烧怎么办？"
+  ],
+  [
+   2,
+   "Some Tylenol or ibuprofen should bring it down. Just follow the directions on the bottle.",
+   "吃点泰诺或布洛芬应该能退烧，照瓶子上的说明吃就行。"
+  ],
+  [
+   1,
+   "Uh-huh. Okay, got it.",
+   "嗯哼。好的，明白了。"
+  ],
+  [
+   2,
+   "She'll probably be okay, but if the cough isn't getting better in a day or two, or the fever sticks around, call us back and we'll get her in to see the doctor.",
+   "她多半没事，不过如果一两天内咳嗽没好转，或者还在发烧，再打电话给我们，我们会安排她来看医生。"
+  ],
+  [
+   1,
+   "Great. Thanks so much. I hope it turns out all right.",
+   "好的，非常感谢。希望一切顺利。"
+  ]
+ ],
+ "pts": [
+  [
+   "a virus going around",
+   "正在流行的病毒"
+  ],
+  [
+   "bring it down",
+   "把烧退下去"
+  ],
+  [
+   "get her in to see the doctor",
+   "安排她看医生"
+  ]
+ ],
+ "source": {
+  "no": 165,
+  "file": "oral-pls-10.doc",
+  "author": "何福胜",
+  "keywords": [
+   "speaking",
+   "conversation",
+   "health",
+   "illness",
+   "doctor",
+   "patient",
+   "nurse",
+   "hospital",
+   "cough",
+   "fever",
+   "medicine"
+  ]
+ },
+ "zh_status": "approved",
+ "keys": [
+  [
+   "I hope it turns out all right",
+   "希望结果一切顺利"
+  ],
+  [
+   "took her temperature",
+   "量了她的体温"
+  ],
+  [
+   "a virus going around",
+   "正在流行的病毒"
+  ],
+  [
+   "bring it down",
+   "把烧退下去"
+  ],
+  [
+   "get her in to see the doctor",
+   "安排她看医生"
+  ],
+  [
+   "follow the directions",
+   "按说明做"
+  ]
+ ],
+ "qa_flags": [
+  "dated-modernized",
+  "woven-528"
+ ],
+ "src528": [
+  148
+ ]
+}

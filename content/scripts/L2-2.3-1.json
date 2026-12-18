@@ -1,0 +1,142 @@
+{
+ "id": "L2-2.3-1",
+ "level": 2,
+ "topic": "T02",
+ "subtopic": "2.3",
+ "format": "conv",
+ "title": "Which Laptop Should I Buy?",
+ "zh": "该买哪台电脑",
+ "names": [
+  "Keisha",
+  "Andy"
+ ],
+ "about": "A college student asks her older cousin for advice on which laptop to buy before the new semester starts.",
+ "tip": "Giving advice politely means softening it. Use If I were you, I'd... and Have you thought about...? instead of You must or You should.",
+ "lines": [
+  [
+   0,
+   "Andy, you know computers. I'm stuck between two laptops. One is eight hundred dollars, the other is twelve hundred. Which one would you go for?",
+   "安迪，你懂电脑。我在两台笔记本之间拿不定主意。一台八百美元，一台一千二百美元。你会选哪个？"
+  ],
+  [
+   1,
+   "Good question. What are you mainly going to use it for?",
+   "问得好。你主要拿它做什么？"
+  ],
+  [
+   0,
+   "Writing papers, streaming shows, and some light photo editing for my design class.",
+   "写论文、看视频，还有设计课上做一点简单的修图。"
+  ],
+  [
+   1,
+   "In that case, I'd say the cheaper one is plenty. The expensive one is overkill for what you're doing.",
+   "那样的话，我觉得便宜的那台绰绰有余。贵的那台对你的用途来说太过了。"
+  ],
+  [
+   0,
+   "But the pricey one has a better screen, and photos look so much sharper on it.",
+   "可是贵的那台屏幕更好，照片看起来清晰得多。"
+  ],
+  [
+   1,
+   "True, but have you thought about buying a good external monitor instead? That way you get a bigger screen at your desk and save money.",
+   "确实，不过你有没有想过买个好的外接显示器？这样在书桌上屏幕更大，还能省钱。"
+  ],
+  [
+   0,
+   "Hmm, I hadn't thought of that. I guess I mostly work in my dorm anyway.",
+   "嗯，我没想到这点。我想我主要都在宿舍里用。"
+  ],
+  [
+   1,
+   "Exactly. And if I were in your shoes, I would spend the savings on extra memory. That makes a bigger difference than a fancy screen.",
+   "没错。如果我是你，我会把省下的钱花在加内存上。这比花哨的屏幕作用更大。"
+  ],
+  [
+   0,
+   "Um, what about battery life? I'm always running around between classes.",
+   "呃，电池续航呢？我整天在不同的教室之间跑。"
+  ],
+  [
+   1,
+   "Ah, good point. Look for at least ten hours. Honestly, I wouldn't worry about the brand. It doesn't make any difference. Just read the reviews from people who've had it for a year.",
+   "啊，问得好。至少要选十小时的。说实话，我不会操心品牌。品牌没什么区别。看看用了一年的人写的评价就行。"
+  ],
+  [
+   0,
+   "You're right. Okay, I'm leaning toward the cheaper one now. The other one? It's out of my budget anyway.",
+   "你说得对。好吧，我现在倾向便宜的那台。另一台呢？反正超出我的预算。"
+  ],
+  [
+   1,
+   "Smart choice. Just don't wait until the last minute. Back-to-school sales don't last long. Opportunity knocks but once!",
+   "明智的选择。别拖到最后一刻。开学季促销持续不了多久。机不可失，时不再来！"
+  ],
+  [
+   0,
+   "Thanks, Andy. I owe you lunch!",
+   "谢谢，安迪。我请你吃午饭！"
+  ]
+ ],
+ "pts": [
+  [
+   "if I were in your shoes",
+   "如果我是你"
+  ],
+  [
+   "It doesn't make any difference.",
+   "没有区别；无所谓。"
+  ],
+  [
+   "stuck between",
+   "在……之间犹豫不决"
+  ]
+ ],
+ "source": {
+  "no": null,
+  "file": "Claude AI original",
+  "author": "Claude AI",
+  "keywords": [
+   "advice",
+   "opinions",
+   "laptop",
+   "shopping"
+  ]
+ },
+ "zh_status": "approved",
+ "keys": [
+  [
+   "stuck between",
+   "在……之间犹豫不决"
+  ],
+  [
+   "if I were in your shoes",
+   "如果我是你"
+  ],
+  [
+   "It doesn't make any difference.",
+   "没有区别；无所谓。"
+  ],
+  [
+   "I'm leaning toward",
+   "我倾向于"
+  ],
+  [
+   "I owe you lunch!",
+   "我欠你一顿午饭！"
+  ],
+  [
+   "Smart choice.",
+   "明智的选择。"
+  ]
+ ],
+ "src528": [
+  74,
+  46,
+  333
+ ],
+ "qa_flags": [
+  "woven-528"
+ ]
+}

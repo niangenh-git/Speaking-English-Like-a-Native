@@ -1,0 +1,159 @@
+{
+ "id": "L3-A15.3-2",
+ "level": 3,
+ "topic": "A15",
+ "subtopic": "A15.3",
+ "format": "discuss",
+ "title": "Predicting Missed Appointments",
+ "zh": "预测爽约的闪电演讲",
+ "names": [
+  "Samir Haddad",
+  "Moderator",
+  "Audience Member"
+ ],
+ "about": "At a data science meetup, Samir Haddad gives a three-minute lightning talk on predicting missed clinic appointments, then takes rapid-fire questions from the moderator and the audience.",
+ "tip": "In a lightning talk, every slide needs one message. Practice moving through visuals with 'Next slide, same story' and ending with a clear request or ask.",
+ "lines": [
+  [
+   1,
+   "Our next lightning talk is Samir Haddad. Three minutes, Samir.",
+   "下一个闪电演讲是 Samir Haddad。三分钟，Samir。"
+  ],
+  [
+   0,
+   "Thanks. One in five clinic appointments is missed, and each empty slot costs money and delays someone else's care. My project predicts which appointments are at risk, so staff can call those patients first.",
+   "谢谢。每五个门诊预约就有一个被错过，每个空档都要花钱，还会耽误别人的就诊。我的项目预测哪些预约有风险，让工作人员可以优先给这些患者打电话。"
+  ],
+  [
+   0,
+   "On this first slide, the bar chart shows no-show rates by lead time. Look at the tallest bar on the right: appointments booked more than thirty days ahead are missed twice as often. That single feature can carry a lot of the signal.",
+   "在第一张幻灯片上，柱状图显示了按提前预约时间划分的爽约率。请看右边最高的柱子：提前三十天以上预约的就诊，爽约率是其他的两倍。仅这一个特征就能承载很多信号。"
+  ],
+  [
+   0,
+   "Next slide, same story. The curve here compares my model with a simple rule of calling everyone. At the same call budget of fifty calls a day, my model catches about forty percent more future no-shows.",
+   "下一张幻灯片，同样的故事。这里的曲线比较了我的模型和给所有人打电话的简单规则。在每天五十个电话的同样预算下，我的模型多抓住了大约百分之四十的未来爽约者。"
+  ],
+  [
+   0,
+   "Here's the part I care most about. I audited the model for fairness. It was slightly less accurate for patients without a recorded phone number, so I added a mailed-reminder pathway rather than letting the model quietly ignore them.",
+   "这是我最在意的部分。我审查了模型的公平性。对于没有登记电话号码的患者，它的准确度稍低，所以我增加了邮寄提醒的路径，而不是让模型悄悄忽略他们。"
+  ],
+  [
+   0,
+   "So the ask: if you run a clinic or work with scheduling data, I'd love to test this on a second site. Find me after the session, or scan the code on my last slide.",
+   "所以我的请求是：如果你经营诊所，或者处理排程数据，我很想在第二个地点测试这个模型。会后找我，或者扫描最后一张幻灯片上的二维码。"
+  ],
+  [
+   1,
+   "Great. We have time for a few rapid-fire questions.",
+   "很好。我们还有时间回答几个连珠炮式的提问。"
+  ],
+  [
+   2,
+   "Does the model use any health information?",
+   "模型用到任何健康信息吗？"
+  ],
+  [
+   0,
+   "No. Only scheduling data: lead time, day of week, past attendance. That was a deliberate choice for privacy.",
+   "没有。只用排程数据：预约提前量、星期几、过去的出勤记录。这是出于隐私的刻意选择。"
+  ],
+  [
+   2,
+   "What happens when the patient is called? Does it work?",
+   "给患者打了电话会怎样？有效吗？"
+  ],
+  [
+   0,
+   "Fair question. I've only evaluated the prediction, not the calls. That's the next experiment, and it's why I need a pilot site.",
+   "公平的问题。我只评估了预测，还没评估打电话的效果。那是下一个实验，也是我需要试点单位的原因。"
+  ],
+  [
+   1,
+   "One more from me. How would a clinic know whether to trust the predictions?",
+   "我再问一个。诊所怎么知道该不该相信这些预测？"
+  ],
+  [
+   0,
+   "By checking them against its own history first. The model is simple enough to explain in a sentence: long lead time, past misses, and certain weekdays raise the risk. Staff can see the reason for every flag, and that transparency matters for trust.",
+   "先用自己的历史数据核对。这个模型简单到一句话就能解释：预约提前期长、过去爽约过、某些星期几，都会提高风险。工作人员能看到每个标记的原因，这种透明度对建立信任很重要。"
+  ],
+  [
+   2,
+   "Could this be used for other things, like missed deliveries?",
+   "这能用于别的事情吗，比如错过的快递？"
+  ],
+  [
+   0,
+   "Quite possibly. Any system with appointments and limited slots faces the same problem. The caution is the same, too: predict, then offer help, and never penalize the person who is flagged.",
+   "很有可能。任何有预约和有限名额的系统都面临同样的问题。注意事项也一样：预测之后提供帮助，绝不惩罚被标记的人。"
+  ],
+  [
+   1,
+   "Thank you, Samir. A round of applause, please.",
+   "谢谢你，Samir。请大家鼓掌。"
+  ]
+ ],
+ "pts": [
+  [
+   "no-show",
+   "爽约者;失约",
+   ""
+  ],
+  [
+   "carry a lot of the signal",
+   "承载了大量有效信息;预测力强",
+   ""
+  ],
+  [
+   "lightning talk",
+   "闪电演讲(三五分钟的短讲)",
+   ""
+  ]
+ ],
+ "source": {
+  "no": null,
+  "file": "Claude AI original",
+  "author": "Claude AI",
+  "keywords": [
+   "lightning talk",
+   "data",
+   "fairness",
+   "ask"
+  ]
+ },
+ "zh_status": "approved",
+ "keys": [
+  [
+   "lightning talk",
+   "闪电演讲(三五分钟的短讲)",
+   ""
+  ],
+  [
+   "no-show",
+   "爽约者;失约",
+   ""
+  ],
+  [
+   "carry a lot of the signal",
+   "承载了大量有效信息;预测力强",
+   ""
+  ],
+  [
+   "a deliberate choice",
+   "有意为之的选择",
+   ""
+  ],
+  [
+   "pilot site",
+   "试点地点",
+   ""
+  ],
+  [
+   "rapid-fire questions",
+   "连珠炮式的提问",
+   ""
+  ]
+ ]
+}

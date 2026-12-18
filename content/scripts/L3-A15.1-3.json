@@ -1,0 +1,154 @@
+{
+ "id": "L3-A15.1-3",
+ "level": 3,
+ "topic": "A15",
+ "subtopic": "A15.1",
+ "format": "discuss",
+ "title": "Fairness in Resume Screening",
+ "zh": "简历筛选中的公平性",
+ "names": [
+  "Lena Fischer",
+  "Dr. Abubakar",
+  "Prof. Chen"
+ ],
+ "about": "Lena Fischer defends her computer science thesis on bias in automated resume-screening tools. A professor and a visiting scholar press her on her dataset and on what her results really mean.",
+ "tip": "Practice 'To be clear, I'm not claiming...' It helps you set the boundary of your argument before someone else tries to push past it.",
+ "lines": [
+  [
+   0,
+   "Thank you for being here. Companies increasingly use software to rank job applicants, yet few independent studies test whether those tools treat similar candidates equally. That is the gap my thesis addresses.",
+   "感谢各位到场。越来越多的公司使用软件给求职者排名，然而很少有独立研究检验这些工具是否对相似的候选人一视同仁。这就是我的论文要填补的空白。"
+  ],
+  [
+   1,
+   "Thank you, Lena. Let's begin with your method. How did you construct your test resumes?",
+   "谢谢你，Lena。我们从方法开始。你是如何构造测试简历的？"
+  ],
+  [
+   0,
+   "I created four hundred paired resumes, identical in skills and experience, differing only in the name at the top. This isolates the effect of the name, which is the only variable I manipulated.",
+   "我构造了四百对简历，技能和经历完全相同，只有顶部的姓名不同。这就把姓名的影响单独分离出来，而姓名是我唯一操纵的变量。"
+  ],
+  [
+   2,
+   "But are names a valid proxy for gender or ethnicity? People can't be reduced to a name.",
+   "但姓名能有效代表性别或族裔吗？人不能被简化为一个名字。"
+  ],
+  [
+   0,
+   "That's an important objection. To be clear, I'm not claiming names capture identity. I'm claiming that the software responds to names as a signal, and that's what I tested. Whether the signal corresponds to anything real in the applicant is a separate question.",
+   "这是一个重要的反对意见。需要说明的是，我并不是主张姓名能代表身份。我主张的是软件会把姓名当作一种信号来反应，而我测试的就是这一点。这个信号是否对应申请人身上任何真实的东西，则是另一个问题。"
+  ],
+  [
+   1,
+   "Your results show a six percent ranking gap. How robust is that figure?",
+   "你的结果显示排名有百分之六的差距。这个数字有多稳健？"
+  ],
+  [
+   0,
+   "I ran the experiment on three commercial tools and bootstrapped the confidence intervals. The gap held in two of the three. The third showed no significant difference, and I report that openly rather than bury it.",
+   "我在三款商业工具上做了实验，并对置信区间做了自助法估计。三款中有两款差距依然存在。第三款没有显著差异，我如实报告了这一点，而不是把它掩盖起来。"
+  ],
+  [
+   2,
+   "Could the vendors have updated their software during your study?",
+   "在你研究期间，厂商会不会更新了软件？"
+  ],
+  [
+   0,
+   "Yes, and I can't fully exclude that. I mitigated it by running all tests within a single two-week window, but I acknowledge it as a threat to validity.",
+   "会的，我也不能完全排除。我把所有测试都集中在两周之内进行，以此降低影响，但我承认这是对效度的一个威胁。"
+  ],
+  [
+   1,
+   "Let me offer an alternative reading. Perhaps the tools penalize unfamiliar formatting, which correlates with names from certain regions. Is the bias in the name or in the format?",
+   "我提出另一种解读。也许工具惩罚的是不熟悉的格式，而格式与某些地区的姓名相关。偏差究竟在姓名上，还是在格式上？"
+  ],
+  [
+   0,
+   "I controlled for format by using one template for every resume, so format can't explain the gap in this design. But your point suggests a follow-up using real resumes, where format varies naturally.",
+   "我用同一个模板制作所有简历来控制格式，所以在这个设计中格式无法解释差距。但您的观点提示了一个后续研究：使用真实简历，让格式自然变化。"
+  ],
+  [
+   2,
+   "And your recommendation to regulators? Isn't that rather bold for a thesis?",
+   "那你对监管者提出的建议呢？对一篇论文来说，这是不是太大胆了？"
+  ],
+  [
+   0,
+   "I'd phrase it modestly: these findings justify routine, independent audits, since justice must not only be done, but must be seen to be done. They do not, by themselves, prove intent or establish a legal violation.",
+   "我会措辞谨慎一些：这些发现足以支持常规的独立审计，因为正义不仅要实现，还要以人们看得见的方式实现。它们本身并不能证明存在故意，也不能认定违法。"
+  ],
+  [
+   2,
+   "Last question. If a company asked you whether to stop using these tools, what would you say?",
+   "最后一个问题。如果一家公司问你该不该停用这些工具，你会怎么说？"
+  ],
+  [
+   0,
+   "I'd say that depends on what they're replacing. Human screeners are biased too. My thesis argues for measuring the bias, whoever is doing the screening, rather than assuming software is neutral or human judgment is.",
+   "我会说这取决于它们替代的是什么。人工筛选者同样有偏见。我的论文主张的是，无论由谁来筛选，都要测量偏差，而不是想当然地认为软件中立或人的判断中立。"
+  ],
+  [
+   1,
+   "That is a measured conclusion. Thank you, Lena.",
+   "这是一个审慎的结论。谢谢你，Lena。"
+  ]
+ ],
+ "pts": [
+  [
+   "bury",
+   "(把不利结果)掩盖起来",
+   ""
+  ],
+  [
+   "a threat to validity",
+   "对研究效度的威胁",
+   ""
+  ],
+  [
+   "a valid proxy",
+   "有效的替代指标",
+   ""
+  ]
+ ],
+ "source": {
+  "no": null,
+  "file": "Claude AI original",
+  "author": "Claude AI",
+  "keywords": [
+   "thesis",
+   "bias",
+   "validity",
+   "audit"
+  ]
+ },
+ "zh_status": "approved",
+ "keys": [
+  [
+   "a valid proxy",
+   "有效的替代指标",
+   ""
+  ],
+  [
+   "bury",
+   "(把不利结果)掩盖起来",
+   ""
+  ],
+  [
+   "a threat to validity",
+   "对研究效度的威胁",
+   ""
+  ],
+  [
+   "a measured conclusion",
+   "审慎、有分寸的结论",
+   ""
+  ],
+  [
+   "Justice must not only be done, but must be seen to be done.",
+   "正义不仅要实现,还要以人们看得见的方式实现。",
+   "Lord Hewart"
+  ]
+ ]
+}

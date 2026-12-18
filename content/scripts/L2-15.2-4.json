@@ -1,0 +1,148 @@
+{
+ "id": "L2-15.2-4",
+ "level": 2,
+ "topic": "T15",
+ "subtopic": "15.2",
+ "format": "discuss",
+ "title": "Doorbell Cameras and Neighbors",
+ "zh": "门铃摄像头与邻里",
+ "names": [
+  "Moderator Sofia",
+  "Ray",
+  "Ms. Tanaka",
+  "Colin"
+ ],
+ "about": "At a neighborhood association meeting, residents argue about posting doorbell camera videos on a community app.",
+ "tip": "Practice expressing frustration politely: 'To be fair...' and 'I'm not saying..., but...'. Notice the shift from tense to cooperative.",
+ "lines": [
+  [
+   0,
+   "Okay, folks, let's settle down. The main item tonight is the neighborhood app. Ray, you raised this.",
+   "好了各位，安静一下。今晚的主要议题是社区应用。雷，是你提出来的。"
+  ],
+  [
+   1,
+   "Yes. People keep posting videos of strangers walking past their doors. Just walking! And the comments pile up. There are a lot of rumors going around about who looks suspicious.",
+   "是的。大家一直在发陌生人从家门口走过的视频。只是走过而已！评论越来越多。关于谁看起来可疑，有很多谣言在流传。"
+  ],
+  [
+   2,
+   "To be fair, Ray, some of those videos have helped. Last month we caught the person taking packages off porches.",
+   "说句公道话，雷，有些视频确实起了作用。上个月我们抓到了偷快递的人。"
+  ],
+  [
+   1,
+   "I'm not saying cameras are useless. But labeling someone suspicious because of how they look is wrong.",
+   "我不是说摄像头没用。但仅凭外表就把人标为可疑是不对的。"
+  ],
+  [
+   3,
+   "Hold on. Some of us just want to feel safe in our own homes. Is that too much to ask?",
+   "等一下。我们有些人只是想在自己家里觉得安全。这要求过分吗？"
+  ],
+  [
+   1,
+   "Of course not, Colin. I want that too.",
+   "当然不过分，科林。我也想要。"
+  ],
+  [
+   0,
+   "What would help? Ms. Tanaka?",
+   "什么办法会有帮助？田中女士？"
+  ],
+  [
+   2,
+   "Well, maybe a few simple rules. Only post if a crime actually happened. No guessing about who someone is. And no posting of children or delivery workers just doing their job.",
+   "嗯，也许定几条简单的规则。只有真正发生了犯罪才能发布。不要猜测某人是谁。不要发布孩子或只是在工作的送货人员。"
+  ],
+  [
+   3,
+   "That sounds fair, and I could go along with that, as long as we can still warn each other about real problems.",
+   "这听起来合理，我可以接受，只要我们还能互相提醒真正的问题。"
+  ],
+  [
+   1,
+   "Same here. And if someone breaks a rule, the moderator takes the post down.",
+   "我也一样。如果有人违规，管理员就把帖子删掉。"
+  ],
+  [
+   0,
+   "Hmm. That's me, I suppose. I'll volunteer, but I'd like a second person to help.",
+   "嗯。我想那就是我了。我愿意做，但我希望再有个人帮忙。"
+  ],
+  [
+   2,
+   "I'll take care of it. I have a lot of time on my hands these days.",
+   "我来负责。我这些天有大把空闲时间。"
+  ],
+  [
+   0,
+   "Oh, wonderful. It's about time! Shall we vote on these rules?",
+   "哦，太好了。早该如此了！我们要不要就这些规则投票？"
+  ],
+  [
+   3,
+   "Let's. We'll see whether they work, but I think we've come a long way tonight.",
+   "来吧。规则管不管用以后才知道，但我觉得我们今晚已经进步了很多。"
+  ]
+ ],
+ "pts": [
+  [
+   "To be fair",
+   "说句公道话"
+  ],
+  [
+   "comments pile up",
+   "评论越来越多"
+  ],
+  [
+   "Is that too much to ask?",
+   "这要求过分吗？"
+  ]
+ ],
+ "source": {
+  "no": null,
+  "file": "Claude AI original",
+  "author": "Claude AI",
+  "keywords": [
+   "doorbell camera",
+   "neighbors",
+   "community app",
+   "rules"
+  ]
+ },
+ "zh_status": "approved",
+ "keys": [
+  [
+   "comments pile up",
+   "评论越来越多"
+  ],
+  [
+   "To be fair",
+   "说句公道话"
+  ],
+  [
+   "Is that too much to ask?",
+   "这要求过分吗？"
+  ],
+  [
+   "go along with",
+   "同意；接受"
+  ],
+  [
+   "a lot of time on my hands",
+   "闲得很"
+  ],
+  [
+   "come a long way",
+   "进步了很多"
+  ]
+ ],
+ "src528": [
+  191,
+  102
+ ],
+ "qa_flags": [
+  "woven-528"
+ ]
+}

@@ -1,0 +1,136 @@
+{
+ "id": "L1-11.3-3",
+ "level": 1,
+ "topic": "T11",
+ "subtopic": "11.3",
+ "format": "conv",
+ "title": "Join Our Running Club",
+ "zh": "加入跑步俱乐部",
+ "names": [
+  "Jenny",
+  "Omar"
+ ],
+ "about": "Jenny, a member of a local running club, invites a neighbor, Omar, to come to their Saturday morning run.",
+ "tip": "Practice answering invitations: \"I'd love to,\" and \"What should I bring?\" Then invite a friend to something yourself.",
+ "lines": [
+  [
+   0,
+   "Omar, I see you running in the park sometimes. Do you run often?",
+   "Omar，我有时看到你在公园跑步。你经常跑吗？"
+  ],
+  [
+   1,
+   "Um, a few times a week. I'm not fast, though. I just run for fun.",
+   "嗯，一周几次。不过我跑得不快。我只是为了好玩。"
+  ],
+  [
+   0,
+   "That's the best reason. I'm in a running club. We meet every Saturday at eight. Would you like to join us?",
+   "这是最好的理由。我参加了一个跑步俱乐部，每周六八点集合。你想加入吗？"
+  ],
+  [
+   1,
+   "I'd love to. But I'm slow. Will I keep up?",
+   "我很想去，但我跑得慢，我跟得上吗？"
+  ],
+  [
+   0,
+   "Don't chicken out! We have all levels. Some people walk and run. Go at your own pace. Nobody is left behind.",
+   "别临阵退缩！我们各种水平都有。有些人走走跑跑。按你自己的节奏来。没有人会被落下。"
+  ],
+  [
+   1,
+   "That's a relief. How far do you run?",
+   "那我就放心了。你们跑多远？"
+  ],
+  [
+   0,
+   "About three miles. It's not a race, so enjoy the scenery. Afterwards we say, \"Let's take a break and have some coffee,\" and head to a café.",
+   "大约三英里。这不是比赛，所以好好欣赏风景。之后我们说一句“咱们休息一下，喝点咖啡吧”，然后去咖啡馆。"
+  ],
+  [
+   1,
+   "Coffee after the run? Now you're talking. What should I bring?",
+   "跑完喝咖啡？这我喜欢。我该带什么？"
+  ],
+  [
+   0,
+   "Just a water bottle and good shoes. Oh, and a smile.",
+   "带水瓶和一双好鞋就行，哦，还有笑容。"
+  ],
+  [
+   1,
+   "I can do that. Where do we meet?",
+   "我能做到。在哪儿集合？"
+  ],
+  [
+   0,
+   "At the park entrance, next to the big fountain. I'll text you the address.",
+   "在公园入口，大喷泉旁边。我把地址发给你。"
+  ],
+  [
+   1,
+   "Perfect. See you Saturday. Can't wait!",
+   "太好了。周六见。我等不及了！"
+  ]
+ ],
+ "pts": [
+  [
+   "Will I keep up?",
+   "我跟得上吗？"
+  ],
+  [
+   "Don't chicken out!",
+   "别临阵退缩！"
+  ],
+  [
+   "I just run for fun.",
+   "我只是为了好玩而跑。"
+  ]
+ ],
+ "source": {
+  "no": null,
+  "file": "Claude AI original",
+  "author": "Claude AI",
+  "keywords": [
+   "running",
+   "club",
+   "invitation",
+   "exercise"
+  ]
+ },
+ "zh_status": "approved",
+ "keys": [
+  [
+   "I just run for fun.",
+   "我只是为了好玩而跑。"
+  ],
+  [
+   "Will I keep up?",
+   "我跟得上吗？"
+  ],
+  [
+   "Don't chicken out!",
+   "别临阵退缩！"
+  ],
+  [
+   "We have all levels.",
+   "我们有各种水平的人。"
+  ],
+  [
+   "Nobody is left behind.",
+   "没有人会被落下。"
+  ],
+  [
+   "I'll text you the address.",
+   "我把地址发短信给你。"
+  ]
+ ],
+ "src528": [
+  315,
+  499
+ ],
+ "qa_flags": [
+  "woven-528"
+ ]
+}

@@ -1,0 +1,170 @@
+{
+ "id": "L3-A2.1-3",
+ "level": 3,
+ "topic": "A02",
+ "subtopic": "A2.1",
+ "format": "discuss",
+ "title": "Where Is the Tokyo Team?",
+ "zh": "东京团队在哪里？",
+ "names": [
+  "Marcus",
+  "Aiko",
+  "Santiago",
+  "Fatima"
+ ],
+ "about": "Marcus chairs a weekly regional sync. Aiko in Tokyo has joined late and is reluctant to disagree openly, while Santiago keeps going off topic.",
+ "tip": "Notice how Marcus asks Aiko a question that makes disagreement easy to voice. Try replacing 'Do you disagree?' with 'What concerns would you flag?'",
+ "lines": [
+  [
+   0,
+   "Right, I think we've got everyone now. Aiko, welcome. I know it's very late there, so thank you for joining. We have three items today: the vendor contract, the hiring freeze, and the rollout in Osaka.",
+   "好，大家都到齐了。Aiko，欢迎，我知道你那边很晚了，谢谢你加入。今天有三项：供应商合同、招聘冻结、大阪的推广。"
+  ],
+  [
+   2,
+   "Before we start, Marcus, can I just mention that my flight to Mexico City got moved, and actually, that reminds me, the hotel there has a new policy about...",
+   "开始前，Marcus，我能先说一下我去墨西哥城的航班改了吗？这让我想起来，那边的酒店有个新规定……"
+  ],
+  [
+   0,
+   "Santiago, I'll stop you there so we don't go off on a tangent. That's worth a conversation, but let's take it offline so we protect the agenda. Item one, the vendor contract. Fatima, you've led the negotiation.",
+   "Santiago，我先打住，免得我们扯到题外话。这值得谈，但我们会后再说，以保护议程。第一项，供应商合同。Fatima，谈判是你负责的。"
+  ],
+  [
+   3,
+   "Yes. They've offered a two-year term at a nine percent discount. The catch is that they want payment upfront each year, which affects our cash flow.",
+   "是的。他们提出两年期，九折。问题是他们要求每年预付，这会影响我们的现金流。"
+  ],
+  [
+   0,
+   "Thanks, Fatima. Aiko, before we discuss it, I'd value Tokyo's perspective. What concerns would you flag, if any?",
+   "谢谢，Fatima。Aiko，在讨论之前，我想听听东京的看法。如果有的话，你会提出哪些顾虑？"
+  ],
+  [
+   1,
+   "Thank you. It is, ah, perhaps a small point. In Japan, our customers expect same-day support, and this vendor's support desk closes at six, Central time. So that might be difficult for us.",
+   "谢谢。这也许是个小问题。在日本，我们的客户期望当天得到支持，而这家供应商的客服台在中部时间六点关门。所以我们可能会有困难。"
+  ],
+  [
+   0,
+   "That's not a small point at all, Aiko. It's a real gap. The squeaky wheel gets the grease, but I want quiet concerns heard too. Fatima, was support coverage part of the discussion?",
+   "这一点一点也不小，Aiko。这是个真正的缺口。会哭的孩子有奶吃，但我也希望安静的担忧被听到。Fatima，谈判里讨论过支持覆盖时间吗？"
+  ],
+  [
+   3,
+   "Not in detail, no. I assumed it was standard. I can go back and ask for an Asia-Pacific window, but they'll probably want something in return.",
+   "没有细谈。我以为是标准条款。我可以回去要求一个亚太时段，但他们可能会要求回报。"
+  ],
+  [
+   2,
+   "We could trade the upfront payment, right? Offer to pay early in exchange for the coverage. And that's similar to what happened with our Lima vendor, where we...",
+   "我们可以用预付款来交换，对吧？提前付款换取覆盖。这跟我们利马的供应商那次情况类似，当时我们……"
+  ],
+  [
+   0,
+   "Good idea, Santiago, and I'll hold the Lima story for the break. Let me build on yours: Fatima, would a bundle work, upfront payment for extended hours?",
+   "好主意，Santiago，利马的故事留到休息时再讲。我顺着你的想法补充一下：Fatima，捆绑方案行不行，用预付款换延长服务时间？"
+  ],
+  [
+   3,
+   "I think so. I'll propose it this week, and I'd want Aiko to confirm the exact hours Tokyo needs.",
+   "我觉得可以。我这周提出，也希望Aiko确认东京到底需要哪些时段。"
+  ],
+  [
+   1,
+   "Of course. I will send them tomorrow morning, our time. Thank you for asking.",
+   "当然。我会在我们明天早上发出。谢谢你问我。"
+  ],
+  [
+   3,
+   "One more thing from my side: whoever drafts the new request should copy legal. The devil is in the details, and the last contract had a clause nobody noticed until signing.",
+   "还有一点我这边的：无论谁起草新请求，都要抄送法务。魔鬼藏在细节里，上一份合同就有一条没人注意到，直到签字。"
+  ],
+  [
+   2,
+   "Good point, Fatima. I'll make sure my team does that, and I promise to keep it short this time.",
+   "好主意，Fatima。我会确保我的团队这样做，这次我保证说得简短。"
+  ],
+  [
+   0,
+   "Great. Let me summarize, then. We're not signing yet. Fatima renegotiates for Asia-Pacific coverage, offering prepayment in return, and Aiko supplies the hours by tomorrow. We'll revisit next Tuesday. The hiring freeze will have to wait until next week, and I'll send an update. Thanks, everyone, and Aiko, go to bed.",
+   "那我总结一下。我们暂不签约。Fatima重新谈判争取亚太覆盖，以预付款作交换，Aiko明天前提供时段。下周二再议。招聘冻结只能顺延到下周，我会发更新。谢谢大家，Aiko，快去睡觉吧。"
+  ]
+ ],
+ "pts": [
+  [
+   "take it offline",
+   "会后私下再谈",
+   ""
+  ],
+  [
+   "the catch is",
+   "问题（陷阱）在于",
+   ""
+  ],
+  [
+   "a real gap",
+   "一个实实在在的缺口",
+   ""
+  ],
+  [
+   "The squeaky wheel gets the grease.",
+   "会哭的孩子有奶吃（出声者得照顾）。",
+   ""
+  ]
+ ],
+ "source": {
+  "no": null,
+  "file": "Claude AI original",
+  "author": "Claude AI",
+  "keywords": [
+   "meeting",
+   "inclusion",
+   "offline",
+   "vendor"
+  ]
+ },
+ "zh_status": "approved",
+ "keys": [
+  [
+   "take it offline",
+   "会后私下再谈",
+   ""
+  ],
+  [
+   "the catch is",
+   "问题（陷阱）在于",
+   ""
+  ],
+  [
+   "a real gap",
+   "一个实实在在的缺口",
+   ""
+  ],
+  [
+   "build on",
+   "在……的基础上进一步发展",
+   ""
+  ],
+  [
+   "copy legal",
+   "抄送法务",
+   ""
+  ],
+  [
+   "go off on a tangent",
+   "扯到题外话",
+   ""
+  ],
+  [
+   "The squeaky wheel gets the grease.",
+   "会哭的孩子有奶吃（出声者得照顾）。",
+   ""
+  ],
+  [
+   "The devil is in the details.",
+   "魔鬼藏在细节里。",
+   ""
+  ]
+ ]
+}

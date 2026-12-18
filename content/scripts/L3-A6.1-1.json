@@ -1,0 +1,169 @@
+{
+ "id": "L3-A6.1-1",
+ "level": 3,
+ "topic": "A06",
+ "subtopic": "A6.1",
+ "format": "interview",
+ "title": "After the Breach",
+ "zh": "数据泄露之后",
+ "names": [
+  "Host Carla Mendes",
+  "Dr. Alan Whitfield"
+ ],
+ "about": "A public-radio host interviews the chief executive of a regional hospital network, one week after a cyberattack exposed patient records.",
+ "tip": "Practice the accountability sequence: acknowledge, explain what you know, state what you don't know yet, and commit to a date. Avoid blaming others in your first answer.",
+ "lines": [
+  [
+   0,
+   "Joining me now is Dr. Alan Whitfield, CEO of Harbor Valley Health. Dr. Whitfield, a week ago your network discovered that patient records were accessed by criminals. Start with the basics. What happened?",
+   "现在和我连线的是Harbor Valley Health的首席执行官Alan Whitfield博士。Whitfield博士，一周前贵机构发现患者记录被犯罪分子获取。先说基本情况，发生了什么？"
+  ],
+  [
+   1,
+   "First, I want to say I'm sorry. Our patients trusted us with their information, and we failed to protect it. So let me come clean about what we know. On the night of the ninth, an attacker got in through a compromised vendor account and copied files from a billing system.",
+   "首先，我要表示歉意。患者把他们的信息托付给我们，而我们没有保护好。所以让我坦白说出我们已知的情况。九号晚上，攻击者通过一个被入侵的供应商账户进入系统，复制了计费系统里的文件。"
+  ],
+  [
+   0,
+   "How many people are affected, and what was taken?",
+   "有多少人受影响？被拿走了什么？"
+  ],
+  [
+   1,
+   "At this point we believe about 140,000 patients are affected. The files include names, addresses, dates of birth and insurance numbers. We have no evidence so far that clinical notes or test results were accessed, but I'd be careful with the phrase 'no evidence,' because our investigation isn't finished.",
+   "目前我们认为大约有十四万名患者受影响。文件包括姓名、住址、出生日期和保险号码。到目前为止，我们没有证据表明临床记录或检查结果被访问，但我对“没有证据”这个说法会很谨慎，因为调查还没结束。"
+  ],
+  [
+   0,
+   "Critics say you waited nine days before telling patients. Why the delay?",
+   "批评者说你们等了九天才通知患者。为什么拖延？"
+  ],
+  [
+   1,
+   "I understand why it looks that way, and I won't pretend it wasn't too long. We were working with federal investigators, and we needed to confirm the scope before sending letters. In hindsight, we should have posted a general warning sooner, even without every detail.",
+   "我理解为什么看起来是这样，我也不会假装时间不算太长。我们当时在配合联邦调查人员，需要在发信之前确认范围。事后看来，即使细节不全，我们也应该更早发布一个总体警示。"
+  ],
+  [
+   0,
+   "Who is responsible? Was it the vendor, or was it you?",
+   "谁该负责？是供应商，还是你们？"
+  ],
+  [
+   1,
+   "Legally, those questions will be sorted out, and I won't speculate on that here. But as the organization patients chose, we hold the primary responsibility to them. The vendor's role is under review, and we'll share the findings when we can.",
+   "在法律上，这些问题会有结论，我在这里不作推测。但作为患者选择的机构，我们对他们负有首要责任。供应商的角色正在审查中，条件允许时我们会公布结果。"
+  ],
+  [
+   0,
+   "Patients are asking what they should do right now. What's your advice?",
+   "患者现在都在问该怎么办。您有什么建议？"
+  ],
+  [
+   1,
+   "We're mailing letters this week and offering two years of free credit monitoring. I'd encourage people to review their insurance statements for services they don't recognize and to place a fraud alert with the credit bureaus. We've also opened a call center that's staffed around the clock.",
+   "我们本周会寄出信件，并提供两年免费的信用监控。我建议大家检查保险对账单上有没有不认识的服务项目，并向征信机构设置欺诈警示。我们还开通了全天候的客服中心。"
+  ],
+  [
+   0,
+   "Two years of monitoring, but personal information doesn't expire. Is that enough?",
+   "监控两年，但个人信息不会过期。这样够吗？"
+  ],
+  [
+   1,
+   "That's a fair challenge. Honestly, two years is the industry norm, not necessarily the right answer. We'll reassess at the eighteen-month mark, and if the risk persists, we'll extend it.",
+   "这个质疑很公道。说实话，两年只是行业惯例，不一定是正确答案。我们会在十八个月时重新评估，如果风险仍在，就会延长。"
+  ],
+  [
+   0,
+   "Some say hospitals underinvest in security because it doesn't generate revenue. Is that true of you?",
+   "有人说医院对安全投入不足，因为它不创造收入。你们是这样吗？"
+  ],
+  [
+   1,
+   "There's truth in the general point. Every dollar competes with patient care. But I won't use that as an excuse. We spent less on security than we should have, and our board has approved an additional twelve million dollars over three years.",
+   "就这个总体观点而言有一定道理。每一分钱都要与患者护理竞争。但我不会拿它当借口。我们在安全上的投入少于应有的水平，董事会已批准三年内追加一千二百万美元。"
+  ],
+  [
+   0,
+   "Will anyone lose their job over this?",
+   "会有人因此丢掉工作吗？"
+  ],
+  [
+   1,
+   "I'm not going to name individuals before the review concludes, because fairness matters here too. What I can say is that accountability starts with me, and the board will examine my role as well.",
+   "在审查结束前我不会点名任何人，因为这里同样需要公平。我能说的是，问责从我开始，董事会也会审查我自己的角色。"
+  ],
+  [
+   0,
+   "Last question. When can listeners expect a full account?",
+   "最后一个问题。听众什么时候能得到完整的说明？"
+  ],
+  [
+   1,
+   "A public report within sixty days. If we miss that date, I'll come back on this program and explain why. As Warren Buffett said, it takes twenty years to build a reputation and five minutes to ruin it, and we intend to earn ours back.",
+   "六十天内发布公开报告。如果我们错过这个日期，我会回到这个节目向大家说明原因。正如沃伦·巴菲特所说，建立声誉需要二十年，毁掉它只要五分钟，而我们打算把它重新赢回来。"
+  ]
+ ],
+ "pts": [
+  [
+   "in hindsight",
+   "事后看来",
+   ""
+  ],
+  [
+   "I won't speculate.",
+   "我不作猜测",
+   ""
+  ],
+  [
+   "It takes twenty years to build a reputation and five minutes to ruin it.",
+   "建立声誉需要二十年，毁掉它只要五分钟",
+   "Warren Buffett"
+  ]
+ ],
+ "source": {
+  "no": null,
+  "file": "Claude AI original",
+  "author": "Claude AI",
+  "keywords": [
+   "breach",
+   "accountability",
+   "crisis",
+   "apology",
+   "oversight"
+  ]
+ },
+ "zh_status": "approved",
+ "keys": [
+  [
+   "in hindsight",
+   "事后看来",
+   ""
+  ],
+  [
+   "around the clock",
+   "全天候，日夜不停",
+   ""
+  ],
+  [
+   "I won't speculate.",
+   "我不作猜测",
+   ""
+  ],
+  [
+   "use something as an excuse",
+   "拿某事当借口",
+   ""
+  ],
+  [
+   "come clean",
+   "坦白交代",
+   ""
+  ],
+  [
+   "It takes twenty years to build a reputation and five minutes to ruin it.",
+   "建立声誉需要二十年，毁掉它只要五分钟",
+   "Warren Buffett"
+  ]
+ ]
+}

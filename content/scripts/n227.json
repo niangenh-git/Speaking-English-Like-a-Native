@@ -1,0 +1,179 @@
+{
+ "id": "n227",
+ "level": 3,
+ "topic": "A10",
+ "subtopic": "A10.1",
+ "format": "discuss",
+ "title": "Early Marriage or More Education?",
+ "zh": "早婚还是多受教育？",
+ "names": [
+  "Paul",
+  "Stella",
+  "Sheila",
+  "Dan"
+ ],
+ "about": "Four people are discussing if people who get married early automatically sacrifice their chances of a good education and a good career.",
+ "tip": "Play once with English hidden. Then role-play in pairs and swap roles.",
+ "lines": [
+  [
+   0,
+   "I think you stand less of a chance if you get married early. It just gets harder and harder. Or maybe it depends entirely on...",
+   "我觉得如果你很早结婚，机会就会少一些。事情会越来越难。或者说，也许这完全取决于……"
+  ],
+  [
+   1,
+   "It depends on whether you have a family.",
+   "这要看你有没有家庭。"
+  ],
+  [
+   2,
+   "Harder to do what, exactly? To get more education?",
+   "难做什么呢？是指继续接受教育吗？"
+  ],
+  [
+   0,
+   "Yes.",
+   "对。"
+  ],
+  [
+   1,
+   "To do anything, really.",
+   "其实是做任何事都难。"
+  ],
+  [
+   2,
+   "I think it's obvious that if people get married at sixteen, they're going to lose out on certain educational opportunities right away. But more and more people are going back into some form of education later on, when they need it.",
+   "我觉得很明显，如果人们十六岁就结婚，他们一定会马上错过某些受教育的机会。但越来越多的人在需要的时候，会晚些再回去接受某种形式的教育。"
+  ],
+  [
+   0,
+   "Well, I'd also question how valuable those educational opportunities are at sixteen anyway.",
+   "嗯，我还想质疑一下，十六岁时的那些教育机会到底有多大价值。"
+  ],
+  [
+   2,
+   "Yes. Yes.",
+   "是的，是的。"
+  ],
+  [
+   0,
+   "You know, you always end up comparing things with your own experience. My eldest sister, who's a year older than me, got married when she was only eighteen. She's had two children, they're both in school now, so she's got a lot of time on her hands, and she's educating herself in a way she finds really useful. And she's enjoying it.",
+   "你知道，人总是会拿自己的经历来比较。我大姐只比我大一岁，十八岁就结婚了。她有了两个孩子，现在都上学了，所以她有很多空闲时间，她在用自己觉得最有用的方式充实自己，而且乐在其中。"
+  ],
+  [
+   3,
+   "Yes, but she's come through it, presumably, in the sense that the kids are more or less off her hands and she can go and do what she wants now. But one of the main arguments against early marriage, I would have thought, is that in a large percentage of cases it ends in divorce, because you take on marriage long before you've really tried all the things you can do without being married.",
+   "是啊，不过她大概算是熬过来了，孩子们基本不用她操心了，她现在可以去做自己想做的事。但我觉得，反对早婚的主要理由之一是，在很大比例的情况下，早婚会以离婚收场，因为你在还没真正尝试过不结婚也能做的所有事情之前，就走进了婚姻。"
+  ],
+  [
+   2,
+   "Yes, exactly.",
+   "对，没错。"
+  ],
+  [
+   0,
+   "As they say, marry in haste, repent at leisure. I think the ones who get divorced are probably the lucky ones. (laughs)",
+   "俗话说，仓促结婚，悔恨终生。我觉得离婚的那些人大概算是幸运的。（笑）"
+  ],
+  [
+   2,
+   "Yes, but then, on the other hand, you've got the problem of children and broken homes, kids in foster care and so on...",
+   "是啊，但另一方面，你还得面对孩子和破碎家庭的问题，还有寄养的孩子等等……"
+  ],
+  [
+   3,
+   "It always surprises me how many girls have getting married as their one ambition. When I was teaching, I used to ask sixteen-year-old girls with no big career ideas what they wanted to do, and they all said they wanted to get married.",
+   "总让我吃惊的是，有那么多女孩唯一的志向就是结婚。我教书的时候，常问那些没有什么远大职业想法的十六岁女孩想做什么，她们都说想结婚。"
+  ],
+  [
+   1,
+   "They wanted to get married...",
+   "她们想结婚……"
+  ],
+  [
+   3,
+   "It does have a disastrous effect on what they think about, I think. If you're engaged at sixteen, your whole mind is on curtains and a bed and carpets and what color the walls are going to be.",
+   "我认为这确实会对她们的想法产生灾难性的影响。如果你十六岁就订婚，你满脑子都是窗帘、床、地毯，还有墙要刷什么颜色。"
+  ],
+  [
+   2,
+   "Yes. Very material things, and some kind of security. Yes.",
+   "是的。都是些很物质的东西，还有某种安全感。是的。"
+  ],
+  [
+   1,
+   "But I think that breeds emptiness later in life, doesn't it?",
+   "但我想，这会在以后的生活中滋生出空虚感，不是吗？"
+  ]
+ ],
+ "pts": [
+  [
+   "lose out on",
+   "错失",
+   ""
+  ],
+  [
+   "have time on one’s hands",
+   "有大把空闲时间",
+   ""
+  ],
+  [
+   "Marry in haste, repent at leisure.",
+   "仓促结婚，悔恨终生。",
+   ""
+  ],
+  [
+   "Education is the most powerful weapon which you can use to change the world.",
+   "教育是你可以用来改变世界的最强大的武器。",
+   "Nelson Mandela"
+  ]
+ ],
+ "source": {
+  "no": 227,
+  "file": "marriedu.doc",
+  "author": "L. G. Alexander et al.",
+  "keywords": [
+   "giving opinions",
+   "dialogue",
+   "marriage vs. education"
+  ]
+ },
+ "zh_status": "approved",
+ "keys": [
+  [
+   "stand less of a chance",
+   "机会更小",
+   ""
+  ],
+  [
+   "lose out on",
+   "错失",
+   ""
+  ],
+  [
+   "have time on one’s hands",
+   "有大把空闲时间",
+   ""
+  ],
+  [
+   "off one’s hands",
+   "不再需要照料、不再归自己负责",
+   ""
+  ],
+  [
+   "come through",
+   "熬过来、挺过来",
+   ""
+  ],
+  [
+   "Marry in haste, repent at leisure.",
+   "仓促结婚，悔恨终生。",
+   ""
+  ],
+  [
+   "Education is the most powerful weapon which you can use to change the world.",
+   "教育是你可以用来改变世界的最强大的武器。",
+   "Nelson Mandela"
+  ]
+ ]
+}

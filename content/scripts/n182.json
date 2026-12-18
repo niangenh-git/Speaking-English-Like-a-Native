@@ -1,0 +1,156 @@
+{
+ "id": "n182",
+ "level": 1,
+ "topic": "T11",
+ "subtopic": "11.1",
+ "format": "conv",
+ "title": "Indoor and Outdoor Hobbies",
+ "zh": "室内和户外爱好",
+ "names": [
+  "Tim",
+  "Eric"
+ ],
+ "about": "Some people like an outdoor hobby, like sailing for example. Other people prefer to spend their leisure hours at home pursuing an indoor hobby, such as woodwork.",
+ "tip": "Play once with English hidden. Then role-play in pairs and swap roles.",
+ "lines": [
+  [
+   0,
+   "So what hobby would you take up if you had more time, Eric?",
+   "那么，如果你有更多时间，你会培养什么爱好，埃里克？"
+  ],
+  [
+   1,
+   "Hmm, I think I'd take up two different hobbies, an indoor one and an outdoor one.",
+   "嗯，我想我会培养两种不同的爱好，一种室内的，一种户外的。"
+  ],
+  [
+   0,
+   "Really? Why?",
+   "真的吗？为什么？"
+  ],
+  [
+   1,
+   "An outdoor one, like sailing or go-karting, for some fresh air and excitement; and an indoor one, like building electronics, for some quiet concentration. What about you?",
+   "户外的，比如帆船或卡丁车，呼吸点新鲜空气，找点刺激；室内的，比如自己组装电子设备，可以静下心来专注。你呢？"
+  ],
+  [
+   0,
+   "I prefer indoor hobbies. As you know, I like making decorations, toys and so on, but I'm also pretty into woodworking, and I've made quite a lot of useful furniture for the family.",
+   "我更喜欢室内的爱好。你知道，我喜欢做装饰品、玩具什么的，不过我也很迷木工，给家里做了不少实用的家具。"
+  ],
+  [
+   1,
+   "Yeah, I've seen some of the things you've made. They're really clever. How long have you been at it?",
+   "是啊，我看过你做的一些东西。真巧妙。你做了多久了？"
+  ],
+  [
+   0,
+   "Oh, it's nothing. I started years ago when I was still at school.",
+   "哦，没什么。我很多年前上学时就开始了。"
+  ],
+  [
+   1,
+   "Don't be so modest! Do you spend all your free time on your hobbies?",
+   "别谦虚了！你把所有空闲时间都花在爱好上吗？"
+  ],
+  [
+   0,
+   "Not really. I'm a family man, so I've got a lot of other things to take care of, but I do spend quite a bit of time on my hobbies.",
+   "也不是。我是有家庭的人，还有很多别的事要处理，不过我确实在爱好上花了不少时间。"
+  ],
+  [
+   1,
+   "What about money? Do your hobbies cost you a lot of money?",
+   "钱呢？你的爱好花你很多钱吗？"
+  ],
+  [
+   0,
+   "Not really. Once you've bought the basic tools, most hobbies are pretty cheap.",
+   "还好。一旦买了基本工具，大多数爱好都相当便宜。"
+  ],
+  [
+   1,
+   "By the way, how did you learn to make all these handy things? Did you ever take a class?",
+   "对了，你是怎么学会做这些实用东西的？你上过课吗？"
+  ],
+  [
+   0,
+   "Uh, once, but most of it I picked up on my own, from books or YouTube videos. There are tons of how-to videos online.",
+   "呃，上过一次，不过大部分是自己从书上或YouTube视频里学的。网上有成堆的教学视频。"
+  ],
+  [
+   1,
+   "Ah, well. It's about time I started up my coin collection again.",
+   "啊，好吧。我早该重新开始集币了。"
+  ],
+  [
+   0,
+   "Yeah, why not? You might even become an expert on old coins, Eric!",
+   "对啊，为什么不呢？你说不定还能成为古钱币专家呢，埃里克！"
+  ]
+ ],
+ "pts": [
+  [
+   "take up",
+   "开始从事"
+  ],
+  [
+   "pretty into",
+   "相当着迷"
+  ],
+  [
+   "been at it",
+   "做了……（多久）"
+  ],
+  [
+   "picked up on my own",
+   "自己学会的"
+  ]
+ ],
+ "source": {
+  "no": 182,
+  "file": "oral-syt-22.doc",
+  "author": "J. F. de Freitas",
+  "keywords": [
+   "oral English",
+   "dialogue",
+   "hobby"
+  ]
+ },
+ "zh_status": "approved",
+ "keys": [
+  [
+   "take up",
+   "开始从事"
+  ],
+  [
+   "pretty into",
+   "相当着迷"
+  ],
+  [
+   "been at it",
+   "做了……（多久）"
+  ],
+  [
+   "picked up on my own",
+   "自己学会的"
+  ],
+  [
+   "take care of",
+   "处理；照顾"
+  ],
+  [
+   "quite a bit of",
+   "相当多"
+  ]
+ ],
+ "qa_flags": [
+  "dated-modernized",
+  "woven-528"
+ ],
+ "src528": [
+  100,
+  102,
+  299
+ ]
+}

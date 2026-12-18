@@ -1,0 +1,228 @@
+{
+ "id": "n001",
+ "level": 1,
+ "topic": "T01",
+ "subtopic": "1.1",
+ "format": "conv",
+ "title": "A party",
+ "zh": "派对",
+ "names": [
+  "B",
+  "A",
+  "C"
+ ],
+ "about": "At a party, A is serving drinks at the table. B walks over and A offers a drink. When C comes to get a drink, A accidentally drops it. C gets annoyed and starts shouting, and B tries to calm everyone down.",
+ "tip": "Play once with English hidden. Then role-play in pairs and swap roles.",
+ "lines": [
+  [
+   0,
+   "Hey! I thought you'd be here.",
+   "嘿！我就觉得你会来。"
+  ],
+  [
+   1,
+   "Hey, good to see you! How's it going?",
+   "嘿，见到你真好！最近怎么样？"
+  ],
+  [
+   0,
+   "Not bad. How about you?",
+   "还行。你呢？"
+  ],
+  [
+   1,
+   "Uh, pretty good. A bit tired, though.",
+   "呃，挺好的，就是有点累。"
+  ],
+  [
+   0,
+   "What are you drinking?",
+   "你在喝什么？"
+  ],
+  [
+   1,
+   "Just lemonade. Want some? There's beer in the cooler, too.",
+   "就柠檬水。要来点吗？冰桶里也有啤酒。"
+  ],
+  [
+   0,
+   "Oh, nice. I'll take a beer, thanks. (A hands B a drink.) So, what do you think of the party?",
+   "哦，太好了，我来瓶啤酒，谢谢。（A递给B一杯饮料。）那你觉得这个聚会怎么样？"
+  ],
+  [
+   1,
+   "It's pretty good. I'm not in the mood tonight, though.",
+   "挺不错的。不过我今晚没心情。"
+  ],
+  [
+   0,
+   "How come?",
+   "怎么了？"
+  ],
+  [
+   1,
+   "Hmm, I don't know. I think I'm just wiped out. (C walks up to the table to get a drink. A hands C a cup but drops it.)",
+   "嗯，不知道。我大概是累坏了。（C走到桌边拿饮料。A递给C一个杯子，却掉在了地上。）"
+  ],
+  [
+   1,
+   "Oh, sorry about that!",
+   "哦，对不起！"
+  ],
+  [
+   2,
+   "(annoyed) Seriously?",
+   "（恼火）不是吧？"
+  ],
+  [
+   1,
+   "It's okay. It's no big deal.",
+   "没事的，没什么大不了。"
+  ],
+  [
+   2,
+   "What do you mean, no big deal? It's all over my jeans! I just bought them last week.",
+   "什么叫没什么大不了？我牛仔裤上全是！我上周才买的。"
+  ],
+  [
+   1,
+   "Hey, cut it out. There's no need to shout.",
+   "嘿，别闹了。没必要大喊大叫。"
+  ],
+  [
+   2,
+   "(loudly) I'm not shouting!",
+   "（大声）我没有大喊！"
+  ],
+  [
+   1,
+   "Yes, you are.",
+   "你就是在喊。"
+  ],
+  [
+   2,
+   "(very loudly) No, I'm not!",
+   "（非常大声）我没有！"
+  ],
+  [
+   0,
+   "(trying to calm things down) Okay, okay! Take it easy. Here, use these napkins.",
+   "（想平息场面）好了好了！放轻松点。来，用这些餐巾纸。"
+  ],
+  [
+   2,
+   "(ignoring B) You should watch what you're doing!",
+   "（不理B）你该当心点！"
+  ],
+  [
+   1,
+   "Excuse me? It was an accident!",
+   "你说什么？那是意外！"
+  ],
+  [
+   0,
+   "How about another drink, everyone? (C ignores B.)",
+   "大家再来一杯怎么样？（C不理B。）"
+  ],
+  [
+   2,
+   "Wait, don't I know you from somewhere?",
+   "等等，我是不是在哪儿见过你？"
+  ],
+  [
+   1,
+   "Maybe.",
+   "可能吧。"
+  ],
+  [
+   2,
+   "Did you go to Lincoln High?",
+   "你上过林肯高中吗？"
+  ],
+  [
+   1,
+   "Yeah, I did, actually.",
+   "是啊，我确实上过。"
+  ],
+  [
+   2,
+   "I knew it! You used to date that girl with the loud laugh, right? What happened to her?",
+   "我就知道！你以前和那个笑声很大的女生交往过，对吧？她后来怎么样了？"
+  ],
+  [
+   1,
+   "We got married, actually. That's her over there.",
+   "我们结婚了，其实。她就在那边。"
+  ],
+  [
+   2,
+   "Oh... wow. It's a small world. Well, I'm going to go get some more napkins.",
+   "哦……天哪。世界真小。那个，我去多拿点餐巾纸。"
+  ]
+ ],
+ "pts": [
+  [
+   "How come?",
+   "为什么？怎么会？"
+  ],
+  [
+   "wiped out",
+   "累坏了"
+  ],
+  [
+   "Take it easy.",
+   "放轻松点。"
+  ],
+  [
+   "Cut it out.",
+   "别闹了，停下！"
+  ]
+ ],
+ "source": {
+  "no": 1,
+  "file": "oral-ltt-8.doc",
+  "author": "（未注明）",
+  "keywords": [
+   "oral English",
+   "conversation",
+   "party"
+  ]
+ },
+ "zh_status": "approved",
+ "keys": [
+  [
+   "How come?",
+   "为什么？怎么会？"
+  ],
+  [
+   "wiped out",
+   "累坏了"
+  ],
+  [
+   "You should watch what you're doing",
+   "你做事该当心点"
+  ],
+  [
+   "Take it easy.",
+   "放轻松点。"
+  ],
+  [
+   "Cut it out.",
+   "别闹了，停下！"
+  ],
+  [
+   "It's a small world.",
+   "世界真小。"
+  ]
+ ],
+ "qa_flags": [
+  "rewritten",
+  "woven-528"
+ ],
+ "src528": [
+  9,
+  86,
+  117,
+  378
+ ]
+}

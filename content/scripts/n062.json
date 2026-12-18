@@ -1,0 +1,199 @@
+{
+ "id": "n062",
+ "level": 1,
+ "topic": "T04",
+ "subtopic": "4.2",
+ "format": "conv",
+ "title": "In a Restaurant",
+ "zh": "在餐厅",
+ "names": [
+  "A",
+  "B"
+ ],
+ "about": "Several short conversations in a restaurant, either between a waiter/waitress and a customer, or between two customer friends. Well-known dishes from different countries are described.",
+ "tip": "Play once with English hidden. Then role-play in pairs and swap roles.",
+ "lines": [
+  [
+   0,
+   "Would you like a starter?",
+   "您要来份开胃菜吗？"
+  ],
+  [
+   1,
+   "Yes, that would be nice. Can you help me with the menu?",
+   "好的，那不错。你能帮我看看菜单吗？"
+  ],
+  [
+   0,
+   "Yes, of course. Now these are soups here.",
+   "当然可以。这些是汤。"
+  ],
+  [
+   1,
+   "Ah yes. This one's tomato soup. But what's this?",
+   "啊，是的。这个是番茄汤。但这是什么？"
+  ],
+  [
+   0,
+   "That’s a local specialty. Snails. It’s very popular here.",
+   "那是当地的特色菜。蜗牛。在这里很受欢迎。"
+  ],
+  [
+   0,
+   "Would you like to try it?",
+   "您想试试吗？"
+  ],
+  [
+   1,
+   "Hmm. I'll pass, thanks!",
+   "嗯，我还是算了，谢谢！"
+  ],
+  [
+   0,
+   "What would you like for your main course?",
+   "您主菜想吃什么？"
+  ],
+  [
+   1,
+   "Which one is the best?",
+   "哪道菜最好？"
+  ],
+  [
+   0,
+   "Well, the grilled salmon is usually very good here.",
+   "嗯，这里的烤三文鱼通常做得很好。"
+  ],
+  [
+   1,
+   "Salmon. What does it come with?",
+   "三文鱼。配什么？"
+  ],
+  [
+   0,
+   "It comes with potatoes and vegetables.",
+   "配土豆和蔬菜。"
+  ],
+  [
+   1,
+   "Mm, fish. Yes, that sounds nice, and I'm quite hungry. I think I'll have that.",
+   "嗯，鱼。好啊，听起来不错，而且我挺饿的。我就点这个。"
+  ],
+  [
+   0,
+   "What's this – the moussaka?",
+   "这是什么——moussaka？"
+  ],
+  [
+   1,
+   "It's a baked dish with aubergine, minced lamb and a creamy sauce.",
+   "是一道烤制的菜，有茄子、羊肉末和奶油酱。"
+  ],
+  [
+   0,
+   "Aubergine?",
+   "茄子（英式说法）？"
+  ],
+  [
+   1,
+   "Oh, in the States you call it eggplant, don't you?",
+   "哦，在美国你们叫它eggplant，是吗？"
+  ],
+  [
+   0,
+   "Oh, eggplant. Mm. Is it spicy?",
+   "哦，茄子。嗯。辣吗？"
+  ],
+  [
+   1,
+   "Not really. It's quite mild. But it's very rich.",
+   "不怎么辣。很温和。不过味道很浓。"
+  ],
+  [
+   0,
+   "How about a dessert? I'm going to have the tiramisu.",
+   "来份甜点怎么样？我要点提拉米苏。"
+  ],
+  [
+   1,
+   "Oh, what's that?",
+   "哦，那是什么？"
+  ],
+  [
+   0,
+   "It's an Italian dessert with coffee, cream and chocolate.",
+   "是一种意大利甜点，有咖啡、奶油和巧克力。"
+  ],
+  [
+   1,
+   "Mm. I have a sweet tooth, so it sounds very tempting.",
+   "嗯。我爱吃甜食，所以听起来很诱人。"
+  ],
+  [
+   0,
+   "Would you like to try it? Or something else?",
+   "您想尝尝吗？还是想要别的？"
+  ],
+  [
+   1,
+   "Er… I think I'll just have a coffee.",
+   "呃……我想我只要一杯咖啡。"
+  ]
+ ],
+ "pts": [
+  [
+   "a local specialty",
+   "当地特色菜"
+  ],
+  [
+   "I'll pass",
+   "我还是算了"
+  ],
+  [
+   "Is it spicy?",
+   "辣吗？"
+  ]
+ ],
+ "source": {
+  "no": 62,
+  "file": "restauran.doc",
+  "author": "严诚忠、朱妙南 编",
+  "keywords": [
+   "dialogue",
+   "restaurant",
+   "food"
+  ]
+ },
+ "zh_status": "approved",
+ "keys": [
+  [
+   "Can you help me with the menu?",
+   "你能帮我看看菜单吗？"
+  ],
+  [
+   "a local specialty",
+   "当地特色菜"
+  ],
+  [
+   "I'll pass",
+   "我还是算了"
+  ],
+  [
+   "that sounds nice",
+   "听起来不错"
+  ],
+  [
+   "Is it spicy?",
+   "辣吗？"
+  ],
+  [
+   "sounds very tempting",
+   "听起来很诱人"
+  ]
+ ],
+ "src528": [
+  53
+ ],
+ "qa_flags": [
+  "woven-528"
+ ]
+}

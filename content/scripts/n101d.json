@@ -1,0 +1,113 @@
+{
+ "id": "n101d",
+ "level": 1,
+ "topic": "T06",
+ "subtopic": "6.3",
+ "format": "conv",
+ "title": "Asking for Directions (4)",
+ "zh": "问路（4）",
+ "names": [
+  "A",
+  "B"
+ ],
+ "about": "There are five short dialogues for asking for and giving directions to a certain room.",
+ "tip": "Play once with English hidden. Then role-play in pairs and swap roles.",
+ "lines": [
+  [
+   0,
+   "Hi, I'm running late. Could you tell me where Conference Room B is, please?",
+   "你好，我快迟到了。请问B会议室在哪里？"
+  ],
+  [
+   1,
+   "Sure. When you get out of the elevator on the second floor, go straight ahead along the corridor and turn right.",
+   "好的。您在三楼出电梯后，沿走廊一直往前走，然后右拐。"
+  ],
+  [
+   0,
+   "Straight ahead, then right. That's clear. And then?",
+   "直走，然后右转。清楚了。然后呢？"
+  ],
+  [
+   1,
+   "At the end there's a double door. Go through that into a small lobby, and Conference Room B is on the left.",
+   "尽头有一扇双开门。穿过去是一个小门厅，B会议室就在左边。"
+  ],
+  [
+   0,
+   "Okay, double door, then the lobby, and it's on the left. Got it.",
+   "好的，双开门，然后是门厅，就在左边。明白了。"
+  ],
+  [
+   1,
+   "That's it. You're all set.",
+   "没错。这样就行了。"
+  ],
+  [
+   0,
+   "Perfect. Thanks, I'd be lost without you.",
+   "太好了。谢谢，没有你我就迷路了。"
+  ],
+  [
+   1,
+   "Happy to help.",
+   "乐意效劳。"
+  ]
+ ],
+ "pts": [
+  [
+   "I'd be lost without you",
+   "没有你我就迷路了"
+  ],
+  [
+   "could you tell me where",
+   "请问……在哪里"
+  ],
+  [
+   "get out of the elevator",
+   "出电梯"
+  ]
+ ],
+ "source": {
+  "no": 101,
+  "file": "direction.doc",
+  "author": "严诚忠、朱妙南 编",
+  "keywords": [
+   "speaking",
+   "asking for directions",
+   "dialogue"
+  ]
+ },
+ "zh_status": "approved",
+ "keys": [
+  [
+   "could you tell me where",
+   "请问……在哪里"
+  ],
+  [
+   "get out of the elevator",
+   "出电梯"
+  ],
+  [
+   "go straight ahead",
+   "一直往前走"
+  ],
+  [
+   "at the end",
+   "在尽头"
+  ],
+  [
+   "on the left",
+   "在左边"
+  ],
+  [
+   "I'd be lost without you",
+   "没有你我就迷路了"
+  ]
+ ],
+ "qa_flags": [
+  "rewritten",
+  "woven-528"
+ ],
+ "src528": []
+}

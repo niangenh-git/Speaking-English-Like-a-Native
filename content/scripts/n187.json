@@ -1,0 +1,119 @@
+{
+ "id": "n187",
+ "level": 3,
+ "topic": "A09",
+ "subtopic": "A9.1",
+ "format": "speech",
+ "title": "Talking about the Activities",
+ "zh": "谈谈各种活动",
+ "names": [
+  "Hannah"
+ ],
+ "about": "A student coordinator welcomes new students to Activities Night and encourages them to join clubs and volunteering, using well-known proverbs and quotations.",
+ "tip": "Read aloud once, then have learners repeat it sentence by sentence. Discuss the occasion and the audience.",
+ "lines": [
+  [
+   0,
+   "Good evening, everyone, and welcome to Activities Night. I'm Hannah, and I'm the student coordinator for clubs and volunteering this year. Before you head to the tables, I'd like to say a few words about why it's worth getting involved. When I arrived on campus, I didn't know a soul. I spent my first month going from my room to lectures and back again, and I felt completely out of place.",
+   "大家晚上好，欢迎来到活动之夜。我是汉娜，今年负责社团和志愿活动的学生协调员。在你们走向各个展位之前，我想说几句话，谈谈为什么值得参与进来。我刚到校园时，一个人都不认识。第一个月我就在宿舍和教室之间来回，感觉完全格格不入。"
+  ],
+  [
+   0,
+   "Then a friend dragged me to a hiking club meeting. I almost said no, but I'm so glad I didn't, because it changed my whole university experience. Lao Tzu said that a journey of a thousand miles begins with a single step. For me, that step was simply walking through a door and saying hello.",
+   "后来一位朋友硬拉我去参加登山社的聚会。我差点拒绝，但我很庆幸没有，因为它改变了我整个大学生活。老子说，千里之行，始于足下。对我来说，那一步只是走进一扇门，说一声你好。"
+  ],
+  [
+   0,
+   "Now, I know some of you are thinking, I'm too busy, I have assignments, I have a part-time job. Believe me, I've been there. But don't burn the candle at both ends. Choose one or two things you really care about, rather than trying to bite off more than you can chew.",
+   "现在我知道，你们中有些人在想，我太忙了，我有作业，我还有兼职。相信我，我也经历过。但不要过度透支自己。选一两件你真正在乎的事，而不要贪多嚼不烂。"
+  ],
+  [
+   0,
+   "What I love about our community garden project is that many hands make light work. Twenty of us can clear a muddy plot in one afternoon, and we always end up laughing about it. The same goes for the coding club, the debate team and the volunteer tutoring program. Nobody is an expert on day one, and nobody expects you to be.",
+   "我喜欢我们社区花园项目的一点是，人多力量大。二十个人一个下午就能清理好一块泥泞的地，而且我们总是边干边笑。编程社、辩论队和志愿辅导项目也是如此。没有人第一天就是专家，也没有人期待你是。"
+  ],
+  [
+   0,
+   "John Donne wrote that no man is an island. I think that's especially true at university, where the people you meet can end up shaping who you become. Of course, some of you might feel nervous. That's perfectly normal. Stepping out of your comfort zone is never easy, but that's exactly where growth happens.",
+   "约翰·多恩写道，没有人是一座孤岛。我认为这在大学里尤其如此，你遇到的人最终可能塑造你成为怎样的人。当然，你们中有些人可能会紧张。这完全正常。走出舒适区从来不容易，但成长恰恰发生在那里。"
+  ],
+  [
+   0,
+   "If you try something and it isn't for you, that's fine too. Nothing ventured, nothing gained. At least you'll have a good story to tell. So tonight, I'd like to challenge you to do two things. First, talk to at least three people you've never met. Second, sign up for one activity, even if you're not sure about it.",
+   "如果你试了某件事，发现不适合自己，也没关系。不入虎穴，焉得虎子。至少你会有个好故事可讲。所以今晚，我想挑战你们做两件事。第一，至少和三个你从没见过的人聊聊。第二，报名参加一项活动，哪怕你还没把握。"
+  ],
+  [
+   0,
+   "Variety is the spice of life, after all, and you might discover a passion you never knew you had. Thank you for listening, and enjoy the evening. I'll be at the front table if you have any questions.",
+   "毕竟，变化多样才是生活的调味品，你也许会发现一个自己从不知道的热情所在。谢谢大家的聆听，祝大家今晚愉快。有任何问题，我就在前面那张桌子旁。"
+  ]
+ ],
+ "keys": [
+  [
+   "burn the candle at both ends",
+   "过度劳累，透支精力",
+   ""
+  ],
+  [
+   "no man is an island",
+   "没有人是一座孤岛",
+   "John Donne"
+  ],
+  [
+   "didn't know a soul",
+   "一个人都不认识",
+   ""
+  ],
+  [
+   "out of place",
+   "格格不入",
+   ""
+  ],
+  [
+   "getting involved",
+   "参与进来",
+   ""
+  ],
+  [
+   "end up",
+   "最终会；到头来",
+   ""
+  ]
+ ],
+ "pts": [
+  [
+   "didn't know a soul",
+   "一个人都不认识",
+   ""
+  ],
+  [
+   "out of place",
+   "格格不入",
+   ""
+  ],
+  [
+   "burn the candle at both ends",
+   "过度劳累，透支精力",
+   ""
+  ],
+  [
+   "no man is an island",
+   "没有人是一座孤岛",
+   "John Donne"
+  ]
+ ],
+ "voice": "f",
+ "source": {
+  "no": null,
+  "file": "Claude AI original",
+  "author": "Claude AI",
+  "keywords": [
+   "oral English",
+   "speech",
+   "campus activities",
+   "clubs"
+  ]
+ },
+ "zh_status": "approved",
+ "para": true
+}

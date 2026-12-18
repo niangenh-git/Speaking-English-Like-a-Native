@@ -1,0 +1,140 @@
+{
+ "id": "L3-A18.1-4",
+ "level": 3,
+ "topic": "A18",
+ "subtopic": "A18.1",
+ "format": "discuss",
+ "title": "Reading the Sensor Data Honestly",
+ "zh": "如实解读传感器数据",
+ "names": [
+  "Dr. Lina Petrov",
+  "Principal Engineer Hayes",
+  "Marcus",
+  "Dr. Yamada"
+ ],
+ "about": "Dr. Petrov defends a bridge-monitoring model that predicts crack growth from vibration sensors, and the reviewers question error bounds and edge cases.",
+ "tip": "Practice stating a prediction with its uncertainty in one sentence: 'The model predicts X, plus or minus Y, with about Z percent confidence'. Keep numbers slow and clear.",
+ "lines": [
+  [
+   0,
+   "Good morning. This review covers our crack-growth model for steel bridges. In brief: the model predicts crack length six months ahead, with an average error of one-point-four millimeters. I'd like to spend most of our time on when that estimate can't be trusted.",
+   "早上好。这次评审讨论我们的钢桥裂缝扩展模型。简单说：模型预测六个月后的裂缝长度，平均误差为一点四毫米。我想把大部分时间用在讨论这个估计何时不可信上。"
+  ],
+  [
+   1,
+   "Good, start there. What assumptions does the model rest on?",
+   "好，就从那里开始。模型依赖哪些假设？"
+  ],
+  [
+   0,
+   "Three. First, that traffic loads stay within the range we observed. Second, that temperature effects are linear in the range of minus ten to thirty-five Celsius. Third, that sensors don't drift. The second assumption is the weakest, because we've seen non-linear behavior below minus fifteen.",
+   "三个。第一，交通荷载保持在我们观测到的范围内。第二，在零下十到三十五摄氏度范围内，温度效应是线性的。第三，传感器不发生漂移。第二个假设最薄弱，因为我们在零下十五度以下见过非线性的行为。"
+  ],
+  [
+   2,
+   "So what happens in a cold snap?",
+   "那遇到寒潮会怎样？"
+  ],
+  [
+   0,
+   "The error grows. On our three coldest days, the average error was three-point-one millimeters, more than double. So on those days, I'd treat the prediction as a rough warning, not a measurement.",
+   "误差会增大。在最冷的三天里，平均误差是三点一毫米，翻了一倍多。所以那几天，我会把预测当成粗略的预警，而不是测量值。"
+  ],
+  [
+   1,
+   "A mean error hides the tail. What's the worst miss you've seen?",
+   "平均误差会掩盖尾部。你见过的最差一次偏差是多少？"
+  ],
+  [
+   0,
+   "Eight millimeters, on one bridge in March, when a sensor had been loosened by maintenance work. The model had no way to know. We caught it only because the residuals suddenly jumped, which is why we now flag any sensor whose residual exceeds three standard deviations.",
+   "八毫米，在三月的一座桥上，当时一个传感器因检修作业而松动。模型无从得知。我们能发现，只是因为残差突然跳升，所以我们现在会标记任何残差超过三个标准差的传感器。"
+  ],
+  [
+   3,
+   "I'd like to ask about validation. How many bridges did you test on, and were they different from the training bridges?",
+   "我想问问验证。你们在多少座桥上测试过，它们与训练用的桥有区别吗？"
+  ],
+  [
+   0,
+   "We trained on eleven bridges and tested on four held-out ones. That's a small number, and I want to be clear about it. The interval on our average error is wide, roughly one point to two millimeters. I'd feel better with twenty bridges.",
+   "我们在十一座桥上训练，在四座保留的桥上测试。这个数目很少，我想说清楚。平均误差的区间很宽，大约在一到两毫米之间。如果有二十座桥我会更放心。"
+  ],
+  [
+   1,
+   "There's a trade-off I want to understand. You're running the model every hour. Could you run it every minute and catch problems faster?",
+   "有个取舍我想弄明白。你们每小时运行一次模型。能不能每分钟一次，更快发现问题？"
+  ],
+  [
+   0,
+   "We could, but the sensors are noisy over short windows. At one-minute intervals, false alarms rise about tenfold. Hourly averaging gives us stable predictions but a delay of up to an hour. For crack growth, which takes weeks, I think that delay is acceptable. For a sudden failure, it wouldn't be, and this model isn't designed for that.",
+   "可以，但传感器在短时间窗口内噪声很大。每分钟一次的话，误报约增加十倍。每小时平均能让预测稳定，但最长延迟一小时。对于需要数周才发展的裂缝扩展，我认为这个延迟可以接受。但对突发破坏就不行了，而这个模型并不是为此设计的。"
+  ],
+  [
+   1,
+   "That distinction should be on the first slide. I'd also want a written rule: no inspection is ever cancelled because of this model.",
+   "这个区分应该放在第一页。我还想要一条书面规定：绝不能因为这个模型而取消任何检查。"
+  ],
+  [
+   0,
+   "Agreed completely. It supports inspectors; it doesn't replace them.",
+   "完全同意。它是辅助检查员，而不是取代他们。"
+  ]
+ ],
+ "pts": [
+  [
+   "rest on",
+   "以……为基础；依赖于",
+   ""
+  ],
+  [
+   "cold snap",
+   "寒流；骤冷天气",
+   ""
+  ],
+  [
+   "In brief",
+   "简而言之",
+   ""
+  ]
+ ],
+ "source": {
+  "no": null,
+  "file": "Claude AI original",
+  "author": "Claude AI",
+  "keywords": [
+   "error bounds",
+   "assumptions",
+   "sensors",
+   "failure modes"
+  ]
+ },
+ "zh_status": "approved",
+ "keys": [
+  [
+   "rest on",
+   "以……为基础；依赖于",
+   ""
+  ],
+  [
+   "cold snap",
+   "寒流；骤冷天气",
+   ""
+  ],
+  [
+   "In brief",
+   "简而言之",
+   ""
+  ],
+  [
+   "There's a trade-off",
+   "这里有个取舍",
+   ""
+  ],
+  [
+   "I want to be clear about it",
+   "我想说清楚这一点",
+   ""
+  ]
+ ]
+}

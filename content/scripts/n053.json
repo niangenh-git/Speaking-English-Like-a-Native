@@ -1,0 +1,152 @@
+{
+ "id": "n053",
+ "level": 1,
+ "topic": "T04",
+ "subtopic": "4.1",
+ "format": "conv",
+ "title": "Buying a Bicycle",
+ "zh": "买自行车",
+ "names": [
+  "Frank",
+  "Peter"
+ ],
+ "about": "Frank and Peter are looking at second-hand bikes online. Petrol is expensive, so both want to cycle to work. They compare a cheaper, older bike with a newer one.",
+ "tip": "Play once with English hidden. Then role-play in pairs and swap roles.",
+ "lines": [
+  [
+   0,
+   "Hey, check out this Curzon bike. It's really cheap. Only a hundred and fifty pounds.",
+   "嘿，看看这辆柯曾自行车。真便宜。才一百五十英镑。"
+  ],
+  [
+   1,
+   "Yeah, but this Anderson one's even cheaper. It's a hundred and twenty.",
+   "是啊，不过这辆安德森的更便宜。一百二十英镑。"
+  ],
+  [
+   0,
+   "Hmm. How old is it?",
+   "嗯，它用了多久了？"
+  ],
+  [
+   1,
+   "It's about eight years old. It's second-hand.",
+   "大约八年了。是二手的。"
+  ],
+  [
+   0,
+   "The Curzon's only three years old. It's newer.",
+   "柯曾才三年。更新一些。"
+  ],
+  [
+   1,
+   "True. But the Anderson looks really comfortable.",
+   "没错。不过安德森看起来真的很舒服。"
+  ],
+  [
+   0,
+   "Yeah, but the Curzon looks bigger.",
+   "是啊，但柯曾看起来更大。"
+  ],
+  [
+   1,
+   "I don't want a big bike. I just want a comfy one.",
+   "我不想要大车。我只想要一辆骑着舒服的。"
+  ],
+  [
+   0,
+   "Fair enough. You've got a point there. The Anderson's good. But I think the Curzon's better.",
+   "有道理。你说得挺对。安德森那辆不错，不过我觉得柯曾那辆更好。"
+  ],
+  [
+   1,
+   "Uh, I looked at e-bikes, but they cost way too much. I'm on a shoestring budget, and the bike-share fees add up, so buying my own makes sense.",
+   "呃，我看过电动自行车，但太贵了。我的预算很紧，而且共享单车的费用也会累积，所以自己买更合理。"
+  ],
+  [
+   0,
+   "Petrol's so expensive these days. A penny saved is a penny earned, so either way, I'm leaving the car at home and cycling to work.",
+   "如今汽油太贵了。省一分就是赚一分，所以不管怎样，我都打算把车留在家里，骑车上班。"
+  ],
+  [
+   1,
+   "Me too. Let's go see them both this weekend.",
+   "我也是。我们这周末两辆都去看看。"
+  ],
+  [
+   0,
+   "Good idea. We can test ride them.",
+   "好主意。我们可以试骑一下。"
+  ],
+  [
+   1,
+   "Deal. I'll message both sellers.",
+   "一言为定。我去给两个卖家发消息。"
+  ]
+ ],
+ "pts": [
+  [
+   "Fair enough.",
+   "有道理，行吧。"
+  ],
+  [
+   "add up",
+   "（费用）累积起来"
+  ],
+  [
+   "test ride them",
+   "试骑它们"
+  ],
+  [
+   "A penny saved is a penny earned.",
+   "省一分就是赚一分（节俭致富）。"
+  ]
+ ],
+ "source": {
+  "no": 53,
+  "file": "syz33.doc",
+  "author": "（未注明）",
+  "keywords": [
+   "oral English",
+   "dialogue",
+   "shopping",
+   "bicycle",
+   "advertisement"
+  ]
+ },
+ "zh_status": "approved",
+ "keys": [
+  [
+   "check out this",
+   "看看这个"
+  ],
+  [
+   "even cheaper",
+   "更便宜"
+  ],
+  [
+   "Fair enough.",
+   "有道理，行吧。"
+  ],
+  [
+   "add up",
+   "（费用）累积起来"
+  ],
+  [
+   "test ride them",
+   "试骑它们"
+  ],
+  [
+   "A penny saved is a penny earned.",
+   "省一分就是赚一分（节俭致富）。"
+  ]
+ ],
+ "src528": [
+  420,
+  394,
+  227
+ ],
+ "qa_flags": [
+  "woven-528"
+ ]
+}

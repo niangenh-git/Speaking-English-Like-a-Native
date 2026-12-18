@@ -1,0 +1,139 @@
+{
+ "id": "L1-15.1-3",
+ "level": 1,
+ "topic": "T15",
+ "subtopic": "15.1",
+ "format": "conv",
+ "title": "Watch Your Bag on the Bus",
+ "zh": "公交车上看好包",
+ "names": [
+  "Officer Reyes",
+  "Mrs. Park"
+ ],
+ "about": "Mrs. Park's purse was taken on a crowded bus. A police officer at the next stop talks to her.",
+ "tip": "Practice the question and answer pattern: 'What was in it?' - 'There was...'. Keep your voice calm even though the situation is stressful.",
+ "lines": [
+  [
+   0,
+   "Ma'am, are you all right? You look upset.",
+   "女士，您还好吗？您看起来很难过。"
+  ],
+  [
+   1,
+   "Officer, someone took my purse on the bus!",
+   "警官，有人在公交车上拿走了我的包！"
+  ],
+  [
+   0,
+   "Okay, take a deep breath. Stay calm. When did it happen?",
+   "好，深呼吸。保持冷静。什么时候发生的？"
+  ],
+  [
+   1,
+   "Just now, about five minutes ago. The bus was very crowded.",
+   "就在刚才，大约五分钟前。车上很挤。"
+  ],
+  [
+   0,
+   "Did you see anyone?",
+   "您看到什么人了吗？"
+  ],
+  [
+   1,
+   "Um, no. I felt someone push me, and then my bag was gone.",
+   "呃，没有。我感觉有人推了我一下，然后我的包就不见了。"
+  ],
+  [
+   0,
+   "Mm. What was in the purse?",
+   "嗯。包里有什么？"
+  ],
+  [
+   1,
+   "There was my wallet, my keys, and my phone.",
+   "有我的钱包、钥匙和手机。"
+  ],
+  [
+   0,
+   "Please call your bank and freeze your cards right away. Every minute counts.",
+   "请马上打电话给银行冻结你的银行卡。每一分钟都很关键。"
+  ],
+  [
+   1,
+   "I will. But I can't call without my phone!",
+   "我会的。可是没有手机我没法打电话！"
+  ],
+  [
+   0,
+   "You can use mine. Here you go. And after that, we'll write a report.",
+   "你可以用我的。给你。之后我们来写报告。"
+  ],
+  [
+   1,
+   "Thank you, officer. You are very kind.",
+   "谢谢您，警官。您真好。"
+  ],
+  [
+   0,
+   "Next time, keep your bag in front of you on a busy bus.",
+   "下次在拥挤的公交车上，把包放在身前。"
+  ]
+ ],
+ "pts": [
+  [
+   "take a deep breath",
+   "深呼吸"
+  ],
+  [
+   "freeze your cards",
+   "冻结你的银行卡"
+  ],
+  [
+   "someone took my purse",
+   "有人拿了我的钱包"
+  ]
+ ],
+ "source": {
+  "no": null,
+  "file": "Claude AI original",
+  "author": "Claude AI",
+  "keywords": [
+   "police",
+   "purse",
+   "bus",
+   "report"
+  ]
+ },
+ "zh_status": "approved",
+ "keys": [
+  [
+   "take a deep breath",
+   "深呼吸"
+  ],
+  [
+   "someone took my purse",
+   "有人拿了我的钱包"
+  ],
+  [
+   "freeze your cards",
+   "冻结你的银行卡"
+  ],
+  [
+   "write a report",
+   "写报告"
+  ],
+  [
+   "keep your bag in front of you",
+   "把包放在身前"
+  ],
+  [
+   "I felt someone push me",
+   "我感觉有人推了我"
+  ]
+ ],
+ "qa_flags": [
+  "dated-modernized",
+  "woven-528"
+ ],
+ "src528": []
+}

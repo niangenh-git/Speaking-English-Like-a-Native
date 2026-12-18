@@ -1,0 +1,100 @@
+{
+ "id": "L3-A9.2-5",
+ "level": 3,
+ "topic": "A09",
+ "subtopic": "A9.2",
+ "format": "speech",
+ "title": "Content Delivery in Three Registers",
+ "zh": "三种语体讲内容分发网络",
+ "names": [
+  "Tobias Lindgren"
+ ],
+ "about": "A network architect explains what a content delivery network does to a middle-schooler, to a fellow engineer, and to a retail executive worried about checkout speed.",
+ "tip": "Notice how the unit of measure changes with the audience: seconds for the student, milliseconds and hit rates for the engineer, dollars and conversion for the executive.",
+ "lines": [
+  [
+   0,
+   "Let me explain a content delivery network, or CDN, three times. Same technology, three audiences, roughly ninety seconds each. For a middle-schooler: imagine you want a slice of a famous pizza, but the only kitchen is in New York, and you live in California. Shipping every slice from New York takes forever.",
+   "我把内容分发网络，也就是CDN，讲三遍。同一种技术，三类听众，每次大约九十秒。对初中生来说：想象你想吃一块著名的比萨，但唯一的厨房在纽约，而你住在加州。每一块都从纽约寄过来要等很久。"
+  ],
+  [
+   0,
+   "So the company opens small pizza stands in lots of cities, each with a stack of the most popular slices ready to go. A CDN does the same for websites. Copies of pictures and videos wait in nearby places, so your page appears faster. For a fellow engineer: a CDN is a geographically distributed cache layer with edge nodes terminating TLS close to the user. Requests are routed by anycast or DNS, and cacheable assets are served from the edge when there's a hit, otherwise fetched from origin.",
+   "于是这家公司在许多城市开设小摊位，每个摊位都备好最受欢迎的几种比萨块。CDN对网站做的就是同样的事。图片和视频的副本放在附近的地方，所以你的页面显示得更快。对同行工程师来说：CDN是一个地理上分布式的缓存层，边缘节点在靠近用户的位置终止TLS。请求通过任播或DNS路由，可缓存资源在命中时由边缘提供，否则从源站获取。"
+  ],
+  [
+   0,
+   "The key levers are cache-hit ratio, time to first byte, and invalidation strategy. We typically target a hit ratio above ninety percent for static assets, and we cut median latency from around three hundred milliseconds to under eighty. The hard problem is dynamic content: personalized carts and prices can't simply be cached. So we use edge compute and short-lived caching with careful purge rules, and we accept some added complexity in exchange for speed.",
+   "关键的杠杆是缓存命中率、首字节时间和失效策略。我们通常对静态资源争取超过百分之九十的命中率，并把延迟中位数从大约三百毫秒降到八十毫秒以下。难点在于动态内容：个性化的购物车和价格不能简单地缓存。所以我们用边缘计算和带严格清除规则的短期缓存，为了速度接受一些额外的复杂度。"
+  ],
+  [
+   0,
+   "For a retail executive: here's the bottom line. Time is money, and slow pages cost sales. In our tests, every additional second of load time at checkout reduced conversion by about seven percent. On our annual online revenue, that's tens of millions of dollars. A CDN also protects us during peak days, like the holiday sale, by absorbing traffic spikes and some attacks before they reach our core systems. The investment is about nine hundred thousand dollars a year, and the projected payback is under six months.",
+   "对零售业高管来说：底线是这样的。时间就是金钱，页面慢就会损失销售。在我们的测试中，结账时加载时间每多一秒，转化率就降低大约百分之七。以我们的年度线上收入计算，那是数千万美元。CDN还能在促销高峰期，比如假日大促期间，在流量激增和部分攻击到达我们的核心系统之前将其吸收，从而保护我们。投资每年大约九十万美元，预计回收期不到六个月。"
+  ],
+  [
+   0,
+   "I'd ask for your approval to move our checkout pages first, since that's where the money is. We'd review the numbers together after the next holiday season. So: pizza stands, cache hit ratios, and conversion rates. If the words are identical for every audience, someone in the room is not being served.",
+   "我请求您批准先迁移我们的结账页面，因为钱就在那里。下一个假日季之后，我们一起复核数字。所以：比萨摊位，缓存命中率，转化率。如果技术一样，对每个听众却用同样的词，那么在场总有人没有被照顾到。"
+  ]
+ ],
+ "pts": [
+  [
+   "here's the bottom line",
+   "底线是、关键结论是",
+   ""
+  ],
+  [
+   "that's where the money is",
+   "钱就在那里(利益所在)",
+   ""
+  ],
+  [
+   "key levers",
+   "关键杠杆、主要调节手段",
+   ""
+  ],
+  [
+   "Time is money",
+   "时间就是金钱",
+   "Benjamin Franklin"
+  ]
+ ],
+ "source": {
+  "no": null,
+  "file": "Claude AI original",
+  "author": "Claude AI",
+  "keywords": [
+   "CDN",
+   "register",
+   "audience",
+   "latency",
+   "ROI"
+  ]
+ },
+ "zh_status": "approved",
+ "keys": [
+  [
+   "here's the bottom line",
+   "底线是、关键结论是",
+   ""
+  ],
+  [
+   "that's where the money is",
+   "钱就在那里(利益所在)",
+   ""
+  ],
+  [
+   "key levers",
+   "关键杠杆、主要调节手段",
+   ""
+  ],
+  [
+   "Time is money",
+   "时间就是金钱",
+   "Benjamin Franklin"
+  ]
+ ],
+ "voice": "m",
+ "para": true
+}

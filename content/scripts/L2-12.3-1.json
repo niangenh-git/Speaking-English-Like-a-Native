@@ -1,0 +1,148 @@
+{
+ "id": "L2-12.3-1",
+ "level": 2,
+ "topic": "T12",
+ "subtopic": "12.3",
+ "format": "conv",
+ "title": "Setting Up a New Phone",
+ "zh": "设置新手机",
+ "names": [
+  "Hannah",
+  "Store clerk Omar"
+ ],
+ "about": "Hannah has just bought a new smartphone and asks a clerk at the store to help her move her old data over.",
+ "tip": "Practice asking for help with 'Could you possibly...?' and 'Is there a way to...?'. Say the device words clearly: backup, storage, update.",
+ "lines": [
+  [
+   0,
+   "Excuse me, I just bought this phone, and I'm not sure how to get all my stuff from my old one. Could you possibly help me?",
+   "打扰一下，我刚买了这部手机，不知道怎么把旧手机里的东西都转过来。您能帮帮我吗？"
+  ],
+  [
+   1,
+   "Sure thing. Is your old phone with you?",
+   "没问题。您带着旧手机吗？"
+  ],
+  [
+   0,
+   "Um, yes, right here. It's three years old, and it's been acting up lately. The battery dies by lunchtime.",
+   "呃，是的，就在这儿。它用了三年，最近老出毛病。电池到中午就没电了。"
+  ],
+  [
+   1,
+   "Mm. That's pretty normal at that age. Okay, put the two phones next to each other and turn on Wi-Fi on both.",
+   "嗯。这个年限很正常。好，把两部手机并排放着，两部都打开Wi-Fi。"
+  ],
+  [
+   0,
+   "Done. Oh, a message popped up. It says 'Transfer data?'",
+   "好了。哦，弹出一条消息，写着“传输数据？”"
+  ],
+  [
+   1,
+   "Tap yes. It'll take about fifteen minutes, so don't touch either phone until it finishes.",
+   "点“是”。大概要十五分钟，所以完成之前别碰两部手机。"
+  ],
+  [
+   0,
+   "Will it copy my photos, too? I have thousands, and I'd hate to lose them.",
+   "照片也会复制吗？我有几千张，我可不想弄丢。"
+  ],
+  [
+   1,
+   "No worries, it will. But I'd recommend a backup first. Is there enough storage in your cloud account?",
+   "别担心，会复制的。但我建议先备份。你的云账户存储空间够吗？"
+  ],
+  [
+   0,
+   "Hmm, I'm not sure. It keeps telling me my storage is almost full.",
+   "嗯，我不确定。它一直提示我存储空间快满了。"
+  ],
+  [
+   1,
+   "Then you might want to upgrade the plan. It's only a few dollars a month.",
+   "那您可能得升级一下套餐。一个月只要几美元。"
+  ],
+  [
+   0,
+   "That's not bad. Which one should I get, the smallest plan? I'll do it while we wait.",
+   "还不错。我该选哪个，最小的套餐吗？我趁等的时候办。"
+  ],
+  [
+   1,
+   "That one's plenty. Okay, the transfer is done. The phone also needs a software update. Do you want me to start it?",
+   "那个就够了。好，传输完成了。手机还需要软件更新。要我开始吗？"
+  ],
+  [
+   0,
+   "Yes, please. Is there a way to set up the fingerprint unlock, too?",
+   "好的，麻烦您。还有办法把指纹解锁也设置好吗？"
+  ],
+  [
+   1,
+   "Absolutely. Happy to help. Go to Settings, then Security, and I'll walk you through it.",
+   "当然。乐意效劳。去设置，然后安全，我来带你一步步操作。"
+  ],
+  [
+   0,
+   "Wonderful. You've saved my day. Thank you so much!",
+   "太好了。您帮了我大忙。非常感谢！"
+  ]
+ ],
+ "pts": [
+  [
+   "upgrade the plan",
+   "升级套餐"
+  ],
+  [
+   "The battery dies by lunchtime.",
+   "电池到中午就没电了。"
+  ],
+  [
+   "Transfer data?",
+   "传输数据？"
+  ]
+ ],
+ "source": {
+  "no": null,
+  "file": "Claude AI original",
+  "author": "Claude AI",
+  "keywords": [
+   "new phone",
+   "backup",
+   "storage",
+   "update"
+  ]
+ },
+ "zh_status": "approved",
+ "keys": [
+  [
+   "The battery dies by lunchtime.",
+   "电池到中午就没电了。"
+  ],
+  [
+   "Transfer data?",
+   "传输数据？"
+  ],
+  [
+   "upgrade the plan",
+   "升级套餐"
+  ],
+  [
+   "software update",
+   "软件更新"
+  ],
+  [
+   "fingerprint unlock",
+   "指纹解锁"
+  ],
+  [
+   "saved my day",
+   "帮了我大忙"
+  ]
+ ],
+ "src528": [],
+ "qa_flags": [
+  "woven-528"
+ ]
+}

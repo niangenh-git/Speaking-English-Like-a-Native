@@ -1,0 +1,327 @@
+{
+ "id": "n040",
+ "level": 2,
+ "topic": "T02",
+ "subtopic": "2.4",
+ "format": "conv",
+ "title": "Describing Places, Describing People",
+ "zh": "描述地点，描述人物",
+ "names": [
+  "Sue",
+  "Mary"
+ ],
+ "about": "Mary is trying to get a part-time job. Before meeting the boss, she calls Sue to find out what he's like, since Sue knows him. After describing him, Sue also describes the restaurant where they'll meet and tells Mary how to get there.",
+ "tip": "Play once with English hidden. Then role-play in pairs and swap roles.",
+ "lines": [
+  [
+   0,
+   "Hello?",
+   "喂？"
+  ],
+  [
+   1,
+   "Hey, Sue. It's Mary. Mary Graham.",
+   "嘿，休。我是玛丽，玛丽·格雷厄姆。"
+  ],
+  [
+   0,
+   "Oh, hi, Mary! How's it going?",
+   "哦，嗨，玛丽！最近怎么样？"
+  ],
+  [
+   1,
+   "Good, good. How are you?",
+   "挺好的。你呢？"
+  ],
+  [
+   0,
+   "Fine.",
+   "还好。"
+  ],
+  [
+   1,
+   "Listen, I wanted to ask you about Jim Wilson. You know him, don't you?",
+   "听我说，我想问问你关于吉姆·威尔逊的事。你认识他，对吧？"
+  ],
+  [
+   0,
+   "Sure.",
+   "当然。"
+  ],
+  [
+   1,
+   "What's he like?",
+   "他这个人怎么样？"
+  ],
+  [
+   0,
+   "Well, how come you're asking about Jim?",
+   "嗯，你怎么问起吉姆来了？"
+  ],
+  [
+   1,
+   "I'm trying to get a part-time job at his store.",
+   "我想去他的店里找份兼职。"
+  ],
+  [
+   0,
+   "Oh, well, Jim's a nice guy.",
+   "哦，吉姆人不错。"
+  ],
+  [
+   1,
+   "Mm-hmm.",
+   "嗯哼。"
+  ],
+  [
+   0,
+   "I mean, he'll give you decent hours, decent pay, and plenty of breaks.",
+   "我是说，他给的工时合理，工资也不错，休息时间也多。"
+  ],
+  [
+   1,
+   "That sounds good. Um, what does he look like? I'm meeting him for lunch at the Sunset Restaurant and I can't remember what he looks like.",
+   "听起来不错。嗯，他长什么样？我要去日落餐厅和他吃午饭，可我记不得他长什么样了。"
+  ],
+  [
+   0,
+   "Oh, he's about thirty-six...",
+   "哦，他大约三十六岁……"
+  ],
+  [
+   1,
+   "Uh-huh.",
+   "嗯哼。"
+  ],
+  [
+   0,
+   "...six-two...",
+   "……六英尺二英寸高……"
+  ],
+  [
+   1,
+   "Right.",
+   "好。"
+  ],
+  [
+   0,
+   "...dark, wavy hair with a little gray at the temples.",
+   "……黑色卷发，鬓角有点灰白。"
+  ],
+  [
+   1,
+   "Oh, sounds kind of nice.",
+   "哦，听起来挺帅的。"
+  ],
+  [
+   0,
+   "Mm.",
+   "嗯。"
+  ],
+  [
+   1,
+   "Is he a formal kind of guy, or does he dress casually?",
+   "他是个讲究正式的人，还是穿着随意？"
+  ],
+  [
+   0,
+   "Oh, he hardly ever dresses casually. He's always in a suit and tie. Very sharp.",
+   "哦，他几乎从不穿得随意。他总是西装领带，特别精神。"
+  ],
+  [
+   1,
+   "Oh, I see. I'd better dress up, then.",
+   "哦，我明白了。那我最好穿得正式点。"
+  ],
+  [
+   0,
+   "Mm-hmm!",
+   "嗯哼！"
+  ],
+  [
+   1,
+   "Oh, and where's the Sunset Restaurant? Is that the one near Hudson's?",
+   "哦，对了，日落餐厅在哪儿？是哈德森商店附近那家吗？"
+  ],
+  [
+   0,
+   "Oh no! No, no, no! That's the Sunshine Restaurant.",
+   "哦不！不，不，不！那是日出餐厅。"
+  ],
+  [
+   1,
+   "Right.",
+   "对。"
+  ],
+  [
+   0,
+   "The Sunset is on Oak Street.",
+   "日落餐厅在橡树街。"
+  ],
+  [
+   1,
+   "That's right. Is it a nice place?",
+   "没错。那是个好地方吗？"
+  ],
+  [
+   0,
+   "Oh, it's wonderful. Kind of pricey, though.",
+   "哦，特别棒。不过有点贵。"
+  ],
+  [
+   1,
+   "Uh-oh.",
+   "哎呀。"
+  ],
+  [
+   0,
+   "Oh, don't worry. Jim'll probably pick up the tab.",
+   "哦，别担心。吉姆多半会买单。"
+  ],
+  [
+   1,
+   "[laughs] I hope so. So how do I get there?",
+   "（笑）但愿如此。那我怎么去那儿？"
+  ],
+  [
+   0,
+   "You're driving, right? You could just pull it up on your phone, but here's the quick way. Go up Main Street to Broad...",
+   "你开车去，对吧？你可以直接在手机上查，不过我告诉你个简单的走法。沿主街走到宽街……"
+  ],
+  [
+   1,
+   "Right.",
+   "对。"
+  ],
+  [
+   0,
+   "...eight blocks down Broad to Oak...",
+   "……在宽街上走八个街区到橡树街……"
+  ],
+  [
+   1,
+   "Oak.",
+   "橡树街。"
+  ],
+  [
+   0,
+   "...and take a left on Oak Street.",
+   "……然后在橡树街左转。"
+  ],
+  [
+   1,
+   "Uh-huh.",
+   "嗯哼。"
+  ],
+  [
+   0,
+   "There's a big parking lot on the right, about half a block after the turn...",
+   "右边有个大停车场，就在拐弯后大约半个街区的地方……"
+  ],
+  [
+   1,
+   "Right.",
+   "对。"
+  ],
+  [
+   0,
+   "...and the restaurant's right next to it.",
+   "……餐厅就在它旁边。"
+  ],
+  [
+   1,
+   "OK. Was that a left or a right on Oak?",
+   "好。是在橡树街左转还是右转来着？"
+  ],
+  [
+   0,
+   "Left on Oak.",
+   "在橡树街左转。"
+  ],
+  [
+   1,
+   "Left on Oak. Got it. Wish me luck!",
+   "左转上橡树街。明白了。祝我好运！"
+  ],
+  [
+   0,
+   "Oh, of course! Text me and tell me how it goes.",
+   "哦，当然！发消息告诉我进展如何。"
+  ],
+  [
+   1,
+   "I will. Thanks, Sue!",
+   "我会的。谢谢你，休！"
+  ],
+  [
+   0,
+   "No problem. Bye!",
+   "没问题。再见！"
+  ],
+  [
+   1,
+   "Bye!",
+   "拜拜！"
+  ]
+ ],
+ "pts": [
+  [
+   "kind of pricey",
+   "有点贵"
+  ],
+  [
+   "pick up the tab",
+   "买单"
+  ],
+  [
+   "What's he like?",
+   "他这个人怎么样？"
+  ]
+ ],
+ "source": {
+  "no": 40,
+  "file": "oral-foe-13.doc",
+  "author": "Leo Jones, C. von Baeyer",
+  "keywords": [
+   "oral English",
+   "dialogue",
+   "description",
+   "describing places",
+   "describing people"
+  ]
+ },
+ "zh_status": "approved",
+ "keys": [
+  [
+   "What's he like?",
+   "他这个人怎么样？"
+  ],
+  [
+   "how come you're asking",
+   "你怎么问起这个"
+  ],
+  [
+   "dress casually",
+   "穿着随意"
+  ],
+  [
+   "kind of pricey",
+   "有点贵"
+  ],
+  [
+   "pick up the tab",
+   "买单"
+  ],
+  [
+   "pull it up on your phone",
+   "在手机上查"
+  ]
+ ],
+ "qa_flags": [
+  "dated-modernized",
+  "woven-528"
+ ],
+ "src528": [
+  272
+ ]
+}

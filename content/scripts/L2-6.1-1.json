@@ -1,0 +1,142 @@
+{
+ "id": "L2-6.1-1",
+ "level": 2,
+ "topic": "T06",
+ "subtopic": "6.1",
+ "format": "conv",
+ "title": "Booking the Beach Week",
+ "zh": "订海边度假",
+ "names": [
+  "Hannah",
+  "Raj"
+ ],
+ "about": "A couple sits at the kitchen table comparing flights and hotels for a summer vacation in San Diego.",
+ "tip": "Listen for the comparing language: \"It's cheaper if we...,\" \"The downside is...\". Try making your own comparison with two options you know well.",
+ "lines": [
+  [
+   0,
+   "Okay, I've got three flights to San Diego pulled up. The cheapest one is $189 each. That's the rock-bottom price, but it leaves at six in the morning.",
+   "好了，我调出了三个飞圣迭戈的航班。最便宜的一班每人189美元。这是最低价了，但早上六点起飞。"
+  ],
+  [
+   1,
+   "Um, six a.m.? We'd have to be at the airport by four. I'd rather pay a bit more and sleep.",
+   "呃，早上六点？我们四点就得到机场。我宁愿多花点钱睡个好觉。"
+  ],
+  [
+   0,
+   "Same here. The mid-morning one is $240. That's a hundred dollars more for the two of us, though.",
+   "我也是。上午的那班要240美元，两个人就多花一百美元了。"
+  ],
+  [
+   1,
+   "True, but it's a vacation, not a boot camp. Let's take it easy. Does that price include bags?",
+   "没错，但这是度假，不是军训营。我们轻松点。这个价格包括行李吗？"
+  ],
+  [
+   0,
+   "Good question. Hmm, no. Checked bags are thirty-five dollars each way. So it's closer to $300.",
+   "问得好。嗯，不含。托运行李单程每件35美元，所以实际接近300美元。"
+  ],
+  [
+   1,
+   "Ugh, those hidden fees get me every time. What if we just take carry-ons? We're only going for five nights.",
+   "唉，这些隐藏费用每次都让我中招。我们只带登机箱呢？反正才去五晚。"
+  ],
+  [
+   0,
+   "That could work, as long as you don't pack six pairs of shoes.",
+   "行得通，只要你别装六双鞋。"
+  ],
+  [
+   1,
+   "Very funny. Okay, so flights are settled. Now the hotel. I saw one near the beach for $210 a night.",
+   "真好笑。好，航班定了。再看酒店，我看到一家离海滩近的，一晚210美元。"
+  ],
+  [
+   0,
+   "That's steep. It's beyond my budget. There's a place a few blocks inland for $140, and it has free breakfast.",
+   "太贵了。超出我的预算了。内陆隔几个街区有一家一百四十美元，还含免费早餐。"
+  ],
+  [
+   1,
+   "Mm. The downside is we'd have to walk or take a shuttle to the water.",
+   "嗯。缺点是我们得走路或坐接驳车去海边。"
+  ],
+  [
+   0,
+   "Maybe, but we'd save over three hundred dollars. That pays for a few nice dinners.",
+   "也许吧，但我们能省三百多美元，够吃好几顿好饭了。"
+  ],
+  [
+   1,
+   "Fair point. And it's got free cancellation, so we're not locked in.",
+   "有道理。而且它可以免费取消，不会被绑死。"
+  ],
+  [
+   0,
+   "Great. Let's reserve a room at the hotel before the price goes up. I'll enter my card number now.",
+   "太好了。我们趁涨价前订下酒店的房间吧。我现在输入我的卡号。"
+  ]
+ ],
+ "pts": [
+  [
+   "rock-bottom price",
+   "最低价"
+  ],
+  [
+   "That's steep.",
+   "太贵了。"
+  ],
+  [
+   "Good question.",
+   "问得好。"
+  ]
+ ],
+ "source": {
+  "no": null,
+  "file": "Claude AI original",
+  "author": "Claude AI",
+  "keywords": [
+   "travel",
+   "booking",
+   "flights",
+   "budget",
+   "hotels"
+  ]
+ },
+ "zh_status": "approved",
+ "keys": [
+  [
+   "rock-bottom price",
+   "最低价"
+  ],
+  [
+   "Good question.",
+   "问得好。"
+  ],
+  [
+   "That's steep.",
+   "太贵了。"
+  ],
+  [
+   "The downside is",
+   "缺点是"
+  ],
+  [
+   "free cancellation",
+   "免费取消"
+  ],
+  [
+   "we're not locked in",
+   "我们不会被绑死"
+  ]
+ ],
+ "src528": [
+  416,
+  497
+ ],
+ "qa_flags": [
+  "woven-528"
+ ]
+}

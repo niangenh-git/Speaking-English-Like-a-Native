@@ -1,0 +1,88 @@
+{
+ "id": "n279",
+ "level": 3,
+ "topic": "A08",
+ "subtopic": "A8.1",
+ "format": "speech",
+ "title": "A Birthday Speech (2)",
+ "zh": "生日致辞（2）",
+ "names": [
+  "Speaker"
+ ],
+ "about": "This is a speech delivered on someone’s birthday. It pays compliments to and gives gratitude for the person who is having his birthday.",
+ "tip": "Read aloud once, then have learners repeat it sentence by sentence. Discuss the occasion and the audience.",
+ "lines": [
+  [
+   0,
+   "This birthday party has been a raw deal for you, Ed. We all decided to chip in and buy you a very nice gift – more expensive than any of us could afford individually. Or, at least it cost more than any of us individually would have been willing to spend.",
+   "埃德，这次生日聚会对你来说太不划算了。我们大家决定凑钱给你买了一份很好的礼物——比我们任何人单独能负担的都贵。或者，至少它比我们任何人单独愿意花的钱都多。"
+  ],
+  [
+   0,
+   "But, extravagant as it is, it’s just one gift given on one day in the year. You, on the other hand, give every one of us a gift 365 days of the year. You give yourself: your expertise, your wisdom, your understanding, your compassion. I’m afraid I’ll have to stop short of “your good looks,” but you get the point.",
+   "但是，不管多么奢侈，它也只是一年中某一天送出的一份礼物。而你呢，你一年365天都在给我们每个人一份礼物。你把你自己给了我们：你的专业知识、你的智慧、你的理解、你的同情心。恐怕我只能不说“你的好相貌”了，不过你明白我的意思。"
+  ],
+  [
+   0,
+   "Ed, all of us here at the Company thank you for your great generosity, thank you for being you. We are proud, pleased, and honored to celebrate your birthday, and we look forward to spending more of them with you. After all, you’re only as old as you feel. Many happy returns of the day!",
+   "埃德，我们公司的所有人感谢你的慷慨，感谢你做你自己。我们为庆祝你的生日感到骄傲、高兴和荣幸，我们期待着和你一起度过更多的生日。毕竟，人的年龄取决于心态。祝你生日快乐，岁岁年年！"
+  ]
+ ],
+ "pts": [
+  [
+   "a raw deal",
+   "不公平的待遇；吃亏的事",
+   ""
+  ],
+  [
+   "chip in",
+   "凑钱；共同出资",
+   ""
+  ],
+  [
+   "stop short of",
+   "止步于；不至于",
+   ""
+  ]
+ ],
+ "source": {
+  "no": 279,
+  "file": "birthd2.doc",
+  "author": "王守仁、肖锁章 主编",
+  "keywords": [
+   "speeches on special occasions",
+   "birthday"
+  ]
+ },
+ "zh_status": "approved",
+ "keys": [
+  [
+   "a raw deal",
+   "不公平的待遇；吃亏的事",
+   ""
+  ],
+  [
+   "chip in",
+   "凑钱；共同出资",
+   ""
+  ],
+  [
+   "stop short of",
+   "止步于；不至于",
+   ""
+  ],
+  [
+   "You’re only as old as you feel.",
+   "人的年龄取决于心态",
+   ""
+  ],
+  [
+   "Many happy returns of the day.",
+   "祝你生日快乐，岁岁年年",
+   ""
+  ]
+ ],
+ "voice": "m",
+ "voice_note": "speaker gender not stated; guess m",
+ "para": true
+}

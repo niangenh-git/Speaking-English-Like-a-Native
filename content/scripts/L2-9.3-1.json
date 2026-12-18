@@ -1,0 +1,145 @@
+{
+ "id": "L2-9.3-1",
+ "level": 2,
+ "topic": "T09",
+ "subtopic": "9.3",
+ "format": "conv",
+ "title": "Language Exchange Night",
+ "zh": "语言交换之夜",
+ "names": [
+  "Yuki",
+  "Dave"
+ ],
+ "about": "Yuki, from Japan, and Dave, an American, meet at a language exchange café. Yuki asks how to improve her speaking.",
+ "tip": "Notice the learner strategies: listening to podcasts, shadowing, and not worrying about mistakes. Choose one tip and try it for a week.",
+ "lines": [
+  [
+   0,
+   "Hi, Dave. Thanks for meeting me. My English is okay on paper, but I can't express myself very well in English. When I speak, my mind goes blank.",
+   "嗨，Dave。谢谢你来见我。我的英语书面还行，但我不能用英语很好地表达自己。一开口脑子就一片空白。"
+  ],
+  [
+   1,
+   "Hmm. Honestly, your English sounds great to me. What's the hardest part?",
+   "嗯。老实说，你的英语在我听来很棒。最难的是什么？"
+  ],
+  [
+   0,
+   "Speed. Native speakers talk so fast, and they swallow words. I catch maybe half.",
+   "速度。母语者说得太快，还会吞音，我大概只能听懂一半。"
+  ],
+  [
+   1,
+   "That's normal. Do you listen to podcasts or watch shows?",
+   "这很正常。你听播客或看剧吗？"
+  ],
+  [
+   0,
+   "Um, sometimes, with Japanese subtitles. I know, that's cheating.",
+   "呃，有时候看，配日文字幕。我知道，那是作弊。"
+  ],
+  [
+   1,
+   "Ha, not cheating, but try English subtitles instead. Better yet, try shadowing. You play a short clip and repeat it right after the speaker, copying the rhythm.",
+   "哈，不算作弊，但试试英文字幕吧。更好的是跟读：播放一小段，紧跟着说话人重复，模仿他的节奏。"
+  ],
+  [
+   0,
+   "Shadowing? Like an echo?",
+   "跟读？像回声一样？"
+  ],
+  [
+   1,
+   "Exactly. Even five minutes a day helps. The more you do it, the easier it gets. It trains your mouth and your ears at the same time.",
+   "没错。每天五分钟也有用，做得越多就越容易。它同时训练你的嘴和耳朵。"
+  ],
+  [
+   0,
+   "I'll try that. But I'm still afraid of making mistakes when I talk to people.",
+   "我试试。不过和人交谈时，我还是怕犯错。"
+  ],
+  [
+   1,
+   "Don't be so hard on yourself. Everyone makes mistakes. I butchered my Spanish for years in Mexico City, and people were just happy I tried.",
+   "别对自己太苛刻。每个人都会犯错。我在墨西哥城多年西班牙语说得一塌糊涂，人们只是高兴我肯开口。"
+  ],
+  [
+   0,
+   "Really? That's encouraging. In Japan, we often stay quiet if we're not sure we're correct.",
+   "真的吗？这很鼓舞人。在日本，我们不确定对不对时常常保持沉默。"
+  ],
+  [
+   1,
+   "Ah, I get that. Here, nobody's grading you. Just keep the conversation going, and fix things as you go.",
+   "啊，我理解。在这里没人给你打分，只要让对话继续，边说边改就行。"
+  ],
+  [
+   0,
+   "Okay. Then let's practice. Tell me about your weekend, and I'll try not to freeze.",
+   "好吧，那我们练习一下。跟我说说你的周末，我尽量不僵住。"
+  ],
+  [
+   1,
+   "Deal. Go at your own pace, there's no rush. And if you don't understand something, just say, \"Could you say that again?\" That's totally normal.",
+   "一言为定。按你自己的节奏来，不着急。如果有听不懂的地方，就说“能再说一遍吗？”这完全正常。"
+  ]
+ ],
+ "pts": [
+  [
+   "my mind goes blank",
+   "脑子一片空白"
+  ],
+  [
+   "Nobody's grading you.",
+   "没人给你打分。"
+  ],
+  [
+   "I can't express myself very well in English.",
+   "我不能用英语很好地表达自己。"
+  ]
+ ],
+ "source": {
+  "no": null,
+  "file": "Claude AI original",
+  "author": "Claude AI",
+  "keywords": [
+   "learning English",
+   "speaking practice",
+   "mistakes",
+   "tips"
+  ]
+ },
+ "zh_status": "approved",
+ "keys": [
+  [
+   "on paper",
+   "书面上 / 理论上"
+  ],
+  [
+   "my mind goes blank",
+   "脑子一片空白"
+  ],
+  [
+   "swallow words",
+   "吞音"
+  ],
+  [
+   "keep the conversation going",
+   "让对话继续下去"
+  ],
+  [
+   "Nobody's grading you.",
+   "没人给你打分。"
+  ],
+  [
+   "I can't express myself very well in English.",
+   "我不能用英语很好地表达自己。"
+  ]
+ ],
+ "src528": [
+  54
+ ],
+ "qa_flags": [
+  "woven-528"
+ ]
+}

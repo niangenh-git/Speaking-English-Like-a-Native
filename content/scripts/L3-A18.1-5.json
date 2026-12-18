@@ -1,0 +1,155 @@
+{
+ "id": "L3-A18.1-5",
+ "level": 3,
+ "topic": "A18",
+ "subtopic": "A18.1",
+ "format": "discuss",
+ "title": "Did the New Feature Really Work?",
+ "zh": "新功能真的有效吗？",
+ "names": [
+  "Camille",
+  "Principal Engineer Brooks",
+  "Dev",
+  "Dr. Ito"
+ ],
+ "about": "Camille presents the results of an A/B test on a new checkout feature. The reviewers question statistical power, novelty effects and whether to roll out.",
+ "tip": "When numbers are ambiguous, say so calmly and propose a next step. Practice the pattern: 'The data is consistent with X, but it can't rule out Y'.",
+ "lines": [
+  [
+   0,
+   "Thanks, everyone. Here's the headline. In a two-week A/B test, the new one-page checkout raised conversion from four-point-two to four-point-five percent. That's a relative lift of about seven percent. However, I want to be careful about how much weight we put on it.",
+   "谢谢大家。先说结论。在两周的 A/B 测试中，新的单页结账把转化率从百分之四点二提高到了四点五，相对提升约百分之七。不过，我想谨慎对待我们该给它多大的权重。"
+  ],
+  [
+   1,
+   "Why careful? Seven percent sounds good.",
+   "为什么要谨慎？百分之七听起来不错。"
+  ],
+  [
+   0,
+   "Because the ninety-five percent interval on the lift runs from minus one percent to plus fifteen percent. The data is consistent with a real improvement, but it can't rule out no effect at all. The p-value is point oh nine, above our threshold.",
+   "因为这个提升的百分之九十五置信区间是从负百分之一到正百分之十五。数据与真实改善是相符的，但不能排除完全没有效果。p 值是零点零九，高于我们的阈值。"
+  ],
+  [
+   2,
+   "So the test was underpowered?",
+   "那么这个测试的检验力不足？"
+  ],
+  [
+   0,
+   "Yes. We planned for a ten percent lift. A seven percent lift needs roughly twice as many users to detect reliably. We stopped at two weeks because of the holiday sale, and in hindsight that was a mistake.",
+   "是的。我们是按百分之十的提升来设计的。要可靠地检测出百分之七的提升，需要大约两倍的用户量。我们因为假日促销而在两周时停了，事后看，那是个错误。"
+  ],
+  [
+   3,
+   "There's something else. Two weeks right after launch is a classic setup for a novelty effect. Users click on new things because they're new.",
+   "还有一点。刚上线后的两周，是出现新奇效应的典型情形。用户点新东西，只是因为它新。"
+  ],
+  [
+   0,
+   "Right, and I looked for it. If I split the data by week, the lift in week one is nine percent, and in week two it's five percent. That's the pattern a novelty effect would produce, although with this sample size I can't be sure the difference is real.",
+   "对，我也检查了。如果按周拆分，第一周提升百分之九，第二周是百分之五。这正是新奇效应会产生的模式，不过以这样的样本量，我无法确定这个差异是否真实。"
+  ],
+  [
+   1,
+   "What about the downside? Did anything get worse?",
+   "负面呢？有什么变差了吗？"
+  ],
+  [
+   0,
+   "Yes. Payment errors rose from zero-point-eight to one-point-three percent. That's a failure mode we didn't expect. The one-page layout seems to make it easier to mistype a card number. It's a small count, forty-one errors versus twenty-five, but it matters because each error is a lost sale and a frustrated customer.",
+   "有。支付错误从百分之零点八升到一点三。这是我们没预料到的失效模式。单页布局似乎让输错卡号更容易。数量不多，四十一次对二十五次，但很重要，因为每个错误都是一笔丢失的销售和一位沮丧的顾客。"
+  ],
+  [
+   2,
+   "Does the lift survive if you subtract those?",
+   "把这些扣掉后，提升还成立吗？"
+  ],
+  [
+   0,
+   "I can't say, because the failed payments are already counted as non-conversions. I'd need to fix the form and re-test to see the true effect.",
+   "我说不好，因为失败的支付已经计为未转化。我需要修好表单并重新测试，才能看到真实效果。"
+  ],
+  [
+   1,
+   "So what's your recommendation?",
+   "那么你的建议是什么？"
+  ],
+  [
+   0,
+   "Don't roll out yet. Fix the card-number field, then run a four-week test with enough users for a ten-day minimum per cohort, and pre-register the success criteria. If the lift holds above four percent, ship it.",
+   "暂时不要全面上线。修复卡号输入栏，然后进行为期四周的测试，用户量要足以让每个群组至少有十天的数据，并预先登记成功标准。如果提升稳定在百分之四以上，就上线。"
+  ],
+  [
+   1,
+   "Sensible. Approved as a re-test. Next time, don't let a sale decide your test length.",
+   "合理。批准重新测试。下次别让促销来决定测试时长。"
+  ]
+ ],
+ "pts": [
+  [
+   "novelty effect",
+   "新奇效应",
+   ""
+  ],
+  [
+   "ship it",
+   "上线发布",
+   ""
+  ],
+  [
+   "roll out",
+   "全面推出",
+   ""
+  ],
+  [
+   "underpowered",
+   "样本量不足的",
+   ""
+  ]
+ ],
+ "source": {
+  "no": null,
+  "file": "Claude AI original",
+  "author": "Claude AI",
+  "keywords": [
+   "A/B testing",
+   "statistical power",
+   "failure modes",
+   "uncertainty"
+  ]
+ },
+ "zh_status": "approved",
+ "keys": [
+  [
+   "Here's the headline",
+   "先说结论",
+   ""
+  ],
+  [
+   "roll out",
+   "全面推出",
+   ""
+  ],
+  [
+   "underpowered",
+   "样本量不足的",
+   ""
+  ],
+  [
+   "novelty effect",
+   "新奇效应",
+   ""
+  ],
+  [
+   "failure mode",
+   "失效模式；故障方式",
+   ""
+  ],
+  [
+   "ship it",
+   "上线发布",
+   ""
+  ]
+ ]
+}

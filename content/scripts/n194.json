@@ -1,0 +1,187 @@
+{
+ "id": "n194",
+ "level": 1,
+ "topic": "T11",
+ "subtopic": "11.2",
+ "format": "conv",
+ "title": "In the Cinema",
+ "zh": "在电影院",
+ "names": [
+  "Anna",
+  "Mark"
+ ],
+ "about": "A woman suggests that she and her husband go to the cinema to see an old movie. He has already seen it and doesn't like it, but they go all the same. She loves the film; he calls it rubbish.",
+ "tip": "Play once with English hidden. Then role-play in pairs and swap roles.",
+ "lines": [
+  [
+   0,
+   "What shall we do tonight?",
+   "我们今晚做什么？"
+  ],
+  [
+   1,
+   "How about the cinema?",
+   "去看电影怎么样？"
+  ],
+  [
+   0,
+   "That's a good idea. We haven't been in ages.",
+   "好主意。我们好久没去了。"
+  ],
+  [
+   1,
+   "What do you want to see?",
+   "你想看什么？"
+  ],
+  [
+   0,
+   "Oh, I don't know. Spy Story?",
+   "哦，我不知道。《间谍故事》？"
+  ],
+  [
+   1,
+   "Spy Story? That terrible old movie?",
+   "《间谍故事》？那部又烂又老的电影？"
+  ],
+  [
+   0,
+   "But it's got Chris Hale in it! I'm obsessed with him.",
+   "可是里面有克里斯·黑尔！我超迷他的。"
+  ],
+  [
+   1,
+   "But I've already seen it. I don't think much of the movie.",
+   "可我已经看过了。我觉得那部电影不怎么样。"
+  ],
+  [
+   0,
+   "Never mind. Maybe you'll like it better the second time around.",
+   "没关系。也许你第二次看会更喜欢。"
+  ],
+  [
+   1,
+   "Do you want some popcorn?",
+   "你要爆米花吗？"
+  ],
+  [
+   0,
+   "Shh. No, thanks.",
+   "嘘。不用，谢谢。"
+  ],
+  [
+   1,
+   "What about some candy?",
+   "那糖果呢？"
+  ],
+  [
+   0,
+   "Be quiet! Knock it off! I'm trying to watch.",
+   "安静点！别闹了！我在看呢。"
+  ],
+  [
+   1,
+   "Fine. I'm going to get myself some candy.",
+   "行吧。我去给自己买点糖。"
+  ],
+  [
+   0,
+   "That was amazing.",
+   "太精彩了。"
+  ],
+  [
+   1,
+   "Amazing? Give me a break!  Don't be silly.",
+   "精彩？饶了我吧！别傻了。"
+  ],
+  [
+   0,
+   "He's a fantastic actor.",
+   "他是个很棒的演员。"
+  ],
+  [
+   1,
+   "Hmm. Are you feeling okay?",
+   "嗯。你没事吧？"
+  ],
+  [
+   0,
+   "Of course I am.",
+   "我当然没事。"
+  ],
+  [
+   1,
+   "I just wondered. You don't usually like rubbish movies like that.",
+   "我只是好奇。你平时不喜欢那种烂片的。"
+  ],
+  [
+   0,
+   "It wasn't rubbish at all. Some of the stuff you like is really terrible, though.",
+   "那一点也不烂。倒是你喜欢的有些片子才真的很糟。"
+  ]
+ ],
+ "pts": [
+  [
+   "We haven't been in ages",
+   "我们好久没去了"
+  ],
+  [
+   "I'm obsessed with",
+   "我对……着迷"
+  ],
+  [
+   "I don't think much of the movie",
+   "我觉得那部电影不怎么样"
+  ],
+  [
+   "Knock it off",
+   "别闹了"
+  ]
+ ],
+ "source": {
+  "no": 194,
+  "file": "oral-ltt-11.doc",
+  "author": "（未注明）",
+  "keywords": [
+   "oral English",
+   "dialogue",
+   "cinema",
+   "movie"
+  ]
+ },
+ "zh_status": "approved",
+ "keys": [
+  [
+   "We haven't been in ages",
+   "我们好久没去了"
+  ],
+  [
+   "I'm obsessed with",
+   "我对……着迷"
+  ],
+  [
+   "the second time around",
+   "第二遍"
+  ],
+  [
+   "What shall we do tonight",
+   "今晚做什么好呢"
+  ],
+  [
+   "I don't think much of the movie",
+   "我觉得那部电影不怎么样"
+  ],
+  [
+   "Knock it off",
+   "别闹了"
+  ]
+ ],
+ "qa_flags": [
+  "dated-modernized",
+  "woven-528"
+ ],
+ "src528": [
+  325,
+  305,
+  273
+ ]
+}

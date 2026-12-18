@@ -1,0 +1,146 @@
+{
+ "id": "L3-A18.5-4",
+ "level": 3,
+ "topic": "A18",
+ "subtopic": "A18.5",
+ "format": "discuss",
+ "title": "Monuments and Memory",
+ "zh": "纪念碑与记忆：人文研讨",
+ "names": [
+  "Dr. Adeyemi",
+  "Prof. Sorensen",
+  "Lena",
+  "Mr. Park"
+ ],
+ "about": "At a humanities colloquium, a doctoral candidate presents a paper on how small-town war memorials are reinterpreted over time. A respondent and a moderator join the discussion.",
+ "tip": "Lena builds a claim, qualifies it, and answers an objection. Practice 'I'd resist the idea that... but I'd concede that...'",
+ "lines": [
+  [
+   0,
+   "Welcome, everyone. Lena will present for fifteen minutes, then Professor Sorensen will respond. Lena, please.",
+   "欢迎各位。Lena将做十五分钟报告，然后由Sorensen教授回应。Lena，请开始。"
+  ],
+  [
+   2,
+   "Thank you, Dr. Adeyemi. My paper asks a simple question: what does a monument mean when the people who built it are gone? My argument is that its meaning isn't fixed at the moment of unveiling; it's renegotiated every time a community uses, ignores or contests it.",
+   "谢谢Adeyemi博士。我的论文提出一个简单的问题：建造纪念碑的人不在了，它意味着什么？我的论点是：纪念碑的意义并不固定在揭幕那一刻，而是每当社区使用、忽视或争议它时被重新协商。"
+  ],
+  [
+   2,
+   "I examine three memorials in the upper Midwest. In one, the inscription was quietly altered in the nineteen-sixties. In another, residents began holding a farmers' market on the steps. The third was simply left to weather. Each, I'd argue, records a different kind of civic memory.",
+   "我考察了中西部北部的三座纪念碑。其中一座的碑文在六十年代被悄悄改动。另一座，居民开始在台阶上举办农夫市集。第三座则被任其风化。我认为每一座都记录着不同类型的公共记忆。"
+  ],
+  [
+   1,
+   "Thank you, Lena. A rich paper. Let me begin with a point of agreement and then raise a concern. I admire the attention to everyday use, which most scholarship overlooks. But I wonder whether you've overstated the flexibility of meaning.",
+   "谢谢你，Lena。一篇内容丰富的论文。我先从认同的地方说起，再提出一个疑虑。我钦佩你对日常使用的关注，多数研究都忽视了这点。但我怀疑你是否夸大了意义的灵活性。"
+  ],
+  [
+   2,
+   "Please, Professor, say more.",
+   "教授，请多说一些。"
+  ],
+  [
+   1,
+   "If a market on the steps can reshape a memorial's meaning, can a protest? A vandal? Your framework seems to treat all reinterpretation as equally legitimate. Surely the original dedication constrains what is plausible.",
+   "如果台阶上的集市可以重塑纪念碑的意义，那示威呢？破坏者呢？你的框架似乎把所有重新诠释都视为同样正当。原来的献辞当然限制了什么是合理的。"
+  ],
+  [
+   2,
+   "I'd resist the idea that I treat them as equal, but I'd concede that the paper doesn't say how I distinguish them. My intuition is that legitimacy depends on whether the reinterpretation is sustained and publicly contestable, rather than on intent alone.",
+   "我不同意说我把它们视为同等，但我承认论文没有说明我如何区分它们。我的直觉是，正当性取决于重新诠释是否持续并可被公开争辩，而不仅仅取决于意图。"
+  ],
+  [
+   3,
+   "Could I ask a question from outside the field? I'm a city planner. When a council has to decide whether to move or retain a monument, your argument sounds like it offers no guidance. If meaning is always shifting, how do we decide anything?",
+   "我可以从本领域之外提个问题吗？我是城市规划师。当市议会要决定迁移还是保留纪念碑时，你的论点听起来没有提供任何指导。如果意义总在变化，我们怎么做决定？"
+  ],
+  [
+   2,
+   "That's a challenge I take seriously, Mr. Park. I wouldn't claim the paper gives a procedure. What it offers is a reason for humility: decisions should be provisional, documented, and open to revision, instead of being framed as final verdicts on the past.",
+   "这是我认真对待的挑战，Park先生。我不会说论文提供了一套程序。它提供的是保持谦逊的理由：决策应当是暂时的、有记录的、可修订的，而不是被当作对过去的终审判决。"
+  ],
+  [
+   0,
+   "Lena, before we move on, could you clarify what you mean by publicly contestable? Some in the room may want an example.",
+   "Lena，在继续之前，你能澄清一下“可被公开争辩”是什么意思吗？现场有些人可能想要一个例子。"
+  ],
+  [
+   2,
+   "Certainly. In the market case, residents argued at council meetings about whether commerce belonged on the steps. As Orwell wrote, who controls the past controls the future, so that open argument is evidence that the memorial still matters.",
+   "当然。在集市的例子里，居民在市议会会议上争论商业活动是否应该出现在台阶上。正如奥威尔所写，谁控制过去，谁就控制未来，所以这种公开争论证明纪念碑依然重要。"
+  ],
+  [
+   1,
+   "That's a more defensible claim than the one in your abstract. I'd suggest you foreground it.",
+   "这是比你摘要里更站得住脚的主张。我建议你把它放到前面。"
+  ],
+  [
+   2,
+   "Noted. I think the revision would also strengthen the conclusion, which currently seems to trail off.",
+   "记下了。我认为这样修改也会加强结论，目前结论似乎有些虎头蛇尾。"
+  ],
+  [
+   0,
+   "On that constructive note, let's open the floor. Thank you, both.",
+   "在这个建设性的话题上，我们开放现场提问。谢谢二位。"
+  ]
+ ],
+ "pts": [
+  [
+   "a reason for humility",
+   "保持谦逊的理由",
+   ""
+  ],
+  [
+   "Who controls the past controls the future.",
+   "谁控制过去，谁就控制未来。",
+   "George Orwell, 1984"
+  ],
+  [
+   "trail off",
+   "（声音、论述）逐渐减弱而无结论",
+   ""
+  ]
+ ],
+ "source": {
+  "no": null,
+  "file": "Claude AI original",
+  "author": "Claude AI",
+  "keywords": [
+   "colloquium",
+   "memory",
+   "monuments",
+   "respondent",
+   "argument"
+  ]
+ },
+ "zh_status": "approved",
+ "keys": [
+  [
+   "trail off",
+   "（声音、论述）逐渐减弱而无结论",
+   ""
+  ],
+  [
+   "a reason for humility",
+   "保持谦逊的理由",
+   ""
+  ],
+  [
+   "I'd resist the idea that",
+   "我不赞同……这种看法",
+   ""
+  ],
+  [
+   "foreground it",
+   "把它突出到前面",
+   ""
+  ],
+  [
+   "Who controls the past controls the future.",
+   "谁控制过去，谁就控制未来。",
+   "George Orwell, 1984"
+  ]
+ ]
+}

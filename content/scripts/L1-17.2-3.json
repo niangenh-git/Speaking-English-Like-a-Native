@@ -1,0 +1,147 @@
+{
+ "id": "L1-17.2-3",
+ "level": 1,
+ "topic": "T17",
+ "subtopic": "17.2",
+ "format": "conv",
+ "title": "A Surprise at the Party",
+ "zh": "派对上的惊喜",
+ "names": [
+  "Olivia",
+  "Frank"
+ ],
+ "about": "Olivia and her uncle Frank talk about a surprise birthday party that almost went wrong.",
+ "tip": "Practice asking \"What happened next?\" and answering with short past tense sentences. Try it with a story from your own family.",
+ "lines": [
+  [
+   0,
+   "Uncle Frank, thank you for coming to my party!",
+   "Frank舅舅,谢谢你来参加我的派对!"
+  ],
+  [
+   1,
+   "Of course! It was a great surprise. Did you plan it?",
+   "当然!这是个很棒的惊喜。是你策划的吗?"
+  ],
+  [
+   0,
+   "My friends did. It's a long story. They told me we were going to dinner.",
+   "是我朋友们安排的。说来话长。他们告诉我我们要去吃晚饭。"
+  ],
+  [
+   1,
+   "Uh-huh. And then you came here instead?",
+   "嗯哼。然后你却来了这里?"
+  ],
+  [
+   0,
+   "Yes. I opened the door, and everybody yelled, \"Surprise!\"",
+   "是的。我打开门,大家都喊:\"惊喜!\""
+  ],
+  [
+   1,
+   "What did you do?",
+   "你怎么反应的?"
+  ],
+  [
+   0,
+   "I screamed, and I dropped my phone in the cake!",
+   "我尖叫起来,还把手机掉进了蛋糕里!"
+  ],
+  [
+   1,
+   "Oh no! Did it break?",
+   "天哪!摔坏了吗?"
+  ],
+  [
+   0,
+   "No, it was fine. But the cake was ruined.",
+   "没有,手机没事。但蛋糕毁了。"
+  ],
+  [
+   1,
+   "Ha! That's a story you'll tell for years.",
+   "哈!这是个你会讲上好多年的故事。"
+  ],
+  [
+   0,
+   "I know. My friends took a picture, too.",
+   "我知道。我朋友们还拍了照片。"
+  ],
+  [
+   1,
+   "Good. Send me a copy. I need a laugh! Your face says it all, I bet.",
+   "好。发一份给我。我需要笑一笑！我敢说你的表情说明了一切。"
+  ],
+  [
+   0,
+   "Okay, I will. But please don't show it to everyone. You can't do this to me!",
+   "好，我会的。但请别给大家看。你不能这么对我！"
+  ],
+  [
+   1,
+   "No promises. It's too funny!",
+   "不保证。它太好笑了!"
+  ]
+ ],
+ "pts": [
+  [
+   "Surprise!",
+   "惊喜！"
+  ],
+  [
+   "You can't do this to me!",
+   "你不能这么对我！"
+  ],
+  [
+   "No promises.",
+   "不敢保证。"
+  ]
+ ],
+ "source": {
+  "no": null,
+  "file": "Claude AI original",
+  "author": "Claude AI",
+  "keywords": [
+   "birthday",
+   "surprise",
+   "party",
+   "past tense"
+  ]
+ },
+ "zh_status": "approved",
+ "keys": [
+  [
+   "Surprise!",
+   "惊喜！"
+  ],
+  [
+   "I dropped my phone in the cake",
+   "我把手机掉进蛋糕里了"
+  ],
+  [
+   "the cake was ruined",
+   "蛋糕毁了"
+  ],
+  [
+   "You can't do this to me!",
+   "你不能这么对我！"
+  ],
+  [
+   "No promises.",
+   "不敢保证。"
+  ],
+  [
+   "I need a laugh!",
+   "我需要笑一笑！"
+  ]
+ ],
+ "src528": [
+  101,
+  161,
+  95
+ ],
+ "qa_flags": [
+  "woven-528"
+ ]
+}

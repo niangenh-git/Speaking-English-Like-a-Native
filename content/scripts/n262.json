@@ -1,0 +1,161 @@
+{
+ "id": "n262",
+ "level": 3,
+ "topic": "A10",
+ "subtopic": "A10.1",
+ "format": "discuss",
+ "title": "Talking about Environmental Protection",
+ "zh": "谈论环境保护",
+ "names": [
+  "Sue",
+  "Mali",
+  "John",
+  "Bob"
+ ],
+ "about": "Sue, Mali, John and Bob are classmates. Sue has just joined a group called Citizens Against Over-development, because developers are using up the best farmland to build high-rises. John disagrees a little, and Bob would rather stay out of it.",
+ "tip": "Play once with English hidden. Then role-play in pairs and swap roles.",
+ "lines": [
+  [
+   0,
+   "You know, John, I feel like the developers are using up the best farmland to build high-rises.",
+   "你知道吗，约翰，我觉得开发商为了盖高楼，把最好的农田都占光了。"
+  ],
+  [
+   1,
+   "Mm-hm.",
+   "嗯哼。"
+  ],
+  [
+   0,
+   "Actually, I just joined this group, Citizens Against Over-development, and they have a really good point…",
+   "其实我刚加入了一个团体，叫“市民反对过度开发”，他们说得真的很有道理……"
+  ],
+  [
+   2,
+   "Yeah. You may be right, but…",
+   "是啊。你也许是对的，不过……"
+  ],
+  [
+   0,
+   "Oh, and another thing. I mean, of course we need places for more people to live, but do they have to take the best farmland to build them?",
+   "哦，还有一点。我的意思是，我们当然需要给更多的人盖房子，但非得占用最好的农田吗？"
+  ],
+  [
+   2,
+   "Well… I know, but let's face it, there are more of us now. People need housing, and industry has to grow.",
+   "嗯……我知道，但说实话，我们的人口多了。大家需要住房，工业也得发展。"
+  ],
+  [
+   0,
+   "Yeah, but the way I see it, you don't have to take the best farmland to build high-rises. It’s like that song says: they paved paradise and put up a parking lot.",
+   "是啊，但依我看，盖高楼并不一定要占最好的农田。就像那首歌唱的：他们铲平乐园，造起了停车场。"
+  ],
+  [
+   1,
+   "You know, Sue, I think you've got a good point there. And John, what you're saying is right too. But I think if we all just sat down and talked it over, everything would work out.",
+   "你知道，苏，我觉得你说得有道理。约翰，你说的也对。不过我觉得，如果大家坐下来好好谈谈，事情就能解决。"
+  ],
+  [
+   0,
+   "Well, see, the thing is, the developers have had their way for long enough, and it's…",
+   "可是你看，问题是开发商已经为所欲为太久了，现在是……"
+  ],
+  [
+   1,
+   "That's right.",
+   "没错。"
+  ],
+  [
+   0,
+   "…time for people to fight back!",
+   "……该轮到大家反击了！"
+  ],
+  [
+   1,
+   "Yeah!",
+   "对！"
+  ],
+  [
+   2,
+   "Bob, you've been really quiet so far. What do you think about all this?",
+   "鲍勃，你到现在一直没怎么说话。你对这一切怎么看？"
+  ],
+  [
+   3,
+   "(laughing) Well, I, you know, um… the thing is, John, I'd rather mind my own business, and, uh… (laughing)",
+   "（笑）嗯，我，你知道，呃……问题是，约翰，我宁愿管好自己的事，呃……（笑）"
+  ],
+  [
+   0,
+   "You mean you're not interested in politics?",
+   "你是说你对政治不感兴趣？"
+  ],
+  [
+   3,
+   "Uh, no, it's not that. I just, you know, haven't made up my mind yet…",
+   "呃，不是这样的。我只是，你知道，还没拿定主意……"
+  ],
+  [
+   1,
+   "Okay, guys, who wants coffee? My treat!",
+   "好了，大家，谁想喝咖啡？我请客！"
+  ]
+ ],
+ "pts": [
+  [
+   "have one’s way",
+   "如愿以偿、为所欲为",
+   ""
+  ],
+  [
+   "mind one’s own business",
+   "管好自己的事",
+   ""
+  ],
+  [
+   "They paved paradise and put up a parking lot.",
+   "他们铲平乐园，造起了停车场。",
+   "Joni Mitchell"
+  ]
+ ],
+ "source": {
+  "no": 262,
+  "file": "syz42.doc",
+  "author": "（未注明）",
+  "keywords": [
+   "oral English",
+   "discussion",
+   "environment",
+   "high-rises",
+   "over-development"
+  ]
+ },
+ "zh_status": "approved",
+ "keys": [
+  [
+   "use up",
+   "用光、耗尽",
+   ""
+  ],
+  [
+   "have one’s way",
+   "如愿以偿、为所欲为",
+   ""
+  ],
+  [
+   "mind one’s own business",
+   "管好自己的事",
+   ""
+  ],
+  [
+   "make up one’s mind",
+   "下定决心",
+   ""
+  ],
+  [
+   "They paved paradise and put up a parking lot.",
+   "他们铲平乐园，造起了停车场。",
+   "Joni Mitchell"
+  ]
+ ]
+}

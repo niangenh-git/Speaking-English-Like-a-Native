@@ -1,0 +1,158 @@
+{
+ "id": "n248",
+ "level": 2,
+ "topic": "T14",
+ "subtopic": "14.3",
+ "format": "conv",
+ "title": "So You Think You’re Honest?",
+ "zh": "你认为自己诚实吗？",
+ "names": [
+  "Martin",
+  "Ruth",
+  "Helen",
+  "Robert",
+  "Gordon"
+ ],
+ "about": "Five people are discussing dishonesty in everyday life. Is it true to say everyone is dishonest in some way? Are some forms of cheating acceptable or not?",
+ "tip": "Play once with English hidden. Then role-play in pairs and swap roles.",
+ "lines": [
+  [
+   0,
+   "Um, why do we think it's wrong to use, say, company paper and printers for personal stuff?",
+   "嗯，我们为什么觉得用公司的纸张和打印机处理私事是不对的？"
+  ],
+  [
+   1,
+   "I think it's wrong in principle, because you're getting something for nothing. I mean, nobody's said you can use company supplies, and you're not paying for them. Plus you're doing it on time you're being paid to work.",
+   "我觉得原则上就是不对的，因为你是不劳而获。我是说，没人说过你可以用公司的东西，而你又没付钱。再说你还是在领工资的上班时间干这个。"
+  ],
+  [
+   2,
+   "But you're talking about absolute standards of honesty, which don't exist. Nobody, however high their standards, can claim to be completely squeaky clean.",
+   "可你说的是根本不存在的绝对诚实标准。不管标准多高，谁也不能说自己清白得一尘不染。"
+  ],
+  [
+   3,
+   "Most people take pens and paper from the office, skip paying a train fare, that kind of thing.",
+   "大多数人都会从办公室拿点笔和纸，坐火车逃个票，诸如此类的事。"
+  ],
+  [
+   4,
+   "Hang on, don't get carried away. I don't like that assumption at all...",
+   "等一下，别得意忘形（别冲昏头脑）。我一点都不喜欢这个假设……"
+  ],
+  [
+   1,
+   "But that doesn't mean you have to lower your standards just because everybody else does.",
+   "但这不等于说，因为别人都这样，你就得降低自己的标准。"
+  ],
+  [
+   0,
+   "Uh, take another example: you're on a bus, nobody checks your ticket, and you don't pay...",
+   "呃，再举个例子：你坐公交，没人查票，你也就不付钱……"
+  ],
+  [
+   2,
+   "Or you hop off just before the inspector gets on.",
+   "或者查票员上车之前你就先溜下车。"
+  ],
+  [
+   0,
+   "Legally, you should have paid that fare whether anyone asked for it or not. And if an inspector catches you, it's \"You won't get away with this.\"",
+   "从法律上讲，不管有没有人来收，你都应该付那笔车费。要是查票员抓到你，他会说：“你逃不掉的。”"
+  ],
+  [
+   3,
+   "Some people feel that because public transport is publicly owned, they somehow have a right to cheat.",
+   "有些人觉得，因为公共交通是公有的，他们就莫名其妙地有了欺骗的权利。"
+  ],
+  [
+   4,
+   "And then there are people who feel...",
+   "还有些人觉得……"
+  ],
+  [
+   2,
+   "But people go even further, saying they pay taxes so they can cheat anybody connected with local rates, taxes or anything like that.",
+   "可有人更过分，说反正他们交了税，所以凡是跟地方税、税收之类沾边的人，他们都可以骗。"
+  ],
+  [
+   1,
+   "Mm. I've definitely heard that argument from people who dodge fares on trains.",
+   "嗯。我确实听过在火车上逃票的人这么说。"
+  ],
+  [
+   3,
+   "But the funny thing about taxes is the difference between tax avoidance and tax evasion. It's perfectly legal to avoid taxes if you can work the law to your advantage because you've got enough money to pay for a good tax lawyer. But if someone doesn't declare, say, the rent from a room he's letting out, he can end up in prison for it. It doesn't make any sense!",
+   "但税收有意思的地方，就在于避税和逃税的区别。如果你有钱请得起好税务律师，能把法律为己所用来避税，那是完全合法的；可要是有人没申报，比如他出租一个房间的租金，他就可能因此坐牢。这讲不通！"
+  ],
+  [
+   0,
+   "Yeah, the big players are cheating in a big way...",
+   "是啊，大人物在大规模地作弊……"
+  ]
+ ],
+ "pts": [
+  [
+   "getting something for nothing",
+   "不劳而获"
+  ],
+  [
+   "squeaky clean",
+   "清白无瑕"
+  ],
+  [
+   "dodge fares",
+   "逃票"
+  ],
+  [
+   "tax avoidance",
+   "避税"
+  ]
+ ],
+ "source": {
+  "no": 248,
+  "file": "honest.doc",
+  "author": "L. G. Alexander et al.",
+  "keywords": [
+   "dialogue",
+   "dishonesty"
+  ]
+ },
+ "zh_status": "approved",
+ "keys": [
+  [
+   "getting something for nothing",
+   "不劳而获"
+  ],
+  [
+   "squeaky clean",
+   "清白无瑕"
+  ],
+  [
+   "lower your standards",
+   "降低标准"
+  ],
+  [
+   "dodge fares",
+   "逃票"
+  ],
+  [
+   "tax avoidance",
+   "避税"
+  ],
+  [
+   "You won't get away with this",
+   "你逃不掉责任的"
+  ]
+ ],
+ "qa_flags": [
+  "dated-modernized",
+  "woven-528"
+ ],
+ "src528": [
+  196,
+  73,
+  486
+ ]
+}

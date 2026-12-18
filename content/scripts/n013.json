@@ -1,0 +1,172 @@
+{
+ "id": "n013",
+ "level": 1,
+ "topic": "T01",
+ "subtopic": "1.3",
+ "format": "conv",
+ "title": "The Party",
+ "zh": "聚会",
+ "names": [
+  "Claire",
+  "Mick"
+ ],
+ "about": "Mick is inviting Claire to his party by phone.",
+ "tip": "Play once with English hidden. Then role-play in pairs and swap roles.",
+ "lines": [
+  [
+   0,
+   "Hello?",
+   "喂。"
+  ],
+  [
+   1,
+   "Hi, Claire. It's Mick.",
+   "嗨，克莱尔，我是米克。"
+  ],
+  [
+   0,
+   "Mick! Nice to hear from you. How are you?",
+   "米克！接到你电话真高兴。你好吗？"
+  ],
+  [
+   1,
+   "Fine, thanks. And you? ...",
+   "挺好的，谢谢。你呢？……"
+  ],
+  [
+   0,
+   "Oh, not too bad. I've been really busy, but I'm going away on holiday soon.",
+   "哦，还行。我一直很忙，不过我快要去度假了。"
+  ],
+  [
+   1,
+   "Good. Listen. I'm calling because I want to invite you to a party. At our new house. And...",
+   "好。听着，我打电话是想邀请你参加一个派对，就在我们的新家。而且……"
+  ],
+  [
+   0,
+   "New house? Really?",
+   "新家？真的吗？"
+  ],
+  [
+   1,
+   "Yes. We've moved. That's why we're giving the party. Can you come?",
+   "是的。我们搬家了。所以才办聚会。你能来吗？"
+  ],
+  [
+   0,
+   "Well, it depends. When is it?",
+   "嗯，要看情况。什么时候？"
+  ],
+  [
+   1,
+   "This Saturday evening.",
+   "这个星期六晚上。"
+  ],
+  [
+   0,
+   "Um... I'm going away on Sunday morning. Very early. Will the party go on very late?",
+   "呃……我周日早上要出发，很早。派对会开到很晚吗？"
+  ],
+  [
+   1,
+   "Uh, until two in the morning. But you don't have to stay that long. So? What about it?",
+   "呃，开到凌晨两点。不过你不用待那么久。怎么样？去不去？"
+  ],
+  [
+   0,
+   "All right, I'll come. Let's play it by ear. But I'd like to bring a present. Something for your new house. What would you like?",
+   "好吧。我会来。咱们见机行事。不过我想带份礼物。送给你们新家的东西。你们想要什么？"
+  ],
+  [
+   1,
+   "Nothing. I mean, don't bring anything. It isn't necessary.",
+   "什么也不用。我是说，别带任何东西。没必要。"
+  ],
+  [
+   0,
+   "It isn't much, but I'd still like to…",
+   "不算什么，可我还是想……"
+  ],
+  [
+   1,
+   "Just bring yourself! I'm dying to see you. It's been a long time.",
+   "人来就行！我真想见你。好久不见了。"
+  ],
+  [
+   0,
+   "Yes, it has. I'm looking forward to seeing you, too.",
+   "是啊，好久了。我也期待见到你。"
+  ]
+ ],
+ "pts": [
+  [
+   "Nice to hear from you",
+   "很高兴接到你的电话"
+  ],
+  [
+   "It's been a long time",
+   "好久不见了"
+  ],
+  [
+   "Well, it depends.",
+   "要看情况。"
+  ],
+  [
+   "I'm dying to see you.",
+   "我真想见你。"
+  ]
+ ],
+ "source": {
+  "no": 13,
+  "file": "syz23.doc",
+  "author": "（未注明）",
+  "keywords": [
+   "oral English",
+   "dialogue",
+   "phone",
+   "invitation",
+   "party",
+   "appointment",
+   "schedule"
+  ]
+ },
+ "zh_status": "approved",
+ "keys": [
+  [
+   "Nice to hear from you",
+   "很高兴接到你的电话"
+  ],
+  [
+   "Just bring yourself!",
+   "人来就行！"
+  ],
+  [
+   "I'm looking forward to seeing you",
+   "我期待见到你"
+  ],
+  [
+   "It's been a long time",
+   "好久不见了"
+  ],
+  [
+   "Well, it depends.",
+   "要看情况。"
+  ],
+  [
+   "I'm dying to see you.",
+   "我真想见你。"
+  ]
+ ],
+ "qa_flags": [
+  "dated-modernized",
+  "woven-528"
+ ],
+ "src528": [
+  301,
+  115,
+  99,
+  83,
+  67
+ ]
+}

@@ -1,0 +1,162 @@
+{
+ "id": "n111",
+ "level": 1,
+ "topic": "T06",
+ "subtopic": "6.4",
+ "format": "conv",
+ "title": "Coming back from America",
+ "zh": "从美国回来",
+ "names": [
+  "A",
+  "B"
+ ],
+ "about": "Sally is describing her impressions of the West Coast. She says Los Angeles is clean and spacious and has lots of trees, and San Francisco is cool but comfortable.",
+ "tip": "Play once with English hidden. Then role-play in pairs and swap roles.",
+ "lines": [
+  [
+   0,
+   "Hi, Sally. Welcome back. How was the West Coast?",
+   "嗨，萨莉。欢迎回来。西海岸怎么样？"
+  ],
+  [
+   1,
+   "Terrific. I had a wonderful time. It was really nice to get away from the city for a while.",
+   "太棒了。我玩得很开心。离开城市一段时间真的很好。"
+  ],
+  [
+   0,
+   "Hmm. What did you think of L.A.?",
+   "嗯。你觉得洛杉矶怎么样？"
+  ],
+  [
+   1,
+   "Well, it was all right. I liked it better than I thought I would. It's very clean and spacious, and it's got lots of trees. The problem is transportation. Public transit is pretty limited, and the subway doesn't go everywhere, so it's a little difficult to get around. We ended up renting a car.",
+   "嗯，还可以。我比预想的更喜欢它。那里非常干净、宽敞，还有很多树。问题是交通。公共交通相当有限，地铁也不是哪儿都通，所以出行有点不方便。我们最后租了辆车。"
+  ],
+  [
+   0,
+   "And what did you see?",
+   "那你们都看了什么？"
+  ],
+  [
+   1,
+   "Oh, the usual things. We took a drive around Hollywood and looked at the stars’ homes, and then we went to Universal Studios and Disneyland.",
+   "哦，都是常规的景点。我们开车逛了好莱坞，看了明星们的住宅，然后去了环球影城和迪士尼乐园。"
+  ],
+  [
+   0,
+   "How did you like Disneyland?",
+   "迪士尼乐园怎么样？"
+  ],
+  [
+   1,
+   "It was great! We took all the rides, some of them twice, and had lots of fun. I got a big kick out of it. I felt just like a kid again.",
+   "太棒了！所有的游乐设施我们都玩了，有的还玩了两遍，开心极了。我觉得特别过瘾，感觉自己又像个孩子了。"
+  ],
+  [
+   0,
+   "Ha, sounds like fun! That reminds me, was the weather good?",
+   "哈，听起来很有意思！这倒提醒了我，天气好吗？"
+  ],
+  [
+   1,
+   "Oh, yeah. It was nice and warm in L.A. and cool but comfortable in San Francisco.",
+   "哦，好极了。洛杉矶温暖宜人，旧金山凉爽但很舒服。"
+  ],
+  [
+   0,
+   "Cool in San Francisco? That’s surprising.",
+   "旧金山凉爽？真让人意外。"
+  ],
+  [
+   1,
+   "Yeah, it surprised us a bit, too. We didn't bring any sweaters or anything. But they say it's always like that in August. Anyway, I just loved it. It's probably the most beautiful town in the U.S. – all those hills, and the bay, and those charming old Victorian houses.",
+   "是啊，我们也有点意外。我们一件毛衣之类的都没带。不过听说八月那里总是这样。不管怎样，我太喜欢那里了。它可能是美国最美的城市——那些山丘、海湾，还有那些迷人的老维多利亚式房子。"
+  ],
+  [
+   0,
+   "So, you liked it better than L. A.?",
+   "这么说，你更喜欢它而不是洛杉矶？"
+  ],
+  [
+   1,
+   "Oh, yes. There’s much more to see and do. And because it’s smaller than L.A., it’s a lot easier to get around. There are lots of buses and streetcars, and of course, the cable cars.",
+   "哦，是的。有更多可看可玩的东西。而且因为它比洛杉矶小，出行方便得多。有很多公共汽车和有轨电车，当然还有缆车。"
+  ],
+  [
+   0,
+   "What did you like best?",
+   "你最喜欢什么？"
+  ],
+  [
+   1,
+   "Oh, I don’t know. It’s hard to say. I liked Golden Gate Park and Fishermen’s Wharf, I guess, most of all, I liked the cable car ride – that was the most fun.",
+   "哦，我不知道。很难说。我想我喜欢金门公园和渔人码头，不过最喜欢的是坐缆车——那是最好玩的。"
+  ]
+ ],
+ "pts": [
+  [
+   "get away from the city",
+   "离开城市散散心"
+  ],
+  [
+   "get around",
+   "四处走动；出行"
+  ],
+  [
+   "ended up renting a car",
+   "结果租了辆车"
+  ],
+  [
+   "It's hard to say.",
+   "很难说。"
+  ]
+ ],
+ "source": {
+  "no": 111,
+  "file": "america.doc",
+  "author": "严诚忠、朱妙南 编",
+  "keywords": [
+   "talking about places",
+   "America",
+   "dialogue",
+   "Disneyland"
+  ]
+ },
+ "zh_status": "approved",
+ "keys": [
+  [
+   "get away from the city",
+   "离开城市散散心"
+  ],
+  [
+   "liked it better than I thought I would",
+   "比我预想的更喜欢"
+  ],
+  [
+   "get around",
+   "四处走动；出行"
+  ],
+  [
+   "ended up renting a car",
+   "结果租了辆车"
+  ],
+  [
+   "It's hard to say.",
+   "很难说。"
+  ],
+  [
+   "I got a big kick out of it.",
+   "这件事让我觉得特别有趣、过瘾。"
+  ]
+ ],
+ "qa_flags": [
+  "dated-modernized",
+  "woven-528"
+ ],
+ "src528": [
+  314,
+  202,
+  104
+ ]
+}

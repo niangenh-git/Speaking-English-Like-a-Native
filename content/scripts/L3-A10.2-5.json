@@ -1,0 +1,146 @@
+{
+ "id": "L3-A10.2-5",
+ "level": 3,
+ "topic": "A10",
+ "subtopic": "A10.2",
+ "format": "discuss",
+ "title": "The Missing Brake Parts",
+ "zh": "缺失的刹车零件",
+ "names": [
+  "Greg",
+  "Mei",
+  "Abdul",
+  "Sofia"
+ ],
+ "about": "At an e-bike factory in Ohio, a plant manager and her team work out why production fell 30 percent when a single brake component stopped arriving on time.",
+ "tip": "Notice how Greg asks 'What's upstream of that?' to dig past symptoms. Try asking 'why' three times in a row about a problem of your own.",
+ "lines": [
+  [
+   0,
+   "Okay, team. We're thirty percent behind on e-bikes, and every unit stuck on the line is waiting on one part: the brake caliper. Let's not just chase the supplier. Let's ask what's upstream of the shortage.",
+   "好,各位。我们的电动自行车产量落后了三成,而线上每一辆卡住的车都在等同一个零件:刹车卡钳。我们别只盯着供应商,先问问短缺的上游是什么。"
+  ],
+  [
+   1,
+   "From the purchasing side, the supplier cites a raw-material delay. But when I called, their lead time had actually stretched from five weeks to eleven, and they hadn't told us.",
+   "从采购方面看,供应商说是原材料延迟。但我打电话问过,他们的交货周期其实已经从五周拉长到十一周,而且没通知我们。"
+  ],
+  [
+   0,
+   "So one possible root cause is a communication failure, not just a supply failure. Abdul, how did we get blindsided?",
+   "所以一个可能的根本原因是沟通失灵,而不只是供应失灵。Abdul,我们怎么会被打个措手不及?"
+  ],
+  [
+   2,
+   "Our reorder point is still set for a five-week lead time. The system never flagged the change. Frankly, we were running on assumptions from two years ago.",
+   "我们的补货点还是按五周交货期设置的。系统从没提示过这个变化。坦白说,我们靠的是两年前的假设。"
+  ],
+  [
+   3,
+   "I'd add a second layer. We chose a single-source supplier to save about eight percent. That decision made us fragile, and nobody revisited it.",
+   "我再补充第二层。我们选择单一供应商是为了省大约8%的成本。这个决定让我们变得脆弱,而且没人重新评估过。"
+  ],
+  [
+   0,
+   "Right, so we have two nested causes: stale planning parameters, and a sourcing strategy with no backup. Which one do we tackle first, in your view?",
+   "对,所以有两个嵌套的原因:过时的计划参数,以及没有备份的采购策略。你们认为先解决哪个?"
+  ],
+  [
+   2,
+   "Parameters. It's cheap, it's internal, and I can update them this week. Qualifying a second supplier will take months.",
+   "参数。成本低,而且是内部事务,我这周就能更新。认证第二家供应商要好几个月。"
+  ],
+  [
+   0,
+   "And how long would the reset take, realistically?",
+   "那么重设实际要花多长时间?"
+  ],
+  [
+   2,
+   "Two days to reset, plus a week to validate it against actual receipts. I'll start tomorrow morning.",
+   "重设要两天,再加一周用实际收货记录来验证。我明天上午就开始。"
+  ],
+  [
+   1,
+   "I'd push for both in parallel, though. A second supplier costs more per unit, maybe twelve percent, and finance won't love that. But a stopped line costs us far more.",
+   "不过我主张两者同步进行。第二家供应商单价更高,也许贵12%,财务不会喜欢。但停线的损失要大得多。"
+  ],
+  [
+   3,
+   "There's a middle path. We could split the order seventy-thirty, with the smaller share going to a new supplier. We keep most of the savings and gain a safety valve.",
+   "有个折中办法。订单按七三分,较小份额给新供应商。这样大部分节省保住了,又多了一道安全阀。"
+  ],
+  [
+   0,
+   "I like that. Let's sequence it. This week, Abdul resets reorder points and builds a bridge stock of six weeks. In thirty days, Mei qualifies a second source. By quarter end, Sofia and finance have a revised sourcing policy.",
+   "我喜欢这个方案。我们来排个顺序。本周,Abdul重设补货点并建立六周的缓冲库存。三十天内,Mei认证第二供应商。季度末前,Sofia和财务部拿出修订后的采购政策。"
+  ],
+  [
+   2,
+   "One risk with the bridge stock: it ties up cash. I'd cap it at three hundred thousand dollars.",
+   "缓冲库存有一个风险:它会占用现金。我建议设上限为三十万美元。"
+  ],
+  [
+   0,
+   "That's a sensible guardrail on spending. Agreed. Let's confirm that cap with finance and check in again in two weeks.",
+   "这是对支出的一个明智的限制。同意。我们和财务确认这个上限,两周后再碰头。"
+  ]
+ ],
+ "pts": [
+  [
+   "I'd push for",
+   "我会极力主张",
+   ""
+  ],
+  [
+   "running on assumptions",
+   "凭假设在运转",
+   ""
+  ],
+  [
+   "upstream of",
+   "在……的上游;(问题)的更前端",
+   ""
+  ]
+ ],
+ "source": {
+  "no": null,
+  "file": "Claude AI original",
+  "author": "Claude AI",
+  "keywords": [
+   "supply chain",
+   "root cause",
+   "bottleneck",
+   "single-source",
+   "sequence"
+  ]
+ },
+ "zh_status": "approved",
+ "keys": [
+  [
+   "running on assumptions",
+   "凭假设在运转",
+   ""
+  ],
+  [
+   "upstream of",
+   "在……的上游;(问题)的更前端",
+   ""
+  ],
+  [
+   "I'd push for",
+   "我会极力主张",
+   ""
+  ],
+  [
+   "won't love that",
+   "不会喜欢那样(委婉)",
+   ""
+  ],
+  [
+   "ties up cash",
+   "占用现金",
+   ""
+  ]
+ ]
+}

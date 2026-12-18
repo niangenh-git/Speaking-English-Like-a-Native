@@ -1,0 +1,153 @@
+{
+ "id": "L2-15.2-3",
+ "level": 2,
+ "topic": "T15",
+ "subtopic": "15.2",
+ "format": "discuss",
+ "title": "Helmet Laws for Everyone?",
+ "zh": "该强制所有人戴头盔吗",
+ "names": [
+  "Moderator Joy",
+  "Marcus",
+  "Elena",
+  "Hank",
+  "Dr. Obi"
+ ],
+ "about": "On a campus panel, a student moderator leads a debate on whether bicycle helmets should be required by law for adults as well as children.",
+ "tip": "Practice agreeing in part and then adding your own view: 'You're right that..., but...'. Notice how Dr. Obi uses data to support his point.",
+ "lines": [
+  [
+   0,
+   "Welcome, everybody. The question tonight: should adult cyclists be required by law to wear helmets? Marcus, you start.",
+   "大家好。今晚的问题：成年骑车人是否应该依法必须戴头盔？马库斯，你先开始。"
+  ],
+  [
+   1,
+   "Yes. Helmets save lives, plain and simple. Why wouldn't we make it a rule?",
+   "应该。头盔能救命，就这么简单。我们为什么不把它定为规定？"
+  ],
+  [
+   0,
+   "Elena?",
+   "埃琳娜？"
+  ],
+  [
+   2,
+   "Um, you're right that helmets protect people, but a law isn't the answer. If you fine people, fewer might bike at all, and that's bad for health and for traffic.",
+   "呃，你说得对，头盔确实保护人，但法律不是答案。如果罚款，可能骑车的人会减少，这对健康和交通都不好。"
+  ],
+  [
+   3,
+   "That's a stretch. Nobody stops driving because of seat belt laws.",
+   "这有点牵强。没有人因为安全带法规就不开车了。"
+  ],
+  [
+   2,
+   "A car comes with a seat belt built in. Bikes don't. It's a different situation.",
+   "汽车自带安全带，自行车可没有。情况不同。"
+  ],
+  [
+   0,
+   "Dr. Obi, what does the research say?",
+   "奥比博士，研究怎么说？"
+  ],
+  [
+   4,
+   "Hmm. The evidence is mixed. Helmets clearly reduce head injuries in a crash. But in places that passed strict laws, some studies found cycling dropped noticeably, and that has its own health costs.",
+   "嗯。证据不一。头盔确实能明显减少事故中的头部伤害。但在通过严格法律的地方，有些研究发现骑车人数明显下降，而这本身也有健康代价。"
+  ],
+  [
+   1,
+   "So you're saying we shouldn't require them?",
+   "所以您是说不该强制？"
+  ],
+  [
+   4,
+   "Hold on, that's not what I said. I'm saying the details matter. A law for kids has strong support. For adults, it's a closer call.",
+   "等一下，我不是那个意思。我是说细节很重要。针对儿童的法律有很强的支持。对成年人来说，则是个更难抉择的问题。"
+  ],
+  [
+   3,
+   "Well, I ride every day, and I always wear one. But I don't need the government to tell me.",
+   "嗯，我每天骑车，而且总是戴头盔。但我不需要政府来告诉我。"
+  ],
+  [
+   1,
+   "I'll give you that, Hank. But that's the problem. Not everybody is as sensible as you.",
+   "这点我同意，汉克。但这正是问题所在。不是每个人都像你这么理智。"
+  ],
+  [
+   2,
+   "Then why not teach people instead? Free helmets, safety classes, better bike lanes.",
+   "那为什么不去教育大家呢？免费头盔、安全课程、更好的自行车道。"
+  ],
+  [
+   4,
+   "It's about time we talked about bike lanes. Separate lanes prevent crashes in the first place.",
+   "早该谈谈自行车道了。单独的车道能从一开始就预防事故。"
+  ],
+  [
+   0,
+   "So maybe we agree on safety, just not on the method. Let's break for a minute.",
+   "所以也许我们在安全上意见一致，只是方法不同。我们休息一下。"
+  ]
+ ],
+ "pts": [
+  [
+   "a closer call",
+   "比较难取舍"
+  ],
+  [
+   "in the first place",
+   "从一开始"
+  ],
+  [
+   "That's a stretch.",
+   "这有点牵强。"
+  ]
+ ],
+ "source": {
+  "no": null,
+  "file": "Claude AI original",
+  "author": "Claude AI",
+  "keywords": [
+   "helmet",
+   "bicycle",
+   "law",
+   "debate"
+  ]
+ },
+ "zh_status": "approved",
+ "keys": [
+  [
+   "That's a stretch.",
+   "这有点牵强。"
+  ],
+  [
+   "The evidence is mixed.",
+   "证据不一。"
+  ],
+  [
+   "a closer call",
+   "比较难取舍"
+  ],
+  [
+   "in the first place",
+   "从一开始"
+  ],
+  [
+   "the details matter",
+   "细节很重要"
+  ],
+  [
+   "Not everybody is as sensible as you.",
+   "不是每个人都像你这么明智。"
+  ]
+ ],
+ "src528": [
+  102
+ ],
+ "qa_flags": [
+  "woven-528"
+ ]
+}

@@ -1,0 +1,152 @@
+{
+ "id": "n190",
+ "level": 2,
+ "topic": "T11",
+ "subtopic": "11.1",
+ "format": "conv",
+ "title": "What sort of interests do you have?",
+ "zh": "你有什么兴趣爱好？",
+ "names": [
+  "Interviewer",
+  "Wanda",
+  "Robert"
+ ],
+ "about": "Wanda and Robert are being interviewed. They are asked what they usually do in their spare time. Wanda says she likes being outdoors, and enjoys yoga and walking very much. Robert says he is interested in athletics. He plays all kinds of sports after school and likes to read science fiction.",
+ "tip": "Play once with English hidden. Then role-play in pairs and swap roles.",
+ "lines": [
+  [
+   0,
+   "Uh, Wanda, what sort of interests do you have? What do you do in your free time?",
+   "呃，旺达，你有什么兴趣爱好？你空闲时做什么？"
+  ],
+  [
+   1,
+   "Well, I love to take long walks in nature, and I’m really into yoga — I do a lot of yoga.",
+   "嗯，我喜欢在大自然里长时间散步，我也非常迷瑜伽——我做很多瑜伽。"
+  ],
+  [
+   0,
+   "What do you enjoy most about these activities?",
+   "你最喜欢这些活动的什么？"
+  ],
+  [
+   1,
+   "Well, walking — I love being out in nature, um, looking at the trees and the birds and all different kinds of people, and just feeling my body move, and... you know, the wind hitting my face. I just like being outdoors. It’s how I slow down and enjoy life. And yoga —it’s very centering for me and very relaxing, too. I go through about ten different positions, and it’s really... it’s really fun.",
+   "嗯，散步——我喜欢置身大自然……嗯……看树木、鸟儿和各种各样的人，感受身体的运动，还有……你知道，风吹在脸上。我就是喜欢待在户外。这就是我放慢脚步、享受生活的方式。还有瑜伽——它让我很专注，也很放松。我做大约十个不同的姿势，真的……真的很有趣。"
+  ],
+  [
+   0,
+   "And how long do you spend on those sorts of activities?",
+   "你在这类活动上花多长时间？"
+  ],
+  [
+   1,
+   "Well, yoga I do for about an hour in the morning and a half hour at night. And walking — I try to get in at least two hours of strenuous walking a day.",
+   "嗯，瑜伽我早上做大约一个小时，晚上做半个小时。散步的话——我尽量每天至少进行两个小时的快走。"
+  ],
+  [
+   0,
+   "Boy, that’s great. You must keep really fit.",
+   "天哪，太棒了。你一定保持得非常健康。"
+  ],
+  [
+   1,
+   "I try, I try.",
+   "我尽力了，我尽力了。"
+  ],
+  [
+   0,
+   "Hi, Robert, what do you do in your free time? What sort of hobbies do you have?",
+   "嗨，罗伯特，你空闲时做什么？你有什么爱好？"
+  ],
+  [
+   2,
+   "Well, um, I’m very interested in athletics. I play all kinds of sports after school, uh, my favorite being baseball. I enjoy a bit of everything. And, um, I’m also a big reader of science fiction.",
+   "嗯，……嗯……我对体育运动很感兴趣。放学后我什么运动都玩……呃……最喜欢的是棒球。我什么都喜欢一点。而且……嗯……我也是个科幻小说迷。"
+  ],
+  [
+   0,
+   "And what do you enjoy most about those things?",
+   "你最喜欢这些事情的什么？"
+  ],
+  [
+   2,
+   "Well, uh, baseball has been, uh, a part of my life since childhood. It’s a time for family and friends to get together and have a good time. We spend, um, you know, every spring and summer afternoon playing baseball. Uh... We’d go down to the Little League and play, and when I went to school, then there’d be the home games, um, under lights at night, and my whole family would be there. I got a big kick out of it. And it was just, you know, a great time with great memories. And, um, as far as science fiction goes, uh, my favorite thing about that is just reading about UFOs. Um... My, uh, literature teacher turned me on to science-fiction novels in her class, and ever since I’ve been hooked on science fiction.",
+   "嗯，……呃……棒球从我小时候起就一直是我生活的一部分。那是家人和朋友聚在一起开心的时光。我们花……嗯，你知道，每个春天和夏天的下午都打棒球。呃……我们会去少年棒球联盟打球，我上学后，还有晚上灯光下的主场比赛……嗯……我全家人都会来。我觉得特别有趣、过瘾。那会是，你知道，一段美好的时光和美好的回忆。至于科幻小说……呃……我最喜欢的就是读关于不明飞行物的内容。嗯……我的……呃……文学老师在课上让我迷上了科幻小说，从那以后我就一直着迷。"
+  ],
+  [
+   0,
+   "And how long do you get to spend on those things?",
+   "你能花多长时间在这些事情上？"
+  ],
+  [
+   2,
+   "Well, every afternoon we have practice for about two hours, uh, that’s baseball practice, and then we have games every Sunday. Um... And, um, I read for about an hour before bed every night.",
+   "嗯，每天下午我们练习大约两个小时……呃……那是棒球训练，然后每个星期天有比赛。嗯……而且……嗯……我每晚睡前读一个小时的书。"
+  ]
+ ],
+ "pts": [
+  [
+   "keep really fit",
+   "保持健康"
+  ],
+  [
+   "turned me on to",
+   "让我迷上"
+  ],
+  [
+   "as far as science fiction goes",
+   "就科幻小说而言"
+  ]
+ ],
+ "source": {
+  "no": 190,
+  "file": "oral-pls-03.doc",
+  "author": "何福胜",
+  "keywords": [
+   "speaking",
+   "dialogue",
+   "leisure",
+   "interests",
+   "free time",
+   "hobby"
+  ]
+ },
+ "zh_status": "approved",
+ "keys": [
+  [
+   "keep really fit",
+   "保持健康"
+  ],
+  [
+   "turned me on to",
+   "让我迷上"
+  ],
+  [
+   "as far as science fiction goes",
+   "就科幻小说而言"
+  ],
+  [
+   "get in at least",
+   "至少抽出"
+  ],
+  [
+   "get together",
+   "聚在一起"
+  ],
+  [
+   "have a good time",
+   "玩得开心"
+  ],
+  [
+   "ever since",
+   "从那以后"
+  ]
+ ],
+ "src528": [
+  314
+ ],
+ "qa_flags": [
+  "woven-528"
+ ]
+}

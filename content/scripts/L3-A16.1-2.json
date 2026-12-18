@@ -1,0 +1,166 @@
+{
+ "id": "L3-A16.1-2",
+ "level": 3,
+ "topic": "A16",
+ "subtopic": "A16.1",
+ "format": "discuss",
+ "title": "Should We Buy Northwind?",
+ "zh": "是否收购 Northwind 的简报",
+ "names": [
+  "Kevin Osborne",
+  "Ms. Adeyemi"
+ ],
+ "about": "Kevin Osborne, head of corporate development, briefs CEO Ms. Adeyemi on acquiring a small software company. She wants the recommendation, the price and the risk, in that order.",
+ "tip": "Study how Kevin quantifies both upside and downside. Practice offering a range: 'In the base case..., in the downside case...'.",
+ "lines": [
+  [
+   0,
+   "Ms. Adeyemi, thanks for making room. Before I get to the recommendation, a quick overview of the market landscape, which includes about forty competitors in the--",
+   "Adeyemi 女士，谢谢您腾出时间。在讲建议之前，先简单概述一下市场格局，其中包括大约四十家竞争对手——"
+  ],
+  [
+   1,
+   "Kevin. Skip the landscape. What's the recommendation?",
+   "Kevin。跳过市场格局。建议是什么？"
+  ],
+  [
+   0,
+   "We should acquire Northwind for 48 million dollars, and I'm asking for authorization to make an offer by Friday.",
+   "我们应该以四千八百万美元收购 Northwind，我请求授权在周五之前提出报价。"
+  ],
+  [
+   1,
+   "Forty-eight million is a lot. What do we get?",
+   "四千八百万是个大数目。我们得到什么？"
+  ],
+  [
+   0,
+   "Their scheduling product, which will fill a gap in ours, and about ninety enterprise customers. In the base case, we add 11 million in annual revenue within two years, and we break even on the purchase in year five.",
+   "他们的排程产品，将填补我们产品的空白，以及大约九十家企业客户。在基准情形下，两年内我们每年增加一千一百万美元收入，第五年收回收购成本。"
+  ],
+  [
+   1,
+   "And the downside?",
+   "下行情形呢？"
+  ],
+  [
+   0,
+   "If we lose a third of their customers in the first year, which happens in some deals, revenue growth drops to about 6 million and breakeven slips to year eight. That's the scenario I'd want us to plan around.",
+   "如果第一年我们流失了他们三分之一的客户，这在一些交易中会发生，收入增长会降到约六百万美元，回本推迟到第八年。这是我希望我们围绕其做规划的情形。"
+  ],
+  [
+   1,
+   "What is the single biggest risk?",
+   "最大的单一风险是什么？"
+  ],
+  [
+   0,
+   "Key people. Their two lead engineers wrote most of the code. I'd structure 20 percent of the price as retention payments, vested over three years, so we don't pay full price for talent that can walk out.",
+   "关键人才。他们的两名首席工程师写了大部分代码。我会把价格的百分之二十设计成留任奖金，分三年归属，这样我们就不会为一批可能走人的人才支付全价。"
+  ],
+  [
+   1,
+   "Why not build it ourselves?",
+   "为什么不自己开发？"
+  ],
+  [
+   0,
+   "We estimated eighteen months and about 15 million. That's cheaper on paper, but we'd be a year and a half late, and two competitors are already bundling similar features. Speed is the point of buying.",
+   "我们估算需要十八个月和大约一千五百万美元。账面上更便宜，但我们会晚一年半，而且已有两家竞争对手在捆绑类似功能。收购的意义就在于速度。"
+  ],
+  [
+   1,
+   "Will the board ask about integration?",
+   "董事会会问整合的问题吗？"
+  ],
+  [
+   0,
+   "Almost certainly. My answer is a ninety-day plan with one owner, and I'd propose we don't rebrand their product until after the first renewal cycle.",
+   "几乎可以肯定。我的回答是一个由单一负责人牵头的九十天计划，并建议在第一个续约周期结束前不要更换他们产品的品牌。"
+  ],
+  [
+   1,
+   "What does the board need to hear that they won't like?",
+   "董事会需要听到、但不会喜欢的是什么？"
+  ],
+  [
+   0,
+   "That we're paying a premium for speed. As Warren Buffett says, price is what you pay. Value is what you get. Northwind trades at about six times revenue, which is high. My view is that the premium is justified only if we close within sixty days, before a rival bidder appears.",
+   "那就是我们为速度支付了溢价。正如巴菲特所说，价格是你付出的，价值是你得到的。Northwind 的估值约为收入的六倍，偏高。我的看法是，只有在六十天内完成交易、赶在竞争对手出价之前，这个溢价才说得通。"
+  ],
+  [
+   1,
+   "All right. Prepare the offer letter, capped at 48. I'll take it to the board on Thursday.",
+   "好的。准备报价函，上限四十八。我周四带去董事会。"
+  ],
+  [
+   0,
+   "Thank you. You'll have it Wednesday morning.",
+   "谢谢。周三上午交给您。"
+  ]
+ ],
+ "pts": [
+  [
+   "cheaper on paper",
+   "账面上更便宜",
+   ""
+  ],
+  [
+   "walk out",
+   "(员工)离职走人",
+   ""
+  ],
+  [
+   "Price is what you pay. Value is what you get.",
+   "价格是你付出的,价值是你得到的",
+   "Warren Buffett"
+  ]
+ ],
+ "source": {
+  "no": null,
+  "file": "Claude AI original",
+  "author": "Claude AI",
+  "keywords": [
+   "BLUF",
+   "acquisition",
+   "base case",
+   "downside"
+  ]
+ },
+ "zh_status": "approved",
+ "keys": [
+  [
+   "cheaper on paper",
+   "账面上更便宜",
+   ""
+  ],
+  [
+   "fill a gap",
+   "填补空白",
+   ""
+  ],
+  [
+   "the base case",
+   "基准情形(与 downside case 相对)",
+   ""
+  ],
+  [
+   "plan around",
+   "围绕(某情况)做安排",
+   ""
+  ],
+  [
+   "walk out",
+   "(员工)离职走人",
+   ""
+  ],
+  [
+   "Price is what you pay. Value is what you get.",
+   "价格是你付出的,价值是你得到的",
+   "Warren Buffett"
+  ]
+ ],
+ "qa_flags": [
+  "needs-teacher:fixed break-even years to match 48M/11M and 48M/6M"
+ ]
+}

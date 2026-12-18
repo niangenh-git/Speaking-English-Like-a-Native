@@ -1,0 +1,130 @@
+{
+ "id": "n023",
+ "level": 1,
+ "topic": "T01",
+ "subtopic": "1.6",
+ "format": "conv",
+ "title": "Complain of the Monotony",
+ "zh": "抱怨单调乏味",
+ "names": [
+  "Patrick",
+  "James"
+ ],
+ "about": "James complained of the monotony of his job and life to Patrick.",
+ "tip": "Play once with English hidden. Then role-play in pairs and swap roles.",
+ "lines": [
+  [
+   0,
+   "You're not looking very cheerful. What's the matter with you?",
+   "你看起来不太开心。怎么了？"
+  ],
+  [
+   1,
+   "Oh, nothing special. I'm just a bit fed up.",
+   "哦，没什么特别的。我只是有点厌烦了。"
+  ],
+  [
+   0,
+   "Hmm. With the job?",
+   "嗯，厌烦工作吗？"
+  ],
+  [
+   1,
+   "With everything. I can't take it anymore. With catching the same train every morning, sitting in the same office all day, scrolling through the same feeds every night…",
+   "受够了一切。我再也受不了了。每天早上赶同一班火车，一整天坐在同一间办公室，每晚刷同样的动态……"
+  ],
+  [
+   0,
+   "You need a holiday.",
+   "你需要放个假。"
+  ],
+  [
+   1,
+   "It wasn't always like this, you know.",
+   "你知道，以前并不总是这样的。"
+  ],
+  [
+   0,
+   "Mm. How do you mean?",
+   "嗯，你这话是什么意思？"
+  ],
+  [
+   1,
+   "Well, our great-great-grandfathers had more fun, didn't they? I mean, they hunted for their food, grew their own vegetables and did things for themselves. We do the same sort of job for years and years. There's no variety in our lives. Variety is the spice of life, they say.",
+   "嗯，我们的老祖宗过得比我们有趣，不是吗？我是说，他们自己打猎找吃的，自己种蔬菜，凡事亲力亲为。我们却年复一年地干同样的工作。我们的生活毫无变化。都说多样性是生活的调味品。"
+  ],
+  [
+   0,
+   "You need a holiday. Stop and smell the roses. That's what's the matter with you.",
+   "你需要放个假，停下来享受生活。这就是你的毛病。"
+  ]
+ ],
+ "pts": [
+  [
+   "a bit fed up",
+   "有点厌烦"
+  ],
+  [
+   "scrolling through",
+   "一直刷"
+  ],
+  [
+   "Variety is the spice of life.",
+   "多样性是生活的调味品。"
+  ],
+  [
+   "Stop and smell the roses.",
+   "别太匆忙，享受生活。"
+  ]
+ ],
+ "source": {
+  "no": 23,
+  "file": "syz36.doc",
+  "author": "（未注明）",
+  "keywords": [
+   "oral English",
+   "dialogue",
+   "job",
+   "complain",
+   "boredom",
+   "holiday"
+  ]
+ },
+ "zh_status": "approved",
+ "keys": [
+  [
+   "What's the matter with you?",
+   "你怎么了？"
+  ],
+  [
+   "a bit fed up",
+   "有点厌烦"
+  ],
+  [
+   "scrolling through",
+   "一直刷"
+  ],
+  [
+   "Variety is the spice of life.",
+   "多样性是生活的调味品。"
+  ],
+  [
+   "Stop and smell the roses.",
+   "别太匆忙，享受生活。"
+  ],
+  [
+   "I can't take it anymore.",
+   "我再也受不了了。"
+  ]
+ ],
+ "qa_flags": [
+  "dated-modernized",
+  "woven-528"
+ ],
+ "src528": [
+  367,
+  288,
+  405,
+  380
+ ]
+}

@@ -1,0 +1,151 @@
+{
+ "id": "L2-5.3-2",
+ "level": 2,
+ "topic": "T05",
+ "subtopic": "5.3",
+ "format": "conv",
+ "title": "Keeping an Eye on Things",
+ "zh": "帮忙照看一下",
+ "names": [
+  "Marcus",
+  "Lena"
+ ],
+ "about": "Marcus asks his neighbor Lena to look after his apartment and plants while he is away for a week.",
+ "tip": "Practice the request pattern \"Would you mind...?\" and the friendly answers that follow. Americans often offer something small in return, like a gift or a favor.",
+ "lines": [
+  [
+   0,
+   "Hey, Lena! I'm glad I caught you. Can I ask you a favor?",
+   "嘿，Lena！幸好碰到你了。我能请你帮个忙吗？"
+  ],
+  [
+   1,
+   "Of course. What do you need?",
+   "当然，需要我做什么？"
+  ],
+  [
+   0,
+   "I'm flying out to see my parents on Saturday, and I'll be gone for a week. Would you mind keeping an eye on my place?",
+   "我周六要飞去看我父母，要去一个星期。你能不能帮我照看一下我的公寓？"
+  ],
+  [
+   1,
+   "Oh, not at all. What does that involve?",
+   "哦，没问题。具体要做些什么？"
+  ],
+  [
+   0,
+   "Mostly just watering the plants every few days and bringing in any packages from the hallway. I'd hate for something to get stolen.",
+   "主要就是每隔几天给植物浇浇水，把走廊里的包裹拿进去。我可不想有东西被偷。"
+  ],
+  [
+   1,
+   "Easy enough. Maybe I could run some errands for you, too. Do you want me to bring in the mail?",
+   "没问题。也许我还可以帮你跑跑腿。要我把邮件也收进来吗？"
+  ],
+  [
+   0,
+   "Um, yes, please. Just stack it on the kitchen table. Oh, and the big fern needs the most water. It's kind of a diva.",
+   "呃，要的，麻烦你。放在厨房桌子上就行。哦，那盆大蕨类最费水，它有点娇气。"
+  ],
+  [
+   1,
+   "Ha! Got it. Water the diva. And I'll switch the hallway light on and off so it looks like someone's home.",
+   "哈！明白了，伺候好那位“大小姐”。我还会把走廊的灯开开关关，让人觉得家里有人。"
+  ],
+  [
+   0,
+   "That's so smart. Here's the spare key. My number's on the tag in case anything comes up.",
+   "太聪明了。这是备用钥匙，标签上有我的电话，万一有事可以联系。"
+  ],
+  [
+   1,
+   "Sure. And if a package looks big or heavy, I'll just text you a photo first. I'll keep my ears open for anything odd in the hallway, too.",
+   "好的。如果有包裹看起来又大又重，我会先给你发张照片。我也会留意走廊里有没有异常的动静。"
+  ],
+  [
+   0,
+   "Perfect. That way I'll know what's coming.",
+   "太好了，这样我就知道有什么东西要来了。"
+  ],
+  [
+   1,
+   "You got it. Consider it done. No worries at all. Just enjoy your trip.",
+   "没问题。包在我身上。一点都不用担心。好好享受你的旅行吧。"
+  ],
+  [
+   0,
+   "I really owe you one. I'll bring you back something from Chicago. Do you like deep-dish pizza?",
+   "我真欠你一个人情。我会从芝加哥给你带点东西回来。你喜欢深盘披萨吗？"
+  ],
+  [
+   1,
+   "Who doesn't? But you don't have to do that. What are neighbors for?",
+   "谁不喜欢呢？不过你不用这样，邻居不就是用来互相帮忙的吗？"
+  ],
+  [
+   0,
+   "Well, I'm doing it anyway. Thanks again, Lena. You're a lifesaver.",
+   "嗯，我还是会带的。再次谢谢你，Lena，你真是救了我。"
+  ]
+ ],
+ "pts": [
+  [
+   "keeping an eye on my place",
+   "帮我看着家"
+  ],
+  [
+   "I'll keep my ears open",
+   "我会留意的"
+  ],
+  [
+   "Maybe I could run some errands for you",
+   "也许我可以帮你跑跑腿"
+  ]
+ ],
+ "source": {
+  "no": null,
+  "file": "Claude AI original",
+  "author": "Claude AI",
+  "keywords": [
+   "neighbors",
+   "favor",
+   "request",
+   "keys"
+  ]
+ },
+ "zh_status": "approved",
+ "keys": [
+  [
+   "I'm glad I caught you.",
+   "幸好找到你了。"
+  ],
+  [
+   "keeping an eye on my place",
+   "帮我看着家"
+  ],
+  [
+   "I'll keep my ears open",
+   "我会留意的"
+  ],
+  [
+   "Maybe I could run some errands for you",
+   "也许我可以帮你跑跑腿"
+  ],
+  [
+   "in case anything comes up",
+   "万一有什么事"
+  ],
+  [
+   "What are neighbors for?",
+   "邻居不就是干这个的吗？"
+  ]
+ ],
+ "src528": [
+  66,
+  411
+ ],
+ "qa_flags": [
+  "woven-528"
+ ]
+}

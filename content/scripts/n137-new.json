@@ -1,0 +1,142 @@
+{
+ "id": "n137-new",
+ "level": 3,
+ "topic": "A09",
+ "subtopic": "A9.1",
+ "title": "Choosing a Career in a Changing World",
+ "zh": "在变化的世界里选择职业",
+ "voice": "m",
+ "about": "A speaker describes what an ideal career looks like today and offers practical advice on choosing one when technology keeps changing the job market.",
+ "lines": [
+  [
+   0,
+   "Good afternoon, everyone. When I was your age, people asked me, \"What do you want to be when you grow up?\" Today, I think the better question is, \"What kind of work do you want to grow into?\"",
+   "大家下午好。我在你们这个年纪时，人们会问我：“长大后你想做什么？”今天我认为更好的问题是：“你想成长为从事哪种工作的人？”"
+  ],
+  [
+   0,
+   "The world of work is changing faster than ever. Artificial intelligence is writing code, drafting emails, and analyzing data, and nobody can say for sure which jobs will look the same in ten years.",
+   "职场变化比以往任何时候都快。人工智能在写代码、起草邮件、分析数据，没人能确定十年后哪些工作还是现在的样子。"
+  ],
+  [
+   0,
+   "So the old advice, pick a safe job and climb the corporate ladder for forty years, no longer works the way it once did.",
+   "所以老办法，也就是挑一份稳定的工作，在公司里一路晋升四十年，已经不像从前那样管用了。"
+  ],
+  [
+   0,
+   "When I define an ideal career, I look for three things. First, it should use your strengths. Second, it should matter to you. Third, it should let you keep learning.",
+   "在我看来，理想的职业有三点。第一，它要发挥你的长处。第二，它对你有意义。第三，它让你不断学习。"
+  ],
+  [
+   0,
+   "Steve Jobs once told graduates, \"The only way to do great work is to love what you do.\" I believe that, but I'd add a warning: passion alone doesn't pay the bills.",
+   "史蒂夫·乔布斯曾对毕业生说：“成就伟大事业的唯一方法，就是热爱你所做的事。”我相信这句话，但我想补一句提醒：光有热情是付不起账单的。"
+  ],
+  [
+   0,
+   "Passion often grows out of skill. The more you improve at something, the more you tend to enjoy it, and the more the world is willing to pay for it.",
+   "热情往往来自能力。你在某件事上越精进，通常就越喜欢它，世界也越愿意为它付费。"
+  ],
+  [
+   0,
+   "My own path was far from a straight line. I started in finance, because it looked impressive, and I was miserable. The daily grind left me drained, and I kept watching the clock.",
+   "我自己的路绝不是一条直线。我起初进了金融行业，因为它看起来很体面，结果过得很痛苦。日复一日的苦差事让我精疲力竭，我总在盯着时钟。"
+  ],
+  [
+   0,
+   "Eventually I took a leap and moved into teaching. The pay was lower, but I felt something I had never felt before: I was making a difference.",
+   "后来我冒险一跃，转行去教书。薪水少了，但我感受到前所未有的东西：我在改变一些事情。"
+  ],
+  [
+   0,
+   "That's why I tell students not to put all their eggs in one basket. Try internships, side projects, and short courses. Treat your twenties as a time to experiment.",
+   "所以我告诉学生，不要把所有的鸡蛋放在同一个篮子里。试试实习、副业项目和短期课程，把二十几岁当作试验的阶段。"
+  ],
+  [
+   0,
+   "Nothing ventured, nothing gained. A failed experiment isn't a waste; it tells you what to cross off your list.",
+   "不入虎穴，焉得虎子。一次失败的尝试不是浪费，它告诉你该把什么从清单上划掉。"
+  ],
+  [
+   0,
+   "Also, don't underestimate people skills. Machines may handle routine tasks, but trust, creativity, and good judgment are still deeply human.",
+   "此外，别低估人际能力。机器也许能处理常规任务，但信任、创造力和良好的判断力仍然是深深属于人的。"
+  ],
+  [
+   0,
+   "And remember that Rome wasn't built in a day. Nobody walks into a dream job on the first try. You build it, one skill and one relationship at a time.",
+   "还要记住，罗马不是一天建成的。没有人第一次就能得到梦想的工作，你要一项技能、一段关系地把它建起来。"
+  ],
+  [
+   0,
+   "So my advice is this: stay curious, stay flexible, and choose work that you can be proud of when you look back. Thank you.",
+   "所以我的建议是：保持好奇，保持灵活，选一份回头看时能让你自豪的工作。谢谢大家。"
+  ]
+ ],
+ "keys": [
+  [
+   "climb the corporate ladder",
+   "在公司里步步高升",
+   "idiom"
+  ],
+  [
+   "The only way to do great work is to love what you do.",
+   "成就伟大事业的唯一方法，就是热爱你所做的事。",
+   "Steve Jobs, 2005 Stanford commencement"
+  ],
+  [
+   "pay the bills",
+   "支付各种账单；维持生计",
+   "idiom"
+  ],
+  [
+   "the daily grind",
+   "日复一日的苦差事",
+   "idiom"
+  ],
+  [
+   "took a leap",
+   "冒险一跃",
+   "idiom"
+  ],
+  [
+   "put all their eggs in one basket",
+   "把鸡蛋放在同一个篮子里",
+   "proverb"
+  ]
+ ],
+ "pts": [
+  [
+   "climb the corporate ladder",
+   "在公司里步步高升",
+   "idiom"
+  ],
+  [
+   "the daily grind",
+   "日复一日的苦差事",
+   "idiom"
+  ],
+  [
+   "The only way to do great work is to love what you do.",
+   "成就伟大事业的唯一方法，就是热爱你所做的事。",
+   "Steve Jobs, 2005 Stanford commencement"
+  ]
+ ],
+ "names": [
+  "Speaker"
+ ],
+ "tip": "Read aloud once, then have learners repeat it sentence by sentence. Discuss the occasion and the audience.",
+ "zh_status": "approved",
+ "format": "speech",
+ "source": {
+  "no": null,
+  "file": "Claude AI original",
+  "author": "Claude AI",
+  "keywords": [
+   "giving opinions",
+   "speech",
+   "career"
+  ]
+ }
+}

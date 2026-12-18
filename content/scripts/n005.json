@@ -1,0 +1,169 @@
+{
+ "id": "n005",
+ "level": 2,
+ "topic": "T01",
+ "subtopic": "1.1",
+ "format": "conv",
+ "title": "Getting Acquaintance",
+ "zh": "认识新朋友",
+ "names": [
+  "Woman",
+  "Man"
+ ],
+ "about": "A man and a woman are waiting for a bus in a freezing day. When they are waiting, they talk about the weather and job. The man then invites the woman to have a cup of coffee.",
+ "tip": "Play once with English hidden. Then role-play in pairs and swap roles.",
+ "lines": [
+  [
+   0,
+   "Oh, I wish that bus would come! My feet are freezing!",
+   "哦，真希望那辆公交车快点来！我的脚都冻僵了！"
+  ],
+  [
+   1,
+   "Have you been waiting long?",
+   "你等了很久吗？"
+  ],
+  [
+   0,
+   "It feels like hours but I suppose I've only been here ten minutes or so.",
+   "感觉像等了好几个小时，不过我想其实也就十分钟左右。"
+  ],
+  [
+   1,
+   "Mm, that's long enough in this weather. This is awful. I hate winter.",
+   "嗯，这种天气，十分钟已经够久了。太糟糕了。我讨厌冬天。"
+  ],
+  [
+   0,
+   "So do I. And this morning the sun was shining and they were predicting light rain.",
+   "我也是。今天早上还出着太阳，天气预报说有小雨。"
+  ],
+  [
+   1,
+   "I've been checking the weather app all day, ever since it started to snow. They're still saying one or two inches, but we've already got at least three. My shoes are full of snow. It drives me crazy!",
+   "自从开始下雪，我一整天都在看天气软件。预报还是说一两英寸，可我们这儿至少已经有三英寸了。我的鞋里都是雪。它把我逼得快疯了！"
+  ],
+  [
+   0,
+   "Well, that's typical. Remember last year when they predicted four inches of snow and we ended up with four feet?",
+   "嗯，这很典型。还记得去年他们预报四英寸的雪，结果下了四英尺吗？"
+  ],
+  [
+   1,
+   "Oh, I wasn't here last year, but we had the same thing in Detroit. We were supposed to get a little rain one night, and when we woke up, guess what? There were six inches of snow on the ground and it was still coming down hard. I didn't go to work that day.",
+   "哦，我去年不在这儿，不过我们在底特律也碰到过同样的事。有天晚上本来说会下点小雨，结果我们一觉醒来，你猜怎么着？地上有六英寸厚的雪，还在下大雪。那天我没去上班。"
+  ],
+  [
+   0,
+   "Hmm. Well, if it's really bad, I won't go into the office tomorrow. I'll work from home.",
+   "嗯。如果真的很糟，我明天就不去办公室了，在家办公。"
+  ],
+  [
+   1,
+   "What kind of work do you do?",
+   "你是做什么工作的？"
+  ],
+  [
+   0,
+   "I'm an attorney. My office is around the corner. I'm swamped this week, though.",
+   "我是律师。我的办公室就在拐角那儿。不过我这周忙翻了。"
+  ],
+  [
+   1,
+   "Oh, that's where I've seen you before. I work in the same building, at the travel agency off the lobby.",
+   "哦，难怪我以前见过你。我在同一栋楼里工作，就在大厅旁边那家旅行社。"
+  ],
+  [
+   0,
+   "Oh, of course. What a coincidence!",
+   "哦，原来如此。真巧！"
+  ],
+  [
+   1,
+   "And I've seen you walk by a few times. Stop in and have a cup of coffee sometime.",
+   "我也见过你好几次从那儿走过。有空进来喝杯咖啡。"
+  ],
+  [
+   0,
+   "I wish I had a cup of coffee right now.",
+   "我现在真想来杯咖啡。"
+  ],
+  [
+   1,
+   "Well, listen, we're standing right in front of a donut shop. Let's take a break and have some coffee. Why don't I grab some and bring it out for us? I'll pay.",
+   "嗯，听着，我们就站在一家甜甜圈店门口。我们休息一下，喝点咖啡吧。我去买点拿出来给我们喝，怎么样？我来付钱。"
+  ],
+  [
+   0,
+   "That sounds wonderful. --Oh, look, there's the bus. Thanks anyway.",
+   "听起来太棒了。——哦，看，公交车来了。还是谢谢你。"
+  ],
+  [
+   1,
+   "That's okay. Another time. --Boy, am I glad to see that bus!",
+   "没关系。下次吧。——天哪，看到这辆公交车我真高兴！"
+  ]
+ ],
+ "pts": [
+  [
+   "I wish that bus would come",
+   "真希望那辆公交快点来"
+  ],
+  [
+   "That's typical.",
+   "这就是典型的情况。"
+  ],
+  [
+   "It feels like hours",
+   "感觉像等了好几个小时"
+  ]
+ ],
+ "source": {
+  "no": 5,
+  "file": "syz24.doc",
+  "author": "（未注明）",
+  "keywords": [
+   "oral English",
+   "invitation",
+   "dialogue",
+   "weather",
+   "freezing",
+   "snow",
+   "job"
+  ]
+ },
+ "zh_status": "approved",
+ "keys": [
+  [
+   "I wish that bus would come",
+   "真希望那辆公交快点来"
+  ],
+  [
+   "It feels like hours",
+   "感觉像等了好几个小时"
+  ],
+  [
+   "I hate winter",
+   "我讨厌冬天"
+  ],
+  [
+   "That's typical.",
+   "这就是典型的情况。"
+  ],
+  [
+   "coming down hard",
+   "下得很大"
+  ],
+  [
+   "ended up with",
+   "结果得到；最后落得"
+  ]
+ ],
+ "src528": [
+  20,
+  499
+ ],
+ "qa_flags": [
+  "woven-528"
+ ]
+}

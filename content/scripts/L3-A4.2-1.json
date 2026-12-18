@@ -1,0 +1,144 @@
+{
+ "id": "L3-A4.2-1",
+ "level": 3,
+ "topic": "A04",
+ "subtopic": "A4.2",
+ "format": "discuss",
+ "title": "The Library Analogy",
+ "zh": "图书馆的比喻",
+ "names": [
+  "Ravi",
+  "Mrs. Delgado",
+  "Tom"
+ ],
+ "about": "Ravi, a lead engineer, explains to board members Mrs. Delgado and Tom why moving the company's data to a new cloud system involves trade-offs.",
+ "tip": "Notice how Ravi builds a single analogy and keeps it consistent. Then he checks understanding. Practice replacing a technical term with an everyday image.",
+ "lines": [
+  [
+   0,
+   "Thank you for having me. I'd like to explain the migration without any jargon. Imagine our data is a library. At the moment, all the books are in one building downtown. We're proposing to move them to a network of branch libraries around the country.",
+   "谢谢邀请。我想不用任何术语来解释迁移。想象我们的数据是一座图书馆。目前所有书都在市中心一栋楼里。我们提议把它们搬到遍布全国的分馆网络里。"
+  ],
+  [
+   1,
+   "Why would we want that? The downtown building works fine. If it ain't broke, don't fix it.",
+   "我们为什么要这样？市中心那栋楼运转得很好。没坏就别修。"
+  ],
+  [
+   0,
+   "A fair question. It works, but three things are changing. If a flood hits the building, everything is gone. And customers in Seattle wait longer for books than customers in New York. The branches fix both problems.",
+   "问得好。它能用，但有三件事正在改变。如果洪水淹了那栋楼，一切就没了。西雅图的客户拿书要比纽约的客户等更久。分馆解决这两个问题。"
+  ],
+  [
+   2,
+   "So what's the catch? There's no such thing as a free lunch.",
+   "那代价是什么？天下没有免费的午餐。"
+  ],
+  [
+   0,
+   "There are three, and I'll be straight about each. First, cost. Running many branches costs more per month than one building, roughly twenty percent more. Second, speed. When you split the library, a book that's in another branch takes a little longer to find. We call that latency, but it's just the delay.",
+   "有三个，我会坦率讲清每一个。第一，成本。运营多个分馆每月比一栋楼更贵，大约多百分之二十。第二，速度。图书馆拆分后，在别的分馆的书要多花一点时间找。我们叫它延迟，其实就是等待的时间。"
+  ],
+  [
+   1,
+   "And the third?",
+   "第三个呢？"
+  ],
+  [
+   0,
+   "Privacy. In the downtown building, we know exactly who has a key. With branches run by another company, we depend on their security rules. So we must decide which books are too sensitive to leave the main building.",
+   "隐私。在市中心那栋楼，我们清楚谁有钥匙。分馆由另一家公司运营，我们要依赖他们的安全规则。所以我们必须决定哪些书太敏感，不能离开主楼。"
+  ],
+  [
+   2,
+   "Let me see if I follow. We pay more, some things get slightly slower, and we must be careful with sensitive material. In return, we survive a disaster and serve customers better. Is that right?",
+   "让我看看我是否理解。我们多花钱，有些东西稍慢，处理敏感资料要小心。作为回报，我们能挺过灾难，客户服务更好。对吗？"
+  ],
+  [
+   0,
+   "That's a very good summary, Tom. One refinement: the extra cost shrinks if we move gradually, only the books people read most often at first.",
+   "总结得很好，Tom。补充一点：如果逐步搬迁，先只搬最常借阅的书，额外成本会降低。"
+  ],
+  [
+   1,
+   "What would you recommend?",
+   "你有什么建议？"
+  ],
+  [
+   0,
+   "A staged move. Customer-facing systems first, because they gain the most from speed. Financial records stay downtown for now. We review after six months, and if costs are above plan, we pause.",
+   "分阶段搬迁。先搬面向客户的系统，因为它们从速度提升中获益最多。财务记录暂时留在市中心。六个月后复核，如果成本超出计划，就暂停。"
+  ],
+  [
+   2,
+   "Can you put that on one page for the full board?",
+   "你能把它做成一页纸给全体董事会吗？"
+  ],
+  [
+   0,
+   "Of course, and I'll use the library picture. Does the analogy work for you, or is there a part that's still unclear?",
+   "当然，我会用图书馆这个图示。这个比喻对你们有用吗，还是有哪部分仍不清楚？"
+  ],
+  [
+   1,
+   "It works for me. Send it Friday.",
+   "对我有用。周五发来。"
+  ]
+ ],
+ "pts": [
+  [
+   "What's the catch?",
+   "有什么陷阱？有什么附带条件？",
+   ""
+  ],
+  [
+   "There's no such thing as a free lunch.",
+   "天下没有免费的午餐",
+   ""
+  ],
+  [
+   "If it ain't broke, don't fix it.",
+   "没坏就别修（现状没问题就别折腾）",
+   ""
+  ]
+ ],
+ "source": {
+  "no": null,
+  "file": "Claude AI original",
+  "author": "Claude AI",
+  "keywords": [
+   "analogy",
+   "cloud migration",
+   "trade-offs",
+   "executive explainer"
+  ]
+ },
+ "zh_status": "approved",
+ "keys": [
+  [
+   "What's the catch?",
+   "有什么陷阱？有什么附带条件？",
+   ""
+  ],
+  [
+   "be straight about",
+   "坦率说明",
+   ""
+  ],
+  [
+   "Let me see if I follow.",
+   "让我看看我听懂了没有",
+   ""
+  ],
+  [
+   "There's no such thing as a free lunch.",
+   "天下没有免费的午餐",
+   ""
+  ],
+  [
+   "If it ain't broke, don't fix it.",
+   "没坏就别修（现状没问题就别折腾）",
+   ""
+  ]
+ ]
+}

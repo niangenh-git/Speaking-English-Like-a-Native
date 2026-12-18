@@ -1,0 +1,133 @@
+{
+ "id": "n232",
+ "level": 1,
+ "topic": "T13",
+ "subtopic": "13.3",
+ "format": "conv",
+ "title": "The Cocktail Party Job Talk",
+ "zh": "鸡尾酒会上的工作交谈",
+ "names": [
+  "Man",
+  "Woman"
+ ],
+ "about": "The man and the woman are in conflict in communication because he wants to assess their relative degrees of success, and she does not. Some clarification and expression of empathy could have helped avoiding the conflict.",
+ "tip": "Play once with English hidden. Then role-play in pairs and swap roles.",
+ "lines": [
+  [
+   0,
+   "It's so great to finally meet you! Bob says you're a stock analyst.",
+   "终于见到你真高兴！鲍勃说你是股票分析师。"
+  ],
+  [
+   1,
+   "Yeah, and what is it that you do, exactly?",
+   "是啊，那你具体是做什么的呢？"
+  ],
+  [
+   0,
+   "I'm a lawyer. I specialize in international law.",
+   "我是律师。我专攻国际法。"
+  ],
+  [
+   1,
+   "Wow, impressive. That must be fascinating.",
+   "哇，真厉害。那一定很有意思。"
+  ],
+  [
+   0,
+   "It really is. One of the best parts is that I get to travel a lot. A couple of weeks ago I met with a group of international lawyers about extradition law. There was a big conference in New York. Have you ever been to New York?",
+   "确实是。最棒的一点就是我能经常出差旅行。几周前，我和一群国际律师见面，谈引渡法。在纽约开了个大会。你去过纽约吗？"
+  ],
+  [
+   1,
+   "Well, as a matter of fact, I was there for a weekend last month. I had a layover on my way to meet a client in Paris.",
+   "嗯，事实上，我上个月在那儿待过一个周末。我去巴黎见客户，中途转机停留了一下。"
+  ],
+  [
+   0,
+   "Mm. Paris, huh. Actually, my firm is planning to send me to Europe next month.",
+   "嗯。巴黎啊。其实我的律所打算下个月派我去欧洲。"
+  ],
+  [
+   1,
+   "That's great. I think it's so important to travel and see the world. Last summer I spent my vacation in Tibet, and it was one of the biggest learning experiences of my life.",
+   "太好了。我觉得旅行、看看世界特别重要。去年夏天我在西藏度假，那是我这辈子最有收获的经历之一。"
+  ],
+  [
+   0,
+   "Oh, so you've actually been to Tibet. I guess there must be good money in stock analysis. I just got a raise myself. That should put me in the six-figure range. That'll show them I've made it.",
+   "哦，你真的去过西藏。看来做股票分析一定很赚钱。我自己刚加了薪，这下应该能拿到六位数了。这会让他们看到我已经成功了。"
+  ],
+  [
+   1,
+   "Hmm, I don't really look at it that way. As far as I'm concerned, I just want to make enough to take care of the things I care about.",
+   "嗯，我不太这么看。就我而言，我只想挣够钱，照顾好我在乎的东西。"
+  ],
+  [
+   0,
+   "Not me. I think the best part of success is having other people know you're successful.",
+   "我可不是。我觉得成功最棒的地方，就是让别人知道你成功了。"
+  ]
+ ],
+ "pts": [
+  [
+   "As a matter of fact,",
+   "事实上"
+  ],
+  [
+   "I’ve made it",
+   "我成功了"
+  ],
+  [
+   "I don’t really look at it that way",
+   "我不太那样看"
+  ],
+  [
+   "As far as I'm concerned",
+   "就我而言"
+  ]
+ ],
+ "source": {
+  "no": 232,
+  "file": "jobdiscu.doc",
+  "author": "Karen Carlisi & Susana Christie",
+  "keywords": [
+   "giving opinions",
+   "men and women",
+   "dialogue"
+  ]
+ },
+ "zh_status": "approved",
+ "keys": [
+  [
+   "That must be fascinating.",
+   "那一定很有意思。"
+  ],
+  [
+   "As a matter of fact,",
+   "事实上"
+  ],
+  [
+   "I just got a raise",
+   "我刚加薪了"
+  ],
+  [
+   "I’ve made it",
+   "我成功了"
+  ],
+  [
+   "I don’t really look at it that way",
+   "我不太那样看"
+  ],
+  [
+   "As far as I'm concerned",
+   "就我而言"
+  ]
+ ],
+ "src528": [
+  89
+ ],
+ "qa_flags": [
+  "woven-528"
+ ]
+}

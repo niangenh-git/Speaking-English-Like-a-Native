@@ -1,0 +1,136 @@
+{
+ "id": "n181",
+ "level": 1,
+ "topic": "T11",
+ "subtopic": "11.1",
+ "format": "conv",
+ "title": "Hobby",
+ "zh": "爱好",
+ "names": [
+  "Mary",
+  "Frank"
+ ],
+ "about": "Frank says he doesn’t have a hobby because he’s busy. As a salesman he has to do a lot of traveling. Mary is not so busy and she enjoys collecting coins.",
+ "tip": "Play once with English hidden. Then role-play in pairs and swap roles.",
+ "lines": [
+  [
+   0,
+   "Frank, what’s your hobby?",
+   "弗兰克，你的爱好是什么？"
+  ],
+  [
+   1,
+   "Um, I don’t really have one. I suppose that bowling is the closest thing to a hobby that I have.",
+   "嗯，我其实没有。我想保龄球算是最接近爱好的东西了。"
+  ],
+  [
+   0,
+   "How about the other people in your family?",
+   "你家里其他人呢？"
+  ],
+  [
+   1,
+   "Well, my son likes collecting stamps and my wife has a garden. She spends an hour or so every day working in it. How about you?",
+   "嗯，我儿子喜欢集邮，我妻子有个花园。她每天要花一个小时左右在里面干活。你呢？"
+  ],
+  [
+   0,
+   "I have several hobbies but collecting coins is the one I like best. I have coins from almost every country. My favorite one is from China.",
+   "我有好几个爱好，但最喜欢的是收集硬币。我有几乎每个国家的硬币。我最喜欢的一枚来自中国。"
+  ],
+  [
+   1,
+   "Have you ever been to China?",
+   "你去过中国吗？"
+  ],
+  [
+   0,
+   "I'd love to someday. So far I've been to Canada, Mexico and Japan. So how come you don't have a real hobby? Are you just lazy?",
+   "我想去，总有一天吧。到目前为止我去过加拿大、墨西哥和日本。那你怎么没有一个像样的爱好？你是不是太懒了？"
+  ],
+  [
+   1,
+   "Far from it. I like bowling, but it's kind of expensive. The real reason I don't have a hobby is that I just don't have the time.",
+   "绝对不是。我喜欢保龄球，但有点贵。我没有爱好的真正原因是我实在没时间。"
+  ],
+  [
+   0,
+   "Oh, come on, Frank. You aren’t that busy, are you?",
+   "哦，得了吧，弗兰克。你没那么忙吧？"
+  ],
+  [
+   1,
+   "Yes, I am. I'm behind in my work. There just don’t seem to be enough hours in the day. Being a traveling salesman is harder than you think, Mary. You know last week I was in Washington and before that in New York. And next week I have to go to Chicago.",
+   "是的，我很忙。我的工作进度落后，积压了很多事。一天好像怎么都不够用。做巡回推销员比你想的要辛苦，玛丽。你知道，上周我在华盛顿，再之前在纽约。下周我还得去芝加哥。"
+  ],
+  [
+   0,
+   "Hmm, it does sound like you’re pretty busy. I guess it’s better just to stay here in the office. At least I get to go home at 5:00 every night.",
+   "嗯，听起来你确实挺忙的。我想还是待在办公室里好。至少我每晚五点就能回家。"
+  ],
+  [
+   1,
+   "That’s a lot better than 9:30 or 10:00 or sometimes even midnight.",
+   "那可比九点半、十点，有时甚至半夜好多了。"
+  ]
+ ],
+ "pts": [
+  [
+   "Far from it.",
+   "远非如此；绝不是。"
+  ],
+  [
+   "the closest thing to",
+   "最接近……的东西"
+  ],
+  [
+   "Oh, come on",
+   "哎呀，得了吧"
+  ]
+ ],
+ "source": {
+  "no": 181,
+  "file": "hobby.doc",
+  "author": "齐伟钧 主编",
+  "keywords": [
+   "likes and dislikes",
+   "dialogue",
+   "hobby",
+   "bowling"
+  ]
+ },
+ "zh_status": "approved",
+ "keys": [
+  [
+   "Far from it.",
+   "远非如此；绝不是。"
+  ],
+  [
+   "the closest thing to",
+   "最接近……的东西"
+  ],
+  [
+   "Oh, come on",
+   "哎呀，得了吧"
+  ],
+  [
+   "enough hours in the day",
+   "一天的时间够用"
+  ],
+  [
+   "harder than you think",
+   "比你想的更难"
+  ],
+  [
+   "I'd love to",
+   "我很想去"
+  ]
+ ],
+ "src528": [
+  36,
+  37
+ ],
+ "qa_flags": [
+  "woven-528"
+ ]
+}

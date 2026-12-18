@@ -1,0 +1,133 @@
+{
+ "id": "n133",
+ "level": 1,
+ "topic": "T07",
+ "subtopic": "7.3",
+ "format": "conv",
+ "title": "Careers for Women",
+ "zh": "女性的职业",
+ "names": [
+  "John",
+  "Sidney"
+ ],
+ "about": "Nearly all jobs are open to women today, from nursing and teaching to law and engineering. Equal pay is still a work in progress, and the speakers joke about the toughest job of all.",
+ "tip": "Play once with English hidden. Then role-play in pairs and swap roles.",
+ "lines": [
+  [
+   0,
+   "What kinds of jobs are open to women in your country?",
+   "在你们国家，女性可以做哪些工作？"
+  ],
+  [
+   1,
+   "Pretty much all of them these days. Women can go into any career, though some fields are more popular than others.",
+   "如今基本上所有工作都对女性开放。她们可以从事任何职业，只是有些行业更热门。"
+  ],
+  [
+   0,
+   "Such as?",
+   "比如呢？"
+  ],
+  [
+   1,
+   "Well, nursing and teaching, for instance. Law, medicine and journalism are popular too, and there are loads of women scientists and engineers now. Then there's childcare, social work, acting, dancing, hairdressing and so on.",
+   "嗯，比如护理和教书。法律、医学和新闻业也很受欢迎，现在还有很多女科学家和女工程师。另外还有儿童保育、社会工作、表演、舞蹈、美发等等。"
+  ],
+  [
+   0,
+   "Do women get paid the same as men? Is it equal pay for equal work?",
+   "女性和男性拿一样的薪水吗？是同工同酬吗？"
+  ],
+  [
+   1,
+   "Not in every case, not yet. But we're getting there. Companies now have to publish their pay gaps.",
+   "还不是所有情况都这样，目前还没有。但我们在慢慢接近。现在公司必须公布薪酬差距。"
+  ],
+  [
+   0,
+   "Mm, it's about time. In England you find women in all walks of life, including the army, politics and sport. We've even had women Prime Ministers.",
+   "嗯，早该如此了。在英国，各行各业都有女性，包括军队、政界和体育界。我们甚至有过女首相。"
+  ],
+  [
+   1,
+   "That's impressive. We haven't had a woman President yet, but the day will come, I'm sure.",
+   "真令人佩服。我们还没有过女总统，但我相信那一天会到来的。"
+  ],
+  [
+   0,
+   "When it does, they're welcome to it. Fancy wanting to be Prime Minister! It's a thankless job!",
+   "等到那一天，就让她们去吧。居然想当首相！那可是吃力不讨好的差事！"
+  ],
+  [
+   1,
+   "You can say that again!",
+   "你说得太对了！"
+  ]
+ ],
+ "pts": [
+  [
+   "equal pay for equal work",
+   "同工同酬"
+  ],
+  [
+   "we're getting there",
+   "我们正在接近目标"
+  ],
+  [
+   "all walks of life",
+   "各行各业"
+  ],
+  [
+   "they're welcome to it",
+   "那就让她们去吧"
+  ]
+ ],
+ "source": {
+  "no": 133,
+  "file": "oral-syt-12.doc",
+  "author": "J. F. de Freitas",
+  "keywords": [
+   "oral English",
+   "dialogue",
+   "career",
+   "job",
+   "opportunity",
+   "woman"
+  ]
+ },
+ "zh_status": "approved",
+ "keys": [
+  [
+   "equal pay for equal work",
+   "同工同酬"
+  ],
+  [
+   "we're getting there",
+   "我们正在接近目标"
+  ],
+  [
+   "all walks of life",
+   "各行各业"
+  ],
+  [
+   "they're welcome to it",
+   "那就让她们去吧"
+  ],
+  [
+   "Fancy wanting to be",
+   "居然想当"
+  ],
+  [
+   "thankless job",
+   "吃力不讨好的差事"
+  ]
+ ],
+ "qa_flags": [
+  "dated-modernized",
+  "woven-528"
+ ],
+ "src528": [
+  224,
+  102
+ ]
+}

@@ -1,0 +1,112 @@
+{
+ "id": "n258",
+ "level": 2,
+ "topic": "T16",
+ "subtopic": "16.1",
+ "format": "interview",
+ "title": "Are Natural Disasters Man-made?",
+ "zh": "自然灾害是人为的吗？",
+ "names": [
+  "Interviewer",
+  "Brian"
+ ],
+ "about": "Brian Cowles is asked in an interview if natural disasters are in fact man-made. Brian answers “Yes”，and suggests four measures to be taken to protect the environment.",
+ "tip": "Play once with English hidden. Then role-play in pairs and swap roles.",
+ "lines": [
+  [
+   0,
+   "So, Brian, would you agree that what we generally think of as natural disasters are in fact man-made?",
+   "那么，布莱恩，你是否同意，我们通常所认为的自然灾害实际上是人为造成的？"
+  ],
+  [
+   1,
+   "Yes, by and large, I mean, obviously not hurricanes or earthquakes, but take flooding, for example. Practically every year, huge parts of Bangladesh are flooded and it’s getting worse. You know, the cause is that forests have been cut down up in Nepal and India, I mean, higher up-river in the Himalayas. Trees hold rainfall in their roots, but if they’ve been cut down, all the rain that falls in the monsoon season flows straight into the river Ganges and floods the whole country. The reason for flooding in Sudan is the same – the forests higher up the Blue Nile in Ethiopia have been destroyed too. And that's just the tip of the iceberg.",
+   "是的，大体上是，我是说，显然飓风或地震不是，但以洪水为例。几乎每年孟加拉国的大片地区都被洪水淹没，而且情况越来越糟。你知道，原因是尼泊尔和印度——我是说喜马拉雅山上游——的森林被砍伐了。树木的根系能留住雨水，但如果树被砍了，季风季节落下的所有雨水就会直接流入恒河，淹没整个国家。苏丹发生洪水的原因也一样——埃塞俄比亚青尼罗河上游的森林也被毁了。而这还只是冰山一角。"
+  ],
+  [
+   0,
+   "Well, this all sounds terribly depressing. Something has to change! What is to be done? I mean, can anything be done, in fact?",
+   "嗯，这一切听起来太令人沮丧了。必须有所改变！该怎么办？我是说，到底有没有办法？"
+  ],
+  [
+   1,
+   "Well, yes, of course it can. First, the national governments have to be forward-looking and consider the results of their policies in ten or twenty years, not just think as far ahead as the next election. Somehow, all the countries in the world have to work together on an international basis. Without that, thinking we can solve this is just wishful thinking. Secondly, the population has to be controlled in some way: there are too many people trying to live off too little land. Thirdly, we don't need tropical hardwood to make our furniture--it's a luxury people in the West must do without. Softwoods are just as good, less expensive and can be produced on environment-friendly \"tree farms\", where trees are replaced at the same rate that they are cut down. Prevention is better than cure, after all.",
+   "嗯，是的，当然可以。首先，各国政府必须具有前瞻性，考虑十年或二十年后政策的结果，而不是只想到下一次选举。世界上所有国家必须以某种方式在国际层面上合作。否则，以为能解决问题纯属一厢情愿。其次，必须以某种方式控制人口：太多的人试图靠太少的土地生活。第三，我们不需要热带硬木来做家具——这是西方人必须放弃的奢侈品。软木同样好，更便宜，而且可以在环保的“植树场”生产，在那里树木被砍伐的速度与补种的速度相同。毕竟，预防胜于治疗。"
+  ],
+  [
+   0,
+   "And, presumably, education is important as well. People must be educated to realize the consequences of their actions?",
+   "而且，想必教育也很重要。必须让人们受教育，认识到自己行为的后果？"
+  ],
+  [
+   1,
+   "Yes, of course.",
+   "是的，当然。"
+  ],
+  [
+   0,
+   "Well, thank you, Brian.",
+   "好的，谢谢你，布莱恩。"
+  ]
+ ],
+ "pts": [
+  [
+   "by and large",
+   "大体上"
+  ],
+  [
+   "the tip of the iceberg",
+   "冰山一角"
+  ],
+  [
+   "Prevention is better than cure",
+   "预防胜于治疗"
+  ]
+ ],
+ "source": {
+  "no": 258,
+  "file": "syz64.doc",
+  "author": "（未注明）",
+  "keywords": [
+   "oral English",
+   "interview",
+   "environment",
+   "natural disaster",
+   "flooding",
+   "forest"
+  ]
+ },
+ "zh_status": "approved",
+ "keys": [
+  [
+   "by and large",
+   "大体上"
+  ],
+  [
+   "take flooding, for example",
+   "就拿洪水来说"
+  ],
+  [
+   "What is to be done?",
+   "该怎么办？"
+  ],
+  [
+   "terribly depressing",
+   "令人非常沮丧"
+  ],
+  [
+   "the tip of the iceberg",
+   "冰山一角"
+  ],
+  [
+   "Prevention is better than cure",
+   "预防胜于治疗"
+  ]
+ ],
+ "src528": [
+  351
+ ],
+ "qa_flags": [
+  "woven-528"
+ ]
+}

@@ -1,0 +1,141 @@
+{
+ "id": "L2-8.2-1",
+ "level": 2,
+ "topic": "T08",
+ "subtopic": "8.2",
+ "format": "conv",
+ "title": "Who Will Buy Our Granola?",
+ "zh": "谁会买我们的燕麦脆？",
+ "names": [
+  "Sam",
+  "Julia"
+ ],
+ "about": "Two founders of a small snack company plan a market survey before launching a new granola in stores.",
+ "tip": "Notice how they separate \"what we guess\" from \"what we know.\" Practice the pattern \"We'll need to find out whether...\"",
+ "lines": [
+  [
+   0,
+   "So before we spend money on packaging, we should figure out who actually wants this granola.",
+   "在花钱做包装之前，我们应该搞清楚到底谁想要这种燕麦脆。"
+  ],
+  [
+   1,
+   "Agreed. My gut says it's busy parents. They want something quick for school mornings.",
+   "同意。我的直觉是忙碌的父母，他们要为上学的早晨准备快捷食品。"
+  ],
+  [
+   0,
+   "Maybe, but that's a guess. Let's not assume anything yet. I've also seen a lot of college students buy it at the farmers market.",
+   "也许吧，但那只是猜测。我们先别下定论。我还见过很多大学生在农夫市集买它。"
+  ],
+  [
+   1,
+   "True. It's a hard nut to crack. So we'll need to find out whether the parents or the students are our main market.",
+   "没错。这是个难啃的骨头。所以我们得弄清楚，我们的主要市场到底是家长还是学生。"
+  ],
+  [
+   0,
+   "Hmm. I'm thinking a short online survey. Ten questions, tops. People won't answer anything longer. And garbage in, garbage out, so the questions have to be clear.",
+   "嗯。我想做个简短的在线调查。最多十个问题。太长的没人会答。而且输入垃圾，输出垃圾，所以问题必须清楚。"
+  ],
+  [
+   1,
+   "And we could offer a coupon for filling it out. That usually boosts the response rate.",
+   "我们还可以给填问卷的人一张优惠券，这通常能提高回复率。"
+  ],
+  [
+   0,
+   "Good call. What do we want to learn? Price, for one thing.",
+   "好主意。我们想了解什么？首先是价格。"
+  ],
+  [
+   1,
+   "Right. We're charging $7.50 a bag. Is that too high compared to the big brands?",
+   "对。我们每袋卖7.5美元，和大品牌比是不是太高了？"
+  ],
+  [
+   0,
+   "Well, it's higher, but ours is organic. The question is whether people care enough to pay extra.",
+   "嗯，是高一些，但我们的是有机的。问题是人们是否在乎到愿意多付钱。"
+  ],
+  [
+   1,
+   "Let's ask about flavors too. Honey almond is our bestseller, but I'd like to test a maple pecan, so I'll add it to the survey.",
+   "我们也问问口味吧。蜂蜜杏仁是我们卖得最好的，但我想测试一下枫糖山核桃，所以我会把它加进问卷。"
+  ],
+  [
+   0,
+   "Nice. And where they shop. If most of them buy at big supermarkets, we may need a distributor.",
+   "不错。还有他们在哪儿买东西。如果大多数人在大超市买，我们可能需要经销商。"
+  ],
+  [
+   1,
+   "Okay, I'll draft the questions tonight. Can you handle sending it out to our email list?",
+   "好，今晚我来起草问题。你能负责发给我们的邮件名单吗？"
+  ],
+  [
+   0,
+   "Sure. I'm on it. We'll have results in about two weeks. Then we'll know where to put our energy.",
+   "好的，我来办。大约两周后就会有结果。然后我们就知道精力该往哪里放了。"
+  ]
+ ],
+ "pts": [
+  [
+   "garbage in, garbage out",
+   "输入垃圾，输出垃圾"
+  ],
+  [
+   "My gut says",
+   "我的直觉是"
+  ],
+  [
+   "main market",
+   "主要市场"
+  ]
+ ],
+ "source": {
+  "no": null,
+  "file": "Claude AI original",
+  "author": "Claude AI",
+  "keywords": [
+   "market research",
+   "target customers",
+   "survey",
+   "startup"
+  ]
+ },
+ "zh_status": "approved",
+ "keys": [
+  [
+   "My gut says",
+   "我的直觉是"
+  ],
+  [
+   "main market",
+   "主要市场"
+  ],
+  [
+   "Ten questions, tops.",
+   "最多十个问题。"
+  ],
+  [
+   "boosts the response rate",
+   "提高回复率"
+  ],
+  [
+   "garbage in, garbage out",
+   "输入垃圾，输出垃圾"
+  ],
+  [
+   "where to put our energy",
+   "把精力放在哪里"
+  ]
+ ],
+ "src528": [
+  412,
+  374
+ ],
+ "qa_flags": [
+  "woven-528"
+ ]
+}

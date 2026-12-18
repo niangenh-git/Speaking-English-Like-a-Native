@@ -1,0 +1,134 @@
+{
+ "id": "L2-16.2-4",
+ "level": 2,
+ "topic": "T16",
+ "subtopic": "16.2",
+ "format": "discuss",
+ "title": "Who Owns Your DNA Data?",
+ "zh": "谁拥有你的DNA数据?",
+ "names": [
+  "Rachel",
+  "Omar",
+  "Ms. Brooks"
+ ],
+ "about": "At a dinner party, two friends and a lawyer talk about home DNA tests and what happens to the genetic data afterward.",
+ "tip": "Notice the casual, friendly tone of a dinner conversation. Practice asking follow-up questions like \"Wait, so you mean...?\" to keep a conversation going.",
+ "lines": [
+  [
+   0,
+   "Omar, did you really send your spit to a company for one of those ancestry tests?",
+   "Omar,你真的把唾液寄给公司做了那种祖源检测吗?"
+  ],
+  [
+   1,
+   "I did! It was on sale for sixty bucks. Turns out I'm part Italian, which explains my love of pasta.",
+   "我寄了!当时打折才六十块。结果发现我有一部分意大利血统,难怪我这么爱吃意面。"
+  ],
+  [
+   0,
+   "That's funny. On that note, I keep wondering what the company does with all that data afterward.",
+   "真好笑。说到这个，我一直在想那家公司后来会怎么处理所有这些数据。"
+  ],
+  [
+   2,
+   "Well, that's actually a big question. Many companies can share anonymous data with researchers, and some have been bought by bigger firms.",
+   "嗯，这确实是个大问题。很多公司可以把匿名数据分享给研究人员,有些公司还被更大的公司收购了。"
+  ],
+  [
+   1,
+   "Wait, so if the company gets sold, my DNA goes with it?",
+   "等等,那公司被卖了,我的DNA也跟着被卖了?"
+  ],
+  [
+   2,
+   "Uh, in some cases, yes, unless the terms say otherwise. Most people just click \"I agree\" without reading all forty pages.",
+   "呃，有些情况下是的,除非条款另有规定。大多数人没读完那四十页就直接点了\"我同意\"。"
+  ],
+  [
+   0,
+   "Guilty as charged. Is there any real harm, though?",
+   "我就是那样。不过,真的有什么危害吗?"
+  ],
+  [
+   2,
+   "Well, your DNA also says something about your relatives, who never agreed to anything. And there's no telling who might get hold of it. If insurers did, they might treat you differently.",
+   "嗯，你的DNA也会透露你亲属的信息，而他们从没同意过任何事。而且谁都说不准谁会拿到它。如果保险公司拿到，他们可能会区别对待你。"
+  ],
+  [
+   1,
+   "Okay, that's a little scary. Can I delete my data?",
+   "好吧,这有点吓人。我能删除我的数据吗?"
+  ],
+  [
+   2,
+   "Many companies let you, but you have to ask. Check the privacy settings and look for an option to delete or opt out.",
+   "很多公司允许,但你得主动提出。查看一下隐私设置,找找删除或退出的选项。"
+  ],
+  [
+   0,
+   "Hmm. Good idea. I think I'll do that tonight, before dessert.",
+   "嗯。好主意。我想我今晚就弄，甜点之前。"
+  ],
+  [
+   1,
+   "Me too. Ancestry is fun, but my privacy matters more.",
+   "我也是。查祖源很有趣,但我的隐私更重要。"
+  ]
+ ],
+ "pts": [
+  [
+   "Guilty as charged.",
+   "我就是那样（认罪）。"
+  ],
+  [
+   "It was on sale",
+   "当时在打折"
+  ],
+  [
+   "a big question",
+   "一个大问题"
+  ]
+ ],
+ "source": {
+  "no": null,
+  "file": "Claude AI original",
+  "author": "Claude AI",
+  "keywords": [
+   "DNA",
+   "privacy",
+   "genetic data",
+   "ancestry test"
+  ]
+ },
+ "zh_status": "approved",
+ "keys": [
+  [
+   "It was on sale",
+   "当时在打折"
+  ],
+  [
+   "Guilty as charged.",
+   "我就是那样（认罪）。"
+  ],
+  [
+   "a big question",
+   "一个大问题"
+  ],
+  [
+   "treat you differently",
+   "区别对待你"
+  ],
+  [
+   "That's a little scary.",
+   "这有点吓人。"
+  ],
+  [
+   "privacy settings",
+   "隐私设置"
+  ]
+ ],
+ "src528": [],
+ "qa_flags": [
+  "woven-528"
+ ]
+}

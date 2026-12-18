@@ -1,0 +1,171 @@
+{
+ "id": "L3-A5.1-2",
+ "level": 3,
+ "topic": "A05",
+ "subtopic": "A5.1",
+ "format": "discuss",
+ "title": "Cameras at Every Station?",
+ "zh": "每个车站都装摄像头吗？",
+ "names": [
+  "Moderator Ruiz",
+  "Councilwoman Hayes",
+  "Marcus Bell",
+  "Chief Okoye"
+ ],
+ "about": "At a public forum in a mid-sized city, a moderator hosts a debate on adding facial-recognition cameras to the subway, with a council member, a privacy advocate and the transit police chief.",
+ "tip": "Notice how each speaker first restates the other side's best argument before disagreeing. Try the same 'I understand the concern, and yet...' move when you debate.",
+ "lines": [
+  [
+   0,
+   "Good evening, everyone. Tonight's question is simple to state and hard to answer: should the city install facial-recognition cameras in all forty subway stations? Councilwoman Hayes, you proposed this. Please begin.",
+   "大家晚上好。今晚的问题说起来简单，回答起来很难：本市是否应在全部四十个地铁站安装人脸识别摄像头？Hayes议员，这是您提的方案，请先发言。"
+  ],
+  [
+   1,
+   "Thank you. Last year there were over two hundred serious assaults in our stations. Riders told me they feel unsafe. Cameras that can identify known offenders are one tool to prevent harm before it happens.",
+   "谢谢。去年我们的车站发生了两百多起严重袭击案。乘客告诉我他们感到不安全。能识别已知罪犯的摄像头，是在伤害发生之前加以预防的一种手段。"
+  ],
+  [
+   0,
+   "Marcus, you run a civil liberties group. How do you respond?",
+   "Marcus，您负责一个公民自由组织。您怎么回应？"
+  ],
+  [
+   2,
+   "Let me begin by granting what's strong in that argument. Safety isn't a luxury, and the councilwoman is right that victims deserve more than sympathy. Still, I worry about what we trade away. Benjamin Franklin warned, 'Those who would give up essential Liberty, to purchase a little temporary Safety, deserve neither Liberty nor Safety.'",
+   "首先让我承认这个论点中站得住脚的部分。安全不是奢侈品，议员说得对，受害者需要的不只是同情。不过，我担心我们为此付出了什么代价。富兰克林曾警告：『为换取一点暂时的安全而放弃根本自由的人，既不配拥有自由，也不配拥有安全。』"
+  ],
+  [
+   2,
+   "When every face is scanned, every commuter becomes a suspect by default. And these systems have been shown to misidentify some groups more often than others. A false match isn't an inconvenience. It can be a wrongful arrest.",
+   "当每张脸都被扫描时，每个乘客默认都成了嫌疑人。而且这类系统被证明对某些群体的误识别率更高。一次错误匹配不只是添麻烦，它可能变成一次错误的逮捕。"
+  ],
+  [
+   3,
+   "If I may, Chief Okoye here. Nobody in my department wants to arrest the wrong person. Under the proposal, a match would only be an alert. An officer would verify it before any action is taken.",
+   "如果可以的话，我是Okoye局长。我们部门没有人想抓错人。按照提案，匹配结果只是一个提示，任何行动之前都要由警官核实。"
+  ],
+  [
+   2,
+   "I appreciate that, Chief, but in practice, alerts shape behavior. Once a screen says 'match,' officers tend to trust it. That's a human tendency, not a criticism of your officers.",
+   "我感谢这一点，局长，但在实践中，提示会影响行为。屏幕一旦显示“匹配”，警官往往就会相信它。这是人之常情，并不是批评您的警官。"
+  ],
+  [
+   1,
+   "That's a fair concern, so let's build safeguards into the law. Delete non-matching images within twenty-four hours. Publish audits every quarter. And add a sunset clause so the council must vote again in two years.",
+   "这个担忧有道理，所以我们把保障措施写进法律。不匹配的图像在二十四小时内删除。每季度公布审计结果。再加一个日落条款，两年后议会必须重新表决。"
+  ],
+  [
+   0,
+   "Marcus, do safeguards like those change your view?",
+   "Marcus，这样的保障措施会改变您的看法吗？"
+  ],
+  [
+   2,
+   "They move me closer, but not all the way. Rules written today can be loosened tomorrow, and a surveillance network, once built, rarely gets dismantled. My question is whether less intrusive options, like better lighting and more staff, could get us most of the benefit.",
+   "它们让我更接近了，但还没完全说服我。今天写下的规则明天可能被放宽，而监控网络一旦建成，很少被拆除。我的问题是，更少侵入性的办法，比如改善照明、增加工作人员，能否带来大部分的好处。"
+  ],
+  [
+   3,
+   "We've done both, and I'd say they help, but they don't identify a person who's already wanted for violent crime. That's the gap this technology would fill.",
+   "这两样我们都做了，我认为有帮助，但它们无法认出一个已被通缉的暴力犯罪嫌疑人。这正是这项技术能填补的空白。"
+  ],
+  [
+   1,
+   "I'd add that this isn't about liberty versus security as if one must lose. A safe station is also a freedom. A mother who's afraid to ride at night isn't truly free to move.",
+   "我还想补充一点，这不是在自由与安全之间非赢即输。安全的车站本身也是一种自由。一位夜里不敢乘车的母亲，并没有真正的行动自由。"
+  ],
+  [
+   2,
+   "That's a powerful point, and I accept it. The question is who bears the risk. And who will guard the guardians? If the system errs, it's not the councilwoman who gets stopped on the platform.",
+   "这个观点很有力，我接受。问题在于谁来承担风险。还有，谁来监督监督者？如果系统出错，被拦在站台上的不会是议员。"
+  ],
+  [
+   0,
+   "Let me try to frame where you agree. All of you want safe stations, and all of you want strong oversight. The disagreement is about whether oversight can be trusted to hold. Is that fair?",
+   "让我试着概括你们的共识。你们都希望车站安全，也都希望有强有力的监督。分歧在于监督能否长期可靠。这样说公平吗？"
+  ],
+  [
+   3,
+   "I'd accept that.",
+   "我接受这个说法。"
+  ],
+  [
+   2,
+   "So would I. And if we pilot this at three stations with an independent review, I could live with a trial, though I'd keep my reservations.",
+   "我也接受。如果先在三个车站试点并由独立机构评审，我可以接受一次试验，不过我仍会保留我的疑虑。"
+  ],
+  [
+   1,
+   "A pilot with a review is a reasonable compromise. I'll draft it that way.",
+   "带评审的试点是个合理的折中。我就按这个思路起草。"
+  ]
+ ],
+ "pts": [
+  [
+   "a sunset clause",
+   "日落条款（到期自动失效的条款）",
+   ""
+  ],
+  [
+   "a suspect by default",
+   "默认的嫌疑人",
+   ""
+  ],
+  [
+   "Those who would give up essential Liberty, to purchase a little temporary Safety, deserve neither Liberty nor Safety.",
+   "为换取一点暂时的安全而放弃根本自由的人，既不配拥有自由，也不配拥有安全",
+   "Benjamin Franklin"
+  ],
+  [
+   "Who will guard the guardians?",
+   "谁来监督监督者？",
+   "Juvenal"
+  ]
+ ],
+ "source": {
+  "no": null,
+  "file": "Claude AI original",
+  "author": "Claude AI",
+  "keywords": [
+   "liberty",
+   "security",
+   "surveillance",
+   "compromise",
+   "oversight"
+  ]
+ },
+ "zh_status": "approved",
+ "keys": [
+  [
+   "a sunset clause",
+   "日落条款（到期自动失效的条款）",
+   ""
+  ],
+  [
+   "trade away",
+   "（为换取别的东西而）放弃",
+   ""
+  ],
+  [
+   "a suspect by default",
+   "默认的嫌疑人",
+   ""
+  ],
+  [
+   "Those who would give up essential Liberty, to purchase a little temporary Safety, deserve neither Liberty nor Safety.",
+   "为换取一点暂时的安全而放弃根本自由的人，既不配拥有自由，也不配拥有安全",
+   "Benjamin Franklin"
+  ],
+  [
+   "Who will guard the guardians?",
+   "谁来监督监督者？",
+   "Juvenal"
+  ],
+  [
+   "Big Brother is watching you.",
+   "老大哥在看着你（无处不在的监控）",
+   "George Orwell"
+  ]
+ ]
+}

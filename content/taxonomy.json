@@ -1,0 +1,735 @@
+{
+ "note": "Edit names or order here, then rebuild the catalog. Topic and subtopic ids match the Excel (T01, 1.1 ...). Topic T20 (audio literature) is left out until audio exists.",
+ "topics": [
+  {
+   "id": "T02",
+   "en": "Language Functions",
+   "zh": "语言功能",
+   "icon": "💬",
+   "subs": [
+    {
+     "id": "2.1",
+     "en": "Small talk",
+     "zh": "寒暄闲聊"
+    },
+    {
+     "id": "2.2",
+     "en": "Asking & offering",
+     "zh": "询问与提供"
+    },
+    {
+     "id": "2.3",
+     "en": "Opinions & suggestions",
+     "zh": "观点与建议"
+    },
+    {
+     "id": "2.4",
+     "en": "Describing & explaining",
+     "zh": "描述与说明"
+    },
+    {
+     "id": "2.5",
+     "en": "Complaints & apologies",
+     "zh": "抱怨与道歉"
+    }
+   ]
+  },
+  {
+   "id": "T01",
+   "en": "Greetings & Social Life",
+   "zh": "问候与社交",
+   "icon": "🤝",
+   "subs": [
+    {
+     "id": "1.1",
+     "en": "Greetings & farewells",
+     "zh": "问候与告别"
+    },
+    {
+     "id": "1.2",
+     "en": "Introductions",
+     "zh": "自我与相互介绍"
+    },
+    {
+     "id": "1.3",
+     "en": "Invitations & gifts",
+     "zh": "邀请与礼物"
+    },
+    {
+     "id": "1.4",
+     "en": "Requests & offers",
+     "zh": "请求与帮助"
+    },
+    {
+     "id": "1.5",
+     "en": "Friends & compliments",
+     "zh": "朋友与赞美"
+    },
+    {
+     "id": "1.6",
+     "en": "Feelings & comfort",
+     "zh": "情绪与安慰"
+    }
+   ]
+  },
+  {
+   "id": "T03",
+   "en": "Phone Calls",
+   "zh": "电话交流",
+   "icon": "📞",
+   "subs": [
+    {
+     "id": "3.1",
+     "en": "Calls & appointments",
+     "zh": "通话与预约"
+    },
+    {
+     "id": "3.2",
+     "en": "Phone enquiries",
+     "zh": "电话咨询"
+    }
+   ]
+  },
+  {
+   "id": "T04",
+   "en": "Shopping & Daily Services",
+   "zh": "购物与日常服务",
+   "icon": "🛍️",
+   "subs": [
+    {
+     "id": "4.1",
+     "en": "Shopping",
+     "zh": "购物"
+    },
+    {
+     "id": "4.2",
+     "en": "Restaurants",
+     "zh": "餐厅用餐"
+    },
+    {
+     "id": "4.3",
+     "en": "Food & eating habits",
+     "zh": "饮食文化"
+    },
+    {
+     "id": "4.4",
+     "en": "Banking & money",
+     "zh": "银行与金钱"
+    }
+   ]
+  },
+  {
+   "id": "T05",
+   "en": "Housing & Neighbors",
+   "zh": "住房与邻里",
+   "icon": "🏠",
+   "subs": [
+    {
+     "id": "5.1",
+     "en": "Renting",
+     "zh": "租房与看房"
+    },
+    {
+     "id": "5.2",
+     "en": "Home & moving",
+     "zh": "居家与搬家"
+    },
+    {
+     "id": "5.3",
+     "en": "Neighbors",
+     "zh": "邻里与社区"
+    }
+   ]
+  },
+  {
+   "id": "T06",
+   "en": "Travel",
+   "zh": "旅行与交通",
+   "icon": "✈️",
+   "subs": [
+    {
+     "id": "6.1",
+     "en": "Planning & booking",
+     "zh": "计划与预订"
+    },
+    {
+     "id": "6.2",
+     "en": "Hotels",
+     "zh": "酒店住宿"
+    },
+    {
+     "id": "6.3",
+     "en": "Transport & directions",
+     "zh": "交通与问路"
+    },
+    {
+     "id": "6.4",
+     "en": "Places & trips",
+     "zh": "地方与见闻"
+    }
+   ]
+  },
+  {
+   "id": "T07",
+   "en": "Work",
+   "zh": "职场",
+   "icon": "💼",
+   "subs": [
+    {
+     "id": "7.1",
+     "en": "Job interviews",
+     "zh": "求职面试"
+    },
+    {
+     "id": "7.2",
+     "en": "Office talk",
+     "zh": "职场沟通"
+    },
+    {
+     "id": "7.3",
+     "en": "Careers",
+     "zh": "职业发展"
+    }
+   ]
+  },
+  {
+   "id": "T08",
+   "en": "Business",
+   "zh": "商务",
+   "icon": "📈",
+   "subs": [
+    {
+     "id": "8.1",
+     "en": "Meetings & hosting",
+     "zh": "会谈与接待"
+    },
+    {
+     "id": "8.2",
+     "en": "Markets & advertising",
+     "zh": "市场与广告"
+    }
+   ]
+  },
+  {
+   "id": "T09",
+   "en": "Education",
+   "zh": "教育",
+   "icon": "🎓",
+   "subs": [
+    {
+     "id": "9.1",
+     "en": "Campus life",
+     "zh": "校园生活"
+    },
+    {
+     "id": "9.2",
+     "en": "Education debates",
+     "zh": "教育观点"
+    },
+    {
+     "id": "9.3",
+     "en": "Learning English",
+     "zh": "英语学习"
+    }
+   ]
+  },
+  {
+   "id": "T10",
+   "en": "Health",
+   "zh": "健康",
+   "icon": "🩺",
+   "subs": [
+    {
+     "id": "10.1",
+     "en": "Doctors & illness",
+     "zh": "就医与疾病"
+    },
+    {
+     "id": "10.2",
+     "en": "Fitness & diet",
+     "zh": "健身与饮食"
+    },
+    {
+     "id": "10.3",
+     "en": "Bad habits",
+     "zh": "烟酒与不良习惯"
+    }
+   ]
+  },
+  {
+   "id": "T11",
+   "en": "Leisure & Sports",
+   "zh": "休闲与体育",
+   "icon": "🎬",
+   "subs": [
+    {
+     "id": "11.1",
+     "en": "Hobbies",
+     "zh": "爱好与业余时间"
+    },
+    {
+     "id": "11.2",
+     "en": "Film & music",
+     "zh": "影视与音乐"
+    },
+    {
+     "id": "11.3",
+     "en": "Sports",
+     "zh": "体育运动"
+    }
+   ]
+  },
+  {
+   "id": "T12",
+   "en": "Media & Technology",
+   "zh": "媒体与科技",
+   "icon": "📰",
+   "subs": [
+    {
+     "id": "12.1",
+     "en": "News & media",
+     "zh": "新闻与媒体"
+    },
+    {
+     "id": "12.2",
+     "en": "Internet & phones",
+     "zh": "网络与通信"
+    },
+    {
+     "id": "12.3",
+     "en": "Using devices",
+     "zh": "设备使用"
+    }
+   ]
+  },
+  {
+   "id": "T13",
+   "en": "Family, Love & Gender",
+   "zh": "家庭、婚恋与性别",
+   "icon": "👪",
+   "subs": [
+    {
+     "id": "13.1",
+     "en": "Family & generations",
+     "zh": "家庭与代际"
+    },
+    {
+     "id": "13.2",
+     "en": "Love & marriage",
+     "zh": "爱情与婚姻"
+    },
+    {
+     "id": "13.3",
+     "en": "Men & women",
+     "zh": "男女沟通"
+    },
+    {
+     "id": "13.4",
+     "en": "Women's roles",
+     "zh": "女性角色"
+    }
+   ]
+  },
+  {
+   "id": "T14",
+   "en": "Society & Culture",
+   "zh": "社会与文化",
+   "icon": "🌏",
+   "subs": [
+    {
+     "id": "14.1",
+     "en": "Festivals & customs",
+     "zh": "节日与习俗"
+    },
+    {
+     "id": "14.2",
+     "en": "Social issues",
+     "zh": "社会热点"
+    },
+    {
+     "id": "14.3",
+     "en": "Values & attitudes",
+     "zh": "人生观与价值观"
+    }
+   ]
+  },
+  {
+   "id": "T15",
+   "en": "Law & Safety",
+   "zh": "法律与安全",
+   "icon": "🚓",
+   "subs": [
+    {
+     "id": "15.1",
+     "en": "Crime & police",
+     "zh": "犯罪与警务"
+    },
+    {
+     "id": "15.2",
+     "en": "Safety debates",
+     "zh": "公共安全争论"
+    }
+   ]
+  },
+  {
+   "id": "T16",
+   "en": "Environment & Science",
+   "zh": "环境与科学",
+   "icon": "🌱",
+   "subs": [
+    {
+     "id": "16.1",
+     "en": "Environment",
+     "zh": "环境保护"
+    },
+    {
+     "id": "16.2",
+     "en": "Science & ethics",
+     "zh": "科学与伦理"
+    }
+   ]
+  },
+  {
+   "id": "T17",
+   "en": "Personal Stories",
+   "zh": "个人经历",
+   "icon": "📖",
+   "subs": [
+    {
+     "id": "17.1",
+     "en": "Everyday experiences",
+     "zh": "日常经历"
+    },
+    {
+     "id": "17.2",
+     "en": "Stories & anecdotes",
+     "zh": "故事与趣闻"
+    }
+   ]
+  },
+  {
+   "id": "A01",
+   "en": "Executive & Leadership",
+   "zh": "高管与领导力沟通",
+   "icon": "🏛️",
+   "subs": [
+    {
+     "id": "A1.1",
+     "en": "High-Stakes Executive & Promotion Interviews",
+     "zh": "高层与晋升面试"
+    },
+    {
+     "id": "A1.2",
+     "en": "Performance Appraisals & Conflict De-escalation",
+     "zh": "绩效面谈与化解冲突"
+    }
+   ]
+  },
+  {
+   "id": "A02",
+   "en": "Strategy, Negotiation & Commercial Influence",
+   "zh": "战略、谈判与商业影响力",
+   "icon": "💼",
+   "subs": [
+    {
+     "id": "A2.1",
+     "en": "Chairing Cross-Functional & Cross-Border Meetings",
+     "zh": "主持跨部门与跨国会议"
+    },
+    {
+     "id": "A2.2",
+     "en": "Pitching Strategy, Trade-Offs & Objection Handling",
+     "zh": "战略陈述与应对质疑"
+    }
+   ]
+  },
+  {
+   "id": "A03",
+   "en": "Academic Discourse & Educational Policy",
+   "zh": "学术话语与教育政策",
+   "icon": "🎓",
+   "subs": [
+    {
+     "id": "A3.1",
+     "en": "Seminar Participation, Thesis Defense & Peer Critique",
+     "zh": "研讨会发言与同行评议"
+    },
+    {
+     "id": "A3.2",
+     "en": "Metalinguistic Reflection, Pragmatics & Register Shifting",
+     "zh": "语用反思与语体切换"
+    }
+   ]
+  },
+  {
+   "id": "A04",
+   "en": "Digital Ecosystems, AI & Information Integrity",
+   "zh": "数字生态、人工智能与信息真实性",
+   "icon": "🤖",
+   "subs": [
+    {
+     "id": "A4.1",
+     "en": "Algorithmic Bias, Misinformation & Attention Economics",
+     "zh": "算法偏见、虚假信息与注意力经济"
+    },
+    {
+     "id": "A4.2",
+     "en": "Translating Technical Architecture to Non-Technical Stakeholders",
+     "zh": "向非技术人员解释技术架构"
+    }
+   ]
+  },
+  {
+   "id": "A05",
+   "en": "Cultural Nuance, Ethics & Civic Debates",
+   "zh": "文化差异、伦理与公共议题",
+   "icon": "🌏",
+   "subs": [
+    {
+     "id": "A5.1",
+     "en": "Intercultural Pragmatics & Competing Value Systems",
+     "zh": "跨文化语用与价值观冲突"
+    }
+   ]
+  },
+  {
+   "id": "A06",
+   "en": "Legal Reasoning, Risk & Governance",
+   "zh": "法律推理、风险与治理",
+   "icon": "⚖️",
+   "subs": [
+    {
+     "id": "A6.1",
+     "en": "Regulatory Trade-Offs, Liability & Crisis Communication",
+     "zh": "监管权衡、责任与危机沟通"
+    }
+   ]
+  },
+  {
+   "id": "A07",
+   "en": "Scientific Inquiry, Climate & Bioethics",
+   "zh": "科学探究、气候与生命伦理",
+   "icon": "🔬",
+   "subs": [
+    {
+     "id": "A7.1",
+     "en": "Communicating Empirical Uncertainty, Climate & Bioethics",
+     "zh": "表达实证不确定性、气候与生命伦理"
+    }
+   ]
+  },
+  {
+   "id": "A08",
+   "en": "Occasion Rhetoric & Audience Resonance",
+   "zh": "场合致辞与听众共鸣",
+   "icon": "🎤",
+   "subs": [
+    {
+     "id": "A8.1",
+     "en": "Keynote Openings, Award Citations & Executive Tributes",
+     "zh": "主题演讲开场、颁奖词与致敬"
+    }
+   ]
+  },
+  {
+   "id": "A09",
+   "en": "Mini Talks (2–5 Min)",
+   "zh": "微型演讲（2–5分钟）",
+   "icon": "⏱️",
+   "subs": [
+    {
+     "id": "A9.1",
+     "en": "Elevator & Concept Sparks",
+     "zh": "电梯演讲与观点火花"
+    },
+    {
+     "id": "A9.2",
+     "en": "Multi-Audience Concept Explainers",
+     "zh": "面向不同听众的概念讲解"
+    },
+    {
+     "id": "A9.3",
+     "en": "Impromptu & Spontaneity Drills",
+     "zh": "即兴发言训练"
+    }
+   ]
+  },
+  {
+   "id": "A10",
+   "en": "Discussions & Collaborative Problem-Solving",
+   "zh": "讨论与协作解决问题",
+   "icon": "💬",
+   "subs": [
+    {
+     "id": "A10.1",
+     "en": "Socratic & Round-Table Seminars",
+     "zh": "苏格拉底式与圆桌研讨"
+    },
+    {
+     "id": "A10.2",
+     "en": "Case-Study & Root-Cause Diagnostics",
+     "zh": "案例研究与根因分析"
+    }
+   ]
+  },
+  {
+   "id": "A11",
+   "en": "Debates",
+   "zh": "辩论",
+   "icon": "🗣️",
+   "subs": [
+    {
+     "id": "A11.1",
+     "en": "Formal & Modified Parliamentary Debates",
+     "zh": "正式与改良议会制辩论"
+    },
+    {
+     "id": "A11.2",
+     "en": "Steel-Manning & Devil's Advocate Rounds",
+     "zh": "强化对方论点与“魔鬼代言人”"
+    }
+   ]
+  },
+  {
+   "id": "A12",
+   "en": "Argumentation & Persuasive Monologues",
+   "zh": "论证与说服性独白",
+   "icon": "📣",
+   "subs": [
+    {
+     "id": "A12.1",
+     "en": "Position & Policy Advocacy",
+     "zh": "立场与政策倡导"
+    },
+    {
+     "id": "A12.2",
+     "en": "Reframing & Fallacy/Premise Challenge",
+     "zh": "重构问题与质疑谬误前提"
+    }
+   ]
+  },
+  {
+   "id": "A13",
+   "en": "High-Stakes Interviews",
+   "zh": "高规格访谈",
+   "icon": "🎙️",
+   "subs": [
+    {
+     "id": "A13.1",
+     "en": "Media, Press & Broadcast Interviews",
+     "zh": "媒体、新闻与广播采访"
+    },
+    {
+     "id": "A13.2",
+     "en": "Podcast, Panel & Expert Q&A Interviews",
+     "zh": "播客、座谈与专家问答"
+    }
+   ]
+  },
+  {
+   "id": "A14",
+   "en": "Public Speeches & Oratory",
+   "zh": "公众演讲与雄辩",
+   "icon": "🏛",
+   "subs": [
+    {
+     "id": "A14.1",
+     "en": "Persuasive Civic Speeches & Town Halls",
+     "zh": "公民演说与市民大会"
+    }
+   ]
+  },
+  {
+   "id": "A15",
+   "en": "School & Academic Project Presentations",
+   "zh": "学校与学术项目展示",
+   "icon": "📚",
+   "subs": [
+    {
+     "id": "A15.1",
+     "en": "Capstone & Thesis Project Defenses",
+     "zh": "毕业项目与论文答辩"
+    },
+    {
+     "id": "A15.2",
+     "en": "Literature Review & Seminar Briefings",
+     "zh": "文献综述与研讨简报"
+    },
+    {
+     "id": "A15.3",
+     "en": "Academic Poster & Lightning Talks",
+     "zh": "学术海报与闪电演讲"
+    }
+   ]
+  },
+  {
+   "id": "A16",
+   "en": "Workplace & Panel Discussions",
+   "zh": "职场与专题座谈",
+   "icon": "👥",
+   "subs": [
+    {
+     "id": "A16.1",
+     "en": "Executive & Board Briefings (BLUF)",
+     "zh": "高管与董事会简报"
+    },
+    {
+     "id": "A16.2",
+     "en": "Workplace & Industry Panel Discussions",
+     "zh": "职场与行业座谈"
+    }
+   ]
+  },
+  {
+   "id": "A17",
+   "en": "International Conferences",
+   "zh": "国际会议",
+   "icon": "🌐",
+   "subs": [
+    {
+     "id": "A17.1",
+     "en": "International Symposium & Paper Talks",
+     "zh": "国际研讨会与论文报告"
+    },
+    {
+     "id": "A17.2",
+     "en": "Industry Keynotes & Fireside Chats",
+     "zh": "行业主题演讲与炉边谈话"
+    }
+   ]
+  },
+  {
+   "id": "A18",
+   "en": "Discipline-Specific Speaking",
+   "zh": "学科专业表达",
+   "icon": "🧪",
+   "subs": [
+    {
+     "id": "A18.1",
+     "en": "STEM, Engineering & Data Science",
+     "zh": "理工、工程与数据科学"
+    },
+    {
+     "id": "A18.2",
+     "en": "Business, Finance & Consulting",
+     "zh": "商业、金融与咨询"
+    },
+    {
+     "id": "A18.3",
+     "en": "Medicine, Public Health & Life Sciences",
+     "zh": "医学、公共卫生与生命科学"
+    },
+    {
+     "id": "A18.4",
+     "en": "Law, Policy, Governance & Economics",
+     "zh": "法律、政策、治理与经济"
+    },
+    {
+     "id": "A18.5",
+     "en": "Humanities, Design & Architecture",
+     "zh": "人文、设计与建筑"
+    }
+   ]
+  }
+ ]
+}

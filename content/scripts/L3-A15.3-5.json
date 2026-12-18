@@ -1,0 +1,174 @@
+{
+ "id": "L3-A15.3-5",
+ "level": 3,
+ "topic": "A15",
+ "subtopic": "A15.3",
+ "format": "discuss",
+ "title": "Sleep Timing and Exam Scores",
+ "zh": "睡眠时间与考试成绩",
+ "names": [
+  "Natalia Petrova",
+  "Professor Greene",
+  "Student Visitor"
+ ],
+ "about": "At a student research symposium, Natalia Petrova presents a poster on when college students sleep and how they perform on exams. A professor and a student visitor stop by with questions.",
+ "tip": "Practice saying a number plainly and then telling the listener why it matters. Notice 'In other words,...' as a way to restate a finding for a non-specialist.",
+ "lines": [
+  [
+   1,
+   "Natalia, I've got a minute before my session. Give me the headline.",
+   "Natalia，我在开会前有一分钟。给我讲讲要点。"
+  ],
+  [
+   0,
+   "Of course, Professor Greene. The headline: when students sleep matters as much as how long. Students who went to bed at consistent times scored about five points higher than those who slept the same hours at changing times.",
+   "当然，Greene 教授。要点是：学生什么时候睡，与睡多久同样重要。就寝时间固定的学生，比睡眠时长相同但时间不固定的学生，成绩高出大约五分。"
+  ],
+  [
+   0,
+   "If you look at the central graph, each line is a student group. The flat blue line is consistent sleepers, and the wavy orange one is irregular sleepers. The gap opens in the weeks before midterms.",
+   "请看中间的图，每条线代表一个学生群体。平的蓝线是作息规律者，波动的橙线是作息不规律者。在期中考试前的几周，差距开始拉开。"
+  ],
+  [
+   0,
+   "In other words, it isn't only about getting eight hours. It's about giving your body a rhythm. Two hundred and forty students wore sleep trackers for a full semester, so this isn't self-report.",
+   "换句话说，问题不只是睡够八小时，而是给身体一个节律。两百四十名学生整个学期都佩戴了睡眠追踪器，所以这不是自我报告。"
+  ],
+  [
+   1,
+   "Impressive. But couldn't better students simply be more organized in general?",
+   "令人印象深刻。但会不会是成绩好的学生本来就更有条理？"
+  ],
+  [
+   0,
+   "That's the obvious confound, so I adjusted for prior GPA and course load. The effect shrank, but it didn't vanish. I'd still call it a modest, real association.",
+   "这是显而易见的混杂因素，所以我控制了先前的绩点和课程负担。效应变小了，但没有消失。我仍然把它称为一种适度而真实的关联。"
+  ],
+  [
+   1,
+   "Good. I have to run. Send me the paper when it's out.",
+   "好。我得走了。论文出来后发给我。"
+  ],
+  [
+   0,
+   "Absolutely. Thank you for stopping by.",
+   "一定。感谢您驻足。"
+  ],
+  [
+   2,
+   "Hi. Is this about all-nighters?",
+   "你好。这是关于通宵熬夜的吗？"
+  ],
+  [
+   0,
+   "Partly, yes. Students who pull an all-nighter cluster in the bottom-right corner of the third panel. Those students had the largest drop, about eight points, and it persisted for several days afterward.",
+   "部分是的。熬通宵的学生集中在第三块展板的右下角。这些学生下降最多，约八分，并且之后持续了好几天。"
+  ],
+  [
+   2,
+   "So should I stop cramming?",
+   "那我该停止临时抱佛脚吗？"
+  ],
+  [
+   0,
+   "I'd say plan ahead so you never have to cram for an exam. A shorter study session on a regular schedule beats a long one that wrecks your sleep, at least in my data.",
+   "我会说要提前规划，这样就不必临时抱佛脚。至少在我的数据里，作息规律的较短学习时段，胜过破坏睡眠的长时间学习。"
+  ],
+  [
+   2,
+   "What about naps? I nap a lot between classes.",
+   "小睡呢？我课间常常小睡。"
+  ],
+  [
+   0,
+   "Short naps under thirty minutes looked neutral to slightly helpful. Long afternoon naps were linked to later bedtimes, which pushed students into the irregular group. So nap, but set an alarm.",
+   "三十分钟以内的小睡看起来是中性到略有帮助。较长的下午小睡则与更晚的就寝时间相关，会把学生推入作息不规律的组。所以可以小睡，但要设闹钟。"
+  ],
+  [
+   2,
+   "Do you think universities should change class schedules because of this?",
+   "你认为大学应该因此改变课程安排吗？"
+  ],
+  [
+   0,
+   "I'd stop short of that. My data support a modest suggestion: avoid very early classes for first-years, and give students a clearer rhythm. Policy would need a trial, not just my poster.",
+   "我不会走那么远。我的数据只支持一个适度的建议：避免给大一新生安排特别早的课，并给学生更清晰的节奏。政策需要试点，而不是只靠我的海报。"
+  ],
+  [
+   2,
+   "That's useful. Thanks!",
+   "很有用。谢谢！"
+  ],
+  [
+   0,
+   "Thank you, and good luck with finals. Remember, early to bed and early to rise makes a man healthy, wealthy and wise.",
+   "谢谢你，期末考试好运。记住，早睡早起，使人健康、富有又明智。"
+  ]
+ ],
+ "pts": [
+  [
+   "cram (for an exam)",
+   "临时抱佛脚;突击复习",
+   ""
+  ],
+  [
+   "burn the midnight oil",
+   "熬夜用功;挑灯夜战",
+   ""
+  ],
+  [
+   "Early to bed and early to rise makes a man healthy, wealthy and wise.",
+   "早睡早起,使人健康、富有又明智",
+   "Benjamin Franklin"
+  ]
+ ],
+ "source": {
+  "no": null,
+  "file": "Claude AI original",
+  "author": "Claude AI",
+  "keywords": [
+   "poster",
+   "sleep",
+   "headline",
+   "visual signposting"
+  ]
+ },
+ "zh_status": "approved",
+ "keys": [
+  [
+   "all-nighter",
+   "通宵熬夜(学习或工作)",
+   ""
+  ],
+  [
+   "cram (for an exam)",
+   "临时抱佛脚;突击复习",
+   ""
+  ],
+  [
+   "adjust for",
+   "把(变量)因素校正掉",
+   ""
+  ],
+  [
+   "I have to run.",
+   "我得赶紧走了(口语)",
+   ""
+  ],
+  [
+   "burn the midnight oil",
+   "熬夜用功;挑灯夜战",
+   ""
+  ],
+  [
+   "Early to bed and early to rise makes a man healthy, wealthy and wise.",
+   "早睡早起,使人健康、富有又明智",
+   "Benjamin Franklin"
+  ],
+  [
+   "Sleep that knits up the ravell'd sleeve of care.",
+   "睡眠能抚平忧虑的乱丝",
+   "William Shakespeare, Macbeth"
+  ]
+ ]
+}

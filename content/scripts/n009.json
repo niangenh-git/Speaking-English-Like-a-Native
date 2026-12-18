@@ -1,0 +1,137 @@
+{
+ "id": "n009",
+ "level": 1,
+ "topic": "T01",
+ "subtopic": "1.3",
+ "format": "conv",
+ "title": "Gift-Exchanging",
+ "zh": "互赠礼物",
+ "names": [
+  "W",
+  "S"
+ ],
+ "about": "Mr. Smith is about to leave China. Mr Wang and Mr. Smith exchange gifts. Mr. Smith wants to thank Mr. Wang for taking good care of him.",
+ "tip": "Play once with English hidden. Then role-play in pairs and swap roles.",
+ "lines": [
+  [
+   0,
+   "So you're leaving tomorrow, Mr. Smith?",
+   "史密斯先生，您明天就要走了吗？"
+  ],
+  [
+   1,
+   "Ah, yes. Time flies!",
+   "啊，是的。时间过得真快！"
+  ],
+  [
+   0,
+   "We'll be sorry to see you go.",
+   "您走了我们会很难过的。"
+  ],
+  [
+   1,
+   "I'm sorry too. But that's life.",
+   "我也很难过。不过这就是生活。"
+  ],
+  [
+   0,
+   "Mm. Yes, I suppose it can't be helped.",
+   "嗯。是啊，我想这也是没办法的事。"
+  ],
+  [
+   1,
+   "Mr. Wang, you're such a nice young man, and you've taken good care of me ever since I first arrived. I'll always be grateful for everything you've done.",
+   "王先生，你是个很好的年轻人，我刚到这儿你就一直照顾我。我会永远感激你为我做的一切。"
+  ],
+  [
+   0,
+   "I'm flattered, but really, I don't think I've done nearly enough.",
+   "过奖了，不过说真的，我觉得我做得还远远不够。"
+  ],
+  [
+   1,
+   "Oh, you've done a great job. Look, I got this little something for you. It isn't much, just a token of our friendship.",
+   "哦，你做得很出色。瞧，我给你带了一点小礼物，不多，算是我们友谊的见证。"
+  ],
+  [
+   0,
+   "Thank you. It's lovely! And Mr. Smith, here's a present for you from our company. I hope you like it.",
+   "谢谢，真漂亮！史密斯先生，这是我们公司送你的礼物，希望你喜欢。"
+  ],
+  [
+   1,
+   "Oh, it's beautiful! Thanks so much, Mr. Wang.",
+   "哦，真漂亮！太感谢了，王先生。"
+  ],
+  [
+   0,
+   "I'll add you on WeChat tonight, so we can chat whenever you like.",
+   "我今晚就加你微信，这样随时都能聊。"
+  ],
+  [
+   1,
+   "Sounds good. Safe travels!",
+   "好的。一路平安！"
+  ]
+ ],
+ "pts": [
+  [
+   "Time flies!",
+   "时间过得真快！"
+  ],
+  [
+   "I'm flattered.",
+   "过奖了；受宠若惊。"
+  ],
+  [
+   "It isn't much.",
+   "微不足道。"
+  ]
+ ],
+ "source": {
+  "no": 9,
+  "file": "syz47.doc",
+  "author": "（未注明）",
+  "keywords": [
+   "oral English",
+   "dialogue",
+   "gift-giving",
+   "friendship"
+  ]
+ },
+ "zh_status": "approved",
+ "keys": [
+  [
+   "Time flies!",
+   "时间过得真快！"
+  ],
+  [
+   "I'll always be grateful",
+   "我会一直心存感激"
+  ],
+  [
+   "You've done a great job",
+   "你做得很出色"
+  ],
+  [
+   "a token of our friendship",
+   "友谊的见证"
+  ],
+  [
+   "I'm flattered.",
+   "过奖了；受宠若惊。"
+  ],
+  [
+   "It isn't much.",
+   "微不足道。"
+  ]
+ ],
+ "src528": [
+  67,
+  116,
+  123
+ ],
+ "qa_flags": [
+  "woven-528"
+ ]
+}

@@ -1,0 +1,138 @@
+{
+ "id": "L2-16.2-1",
+ "level": 2,
+ "topic": "T16",
+ "subtopic": "16.2",
+ "format": "discuss",
+ "title": "Should We Edit Genes?",
+ "zh": "该不该编辑基因?",
+ "names": [
+  "Dr. Patel",
+  "Jordan",
+  "Priya",
+  "Marcus"
+ ],
+ "about": "Four people at a university science club meeting debate whether doctors should be allowed to edit genes to prevent inherited diseases.",
+ "tip": "Notice how each speaker agrees partly before disagreeing. Practice \"I see your point, but...\" and \"Where do we draw the line?\" in a debate with a friend.",
+ "lines": [
+  [
+   0,
+   "Okay, everyone, tonight's question is simple. Should doctors be allowed to edit human genes?",
+   "好了,各位,今晚的问题很简单。应不应该允许医生编辑人类基因?"
+  ],
+  [
+   1,
+   "I'd say yes, at least for serious diseases. If we can stop a child from being born with a painful illness, why wouldn't we?",
+   "我觉得应该,至少对严重的疾病如此。如果我们能避免孩子一出生就带着痛苦的疾病,为什么不做呢?"
+  ],
+  [
+   2,
+   "I see your point, but where do we draw the line? Today it's a disease. Tomorrow it's eye color or height. You can never tell where it will stop.",
+   "我明白你的意思，但界线该划在哪里？今天是疾病，明天就可能是眼睛颜色或身高。谁也说不准会停在哪儿。"
+  ],
+  [
+   3,
+   "Mm. That's what worries me too. Rich families could pay for \"better\" babies, and everyone else would be left behind.",
+   "嗯。这也是我担心的。有钱的家庭可以花钱买\"更好\"的宝宝,其他人就被落下了。"
+  ],
+  [
+   1,
+   "Hold on. That's an argument for good rules, not for a total ban. We already regulate drugs and surgery.",
+   "等一下。这是支持制定好规则的理由，而不是支持全面禁止的理由。我们已经在监管药物和手术了。"
+  ],
+  [
+   0,
+   "Fair enough. Priya, do you think rules could actually work?",
+   "有道理。Priya,你觉得规定真的能奏效吗?"
+  ],
+  [
+   2,
+   "Hmm. Maybe, if they're strict and international. The problem is that one country can break the rules, and then the rest feel pressure to follow.",
+   "嗯。也许可以,如果规定严格而且是国际性的。问题是,只要一个国家违规,其他国家就会感到压力而跟进。"
+  ],
+  [
+   3,
+   "Right. It's like an arms race. Nobody wants to fall behind.",
+   "对。就像军备竞赛,谁都不想落后。"
+  ],
+  [
+   1,
+   "Uh, still, I don't think we should throw out the baby with the bathwater. Think of families who've lost a child to a genetic disease.",
+   "呃，不过,我认为我们不该因噎废食。想想那些因为遗传病失去孩子的家庭。"
+  ],
+  [
+   2,
+   "I hear you. I do think about those families. That's why I'd support it for a narrow set of cases, with a review board.",
+   "我理解。我确实会想到那些家庭。所以我会支持在少数特定情形下允许，并设一个审查委员会。"
+  ],
+  [
+   0,
+   "So we're not that far apart. Marcus, any last thoughts?",
+   "这么说我们分歧并不大。Marcus,最后说说你的看法?"
+  ],
+  [
+   3,
+   "I'd go along with a narrow rule, as long as the public gets a say. This shouldn't be decided by scientists alone.",
+   "只要公众有发言权,我可以接受一个范围狭窄的规定。这件事不该只由科学家来决定。"
+  ],
+  [
+   0,
+   "Well said, Marcus. Let's write that down as our shared position.",
+   "说得好，马库斯。我们把这条写下来，作为我们共同的立场。"
+  ]
+ ],
+ "pts": [
+  [
+   "throw out the baby with the bathwater",
+   "因噎废食"
+  ],
+  [
+   "where do we draw the line",
+   "界线划在哪里"
+  ],
+  [
+   "left behind",
+   "被落下"
+  ]
+ ],
+ "source": {
+  "no": null,
+  "file": "Claude AI original",
+  "author": "Claude AI",
+  "keywords": [
+   "gene editing",
+   "ethics",
+   "regulation",
+   "debate"
+  ]
+ },
+ "zh_status": "approved",
+ "keys": [
+  [
+   "where do we draw the line",
+   "界线划在哪里"
+  ],
+  [
+   "left behind",
+   "被落下"
+  ],
+  [
+   "throw out the baby with the bathwater",
+   "因噎废食"
+  ],
+  [
+   "an arms race",
+   "军备竞赛"
+  ],
+  [
+   "fall behind",
+   "落后"
+  ]
+ ],
+ "src528": [
+  120
+ ],
+ "qa_flags": [
+  "woven-528"
+ ]
+}

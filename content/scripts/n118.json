@@ -1,0 +1,233 @@
+{
+ "id": "n118",
+ "level": 2,
+ "topic": "T07",
+ "subtopic": "7.1",
+ "format": "interview",
+ "title": "A job interview",
+ "zh": "求职面试",
+ "names": [
+  "Mr. Martinez",
+  "Miss Lance"
+ ],
+ "about": "Miss Lance, who worked as a cashier for several years, is looking for a job. The owner of a supermarket is interviewing her for a job vacancy in his store.",
+ "tip": "Play once with English hidden. Then role-play in pairs and swap roles.",
+ "lines": [
+  [
+   0,
+   "Come on in.",
+   "请进。"
+  ],
+  [
+   1,
+   "Hi. I'm Eleanor Lance.",
+   "你好。我是埃莉诺·兰斯。"
+  ],
+  [
+   0,
+   "Hi, please, have a seat. I'm Al Martinez, uh, owner and manager of the Shopping Bag Supermarket. So you're interested in the cashier position?",
+   "你好，请坐。我是艾尔·马丁内斯，呃，购物袋超市的老板兼经理。您对收银员这个职位感兴趣，对吗？"
+  ],
+  [
+   1,
+   "Yes, I am. I saw your posting online this morning and I figured I'd come in and apply right away.",
+   "是的。我今天早上在网上看到了你们的招聘信息，就想着马上过来应聘。"
+  ],
+  [
+   0,
+   "Great. Well, tell me, Miss, uh, Miss...",
+   "好。那么，请告诉我，小姐，呃，小姐……"
+  ],
+  [
+   1,
+   "Lance. Eleanor Lance.",
+   "兰斯。埃莉诺·兰斯。"
+  ],
+  [
+   0,
+   "Right, sorry, Miss Lance. So, do you have any experience as a cashier?",
+   "对，不好意思，兰斯小姐。那么，您有收银员的工作经验吗？"
+  ],
+  [
+   1,
+   "Yes, quite a bit. I worked as a cashier at Food Mart for about three years, and before that I was at Olympia Supermarket for, uh, let's see, about a year and a half. I was a cashier there too, and I helped out with the bookkeeping.",
+   "有，不少。我在食品市场当了大约三年收银员，之前在奥林匹亚超市干过，呃，我想想，大约一年半。我在那儿也是收银员，还帮着做过一些记账。"
+  ],
+  [
+   0,
+   "Okay, you've got a lot of experience, and that's what we're looking for. Now, what about hours? Are you looking for full-time or part-time?",
+   "好，您经验很丰富，这正是我们需要的。那么工作时间呢？您想做全职还是兼职？"
+  ],
+  [
+   1,
+   "Well, I'd really like full-time.",
+   "嗯，我真的想做全职。"
+  ],
+  [
+   0,
+   "I see. Usually we start our cashiers off part-time and give them more hours gradually. But with your experience... hmm, let's see what we can do. Can you work evenings?",
+   "明白了。我们通常让收银员先做兼职，再慢慢增加工时。不过以您的经验……嗯，我们看看能怎么安排。您晚上能上班吗？"
+  ],
+  [
+   1,
+   "Sure can! I'm fine with days or evenings, but I'd actually prefer evenings.",
+   "当然可以！白班晚班我都行，不过我其实更想上晚班。"
+  ],
+  [
+   0,
+   "Good. Okay. Is there anything you'd like to ask me about Shopping Bag?",
+   "好。那行。关于购物袋超市，您还有什么想问我的吗？"
+  ],
+  [
+   1,
+   "Yes, actually. What's the pay?",
+   "有的。工资是多少？"
+  ],
+  [
+   0,
+   "Cashiers start at $17.50 an hour.",
+   "收银员起薪是每小时17.50美元。"
+  ],
+  [
+   1,
+   "And that's the same for everyone, no matter how much experience they have?",
+   "不管经验多少，所有人都一样吗？"
+  ],
+  [
+   0,
+   "Yes. Everybody starts at the same rate, and after six months it goes up to $18.50 an hour.",
+   "对。大家起点一样，六个月后涨到每小时18.50美元。"
+  ],
+  [
+   1,
+   "Does the job come with health insurance?",
+   "这份工作有医疗保险吗？"
+  ],
+  [
+   0,
+   "Yes, but only after six months. New hires aren't covered right away.",
+   "有，但要满六个月。新员工一开始没有。"
+  ],
+  [
+   1,
+   "I see. And what about vacation time? How much do employees get per year?",
+   "明白了。那休假呢？员工每年有多少假期？"
+  ],
+  [
+   0,
+   "Two weeks after the first year, three weeks after the second.",
+   "第一年后两周，第二年后三周。"
+  ],
+  [
+   1,
+   "That sounds fair.",
+   "听起来挺合理的。"
+  ],
+  [
+   0,
+   "Good. And when could you start?",
+   "好。那您什么时候能开始？"
+  ],
+  [
+   1,
+   "Right away, honestly.",
+   "说实话，马上就可以。"
+  ],
+  [
+   0,
+   "Great. Okay, Miss Lance, I've got a few other people to interview, but I'll make my decision by the end of the week. How about I call or text you on Friday and let you know?",
+   "太好了。好，兰斯小姐，我还要面试几个人，不过本周末前我会做出决定。我星期五给您打电话或发短信通知您，怎么样？"
+  ],
+  [
+   1,
+   "That works for me.",
+   "可以。"
+  ],
+  [
+   0,
+   "All right. Thanks for coming in. It was nice meeting you.",
+   "好的。谢谢您过来。很高兴见到您。"
+  ],
+  [
+   1,
+   "Thank you. I'll wait for your call. Have a good one.",
+   "谢谢您。我等您的电话。祝您愉快。"
+  ],
+  [
+   0,
+   "You too.",
+   "您也是。"
+  ]
+ ],
+ "pts": [
+  [
+   "I figured I'd",
+   "我想我还是……吧"
+  ],
+  [
+   "helped out with",
+   "协助做……"
+  ],
+  [
+   "goes up to",
+   "涨到"
+  ],
+  [
+   "That works for me.",
+   "我可以。"
+  ]
+ ],
+ "source": {
+  "no": 118,
+  "file": "oral-pls-15.doc",
+  "author": "何福胜",
+  "keywords": [
+   "speaking",
+   "dialogue",
+   "employment",
+   "interview",
+   "job",
+   "supermarket"
+  ]
+ },
+ "zh_status": "approved",
+ "keys": [
+  [
+   "I figured I'd",
+   "我想我还是……吧"
+  ],
+  [
+   "helped out with",
+   "协助做……"
+  ],
+  [
+   "what we're looking for",
+   "我们要找的"
+  ],
+  [
+   "goes up to",
+   "涨到"
+  ],
+  [
+   "health insurance",
+   "医疗保险"
+  ],
+  [
+   "new hires",
+   "新员工"
+  ],
+  [
+   "That works for me.",
+   "我可以。"
+  ],
+  [
+   "I'll make my decision by",
+   "我会在……前做决定"
+  ]
+ ],
+ "qa_flags": [
+  "dated-modernized",
+  "woven-528"
+ ],
+ "src528": []
+}

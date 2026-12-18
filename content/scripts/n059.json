@@ -1,0 +1,213 @@
+{
+ "id": "n059",
+ "level": 1,
+ "topic": "T04",
+ "subtopic": "4.2",
+ "format": "conv",
+ "title": "A Hurried Dinner at a Restaurant",
+ "zh": "餐厅里的匆忙晚餐",
+ "names": [
+  "Tom",
+  "Hostess",
+  "Joan",
+  "Dave"
+ ],
+ "about": "Tom and Dave have a hurried dinner at a restaurant.",
+ "tip": "Play once with English hidden. Then role-play in pairs and swap roles.",
+ "lines": [
+  [
+   0,
+   "Good evening.",
+   "晚上好。"
+  ],
+  [
+   1,
+   "Good evening, a table for two?",
+   "晚上好，两位吗？"
+  ],
+  [
+   0,
+   "Yes, but we are in a rush. Do you think we can be served and out of here in half an hour?",
+   "是的，不过我们很赶时间。你觉得我们能在半小时内吃完并离开这儿吗？"
+  ],
+  [
+   1,
+   "Certainly. Joan, could you take care of these people? They are in a bit of a hurry.",
+   "当然。琼，你来照顾一下这两位客人好吗？他们有点赶时间。"
+  ],
+  [
+   2,
+   "Sure. Right this way. Do you want to see the menu or do you know what you are going to have?",
+   "好的。请这边走。您想看菜单，还是已经知道要点什么了？"
+  ],
+  [
+   3,
+   "Um, let’s have a look at the menu. We don’t have anything in mind yet. What do you recommend? Something fast and good.",
+   "嗯，我们看看菜单吧。我们还没想好吃什么。你推荐什么？要又快又好吃的。"
+  ],
+  [
+   2,
+   "If you like steak, I'd suggest the chef's delight: the sirloin. It's tasty as can be.",
+   "如果您喜欢牛排，我推荐主厨之选：西冷牛排。味道好极了。"
+  ],
+  [
+   3,
+   "Mm, that sounds fine. I’ll have mine rare, with French fries and a mixed salad on the side. What about you, Tom?",
+   "嗯，听起来不错。我要三分熟的，配薯条和一份拌沙拉。你呢，汤姆？"
+  ],
+  [
+   0,
+   "I’ll have the same. But make mine medium rare.",
+   "我也一样。不过我的要五分熟。"
+  ],
+  [
+   2,
+   "What kind of salad dressing will you have? Thousand Island, French or the House dressing?",
+   "您要哪种沙拉酱？千岛酱、法式酱还是店里自制的？"
+  ],
+  [
+   3,
+   "I’ll try the House.",
+   "我试试本店特制的。"
+  ],
+  [
+   0,
+   "Me too.",
+   "我也一样。"
+  ],
+  [
+   2,
+   "Beverage? Coffee, tea, milk or beer?",
+   "喝点什么？咖啡、茶、牛奶还是啤酒？"
+  ],
+  [
+   3,
+   "A bottle of beer, please. And would you mind serving us water without ice?",
+   "请来一瓶啤酒。还有，请给我们上不加冰的水，可以吗？"
+  ],
+  [
+   2,
+   "OK. (after a while) Here is your food and beer.",
+   "好的。（过了一会儿）这是您的食物和啤酒。"
+  ],
+  [
+   3,
+   "Thank you. (turning to Tom) Come on, Tom. Let me fill your glass. Ah, it's wonderful beer. My mouth is watering. Dig in.",
+   "谢谢。（转向汤姆）来，汤姆，我给你倒酒。啊，这啤酒真棒。我直流口水了。开吃吧。"
+  ],
+  [
+   0,
+   "Dig in. How is your steak? Mine’s out of this world.",
+   "吃吧。你的牛排怎么样？我的简直好吃得不得了。"
+  ],
+  [
+   3,
+   "Great. It looked a little overdone, but it's just right. It's so delicious that I've eaten the whole thing.",
+   "棒极了。看起来有点过熟，但其实刚刚好。太好吃了，我全吃光了。"
+  ],
+  [
+   0,
+   "I've eaten my fill too. Do you feel like dessert or shall we skip it?",
+   "我也吃饱了。你想吃甜点吗，还是我们就免了？"
+  ],
+  [
+   3,
+   "I'd rather save dessert for after the movie.",
+   "我宁愿等看完电影后再吃甜点。"
+  ],
+  [
+   0,
+   "Fine. Whatever you say. If we get the check now, we’ll be just in time for the 8 o’clock show.",
+   "好吧，随你的便。如果现在结账，我们刚好赶上八点那场。"
+  ],
+  [
+   3,
+   "Excuse me, could we get the check, please?",
+   "打扰一下，请给我们结账好吗？"
+  ],
+  [
+   0,
+   "Don't be silly, Dave. It's my treat. I can't let you do that.",
+   "别傻了，戴夫。这次由我请客，我不能让你付。"
+  ],
+  [
+   3,
+   "Let's compromise. How about we go Dutch?",
+   "我们折中一下吧。AA制怎么样？"
+  ],
+  [
+   0,
+   "OK. Separate checks, please.",
+   "好的。请分开结账。"
+  ]
+ ],
+ "pts": [
+  [
+   "out of this world",
+   "好吃得没话说"
+  ],
+  [
+   "It's my treat.",
+   "这次由我请客。"
+  ],
+  [
+   "Whatever you say.",
+   "随你的便。"
+  ],
+  [
+   "go Dutch",
+   "各付各的；AA制"
+  ]
+ ],
+ "source": {
+  "no": 59,
+  "file": "syz16.doc",
+  "author": "（未注明）",
+  "keywords": [
+   "oral English",
+   "dialogue",
+   "dinner",
+   "restaurant",
+   "menu",
+   "food",
+   "beverage"
+  ]
+ },
+ "zh_status": "approved",
+ "keys": [
+  [
+   "in a bit of a hurry",
+   "有点赶时间"
+  ],
+  [
+   "make mine medium rare",
+   "我的要五分熟"
+  ],
+  [
+   "out of this world",
+   "好吃得没话说"
+  ],
+  [
+   "It's my treat.",
+   "这次由我请客。"
+  ],
+  [
+   "Whatever you say.",
+   "随你的便。"
+  ],
+  [
+   "go Dutch",
+   "各付各的；AA制"
+  ]
+ ],
+ "qa_flags": [
+  "dated-modernized",
+  "woven-528"
+ ],
+ "src528": [
+  41,
+  40,
+  79,
+  10
+ ]
+}

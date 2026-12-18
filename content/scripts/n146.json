@@ -1,0 +1,210 @@
+{
+ "id": "n146",
+ "level": 2,
+ "topic": "T09",
+ "subtopic": "9.1",
+ "format": "conv",
+ "title": "Meeting officials",
+ "zh": "拜见官员",
+ "names": [
+  "Ms. Gao",
+  "Ms. Makin",
+  "Dr. Brown"
+ ],
+ "about": "Ms. Gao goes to the foreign student office and speaks first to the secretary Ms. Makin in the office. Ms. Gao is the faculty exchange scholar from Sichuan Foreign language Institute. Ms. Makin introduces Dr. Brown to her and also makes some necessary arrangements for her.",
+ "tip": "Play once with English hidden. Then role-play in pairs and swap roles.",
+ "lines": [
+  [
+   0,
+   "Hello, uh, excuse me. I'm Ms. Gao. Ms. Makin emailed me and asked me to stop by. Is she in?",
+   "你好，呃，打扰一下。我是高女士。梅金女士给我发邮件，让我过来一趟。她在吗？"
+  ],
+  [
+   1,
+   "Yes, Ms. Gao. Welcome. Won’t you .have a seat?",
+   "可以，高女士。欢迎。请坐好吗？"
+  ],
+  [
+   0,
+   "Thanks.",
+   "谢谢。"
+  ],
+  [
+   1,
+   "Hello, Ms. Gao. I am Mary Makin. Please step into my office.",
+   "你好，高女士。我是玛丽·马金。请到我办公室来。"
+  ],
+  [
+   0,
+   "And I'm Gao Xiaolin. Please call me Xiaolin.",
+   "我是高晓琳。请叫我晓琳就好。"
+  ],
+  [
+   1,
+   "How are you getting along?",
+   "你适应得怎么样？"
+  ],
+  [
+   0,
+   "Fine. Everyone is very kind.",
+   "很好。大家都很友善。"
+  ],
+  [
+   1,
+   "Good. Let me give you these forms to fill out. Just leave them with Laurie when you are finished.",
+   "好。我给你这些表格，请填一下。填好后交给劳瑞就行了。"
+  ],
+  [
+   0,
+   "Do you need them filled out right now?",
+   "需要我现在就填吗？"
+  ],
+  [
+   1,
+   "No, no. There's no rush. Just drop them off any time this week. Now let me introduce you to Dr. Brown in the Foreign Languages Department.",
+   "不用，不用。不着急。这周什么时候交都行。现在让我给你介绍外语系的布朗博士。"
+  ],
+  [
+   1,
+   "Dr. Brown, this is Ms. Gao. She is the faculty exchange scholar from Sichuan For­eign Language Institute.",
+   "布朗博士，这位是高女士。她是四川外语学院来的教师交流学者。"
+  ],
+  [
+   2,
+   "Welcome, Ms. Go. We've all been eager to meet you! Did I say your name right?",
+   "欢迎，Go女士。我们大家都很期待见到你！我的发音对吗？"
+  ],
+  [
+   0,
+   "Not quite. It’s Gao, g-a-o.",
+   "不太对。是高，g-a-o。"
+  ],
+  [
+   2,
+   "Gao. Right?",
+   "高。对吗？"
+  ],
+  [
+   0,
+   "Mm-hm, yes, that's right.",
+   "嗯哼，是的，没错。"
+  ],
+  [
+   2,
+   "Are you getting along all right? When did you get in?",
+   "你适应得还好吗？什么时候到的？"
+  ],
+  [
+   0,
+   "I came last Friday.",
+   "我上星期五到的。"
+  ],
+  [
+   2,
+   "Did you have a good trip?",
+   "旅途愉快吗？"
+  ],
+  [
+   0,
+   "Yes, thanks, it was fine.",
+   "是的，谢谢，很好。"
+  ],
+  [
+   2,
+   "Good. I believe you’ll be teaching Chinese for us this semester. Classes don’t start for another week, so you have plenty of time to get settled. Do you have everything you need?",
+   "好。我想你这个学期会为我们教中文。离开课还有一个星期，所以你有足够的时间安顿下来。你需要的东西都有了吗？"
+  ],
+  [
+   0,
+   "Yes, everything is fine.",
+   "是的，一切都很好。"
+  ],
+  [
+   2,
+   "OK. I'll be in touch with you about your schedule. Sherry has the key to your office and some forms we need you to fill out. Stop by her desk on your way out, and she'll give them to you.",
+   "好的。课程安排我会再联系你。雪莉那儿有你办公室的钥匙，还有一些需要你填写的表格。出去的时候到她桌前拿一下就行。"
+  ],
+  [
+   1,
+   "Well, we have to be getting back.",
+   "嗯，我们得回去了。"
+  ],
+  [
+   2,
+   "Yes, good to meet you, Ms. Gao. Let's have lunch some day. Let me know if you need anything.",
+   "是的，很高兴认识你，高女士。改天一起吃个午饭吧。需要什么随时告诉我。"
+  ],
+  [
+   0,
+   "Thank you. It's nice to be here. See you soon.",
+   "谢谢。能来这里很高兴。回头见。"
+  ],
+  [
+   2,
+   "Take care.",
+   "保重。"
+  ]
+ ],
+ "pts": [
+  [
+   "How are you getting along?",
+   "你适应得怎么样？"
+  ],
+  [
+   "drop them off",
+   "交过来"
+  ],
+  [
+   "get settled",
+   "安顿下来"
+  ],
+  [
+   "I'll be in touch",
+   "我会联系你"
+  ]
+ ],
+ "source": {
+  "no": 146,
+  "file": "oral-sda-5.doc",
+  "author": "高蔼群、南希·多拉海特 编",
+  "keywords": [
+   "oral English",
+   "conversation",
+   "meeting",
+   "arrangement",
+   "introduction"
+  ]
+ },
+ "zh_status": "approved",
+ "keys": [
+  [
+   "How are you getting along?",
+   "你适应得怎么样？"
+  ],
+  [
+   "drop them off",
+   "交过来"
+  ],
+  [
+   "let me introduce you to",
+   "让我给你介绍"
+  ],
+  [
+   "When did you get in?",
+   "你什么时候到的？"
+  ],
+  [
+   "get settled",
+   "安顿下来"
+  ],
+  [
+   "I'll be in touch",
+   "我会联系你"
+  ]
+ ],
+ "qa_flags": [
+  "dated-modernized",
+  "woven-528"
+ ],
+ "src528": []
+}

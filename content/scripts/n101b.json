@@ -1,0 +1,116 @@
+{
+ "id": "n101b",
+ "level": 1,
+ "topic": "T06",
+ "subtopic": "6.3",
+ "format": "conv",
+ "title": "Asking for Directions (2)",
+ "zh": "问路（2）",
+ "names": [
+  "A",
+  "B"
+ ],
+ "about": "There are five short dialogues for asking for and giving directions to a certain room.",
+ "tip": "Play once with English hidden. Then role-play in pairs and swap roles.",
+ "lines": [
+  [
+   0,
+   "Hi, I'm pressed for time. I've got an appointment with Mr. James Turner. He said to meet him in Mrs. Bowden's office.",
+   "你好，我时间很紧。我和詹姆斯·特纳先生有约。他说在鲍登太太的办公室见他。"
+  ],
+  [
+   1,
+   "Okay, that's on the second floor. It's probably quickest if you take the stairs here.",
+   "好的，那在三楼。从这里走楼梯可能最快。"
+  ],
+  [
+   0,
+   "Right. That makes sense. And once I'm up there?",
+   "好的，有道理。那我上去以后呢？"
+  ],
+  [
+   1,
+   "Go along the corridor in front of you. It's the second door on the left.",
+   "沿着您面前的走廊走。左边第二扇门就是。"
+  ],
+  [
+   0,
+   "Second door on the left. Perfect.",
+   "左边第二扇门。太好了。"
+  ],
+  [
+   1,
+   "Yep. And if you get turned around, just ask someone up there.",
+   "对。如果您转晕了，就问问上面的人。"
+  ],
+  [
+   0,
+   "Will do. Thank you.",
+   "好的。谢谢。"
+  ],
+  [
+   1,
+   "Happy to help. Good luck!",
+   "乐意效劳。祝你好运！"
+  ]
+ ],
+ "pts": [
+  [
+   "That makes sense.",
+   "有道理。"
+  ],
+  [
+   "get turned around",
+   "转晕了方向"
+  ],
+  [
+   "I've got an appointment with",
+   "我和……有约"
+  ]
+ ],
+ "source": {
+  "no": 101,
+  "file": "direction.doc",
+  "author": "严诚忠、朱妙南 编",
+  "keywords": [
+   "speaking",
+   "asking for directions",
+   "dialogue"
+  ]
+ },
+ "zh_status": "approved",
+ "keys": [
+  [
+   "I've got an appointment with",
+   "我和……有约"
+  ],
+  [
+   "It's probably quickest if",
+   "最快的办法大概是"
+  ],
+  [
+   "That makes sense.",
+   "有道理。"
+  ],
+  [
+   "Go along the corridor",
+   "沿着走廊走"
+  ],
+  [
+   "the second door on the left",
+   "左边第二扇门"
+  ],
+  [
+   "get turned around",
+   "转晕了方向"
+  ]
+ ],
+ "qa_flags": [
+  "rewritten",
+  "woven-528"
+ ],
+ "src528": [
+  93,
+  292
+ ]
+}

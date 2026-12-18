@@ -1,0 +1,174 @@
+{
+ "id": "n128",
+ "level": 1,
+ "topic": "T07",
+ "subtopic": "7.2",
+ "format": "conv",
+ "title": "First-Week Working Experience",
+ "zh": "第一周的工作经历",
+ "names": [
+  "Tom",
+  "Philip"
+ ],
+ "about": "Tom is telling Philip about his first week at a new job in a supermarket.",
+ "tip": "Play once with English hidden. Then role-play in pairs and swap roles.",
+ "lines": [
+  [
+   0,
+   "Hey, Phil.",
+   "嘿，菲尔。"
+  ],
+  [
+   1,
+   "Tom! I've been waiting for you to call or text me all week, and I can't wait any longer. Tell me about your first week.",
+   "汤姆！我一整个星期都在等你打电话或发消息，再也等不下去了。给我讲讲你的第一周吧。"
+  ],
+  [
+   0,
+   "Ugh. It wasn't easy.",
+   "唉。不容易。"
+  ],
+  [
+   1,
+   "Wasn’t it? Why? What did you have to do?",
+   "是吗？为什么？你都得做什么？"
+  ],
+  [
+   0,
+   "On Monday and Tuesday, I lifted heavy boxes. On Wednesday, I stocked hundreds of bottles, cans, and packets on the shelves.",
+   "星期一和星期二，我搬重箱子。星期三，我把几百瓶、罐头和包装食品摆上货架。"
+  ],
+  [
+   1,
+   "Was it boring?",
+   "无聊吗？"
+  ],
+  [
+   0,
+   "Yeah, super boring. And I dropped a bunch of boxes.",
+   "是啊，超级无聊。而且我摔了一堆箱子。"
+  ],
+  [
+   1,
+   "Did you break anything?",
+   "你打碎了什么东西吗？"
+  ],
+  [
+   0,
+   "Oh, just a few jars of jam and a ton of bottles of tomato juice.",
+   "哦，只是几罐果酱和一大堆番茄汁。"
+  ],
+  [
+   1,
+   "Ugh. What a mess. So what about Thursday?",
+   "哎呀，真是一团糟。那星期四呢？"
+  ],
+  [
+   0,
+   "I'm afraid I was two hours late, and the supervisor was really mad. Then I had to put price tags on bottles, cans, and packets. Super confusing. It's a pain in the neck.",
+   "恐怕我迟到了两个小时，主管非常生气。然后我得给瓶子、罐头和包装袋贴价签。超级让人迷糊。真让人头疼。"
+  ],
+  [
+   1,
+   "Did you get the right labels on everything?",
+   "你都贴对了吗？"
+  ],
+  [
+   0,
+   "Not always. I made one or two mistakes.",
+   "不是每次都对。我错了一两次。"
+  ],
+  [
+   1,
+   "Only one or two? What about Friday and Saturday?",
+   "只有一两次？那星期五和星期六呢？"
+  ],
+  [
+   0,
+   "I didn't do much. I was fed up. The store was open until 9 p.m. and they wanted me to work overtime, but I clocked out at six and went home.",
+   "我没怎么干活。我烦透了。超市营业到晚上九点，他们想让我加班，但我六点就打卡下班回家了。"
+  ],
+  [
+   1,
+   "Wow. Are you crazy? Do you still have a job?",
+   "哇。你疯了吗？你还有工作吗？"
+  ],
+  [
+   0,
+   "No idea. I have to see the supervisor tomorrow. Time will tell.",
+   "不知道。我明天得去见主管。时间会证明一切。"
+  ],
+  [
+   1,
+   "Well, you'd better set your alarm. Good luck!",
+   "那你最好定个闹钟。祝你好运！"
+  ]
+ ],
+ "pts": [
+  [
+   "a bunch of",
+   "一堆"
+  ],
+  [
+   "a ton of",
+   "大量"
+  ],
+  [
+   "What a mess.",
+   "真是一团糟。"
+  ],
+  [
+   "clocked out",
+   "打卡下班"
+  ]
+ ],
+ "source": {
+  "no": 128,
+  "file": "syz07.doc",
+  "author": "（未注明）",
+  "keywords": [
+   "oral English",
+   "dialogue",
+   "telephone",
+   "work",
+   "experience",
+   "supermarket"
+  ]
+ },
+ "zh_status": "approved",
+ "keys": [
+  [
+   "a bunch of",
+   "一堆"
+  ],
+  [
+   "a ton of",
+   "大量"
+  ],
+  [
+   "What a mess.",
+   "真是一团糟。"
+  ],
+  [
+   "clocked out",
+   "打卡下班"
+  ],
+  [
+   "you'd better set your alarm",
+   "你最好定个闹钟"
+  ],
+  [
+   "Are you crazy?",
+   "你疯了吗？"
+  ]
+ ],
+ "qa_flags": [
+  "dated-modernized",
+  "woven-528"
+ ],
+ "src528": [
+  38,
+  109,
+  82
+ ]
+}

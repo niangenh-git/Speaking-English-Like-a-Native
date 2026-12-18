@@ -1,0 +1,146 @@
+{
+ "id": "L1-13.2-4",
+ "level": 1,
+ "topic": "T13",
+ "subtopic": "13.2",
+ "format": "conv",
+ "title": "Happy Anniversary",
+ "zh": "结婚纪念日快乐",
+ "names": [
+  "Tom",
+  "Sue"
+ ],
+ "about": "Tom surprises his wife Sue with flowers and dinner reservations on their tenth wedding anniversary.",
+ "tip": "Say the warm lines with feeling. Practice 'Happy anniversary' and 'I love you' in a natural voice.",
+ "lines": [
+  [
+   0,
+   "Happy anniversary, Sue!",
+   "结婚纪念日快乐，Sue！"
+  ],
+  [
+   1,
+   "Oh, Tom! Flowers! They're beautiful.",
+   "哦，Tom！鲜花！太美了。"
+  ],
+  [
+   0,
+   "Ten years today. Can you believe it?",
+   "今天整整十年了。你能相信吗？"
+  ],
+  [
+   1,
+   "No, it went by so fast. I remember our wedding like it was yesterday.",
+   "不能，时间过得太快了。我记得我们的婚礼就像昨天一样。"
+  ],
+  [
+   0,
+   "Me too. We have been together through thick and thin. I made a reservation at your favorite restaurant. Dinner is at seven.",
+   "我也是。我们同甘共苦这么多年。我在你最爱的餐厅订了位。晚餐七点。"
+  ],
+  [
+   1,
+   "Is it the place with the candles?",
+   "是那家有蜡烛的餐厅吗？"
+  ],
+  [
+   0,
+   "Yes, and they have a table by the window.",
+   "是的，他们有靠窗的位子。"
+  ],
+  [
+   1,
+   "You remembered! I can't wait. You're so sweet.",
+   "你记得！我等不及了。你真贴心。"
+  ],
+  [
+   0,
+   "Of course. I put it in my phone calendar months ago.",
+   "当然。我几个月前就记在手机日历里了。"
+  ],
+  [
+   1,
+   "I'm so happy. You always make me smile.",
+   "我好开心。你总是让我笑。"
+  ],
+  [
+   0,
+   "I'd marry you again tomorrow.",
+   "我明天还会再娶你一次。"
+  ],
+  [
+   1,
+   "Me too. I love you, Tom.",
+   "我也是。我爱你，Tom。"
+  ],
+  [
+   0,
+   "I love you too. Now go get ready, my dear. Let's have fun tonight.",
+   "我也爱你。现在去准备吧，亲爱的。今晚让我们乐一乐。"
+  ]
+ ],
+ "pts": [
+  [
+   "Happy anniversary!",
+   "结婚纪念日快乐！"
+  ],
+  [
+   "We have been together through thick and thin.",
+   "我们同甘共苦。"
+  ],
+  [
+   "I made a reservation",
+   "我订了位"
+  ],
+  [
+   "Let's have fun tonight.",
+   "今晚让我们乐一乐。"
+  ]
+ ],
+ "source": {
+  "no": null,
+  "file": "Claude AI original",
+  "author": "Claude AI",
+  "keywords": [
+   "anniversary",
+   "marriage",
+   "flowers",
+   "romance"
+  ]
+ },
+ "zh_status": "approved",
+ "keys": [
+  [
+   "Happy anniversary!",
+   "结婚纪念日快乐！"
+  ],
+  [
+   "like it was yesterday",
+   "就像发生在昨天"
+  ],
+  [
+   "We have been together through thick and thin.",
+   "我们同甘共苦。"
+  ],
+  [
+   "I made a reservation",
+   "我订了位"
+  ],
+  [
+   "a table by the window",
+   "靠窗的桌子"
+  ],
+  [
+   "Let's have fun tonight.",
+   "今晚让我们乐一乐。"
+  ]
+ ],
+ "qa_flags": [
+  "dated-modernized",
+  "woven-528"
+ ],
+ "src528": [
+  221,
+  269
+ ]
+}

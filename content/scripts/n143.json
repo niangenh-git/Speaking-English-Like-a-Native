@@ -1,0 +1,168 @@
+{
+ "id": "n143",
+ "level": 3,
+ "topic": "A04",
+ "subtopic": "A4.1",
+ "format": "discuss",
+ "title": "Radio Program on Television and Tobacco Advertisement",
+ "zh": "电视广播节目与烟草广告",
+ "names": [
+  "Man",
+  "Woman"
+ ],
+ "about": "Two people discuss how the ban on tobacco ads affects TV revenue, and how cigarette companies have shifted to sponsorship and online channels.",
+ "tip": "Play once with English hidden. Then role-play in pairs and swap roles.",
+ "lines": [
+  [
+   0,
+   "I wonder if we could turn to another issue that is worrying broadcasters, and that's advertising revenue. Look at the ban on tobacco commercials. As you know…",
+   "我想我们能不能谈谈另一个让广播公司担忧的问题，那就是广告收入。看看烟草广告的禁令。你知道……"
+  ],
+  [
+   1,
+   "As you know, as part of a general health campaign, many countries banned cigarette advertising on television years ago, and now the ban seems to be spreading to vaping and even to social media…",
+   "你知道，作为全面健康运动的一部分，许多国家多年前就禁止了电视上的香烟广告，现在这一禁令似乎还扩展到了电子烟，甚至社交媒体……"
+  ],
+  [
+   0,
+   "Well, it may be good for the health of viewers, but it's obviously bad for the financial health of the tobacco firms.",
+   "嗯，这也许对观众的健康有好处，但显然对烟草公司的财务健康不利。"
+  ],
+  [
+   1,
+   "Not necessarily. In most cases the tobacco companies have simply moved their money elsewhere, which is much cheaper than prime-time airtime. They've also started to branch out into sports and music sponsorship, which has the added advantage of giving smoking a more positive image.",
+   "不一定。大多数情况下，烟草公司只是把钱转到了别处，这比黄金时段的广告便宜得多。他们还开始把业务拓展到体育和音乐赞助，这又多了一个好处：让吸烟显得更有正面形象。"
+  ],
+  [
+   0,
+   "Oh, yes? Could you be more specific?",
+   "哦，是吗？你能说得具体一点吗？"
+  ],
+  [
+   1,
+   "A good example is… er… I read somewhere that a cigarette manufacturer was paying for a huge music festival.",
+   "一个很好的例子是……呃……我在哪儿读到过，一家香烟制造商曾出资赞助一个大型音乐节。"
+  ],
+  [
+   0,
+   "Well, I think that shows good marketing sense. And it helps subsidize expensive events, so more concerts get staged and more people get the chance to see top performers. Most people can't usually afford that sort of entertainment because tickets are so expensive. Sponsorship means prices for the general public are much lower.",
+   "嗯，我觉得这体现了很好的营销头脑。而且它有助于资助昂贵的活动，让更多演出得以举办，更多人有机会看到一流表演。大多数人通常负担不起这种娱乐，因为票价太贵。赞助意味着普通观众的票价低得多。"
+  ],
+  [
+   1,
+   "But what about the TV stations? Apparently they've seen cigarette advertising income go up in smoke, which is hitting their finances fairly hard and, therefore, their future.",
+   "但电视台怎么办？显然，香烟广告收入化为乌有，对他们的财务造成了相当大的冲击，也影响他们的未来。"
+  ],
+  [
+   0,
+   "Well, there are other advertisers. Surely it's not difficult for TV companies to attract other customers who'll pay for expensive airtime.",
+   "嗯，还有其他广告商。电视公司想吸引愿意为昂贵广告时段付费的其他客户，应该不难吧。"
+  ],
+  [
+   1,
+   "I'm not so sure. The tobacco firms were ready to pay big money for airing their commercials, especially at prime time. They had huge advertising budgets, bigger than many other manufacturers, especially those producing everyday goods. And now streaming and social media are fighting for the same ad money.",
+   "我不太确定。烟草公司愿意花大价钱播放广告，尤其是在黄金时段。他们的广告预算非常庞大，比许多其他制造商都多，尤其是生产日常用品的。而且现在流媒体和社交媒体也在争夺同一块广告蛋糕。"
+  ],
+  [
+   0,
+   "And it shouldn't be forgotten that in many countries people might be able to afford a packet of cigarettes even though they can't afford other, more expensive luxury goods, so it could be difficult to replace the lost revenue with ads from other wealthy manufacturers or retailers.",
+   "还不要忘了，在许多国家，人们也许买得起一包香烟，却买不起其他更昂贵的奢侈品，所以要用其他富有的制造商或零售商的广告来弥补损失的收入，可能会很困难。"
+  ],
+  [
+   1,
+   "Oh, in my opinion, the TV people…",
+   "哦，依我看，电视行业的人……"
+  ],
+  [
+   0,
+   "The TV people have had it too easy, charging enormous fees for airtime and expecting advertisers to shut up and pay up. Now, maybe they'll realize they have to earn their money like everyone else in business, especially with so much competition from streaming.",
+   "电视行业的人日子过得太轻松了，收取巨额的广告费，还指望广告商乖乖掏钱。现在，也许他们会意识到，得像商界其他人一样赚钱了，尤其是面对流媒体这么大的竞争。"
+  ],
+  [
+   1,
+   "But is television a business? Like cigarettes?",
+   "但电视算是生意吗？像香烟一样？"
+  ],
+  [
+   0,
+   "Well, I'm sorry, we have to stop there — that's all we have time for today…",
+   "嗯，抱歉，我们只能说到这儿了——今天的时间就到这里……"
+  ]
+ ],
+ "pts": [
+  [
+   "branch out into",
+   "把业务拓展到",
+   ""
+  ],
+  [
+   "prime time",
+   "黄金时段",
+   ""
+  ],
+  [
+   "shut up and pay up",
+   "闭嘴付钱(不许多言只管出钱)",
+   ""
+  ],
+  [
+   "He who pays the piper calls the tune",
+   "谁出钱谁说了算",
+   ""
+  ]
+ ],
+ "source": {
+  "no": 143,
+  "file": "syz25.doc",
+  "author": "（未注明）",
+  "keywords": [
+   "oral English",
+   "radio talk",
+   "advertisement",
+   "tobacco",
+   "industry",
+   "TV"
+  ]
+ },
+ "zh_status": "approved",
+ "keys": [
+  [
+   "branch out into",
+   "把业务拓展到",
+   ""
+  ],
+  [
+   "prime time",
+   "黄金时段",
+   ""
+  ],
+  [
+   "shut up and pay up",
+   "闭嘴付钱(不许多言只管出钱)",
+   ""
+  ],
+  [
+   "subsidize",
+   "补贴、资助",
+   ""
+  ],
+  [
+   "He who pays the piper calls the tune",
+   "谁出钱谁说了算",
+   ""
+  ],
+  [
+   "Don't bite the hand that feeds you",
+   "不要恩将仇报",
+   ""
+  ],
+  [
+   "go up in smoke",
+   "化为乌有、付诸东流",
+   ""
+  ]
+ ],
+ "qa_flags": [
+  "dated-modernized"
+ ]
+}

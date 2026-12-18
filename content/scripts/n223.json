@@ -1,0 +1,129 @@
+{
+ "id": "n223",
+ "level": 2,
+ "topic": "T13",
+ "subtopic": "13.1",
+ "format": "conv",
+ "title": "Parents and Children: Changing Attitudes",
+ "zh": "父母与子女：态度的变化",
+ "names": [
+  "Maria",
+  "Margaret"
+ ],
+ "about": "The relationship between parents and children has changed a lot. In some families, children get too much freedom and have lost respect for their parents, whereas in other families children get on well with their parents.",
+ "tip": "Play once with English hidden. Then role-play in pairs and swap roles.",
+ "lines": [
+  [
+   0,
+   "Do you think young people are given too much freedom these days, and that they've lost respect for their parents and for older people in general as a result?",
+   "你觉得现在的年轻人是不是被给了太多自由，结果就不再尊重父母和长辈了？"
+  ],
+  [
+   1,
+   "Hmm, I don't think so. My parents never interfered with my plans too much. They gave me advice, but they never forced me to do anything I didn't want to do. They let me go into the career I wanted. If anything, I respect and love them more for it.",
+   "嗯，我不这么认为。我父母从不过多干涉我的计划。他们会给我建议，但从不强迫我做不想做的事。他们让我从事了自己想做的职业。要说有什么变化，那就是我因此更尊敬、更爱他们了。"
+  ],
+  [
+   0,
+   "Are you completely independent of them now?",
+   "你现在完全不用靠他们了吗？"
+  ],
+  [
+   1,
+   "Yes. As soon as I left school and started nursing training, I became financially independent. I get a government grant, which covers my living costs. But I still stay with them a lot, as you know.",
+   "是的。我一离开学校、开始护理培训，经济上就独立了。我拿政府助学金，够我的生活开销。不过你知道，我还是经常回去和他们住。"
+  ],
+  [
+   0,
+   "Mm. You seem really close to your parents.",
+   "嗯。你好像和父母特别亲近。"
+  ],
+  [
+   1,
+   "I am. I know a lot of young people say they have nothing in common with their parents, but I'm pretty lucky, because I get along really well with mine. What about you?",
+   "是的。我知道很多年轻人说和父母没有共同语言，但我挺幸运的，我和父母相处得特别好。你呢？"
+  ],
+  [
+   0,
+   "Well, family is a big deal back home. I don't mean it badly, I'm very fond of my family, but we don't always get along. They try to control me too much.",
+   "嗯，在我们那儿，家庭非常重要。我没有恶意，我很爱我的家人，但我们并不总是合得来。他们想管我太多。"
+  ],
+  [
+   1,
+   "But they let you come and study in England on your own!",
+   "可他们让你一个人来英国留学了呀！"
+  ],
+  [
+   0,
+   "Yes, but it took a while. Only after a lot of persuading! Your parents treat you like an adult, but mine still treat me like a kid.",
+   "是啊，但过程很曲折。那是我好说歹说他们才同意的！你的父母把你当成年人，我父母还是把我当小孩。"
+  ],
+  [
+   1,
+   "Like I said, I'm lucky. Some English parents are like yours, though. They interfere too much, and they're out of touch with our generation. Give them time, though. Rome wasn't built in a day.",
+   "就像我说的，我很幸运。不过有些英国父母也跟你的父母一样，干涉太多，也跟不上我们这一代人的想法。不过给他们点时间吧，罗马不是一天建成的。"
+  ]
+ ],
+ "pts": [
+  [
+   "If anything,",
+   "要说有什么变化的话"
+  ],
+  [
+   "get along really well with",
+   "和……相处得很好"
+  ],
+  [
+   "out of touch with",
+   "与……脱节"
+  ],
+  [
+   "Rome wasn't built in a day",
+   "罗马不是一天建成的"
+  ]
+ ],
+ "source": {
+  "no": 223,
+  "file": "oral-syt-18.doc",
+  "author": "J. F. de Freitas",
+  "keywords": [
+   "oral English",
+   "dialogue",
+   "family",
+   "parents",
+   "children",
+   "generation gap"
+  ]
+ },
+ "zh_status": "approved",
+ "keys": [
+  [
+   "interfered with my plans",
+   "干涉我的计划"
+  ],
+  [
+   "If anything,",
+   "要说有什么变化的话"
+  ],
+  [
+   "have nothing in common with",
+   "和……没有共同点"
+  ],
+  [
+   "get along really well with",
+   "和……相处得很好"
+  ],
+  [
+   "out of touch with",
+   "与……脱节"
+  ],
+  [
+   "Rome wasn't built in a day",
+   "罗马不是一天建成的"
+  ]
+ ],
+ "src528": [],
+ "qa_flags": [
+  "woven-528"
+ ]
+}

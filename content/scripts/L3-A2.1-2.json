@@ -1,0 +1,171 @@
+{
+ "id": "L3-A2.1-2",
+ "level": 3,
+ "topic": "A02",
+ "subtopic": "A2.1",
+ "format": "discuss",
+ "title": "Budget Squeeze in Boston",
+ "zh": "波士顿的预算之争",
+ "names": [
+  "Priya",
+  "Tom",
+  "Elena",
+  "Hassan",
+  "Grace"
+ ],
+ "about": "Priya, a program director, chairs a quarterly budget meeting where Tom from operations tends to dominate while Grace from design stays quiet.",
+ "tip": "Listen for how Priya manages Tom without embarrassing him, and how she draws Grace out with a specific, low-pressure question. Try rehearsing both moves.",
+ "lines": [
+  [
+   0,
+   "Okay, let's get started. We have one pot of money, four requests, and an hour. I'd like to hear each priority briefly first, and then we'll look for trade-offs. Tom, would you like to open?",
+   "好，我们开始吧。我们只有一笔钱，四项申请，一个小时。我想先听大家简要说说各自的优先事项，然后再找取舍。Tom，你先开始好吗？"
+  ],
+  [
+   1,
+   "Sure. Operations needs the full two hundred thousand for the warehouse system, because without it nothing else matters. The old one crashes every Monday, and frankly, I've raised this three quarters running, and the fact that we're still discussing it is...",
+   "当然。运营部需要完整的二十万美元来建仓储系统，因为没有它其他都没意义。旧系统每周一都崩溃，说实话，这件事我已经连续三个季度提了，我们现在还在讨论……"
+  ],
+  [
+   0,
+   "Tom, I'm going to pause you there, only because I want everyone to have time. The urgency is noted. Let's park the history and hear Elena next. Elena?",
+   "Tom，我先打断你一下，只是因为我想让每个人都有时间。紧迫性我们已经记下了。我们先不谈过往，请Elena说。Elena？"
+  ],
+  [
+   2,
+   "Thanks. Marketing is asking for ninety thousand for the spring campaign. If we cut that, our pipeline for summer will dry up, so I'd argue it's more urgent than it looks on paper.",
+   "谢谢。市场部申请九万美元做春季推广。如果削减，夏季的销售线索就会枯竭，所以我认为它比账面上看起来更紧迫。"
+  ],
+  [
+   0,
+   "Understood. Hassan, finance is the voice we need on the constraints. How much can we actually allocate?",
+   "明白。Hassan，我们需要财务从限制条件的角度发言。我们实际能分配多少？"
+  ],
+  [
+   3,
+   "Two hundred and sixty thousand, total. The requests add up to four hundred and thirty. So, roughly speaking, we can fund about sixty percent of what's on the table.",
+   "总共二十六万。申请加起来是四十三万。所以大致来说，桌上的需求我们只能满足六成左右。"
+  ],
+  [
+   0,
+   "Thank you, that frames it well. Now, Grace, I've noticed you haven't had a chance to weigh in yet, and design's request is the smallest one. What would happen if it went unfunded?",
+   "谢谢，这样就清楚了。Grace，我注意到你还没来得及发表意见，而设计部的申请是最小的。如果得不到资金会怎样？"
+  ],
+  [
+   4,
+   "Oh, well, um, it's only forty thousand, so maybe it's not a big deal. But the new app screens would be delayed, and the warehouse system needs those screens to be usable, so, they're connected.",
+   "哦，嗯，才四万，也许没什么大不了。但新的应用界面会推迟，而仓储系统需要那些界面才好用，所以它们是相关联的。"
+  ],
+  [
+   0,
+   "That's a really useful point, Grace, and I'm glad you made it. It means we can't treat these as four separate bets. Cutting the smallest request would be penny wise and pound foolish. Tom, does that change your view of the sequencing?",
+   "这一点很有用，Grace，很高兴你提出来。这意味着我们不能把它们当成四个独立的赌注。砍掉最小的申请，就是小事精明、大事糊涂。Tom，这会改变你对先后顺序的看法吗？"
+  ],
+  [
+   1,
+   "Hmm. It might. If design's piece is the bottleneck, then I could accept phasing the warehouse project, as long as phase one is funded now.",
+   "嗯，也许会。如果设计部分是瓶颈，我可以接受仓储项目分阶段，只要第一阶段现在就拨款。"
+  ],
+  [
+   3,
+   "Phase one at one hundred and twenty thousand, plus design at forty, leaves one hundred, which could cover most of marketing.",
+   "第一阶段十二万，加上设计四万，还剩十万，可以覆盖市场部的大部分。"
+  ],
+  [
+   2,
+   "I could work with seventy and defer the rest to the summer cycle. It's not ideal, but it's workable.",
+   "七万我可以接受，其余留到夏季周期。不算理想，但行得通。"
+  ],
+  [
+   0,
+   "So, if I'm hearing the room correctly, we fund warehouse phase one, design in full, and marketing at seventy, with a review in June. Is anyone uncomfortable with that? Tom?",
+   "那么，如果我没听错的话，我们拨款给仓储第一阶段、设计全额、市场部七万，六月再复核。有人不同意吗？Tom？"
+  ],
+  [
+   1,
+   "I can live with it. Put the June review in writing, though.",
+   "我能接受。不过六月复核要写下来。"
+  ],
+  [
+   0,
+   "Absolutely. Hassan drafts the numbers by Friday, and I'll send the summary today. Thank you all. That was a tough one, and you handled it well.",
+   "当然。Hassan周五前拟好数字，我今天发出摘要。谢谢大家，这次很难，你们处理得很好。"
+  ]
+ ],
+ "pts": [
+  [
+   "park the history",
+   "先把过去的旧账搁一边",
+   ""
+  ],
+  [
+   "weigh in",
+   "发表意见、参与讨论",
+   ""
+  ],
+  [
+   "If I'm hearing the room correctly",
+   "如果我没有理解错大家的意思",
+   ""
+  ],
+  [
+   "Don't put all your eggs in one basket.",
+   "不要把所有鸡蛋放在同一个篮子里。",
+   ""
+  ]
+ ],
+ "source": {
+  "no": null,
+  "file": "Claude AI original",
+  "author": "Claude AI",
+  "keywords": [
+   "budget",
+   "facilitation",
+   "inviting quiet voices",
+   "consensus"
+  ]
+ },
+ "zh_status": "approved",
+ "keys": [
+  [
+   "park the history",
+   "先把过去的旧账搁一边",
+   ""
+  ],
+  [
+   "weigh in",
+   "发表意见、参与讨论",
+   ""
+  ],
+  [
+   "dry up",
+   "枯竭、断了来源",
+   ""
+  ],
+  [
+   "one pot of money",
+   "一笔有限的资金",
+   ""
+  ],
+  [
+   "If I'm hearing the room correctly",
+   "如果我没有理解错大家的意思",
+   ""
+  ],
+  [
+   "I could work with",
+   "我可以接受（这个方案可行）",
+   ""
+  ],
+  [
+   "Don't put all your eggs in one basket.",
+   "不要把所有鸡蛋放在同一个篮子里。",
+   ""
+  ],
+  [
+   "Penny wise and pound foolish.",
+   "小事精明，大事糊涂（因小失大）。",
+   ""
+  ]
+ ]
+}

@@ -1,0 +1,166 @@
+{
+ "id": "n015",
+ "level": 2,
+ "topic": "T01",
+ "subtopic": "1.4",
+ "format": "conv",
+ "title": "Asking permission",
+ "zh": "请求许可",
+ "names": [
+  "Visitor",
+  "Host"
+ ],
+ "about": "A visitor keeps asking his host for permission to do things: open the window, take off his jacket, smoke, use the Wi-Fi, charge his phone, print a document and scan some proposals. The host agrees to some things and has to refuse others, and explains why.",
+ "tip": "Play once with English hidden. Then role-play in pairs and swap roles.",
+ "lines": [
+  [
+   0,
+   "Um… I hope I'm not in the way, but do you mind if I open the window? It's kind of stuffy in here.",
+   "嗯……希望我没有妨碍你，不过你介意我开一下窗吗？这里有点闷。"
+  ],
+  [
+   1,
+   "Well, er… I'm afraid we can't open the window, because if we do, the air conditioning stops working!",
+   "嗯，恐怕不行，因为一开窗，空调就不管用了！"
+  ],
+  [
+   0,
+   "Oh, right, of course. Er… is it OK if I take off my jacket, then?",
+   "哦，对，当然。那……我可以把外套脱了吗？"
+  ],
+  [
+   1,
+   "Oh, sure, yeah. Make yourself at home.",
+   "哦，当然可以。别客气。"
+  ],
+  [
+   0,
+   "Oh, right. That's better. Um… do you mind if I smoke? I haven't noticed anybody smoking around here.",
+   "哦，好。这下好多了。嗯……你介意我抽烟吗？我没看到这里有人抽烟。"
+  ],
+  [
+   1,
+   "Well, I'm sorry, but this is a non-smoking building. We took a vote and…",
+   "嗯，抱歉，这栋楼禁烟。我们投过票，所以……"
+  ],
+  [
+   0,
+   "Oh, I know. That's OK. I'm trying to quit anyway. I figured it was something like that. Um… by the way, could I get the Wi-Fi password? I want to book a table for lunch on my phone.",
+   "哦，我明白。没关系，我本来也在努力戒烟，我猜是这样。嗯……顺便问一下，能给我Wi-Fi密码吗？我想用手机订个午餐的位子。"
+  ],
+  [
+   1,
+   "Yeah, sure. It's on the whiteboard. Do you know somewhere good?",
+   "当然，写在白板上。你知道有什么好地方吗？"
+  ],
+  [
+   0,
+   "Oh, yeah, plenty! Thanks. And, er… would it be all right if I charged my phone for a few minutes? It's nearly dead.",
+   "哦，有啊，好多呢！谢谢。还有，呃……我能不能给手机充几分钟电？快没电了。"
+  ],
+  [
+   1,
+   "Sure. Go right ahead. There's a plug under the desk.",
+   "当然，请便。桌子下面有个插座。"
+  ],
+  [
+   0,
+   "Great. Um… and do you think I could get a printout of this proposal?",
+   "太好了。嗯……我能打印一份这份方案吗？"
+  ],
+  [
+   1,
+   "Oh, of course. I'll get Tim to do it for you. Tim!",
+   "哦，当然。我让蒂姆帮你打。蒂姆！"
+  ],
+  [
+   0,
+   "Great. And can I scan these other pages and email them to our branch in Canada?",
+   "太好了。还有，我能把另外这几页扫描后用邮件发给我们加拿大的分公司吗？"
+  ],
+  [
+   1,
+   "Er… I'm sorry, but the scanner's broken. We're still waiting for someone to fix it.",
+   "呃……抱歉，扫描仪坏了，我们还在等人来修。"
+  ],
+  [
+   0,
+   "Oh, that's OK. These things happen. There's one next door, isn't there?",
+   "哦，没关系。这种事难免。隔壁有一台，对吧？"
+  ],
+  [
+   1,
+   "Ah… I'm not sure. I think so.",
+   "呃……我不确定，应该有。"
+  ],
+  [
+   0,
+   "Yeah, I saw one.",
+   "对，我看到过一台。"
+  ],
+  [
+   1,
+   "Okay.",
+   "好的。"
+  ]
+ ],
+ "pts": [
+  [
+   "do you mind if I",
+   "你介意我……吗"
+  ],
+  [
+   "would it be all right if I",
+   "我……可以吗"
+  ],
+  [
+   "It's kind of stuffy",
+   "有点闷"
+  ]
+ ],
+ "source": {
+  "no": 15,
+  "file": "syz05.doc",
+  "author": "（未注明）",
+  "keywords": [
+   "oral English",
+   "dialogue",
+   "permission",
+   "visitor"
+  ]
+ },
+ "zh_status": "approved",
+ "keys": [
+  [
+   "do you mind if I",
+   "你介意我……吗"
+  ],
+  [
+   "It's kind of stuffy",
+   "有点闷"
+  ],
+  [
+   "is it OK if I",
+   "我可以……吗"
+  ],
+  [
+   "I'm trying to quit",
+   "我在努力戒（烟）"
+  ],
+  [
+   "would it be all right if I",
+   "我……可以吗"
+  ],
+  [
+   "get a printout",
+   "打印一份"
+  ]
+ ],
+ "qa_flags": [
+  "dated-modernized",
+  "woven-528"
+ ],
+ "src528": [
+  206
+ ]
+}

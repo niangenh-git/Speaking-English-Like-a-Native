@@ -1,0 +1,169 @@
+{
+ "id": "L3-A1.1-3",
+ "level": 3,
+ "topic": "A01",
+ "subtopic": "A1.1",
+ "format": "discuss",
+ "title": "Hiring Committee: Head of Engineering",
+ "zh": "工程负责人招聘委员会",
+ "names": [
+  "Kevin Zhao",
+  "Laura Whitfield",
+  "Raj Menon"
+ ],
+ "about": "Kevin, a candidate for Head of Engineering at a growing software company, talks with a board member and the CTO. The final conversation moves from leadership to equity and title.",
+ "tip": "Notice how Kevin turns a weakness into a growth story, and how he anchors the negotiation with a shared goal. Try using \"I'm looking for a structure that...\" to open a pay discussion without sounding demanding.",
+ "lines": [
+  [
+   1,
+   "Kevin, you've led teams of up to forty engineers. Tell us about a time a team under you really struggled.",
+   "Kevin,你带过最多四十人的工程团队。讲讲你领导的团队真正陷入困境的一次经历。"
+  ],
+  [
+   0,
+   "The clearest example is our payments platform in 2023. We had three outages in one quarter, and morale was low. The team was working nights, and I was proud of that, which in hindsight was the wrong thing to be proud of.",
+   "最清楚的例子是二〇二三年我们的支付平台。一个季度发生了三次宕机,士气低落。团队连夜工作,我还为此感到自豪,现在回想起来,这是不该自豪的事。"
+  ],
+  [
+   2,
+   "That's candid. What did you do?",
+   "这很坦诚。你做了什么?"
+  ],
+  [
+   0,
+   "I stopped feature work for three weeks, brought in an outside reviewer, and rebuilt our on-call rotation. We cut incidents by seventy percent and reduced average recovery time from ninety minutes to twenty-two.",
+   "我暂停了三周的功能开发,请来外部评审,并重建了值班轮换制度。我们把事故减少了百分之七十,平均恢复时间从九十分钟缩短到二十二分钟。"
+  ],
+  [
+   1,
+   "Let's get to your own growth. What's an area where you're still developing?",
+   "谈谈你自己的成长。你有哪个方面仍在提升?"
+  ],
+  [
+   0,
+   "Delegation, honestly. I'm a former engineer, and I used to step into code reviews when I should've been coaching. A year ago, a direct report told me I was a bottleneck, and I took it seriously. Now I set clear decision rights up front, and I measure myself by how many decisions get made without me. It's a work in progress, but it's become a real strength for the managers I've promoted.",
+   "说实话是授权。我以前是工程师,本该做辅导的时候,我却习惯去参与代码评审。一年前,一位下属告诉我我是瓶颈,我认真对待了这件事。现在我会事先明确决策权限,并用没有我参与而做出的决策数量来衡量自己。这仍是进行中的工作,但它已成为我提拔的经理们的真正优势。"
+  ],
+  [
+   2,
+   "I appreciate that. How do you handle the tension between shipping fast and building well?",
+   "我很欣赏这点。你如何处理快速交付与高质量构建之间的矛盾?"
+  ],
+  [
+   0,
+   "I don't see it as a trade-off in the long run. Haste makes waste. In the short run, I agree on a quality bar with product leadership, and then we protect it together.",
+   "长期来看我不认为这是此消彼长。欲速则不达。短期内,我会和产品领导层商定质量标准,然后共同守住它。"
+  ],
+  [
+   1,
+   "Great. Let's turn to the offer. We're thinking a base of 285 and a modest equity grant.",
+   "很好。我们谈谈聘用条件。我们考虑的底薪是二十八万五千美元,外加少量股权。"
+  ],
+  [
+   0,
+   "Thank you. I'm excited about this role, and I'd like to find a structure that reflects the scale of the challenge. Could we look at the equity piece together? The role is about building the engineering organization from sixty to a hundred and fifty people.",
+   "谢谢。我对这个职位很兴奋,我希望找到一个能反映挑战规模的结构。我们能一起看看股权的部分吗?这个职位是要把工程组织从六十人扩展到一百五十人。"
+  ],
+  [
+   1,
+   "What are you hoping for?",
+   "你希望是怎样的?"
+  ],
+  [
+   0,
+   "Given that horizon, I'd suggest a grant closer to 0.6 percent, vesting over four years, with an acceleration clause if there's a change of control. I'm flexible on base if the equity is right.",
+   "考虑到这个发展前景,我建议授予接近百分之〇点六的股权,分四年归属,并在控制权变更时加速归属。如果股权合适,底薪我可以灵活。"
+  ],
+  [
+   2,
+   "That's more than we normally offer at this stage.",
+   "这比我们现阶段通常给的要多。"
+  ],
+  [
+   0,
+   "I understand. If it's helpful, we could tie part of it to hitting the hiring and reliability milestones. That way, the company only pays for results.",
+   "我理解。如果有帮助,我们可以把一部分与招聘和稳定性目标挂钩。这样公司只为成果付费。"
+  ],
+  [
+   1,
+   "Let us take that to the board. We'll respond within a week.",
+   "我们把这个带到董事会讨论。一周内回复你。"
+  ]
+ ],
+ "pts": [
+  [
+   "brought in",
+   "请来;引入(外部人员)",
+   ""
+  ],
+  [
+   "quality bar",
+   "质量标准线",
+   ""
+  ],
+  [
+   "take that to the board",
+   "把这事提交董事会讨论",
+   ""
+  ],
+  [
+   "Haste makes waste.",
+   "欲速则不达。",
+   ""
+  ]
+ ],
+ "source": {
+  "no": null,
+  "file": "Claude AI original",
+  "author": "Claude AI",
+  "keywords": [
+   "engineering leadership",
+   "delegation",
+   "equity",
+   "negotiation"
+  ]
+ },
+ "zh_status": "approved",
+ "keys": [
+  [
+   "brought in",
+   "请来;引入(外部人员)",
+   ""
+  ],
+  [
+   "step into",
+   "介入;插手",
+   ""
+  ],
+  [
+   "tie part of it to",
+   "把其中一部分与……挂钩",
+   ""
+  ],
+  [
+   "quality bar",
+   "质量标准线",
+   ""
+  ],
+  [
+   "up front",
+   "预先;事先",
+   ""
+  ],
+  [
+   "take that to the board",
+   "把这事提交董事会讨论",
+   ""
+  ],
+  [
+   "I'd like to find a structure that",
+   "我希望找到一种……的安排方案",
+   ""
+  ],
+  [
+   "Haste makes waste.",
+   "欲速则不达。",
+   ""
+  ]
+ ]
+}

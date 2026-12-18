@@ -1,0 +1,133 @@
+{
+ "id": "L2-5.2-2",
+ "level": 2,
+ "topic": "T05",
+ "subtopic": "5.2",
+ "format": "conv",
+ "title": "Settling Into the New Place",
+ "zh": "安顿新家",
+ "names": [
+  "Hiroshi",
+  "Beth"
+ ],
+ "about": "Hiroshi has just moved into a rental house and his new neighbor Beth drops by to welcome him and share local tips.",
+ "tip": "Notice how Beth offers help and tips without being pushy. Practice welcoming a new neighbor with If you need anything, just let me know.",
+ "lines": [
+  [
+   0,
+   "Hi there! I'm Beth from next door. I saw the moving truck and thought I'd come say hello. Welcome to the neighborhood!",
+   "你好！我是隔壁的贝丝。我看到搬家卡车，想过来打个招呼。欢迎来到这个社区！"
+  ],
+  [
+   1,
+   "Oh, thank you! I'm Hiroshi. Sorry about the mess. I'm still trying to figure out where everything goes.",
+   "哦，谢谢！我是广志。不好意思这么乱。我还在琢磨东西都该放哪儿。"
+  ],
+  [
+   0,
+   "Oh, I'm just keeping my head above water myself, so I know the feeling. No need to apologize. I brought some banana bread. Homemade.",
+   "哦，我自己也只是勉强维持，所以我懂这种感觉。不用道歉。我带了些香蕉面包，自己做的。"
+  ],
+  [
+   1,
+   "That's so thoughtful of you. I'll definitely dig in once I find a plate. Do you happen to know when the trash gets picked up?",
+   "你真周到。我找到盘子就一定吃。你知道垃圾什么时候收吗？"
+  ],
+  [
+   0,
+   "Tuesday mornings. Put the bins at the curb Monday night. Keep that in mind, because the truck comes early. Recycling is every other Tuesday, so check the city's website.",
+   "星期二早上。星期一晚上把垃圾桶放到路边。请牢记这一点，因为垃圾车来得很早。回收是每隔一个星期二，所以请查一下市政网站。"
+  ],
+  [
+   1,
+   "Uh-huh. Tuesday, got it. And what about the water and electric? Do I need to set that up myself?",
+   "嗯哼。周二，记住了。那水电呢？需要我自己办理吗？"
+  ],
+  [
+   0,
+   "Well, usually, yes. The landlord might have already switched the water over, but you'll need to set up the electric yourself. You can do it on the power company's website in a few minutes.",
+   "嗯，通常是的。房东也许已经把水费转到你名下了，不过电费要你自己开通。在电力公司网站上几分钟就能办好。"
+  ],
+  [
+   1,
+   "Good to know. Is there a decent grocery store nearby? I haven't had time to look around.",
+   "知道了。附近有像样的超市吗？我还没来得及四处看看。"
+  ],
+  [
+   0,
+   "Yes, there's a Safeway about five minutes away, and a farmers' market on Saturday mornings. It's a bit pricey, but worth it for vegetables that fresh.",
+   "有的，大约五分钟路程有家喜互惠超市，周六上午还有农贸市场。价格是有点贵，但这么新鲜的蔬菜值得。"
+  ],
+  [
+   1,
+   "I'll check it out this weekend. Thanks, Beth. You've made me feel at home already.",
+   "这个周末我去看看。谢谢你，贝丝。你让我已经有家的感觉了。"
+  ],
+  [
+   0,
+   "Anytime. Oh, it slipped my mind. There's a laundry room in the basement. If you need anything, just let me know. I'm right next door.",
+   "随时。哦，我忘了说，地下室有洗衣房。需要什么就告诉我。我就住隔壁。"
+  ]
+ ],
+ "pts": [
+  [
+   "dig in",
+   "开吃"
+  ],
+  [
+   "Keep that in mind",
+   "请牢记"
+  ],
+  [
+   "it slipped my mind",
+   "我忘了"
+  ]
+ ],
+ "source": {
+  "no": null,
+  "file": "Claude AI original",
+  "author": "Claude AI",
+  "keywords": [
+   "new neighbor",
+   "moving in",
+   "trash day",
+   "utilities"
+  ]
+ },
+ "zh_status": "approved",
+ "keys": [
+  [
+   "Sorry about the mess.",
+   "抱歉这么乱。"
+  ],
+  [
+   "dig in",
+   "开吃"
+  ],
+  [
+   "every other Tuesday",
+   "每隔一个星期二"
+  ],
+  [
+   "Keep that in mind",
+   "请牢记"
+  ],
+  [
+   "it slipped my mind",
+   "我忘了"
+  ],
+  [
+   "You've made me feel at home already.",
+   "你已经让我宾至如归了。"
+  ]
+ ],
+ "qa_flags": [
+  "dated-modernized",
+  "woven-528"
+ ],
+ "src528": [
+  59,
+  32,
+  329
+ ]
+}

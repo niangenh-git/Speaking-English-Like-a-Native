@@ -1,0 +1,152 @@
+{
+ "id": "n155",
+ "level": 2,
+ "topic": "T09",
+ "subtopic": "9.2",
+ "format": "conv",
+ "title": "Education in England",
+ "zh": "英国的教育",
+ "names": [
+  "John",
+  "Martin"
+ ],
+ "about": "In England, education is compulsory and free in state schools. John talks to Martin about the school system and his own early schooling.",
+ "tip": "Play once with English hidden. Then role-play in pairs and swap roles.",
+ "lines": [
+  [
+   0,
+   "And you know, of course, that in England all children have to be in school from the age of five to sixteen, and then in education or training until eighteen. It's the law.",
+   "你当然知道，在英国所有孩子从五岁到十六岁都必须上学，然后到十八岁之前还要接受教育或培训。这是法律规定的。"
+  ],
+  [
+   1,
+   "Oh, yes. I think that was raised from sixteen not that long ago, wasn't it?",
+   "哦，是的。我记得这是不久前才从十六岁提高的，对吧？"
+  ],
+  [
+   0,
+   "That's right. Education here is not only compulsory but free for everyone in state schools. It costs the government billions of pounds a year to educate young people.",
+   "没错。这里的教育不仅是强制的，而且公立学校对所有人免费。培养年轻人每年要花政府几十亿英镑。"
+  ],
+  [
+   1,
+   "I see. Do all parents send their kids to state schools?",
+   "原来如此。所有家长都把孩子送去公立学校吗？"
+  ],
+  [
+   0,
+   "Nearly all of them do, yes, about nine out of ten. Truthfully, if you’re very well off you may prefer a private school, but the fees are high and not many parents can afford them. Besides, most state schools are very good indeed.",
+   "几乎都是，大概十个里有九个。老实说，如果你非常富裕，可能更喜欢私立学校，但学费很高，没几个家长负担得起。再说，大多数公立学校都非常好。"
+  ],
+  [
+   1,
+   "Did you go to a state primary school?",
+   "你上的是公立小学吗？"
+  ],
+  [
+   0,
+   "Yes, I did. I went to nursery first, at the age of three or four, but that was voluntary. There was a good nursery in our neighbourhood, so my parents decided to send me there for a year.",
+   "是的。我先上了托儿所，三四岁的时候，不过那是自愿的。我们附近有一家不错的托儿所，所以我父母决定送我去上一年。"
+  ],
+  [
+   1,
+   "Can you still remember it?",
+   "你还记得吗？"
+  ],
+  [
+   0,
+   "Mm. Yes, I have faint but very happy memories of it. It was a lovely place, full of fun and games. As in most nurseries, the \"work\", if you can call it that, was story time, drawing, singing and dancing.",
+   "嗯。记得，有些模糊但很愉快的记忆。那是个可爱的地方，充满欢乐和游戏。和大多数托儿所一样，所谓的“功课”，如果那也算的话，就是听故事、画画、唱歌和跳舞。"
+  ],
+  [
+   1,
+   "You probably don't remember, but you must have missed it when you left, you know, when you started primary school at the age of five.",
+   "你可能不记得了，但你离开的时候一定想念过它，你知道的，就是五岁上小学的时候。"
+  ],
+  [
+   0,
+   "Um, I suppose I must have. But right up to the age of seven, school was great fun. It was only later, in junior school, that we started having more formal lessons and even worrying about tests. I get exam jitters even now.",
+   "呃，我想一定是吧。不过直到七岁，上学都很有意思。只是后来上高年级小学，我们才开始有更正式的课程，甚至要为考试发愁。我现在一考试还是紧张。"
+  ],
+  [
+   1,
+   "Really? Did you have to take exams at that age?",
+   "真的吗？那个年纪就要考试吗？"
+  ],
+  [
+   0,
+   "Well, we had national tests at the end of primary school, at eleven. And in some areas kids still sit the \"eleven-plus\" to get into a grammar school.",
+   "嗯，小学毕业时，也就是十一岁，我们要参加全国统考。而且在一些地区，孩子们还要参加“十一岁入学考试”才能进文法学校。"
+  ]
+ ],
+ "pts": [
+  [
+   "well off",
+   "富裕的"
+  ],
+  [
+   "not that long ago",
+   "不久之前"
+  ],
+  [
+   "right up to",
+   "一直到"
+  ]
+ ],
+ "source": {
+  "no": 155,
+  "file": "oral-syt-24.doc",
+  "author": "J. F. de Freitas",
+  "keywords": [
+   "oral English",
+   "dialogue",
+   "education",
+   "primary school",
+   "children",
+   "nursery",
+   "kindergarten"
+  ]
+ },
+ "zh_status": "approved",
+ "keys": [
+  [
+   "well off",
+   "富裕的"
+  ],
+  [
+   "not that long ago",
+   "不久之前"
+  ],
+  [
+   "right up to",
+   "一直到"
+  ],
+  [
+   "full of fun and games",
+   "充满欢乐和游戏"
+  ],
+  [
+   "nine out of ten",
+   "十分之九"
+  ],
+  [
+   "can afford",
+   "负担得起"
+  ],
+  [
+   "state school",
+   "公立学校"
+  ],
+  [
+   "It's the law.",
+   "这是法律规定。"
+  ]
+ ],
+ "qa_flags": [
+  "dated-modernized",
+  "woven-528"
+ ],
+ "src528": [
+  349
+ ]
+}

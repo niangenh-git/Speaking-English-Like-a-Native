@@ -1,0 +1,156 @@
+{
+ "id": "L3-A3.2-3",
+ "level": 3,
+ "topic": "A03",
+ "subtopic": "A3.2",
+ "format": "discuss",
+ "title": "From Boardroom to Barbecue",
+ "zh": "从会议室到烧烤会",
+ "names": [
+  "Coach Reyes",
+  "Hiro",
+  "Ms. Adler",
+  "Kyle",
+  "Noor"
+ ],
+ "about": "In a drill, Hiro explains why a project is behind schedule to a senior executive, then to his neighbor at a barbecue, then in a short email-style spoken note to his team.",
+ "tip": "Listen for the contrast between 'we have encountered a setback' and 'we hit a snag'. Choose five formal and five informal pairs and write them in your notebook.",
+ "lines": [
+  [
+   0,
+   "Hiro, your core message: 'The project is behind because of a supplier problem, and we expect to catch up by June.' First, to Ms. Adler, the vice president, in a formal briefing.",
+   "Hiro，你的核心信息：『项目因为供应商问题落后了，我们预计六月赶上进度。』先对副总裁Adler女士做正式汇报。"
+  ],
+  [
+   1,
+   "Ms. Adler, I'd like to update you on the project's status. We have encountered a setback with our primary supplier, which has resulted in a delay of approximately three weeks. We anticipate recovering the schedule by June.",
+   "Adler女士，我想向您汇报项目进展。我们的主要供应商出现了问题，导致延误约三周。我们预计六月可恢复进度。"
+  ],
+  [
+   2,
+   "What is the mitigation plan?",
+   "缓解方案是什么？"
+  ],
+  [
+   1,
+   "We've qualified a second supplier and added a weekly checkpoint to monitor progress.",
+   "我们已认定第二家供应商，并增加了每周检查点来监控进度。"
+  ],
+  [
+   0,
+   "Good. Notice the nominalizations: 'a delay of', 'the mitigation plan'. Now Kyle, your neighbor, at a barbecue. He asked how work is going.",
+   "很好。注意名词化表达：『a delay of』『mitigation plan』。现在是邻居Kyle，在烧烤会上。他问你工作怎么样。"
+  ],
+  [
+   1,
+   "Ah, you know, we hit a snag, and it's been a bit of a headache. Our supplier did drop the ball, so we're running about three weeks late. But we should get back on track by June, fingers crossed.",
+   "唉，你知道的，我们遇到了点小麻烦，挺头疼的。供应商确实掉了链子，所以我们大约晚了三周。不过六月前应该能回到正轨，希望吧。"
+  ],
+  [
+   3,
+   "Three weeks, ouch. Well, at least it's not your fault, right?",
+   "三周，哎哟。好吧，至少不是你的错，对吧？"
+  ],
+  [
+   1,
+   "Ha, right. But the boss doesn't always see it that way.",
+   "哈，对。不过老板可不总这么看。"
+  ],
+  [
+   0,
+   "Idioms: 'hit a snag', 'drop the ball', 'get back on track', 'fingers crossed'. Warm and humorous. Third: your team, a short spoken update, direct and motivating.",
+   "习语：『hit a snag』『drop the ball』『get back on track』『fingers crossed』。温暖又幽默。第三种：对你的团队做简短口头更新，直接而有激励性。"
+  ],
+  [
+   1,
+   "Team, quick update. We're three weeks behind because of the supplier. It's not on us, but it's on us to fix it. New supplier's lined up, and we'll check in every Monday. If we all pull together, we'll be caught up by June.",
+   "团队，简短更新。因为供应商，我们落后了三周。这不怪我们，但要由我们来解决。新供应商已安排好，每周一碰一次头。如果大家齐心协力，六月就能赶上。"
+  ],
+  [
+   4,
+   "Got it. Anything we should do differently?",
+   "明白了。我们有什么要改变的吗？"
+  ],
+  [
+   1,
+   "Flag problems early, and don't wait for Monday.",
+   "问题要早提出来，别等到周一。"
+  ],
+  [
+   0,
+   "I'd also expect the vice president to ask what you needed from her. Try adding a request to the formal version.",
+   "我也预计副总裁会问你需要她做什么。试着给正式版本加一个请求。"
+  ],
+  [
+   1,
+   "Of course. 'I'd appreciate your support in approving the second supplier's contract by the end of the month.' That makes it actionable.",
+   "当然。『如果您能在月底前支持批准第二家供应商的合同，我将不胜感激。』这样就可操作了。"
+  ],
+  [
+   0,
+   "That final version has short sentences, inclusive 'we', and a rhythm. Different goals, different language. Which version would you struggle with most in your own job, Hiro?",
+   "最后一个版本句子短、用包容性的『we』、有节奏。目标不同，语言也不同。Hiro，在你自己的工作中哪个版本最难？"
+  ]
+ ],
+ "pts": [
+  [
+   "drop the ball",
+   "掉链子，失职出错",
+   ""
+  ],
+  [
+   "get back on track",
+   "回到正轨",
+   ""
+  ],
+  [
+   "pull together",
+   "齐心协力",
+   ""
+  ]
+ ],
+ "source": {
+  "no": null,
+  "file": "Claude AI original",
+  "author": "Claude AI",
+  "keywords": [
+   "register",
+   "formal vs informal",
+   "idiom",
+   "update"
+  ]
+ },
+ "zh_status": "approved",
+ "keys": [
+  [
+   "hit a snag",
+   "遇到小麻烦，碰到障碍",
+   ""
+  ],
+  [
+   "drop the ball",
+   "掉链子，失职出错",
+   ""
+  ],
+  [
+   "get back on track",
+   "回到正轨",
+   ""
+  ],
+  [
+   "fingers crossed",
+   "但愿顺利（祈祷好运）",
+   ""
+  ],
+  [
+   "pull together",
+   "齐心协力",
+   ""
+  ],
+  [
+   "flag problems early",
+   "尽早提出问题（flag = 标出、提醒）",
+   ""
+  ]
+ ]
+}

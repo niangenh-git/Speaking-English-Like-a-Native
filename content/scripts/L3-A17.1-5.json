@@ -1,0 +1,145 @@
+{
+ "id": "L3-A17.1-5",
+ "level": 3,
+ "topic": "A17",
+ "subtopic": "A17.1",
+ "format": "discuss",
+ "title": "Earthquake Alerts in Crowded Cities",
+ "zh": "拥挤城市里的地震预警",
+ "names": [
+  "Dr. Abubakar",
+  "Chair Moreau",
+  "Prof. Ivanova",
+  "Mr. Tran"
+ ],
+ "about": "At a seismology symposium, Dr. Abubakar presents a pilot of phone-based earthquake alerts, then answers an indirect critique and a question hidden inside a long comment.",
+ "tip": "When a questioner makes a long comment, find the real question and say it back in one sentence. Also practice making a clear recap: 'To recap, there are three takeaways.'",
+ "lines": [
+  [
+   1,
+   "Our final paper this afternoon is by Dr. Fatima Abubakar, on early warning for earthquakes using ordinary smartphones. Dr. Abubakar.",
+   "今天下午的最后一篇论文由法蒂玛·阿布巴卡尔博士报告，主题是利用普通智能手机进行地震预警。阿布巴卡尔博士，请。"
+  ],
+  [
+   0,
+   "Thank you, and thank you for staying until the end of the day. I will make this talk easy to follow. There are three questions: how does the system work, how well did it perform, and what should we do next?",
+   "谢谢，也谢谢大家坚持到一天的最后。我会让报告便于理解。有三个问题：系统如何运作，表现如何，接下来该怎么做？"
+  ],
+  [
+   0,
+   "First, how it works. Every smartphone contains a small motion sensor. When many phones in one area detect shaking at the same moment, our server concludes that an earthquake has begun and sends a warning to phones farther away.",
+   "首先是原理。每部智能手机都有一个小型运动传感器。当同一区域的许多手机在同一时刻检测到震动，我们的服务器就判断地震已经开始，并向较远处的手机发出警报。"
+  ],
+  [
+   0,
+   "Second, performance. During twelve months, in a city of four million people, the system detected nineteen real earthquakes. It also sent three false alarms. The warning arrived between two and nine seconds before strong shaking.",
+   "其次是表现。在十二个月里，在一座四百万人口的城市中，系统检测到十九次真实地震，也发出了三次误报。警报在强烈震动到来前二到九秒送达。"
+  ],
+  [
+   0,
+   "Two to nine seconds may sound short. However, it is enough to stop a train, open a fire station door, or tell a person to move away from a window. In many cases, that is the difference between injury and safety.",
+   "二到九秒听起来可能很短。但是，这足以让列车停下、打开消防站的大门，或者提醒一个人离开窗边。在很多情况下，这就是受伤与平安的区别。"
+  ],
+  [
+   0,
+   "Third, next steps. To recap, I have three takeaways. The sensors are good enough, false alarms are rare but costly, and public trust must be built carefully. Thank you. I would be happy to answer questions.",
+   "第三，下一步。总结一下，我有三点结论：传感器足够好，误报很少但代价高，公众的信任必须谨慎建立。谢谢，我很乐意回答问题。"
+  ],
+  [
+   2,
+   "Thank you. Irina Ivanova, Novosibirsk. A lovely presentation. I only wonder whether in a city with many tall buildings, the sensors would not, so to say, be disturbed by other things. The traffic, the construction, and so on.",
+   "谢谢。我是新西伯利亚的伊琳娜·伊万诺娃。报告很精彩。我只是想知道，在高楼很多的城市里，传感器会不会，怎么说呢，被别的东西干扰。比如车流、施工之类。"
+  ],
+  [
+   0,
+   "If I have understood your point, you are concerned about noise in the data from traffic and construction. Is that right?",
+   "如果我理解得没错，您担心车流和施工会给数据带来噪声。是这样吗？"
+  ],
+  [
+   2,
+   "Yes, that is it.",
+   "对，就是这样。"
+  ],
+  [
+   0,
+   "Our system only counts a phone when it is stationary and when its motion matches a specific pattern. In addition, we require agreement from at least one hundred phones within five kilometers. This helps us filter out most everyday vibration.",
+   "我们的系统只在手机静止且其运动符合特定模式时才将其计入，并且要求五公里范围内至少一百部手机达成一致。这样有助于滤除大部分日常震动。"
+  ],
+  [
+   3,
+   "Hi, Minh Tran, from Hanoi. So, we have a city government that is very interested, but also very worried, as the last false alarm caused a panic in one district, and also the cost of the server, and the legal, who is responsible if people do not get a message... I guess that is a lot.",
+   "您好，我是河内的陈明。我们市政府很感兴趣，但也很担心，因为上一次误报在一个区引起了恐慌，还有服务器的成本，以及法律问题，如果人们没收到信息，谁来负责……我想这很多。"
+  ],
+  [
+   0,
+   "That is quite a lot, so let me separate it. I hear one real question: how should a city decide whether the risk of a false alarm is acceptable? Have I captured it?",
+   "确实不少，我来梳理一下。我听到的核心问题是：城市应该如何判断误报的风险是否可以接受？我抓对了吗？"
+  ],
+  [
+   3,
+   "Yes, thank you. That is the heart of it.",
+   "对，谢谢。这正是关键。"
+  ],
+  [
+   0,
+   "I would suggest comparing the cost of three false alarms a year with the benefit of nineteen warnings. We also recommend public drills before launch, so residents know what an alert means. We must never cry wolf. I cannot give legal advice, but I can connect you with colleagues who study liability.",
+   "我建议把每年三次误报的代价与十九次预警的收益作比较。我们还建议在启用前进行公众演练，让居民知道警报意味着什么。我们绝不能发假警报。我不能提供法律建议，但可以为您介绍研究责任问题的同事。"
+  ],
+  [
+   1,
+   "Thank you. That concludes our session. Please join me in thanking Dr. Abubakar.",
+   "谢谢。本场到此结束。请大家和我一起感谢阿布巴卡尔博士。"
+  ]
+ ],
+ "pts": [
+  [
+   "filter out",
+   "滤除;筛除",
+   ""
+  ],
+  [
+   "cry wolf",
+   "发假警报;虚张声势(狼来了)",
+   ""
+  ],
+  [
+   "To recap,...",
+   "简要回顾一下……",
+   ""
+  ]
+ ],
+ "source": {
+  "no": null,
+  "file": "Claude AI original",
+  "author": "Claude AI",
+  "keywords": [
+   "earthquake",
+   "early warning",
+   "recap",
+   "decoding questions"
+  ]
+ },
+ "zh_status": "approved",
+ "keys": [
+  [
+   "To recap,...",
+   "简要回顾一下……",
+   ""
+  ],
+  [
+   "filter out",
+   "滤除;筛除",
+   ""
+  ],
+  [
+   "so to say",
+   "可以说;打个比方",
+   ""
+  ],
+  [
+   "cry wolf",
+   "发假警报;虚张声势(狼来了)",
+   ""
+  ]
+ ]
+}

@@ -1,0 +1,187 @@
+{
+ "id": "L3-A11.1-1",
+ "level": 3,
+ "topic": "A11",
+ "subtopic": "A11.1",
+ "format": "discuss",
+ "title": "Should Downtowns Ban Cars?",
+ "zh": "市中心该禁行汽车吗?",
+ "names": [
+  "Chair Morgan",
+  "Aisha",
+  "Daniel",
+  "Nora",
+  "Luis"
+ ],
+ "about": "A university parliamentary debate on the motion 'This House would ban private cars from city centers.' The Government opens, the Opposition rebuts, and each side closes.",
+ "tip": "Study the pattern 'Even granting X, it fails because...'. In your own practice, define the motion first, then name the single clash point before you rebut.",
+ "lines": [
+  [
+   0,
+   "Order, order. The motion before the House is: this House would ban private cars from city centers. Prime Minister Aisha, you have the floor for your constructive.",
+   "请安静。本院的议题是:本院主张禁止私家车进入市中心。首相Aisha,请你作开场立论。"
+  ],
+  [
+   1,
+   "Thank you, Chair. Let me define the motion. By 'city centers' we mean the core zones of cities over five hundred thousand people. By 'ban' we mean a phased prohibition with exemptions for emergency, delivery and disabled access.",
+   "谢谢主席。我先界定议题。“市中心”指人口五十万以上城市的核心区域。“禁止”指分阶段的禁令,并对急救、配送和残障人士通行设置豁免。"
+  ],
+  [
+   2,
+   "Point of information, Madam Chair: do the exemptions cover private carers, or only ambulances and deliveries?",
+   "主席女士,我想插入一个质询:豁免是否涵盖私人护理人员,还是只包括救护车和配送?"
+  ],
+  [
+   1,
+   "Yes, registered home-care workers are covered. We make two arguments. First, public health: cars concentrate pollution exactly where people walk and breathe. Second, economics: space is the scarcest asset downtown, and parking uses it worst. We beg to propose.",
+   "是的,登记在册的居家护理人员在豁免之列。我们提出两点论证。第一是公共健康:汽车把污染集中在人们步行和呼吸的地方。第二是经济:市中心最稀缺的资源是空间,而停车是最差的用法。我方谨此提议。"
+  ],
+  [
+   0,
+   "Thank you, Prime Minister. I now call the Leader of the Opposition, Daniel.",
+   "谢谢首相。现在请反对党领袖Daniel发言。"
+  ],
+  [
+   2,
+   "Thank you. The Opposition accepts the definition, so the debate is about whether this ban is justified. The clash is simple: does it serve everyone, or only people who already live close in?",
+   "谢谢。反方接受这个定义,所以辩论的焦点是这项禁令是否正当。分歧很简单:它是服务所有人,还是只服务已经住得近的人?"
+  ],
+  [
+   0,
+   "Proceed with your rebuttal, Daniel.",
+   "Daniel,请开始你的反驳。"
+  ],
+  [
+   2,
+   "Let me rebut. The Government says health. Even granting that emissions fall downtown, it fails because they don't disappear. Congestion is pushed to the ring roads, where lower-income families live.",
+   "我来反驳。正方说的是健康。即便承认市中心排放会下降,这个论点仍然站不住,因为污染并没有消失,拥堵被推到了环路,而低收入家庭正住在那里。"
+  ],
+  [
+   3,
+   "Point of information: does the Opposition accept that cities with pedestrian cores saw foot traffic rise?",
+   "质询:反方是否承认,设有步行核心区的城市客流上升了?"
+  ],
+  [
+   2,
+   "I'll take that in a moment. On economics, small shops depend on customers who drive in. A nurse finishing a night shift with groceries is not taking a cargo bike. Why should she pay for a policy designed around the young and mobile?",
+   "我稍后回应这一点。在经济方面,小商铺依赖开车来的顾客。下夜班带着杂货的护士不会骑货运自行车。为什么她要为一项围绕年轻、行动方便者设计的政策买单?"
+  ],
+  [
+   3,
+   "Thank you. Madam Chair, the Opposition has changed the question. We never said no one drives. Our exemptions cover exactly that nurse, so that point fails on our own definition.",
+   "谢谢。主席女士,反方偷换了问题。我们从没说没人开车。我们的豁免恰恰涵盖了那位护士,所以这一点在我方定义下不成立。"
+  ],
+  [
+   4,
+   "Point of information: how many of those cities have lower-income ring suburbs like ours?",
+   "质询:那些城市里有多少像我们这样、环路周边住着低收入家庭?"
+  ],
+  [
+   3,
+   "Briefly: they paired the ban with subsidized transit. On displacement: even if some traffic moves outward, total exposure falls because far fewer people are standing next to it. And on shops, the evidence from cities that pedestrianized shows foot traffic rises.",
+   "简单说:它们把禁令与补贴公交配套实施。关于转移问题:即使部分车流外移,总体暴露量仍会下降,因为站在车流旁的人少得多。至于商铺,步行化城市的经验显示客流是上升的。"
+  ],
+  [
+   4,
+   "Let me crystallize for the Opposition. Two questions decide this. Who bears the cost, and who gets the benefit? The Government's own exemptions admit that the policy needs carve-outs for those who truly depend on cars.",
+   "我来为反方作总结。有两个问题决定胜负:谁承担成本,谁获得好处?正方自己的豁免条款就承认,这项政策需要为真正依赖汽车的人开口子。"
+  ],
+  [
+   3,
+   "Point of information: what are those alternatives, and do any of them actually take the cars off the road?",
+   "质询：你说的那些替代方案具体是什么？其中有哪一个真能把汽车移出街道？"
+  ],
+  [
+   4,
+   "I'll address that next. A blanket ban is a blunt instrument. Better tools exist: congestion pricing, better transit, safer streets. The Government has not shown why only a ban will do. We beg to oppose.",
+   "我接下来就谈这个。一刀切的禁令是个钝器。更好的工具是存在的:拥堵收费、更好的公交、更安全的街道。正方没有证明为什么只有禁令才行。我方谨此反对。"
+  ],
+  [
+   0,
+   "Thank you. Prime Minister, you may now close for the Government.",
+   "谢谢。首相,现在请你代表正方作总结。"
+  ],
+  [
+   1,
+   "Thank you, Chair. Where did this debate land? The Opposition offered alternatives, but congestion pricing still lets the wealthy buy their way in. Only a ban treats a clean-air street as a public good rather than a luxury.",
+   "谢谢主席。这场辩论落在了哪里?反方提出了替代方案,但拥堵收费仍然让富人可以花钱通行。只有禁令才把清洁空气的街道视为公共物品,而非奢侈品。"
+  ],
+  [
+   4,
+   "Point of information: can you name one city where a full ban reached your health goals?",
+   "质询:你能举出一个全面禁行就达到了健康目标的城市吗?"
+  ],
+  [
+   1,
+   "Several have reported lower pollution near their cores. They never answered our health case, only the logistics. Health is the principle, exemptions are the implementation. Proud to propose.",
+   "有好几个城市报告核心区污染降低了。他们始终没有回应我们的健康论点,只谈了后勤。健康是原则,豁免是执行层面的做法。我方自豪地提议。"
+  ]
+ ],
+ "pts": [
+  [
+   "point of information",
+   "(辩论中)插话提问",
+   ""
+  ],
+  [
+   "Even granting",
+   "即便承认……",
+   ""
+  ],
+  [
+   "crystallize",
+   "提炼归纳要点",
+   ""
+  ]
+ ],
+ "source": {
+  "no": null,
+  "file": "Claude AI original",
+  "author": "Claude AI",
+  "keywords": [
+   "parliamentary debate",
+   "motion",
+   "rebuttal",
+   "clash",
+   "crystallize"
+  ]
+ },
+ "zh_status": "approved",
+ "keys": [
+  [
+   "you have the floor",
+   "请你发言",
+   ""
+  ],
+  [
+   "point of information",
+   "(辩论中)插话提问",
+   ""
+  ],
+  [
+   "The clash is simple",
+   "分歧点很简单",
+   ""
+  ],
+  [
+   "Even granting",
+   "即便承认……",
+   ""
+  ],
+  [
+   "carve-outs",
+   "例外条款;豁免",
+   ""
+  ],
+  [
+   "buy their way in",
+   "花钱买特权进入",
+   ""
+  ],
+  [
+   "crystallize",
+   "提炼归纳要点",
+   ""
+  ]
+ ]
+}

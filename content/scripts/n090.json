@@ -1,0 +1,196 @@
+{
+ "id": "n090",
+ "level": 1,
+ "topic": "T06",
+ "subtopic": "6.1",
+ "format": "conv",
+ "title": "A Bus Tour",
+ "zh": "巴士旅游",
+ "names": [
+  "Traveller",
+  "Travel Agent"
+ ],
+ "about": "A traveler phoned to ask about trips to Kathmandu. The travel agent explained to him how they would travel, what they would bring, and how long in advance they should book the tickets.",
+ "tip": "Play once with English hidden. Then role-play in pairs and swap roles.",
+ "lines": [
+  [
+   0,
+   "Hello. I’d like some information about your trips to Kathmandu.",
+   "你好。我想了解一下你们去加德满都的旅行。"
+  ],
+  [
+   1,
+   "Yes, of course. What can I tell you?",
+   "好的，当然。您想了解什么？"
+  ],
+  [
+   0,
+   "Well, how, how do we travel?",
+   "嗯，我们怎么去？"
+  ],
+  [
+   1,
+   "It’s a specially adapted bus with room for sleeping and…",
+   "是一辆经过特别改装的巴士，有睡觉的空间，还有……"
+  ],
+  [
+   0,
+   "And, and, er, how many people in a group?",
+   "那，呃，一个团有多少人？"
+  ],
+  [
+   1,
+   "Well, the bus sleeps ten. Usually there are eight travellers and two drivers, a guide to look after you.",
+   "嗯，巴士能睡十个人。通常是八位旅客、两名司机，还有一名导游照顾大家。"
+  ],
+  [
+   0,
+   "So, so we sleep, um, normally, in, in the bus?",
+   "那么，我们通常就睡在巴士上？"
+  ],
+  [
+   1,
+   "Yes, and it’s fully equipped for cooking and it’s got a shower system that we put up every evening, weather permitting.",
+   "是的，车上设备齐全，可以做饭，还有淋浴系统，天气允许的话我们每天晚上搭起来。"
+  ],
+  [
+   0,
+   "Er, um... We leave from, from London?",
+   "呃……我们从伦敦出发吗？"
+  ],
+  [
+   1,
+   "Yes, and return to London.",
+   "是的，也回到伦敦。"
+  ],
+  [
+   0,
+   "Is there anything special we’d have to bring?",
+   "我们需要特别带些什么吗？"
+  ],
+  [
+   1,
+   "Oh, we give everyone a list of suitable clothes, etc. to bring. Of course, space is limited.",
+   "哦，我们会给每个人一份适合携带的衣物等的清单。当然，空间有限。"
+  ],
+  [
+   0,
+   "Oh, oh yes, I understand that. Now, how, how long in advance would I have to book?",
+   "哦，是的，我明白。那么，我得提前多久预订？"
+  ],
+  [
+   1,
+   "Well, it depends. Usually six or eight months, so don't leave it too late. It's amazing the number of people who are interested.",
+   "嗯，这要看情况。通常要提前六到八个月，所以别拖得太晚。感兴趣的人多得惊人。"
+  ],
+  [
+   0,
+   "Well, I’m interested in the ten-week trip next spring.",
+   "嗯，我对明年春天那趟十周的旅行感兴趣。"
+  ],
+  [
+   1,
+   "Um, that one leaves on the fourth of April.",
+   "嗯，那一趟四月四日出发。"
+  ],
+  [
+   0,
+   "Yeah. That’s right, yeah. It’ll be for two people.",
+   "对，没错。是两个人。"
+  ],
+  [
+   1,
+   "That'd be fine. Could you come in so we can go over all the details?",
+   "好的。您能过来一趟吗？我们可以把所有细节过一遍。"
+  ],
+  [
+   0,
+   "Yes, I think that'd be best, um, but can you give me some idea of how much it'll cost?",
+   "可以，我想那样最好，不过您能大概告诉我要多少钱吗？"
+  ],
+  [
+   1,
+   "Spring for ten weeks... Um, we haven't got the exact figures at the moment, but it's something like 1,100 pounds per person.",
+   "春季十周的……嗯，我们现在还没有确切的数字，不过大概每人1,100英镑。"
+  ],
+  [
+   0,
+   "OK. Um, I'll think it over. Can I get back to you in a couple of days?",
+   "好的。嗯，我再考虑一下。我过一两天再回复你，可以吗？"
+  ],
+  [
+   1,
+   "Yes, of course. Thanks for calling.",
+   "当然可以。谢谢来电。"
+  ],
+  [
+   0,
+   "Thank you. I'll call you soon. Bye.",
+   "谢谢。我很快会再打给你。再见。"
+  ],
+  [
+   1,
+   "Bye-bye.",
+   "再见。"
+  ]
+ ],
+ "pts": [
+  [
+   "weather permitting",
+   "天气允许的话"
+  ],
+  [
+   "give me some idea of how much",
+   "大概告诉我多少钱"
+  ],
+  [
+   "I'd like some information about",
+   "我想了解一下"
+  ]
+ ],
+ "source": {
+  "no": 90,
+  "file": "oral-ltt-18.doc",
+  "author": "（未注明）",
+  "keywords": [
+   "oral English",
+   "dialogue",
+   "travel",
+   "holiday",
+   "vacation"
+  ]
+ },
+ "zh_status": "approved",
+ "keys": [
+  [
+   "I'd like some information about",
+   "我想了解一下"
+  ],
+  [
+   "fully equipped for",
+   "配备齐全"
+  ],
+  [
+   "weather permitting",
+   "天气允许的话"
+  ],
+  [
+   "how long in advance would I have to book",
+   "要提前多久预订"
+  ],
+  [
+   "go over all the details",
+   "过一遍所有细节"
+  ],
+  [
+   "give me some idea of how much",
+   "大概告诉我多少钱"
+  ]
+ ],
+ "src528": [
+  263
+ ],
+ "qa_flags": [
+  "woven-528"
+ ]
+}

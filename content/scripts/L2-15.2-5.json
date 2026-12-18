@@ -1,0 +1,155 @@
+{
+ "id": "L2-15.2-5",
+ "level": 2,
+ "topic": "T15",
+ "subtopic": "15.2",
+ "format": "discuss",
+ "title": "Scooters on the Sidewalk",
+ "zh": "人行道上的电动滑板车",
+ "names": [
+  "Moderator Paula",
+  "Harold",
+  "Keisha",
+  "Stan"
+ ],
+ "about": "A local radio host talks with a retired teacher, a scooter commuter, and a city planner about electric scooters on sidewalks.",
+ "tip": "Practice stating a problem and a solution: 'The real issue is...' and 'What if we...?'. Use humor lightly, as the speakers do.",
+ "lines": [
+  [
+   0,
+   "Good morning, and welcome to Town Talk. Electric scooters: a handy ride or a menace? Harold, you wrote us an email.",
+   "早上好，欢迎收听《城镇漫谈》。电动滑板车：方便的出行工具还是危险的东西？哈罗德，你给我们写了封邮件。"
+  ],
+  [
+   1,
+   "I did. I'm seventy-four, and last week a scooter nearly ran me over on the sidewalk. I jumped like a startled cat.",
+   "是的。我七十四岁，上周一辆滑板车在人行道上差点撞到我。我像受惊的猫一样跳了起来。"
+  ],
+  [
+   0,
+   "Keisha, you ride one to work. Your side?",
+   "凯莎，你骑滑板车上班。说说你的看法？"
+  ],
+  [
+   2,
+   "First, I'm sorry that happened, Harold. Most riders don't want to hurt anyone. But honestly, the road feels scary, too. Cars don't give us much room.",
+   "首先，哈罗德，我对发生的事感到抱歉。大多数骑手不想伤害任何人。但说实话，马路也很可怕。汽车给我们的空间不多。"
+  ],
+  [
+   1,
+   "Oh, so you ride on the sidewalk instead?",
+   "哦，所以你就骑到人行道上？"
+  ],
+  [
+   2,
+   "Um, sometimes, when there's no bike lane. I know it's not ideal.",
+   "呃，有时候，没有自行车道的话。我知道这不理想。"
+  ],
+  [
+   3,
+   "The real issue is that our streets were built for cars.",
+   "真正的问题是，我们的街道是为汽车修建的。"
+  ],
+  [
+   2,
+   "Exactly. We only have bike lanes on about ten percent of the downtown roads.",
+   "没错。市中心的道路上只有大约百分之十有自行车道。"
+  ],
+  [
+   0,
+   "Stan, you work for the city. Can you fix that?",
+   "斯坦，你在市政府工作。你们能解决吗？"
+  ],
+  [
+   3,
+   "We're on it, but it takes time and money. In the meantime, we could set a speed limit of eight miles an hour on sidewalks.",
+   "我们正在着手，但这需要时间和资金。在此期间，我们可以把人行道限速设为每小时八英里。"
+  ],
+  [
+   2,
+   "That's reasonable. Honestly, I'd slow down if I knew there were fines.",
+   "这合理。说实话，如果知道有罚款，我会减速。"
+  ],
+  [
+   1,
+   "Hmm. Stan, the city needs to act. What if the scooters had a bell? I wouldn't jump if I heard it coming.",
+   "嗯。斯坦，市里得有所行动。要是滑板车装个铃呢？听到它过来我就不会吓一跳了。"
+  ],
+  [
+   3,
+   "Fair enough, Harold. A bell is cheap. We could make it a requirement for rentals.",
+   "有道理，哈罗德。铃很便宜。我们可以规定租赁车辆必须装。"
+  ],
+  [
+   2,
+   "I'd even ring it politely. 'Excuse me, coming through!'",
+   "我甚至会礼貌地按。“打扰一下，我要过去了！”"
+  ],
+  [
+   1,
+   "Now that I would appreciate. Politeness goes a long way.",
+   "这我就感激了。礼貌的作用很大。"
+  ],
+  [
+   0,
+   "A bell, a speed limit, and a lot of manners. Not a bad plan. We'll take your calls after the break.",
+   "铃铛、限速，再加上不少礼貌。这计划不错。广告之后我们接听大家的来电。"
+  ]
+ ],
+ "pts": [
+  [
+   "nearly ran me over",
+   "差点撞到我"
+  ],
+  [
+   "I know it's not ideal.",
+   "我知道这不理想。"
+  ],
+  [
+   "Politeness goes a long way.",
+   "礼貌的作用很大。"
+  ]
+ ],
+ "source": {
+  "no": null,
+  "file": "Claude AI original",
+  "author": "Claude AI",
+  "keywords": [
+   "scooters",
+   "sidewalk",
+   "city planning",
+   "debate"
+  ]
+ },
+ "zh_status": "approved",
+ "keys": [
+  [
+   "nearly ran me over",
+   "差点撞到我"
+  ],
+  [
+   "I know it's not ideal.",
+   "我知道这不理想。"
+  ],
+  [
+   "Politeness goes a long way.",
+   "礼貌的作用很大。"
+  ],
+  [
+   "coming through",
+   "让一让，我过去"
+  ],
+  [
+   "That's reasonable.",
+   "这合理。"
+  ],
+  [
+   "Not a bad plan.",
+   "这计划不错。"
+  ]
+ ],
+ "src528": [],
+ "qa_flags": [
+  "woven-528"
+ ]
+}

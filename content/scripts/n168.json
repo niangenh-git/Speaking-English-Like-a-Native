@@ -1,0 +1,192 @@
+{
+ "id": "n168",
+ "level": 1,
+ "topic": "T10",
+ "subtopic": "10.1",
+ "format": "conv",
+ "title": "What do you do when you have a cold?",
+ "zh": "你感冒时怎么办？",
+ "names": [
+  "A",
+  "B",
+  "C"
+ ],
+ "about": "When people have some health problems, they can try different ways to deal with them. Three people are talking about what they do when they do not feel well.",
+ "tip": "Play once with English hidden. Then role-play in pairs and swap roles.",
+ "lines": [
+  [
+   0,
+   "What do you do when you have a cold?",
+   "你感冒的时候怎么办？"
+  ],
+  [
+   1,
+   "Oh, when I have a runny nose, I drink lots of fluids and take vitamin C.",
+   "哦，我流鼻涕的时候，会多喝水，吃维生素C。"
+  ],
+  [
+   0,
+   "And if you've got a sore throat?",
+   "如果嗓子疼呢？"
+  ],
+  [
+   1,
+   "I gargle.",
+   "我漱口。"
+  ],
+  [
+   0,
+   "You gargle?",
+   "你漱口？"
+  ],
+  [
+   1,
+   "Yeah, with warm salt water. Like this. (Sound of gargling)",
+   "对，用温盐水。像这样。（漱口的声音）"
+  ],
+  [
+   0,
+   "Do you stay in bed?",
+   "你会卧床休息吗？"
+  ],
+  [
+   1,
+   "Mm. Nope. Why, do you?",
+   "嗯。不会。怎么，你会吗？"
+  ],
+  [
+   0,
+   "Not for a cold. But when I come down with the flu and I'm sore from head to toe, I do.",
+   "感冒不会。但得了流感、浑身酸痛的时候，我会。"
+  ],
+  [
+   2,
+   "Same here. And my wife usually makes me my very own pot of chicken soup.",
+   "我也是。而且我妻子通常会专门给我煮一锅鸡汤。"
+  ],
+  [
+   1,
+   "You're kidding. A whole pot? When I'm sick, the last thing I want to do is eat. I just drink hot tea, and I get better just as fast.",
+   "你开玩笑吧。一整锅？我生病的时候最不想做的事就是吃东西。我就喝热茶，好得一样快。"
+  ],
+  [
+   2,
+   "Oh, it's not that I'm hungry. Chicken soup reminds me of my grandmother, and just thinking about her makes all my aches and pains go away.",
+   "哦，倒不是因为饿。鸡汤让我想起我奶奶，一想到她，我所有的酸痛就都没了。"
+  ],
+  [
+   0,
+   "Does thinking about your grandmother cure a stomachache, too?",
+   "那想到你奶奶，肚子疼也能好吗？"
+  ],
+  [
+   2,
+   "Listen, my grandmother was a great person and a great nurse, so she never gave me chicken soup for a stomachache. As a matter of fact, when my stomach hurts, a little yogurt usually does the trick.",
+   "听着，我奶奶是个了不起的人，也是个了不起的护士，所以我肚子疼时她从不给我喝鸡汤。其实，我肚子疼的时候，吃点酸奶通常就管用。"
+  ],
+  [
+   0,
+   "Yuck, I can't stand yogurt. When my stomach hurts, especially if I feel sick to my stomach, I lie on my stomach and I feel better almost right away.",
+   "呸，我受不了酸奶。我肚子疼，尤其是恶心的时候，我趴着躺一会儿，几乎马上就好了。"
+  ],
+  [
+   1,
+   "You lie on your stomach?",
+   "你趴着躺？"
+  ],
+  [
+   0,
+   "Uh-huh.",
+   "嗯哼。"
+  ],
+  [
+   1,
+   "Not me. That'd make me feel even worse. I drink warm milk.",
+   "我不行。那会让我更难受。我喝热牛奶。"
+  ],
+  [
+   2,
+   "And what about when your back hurts?",
+   "那背疼的时候呢？"
+  ],
+  [
+   0,
+   "A hot bath is definitely the best medicine for a backache.",
+   "治背疼，热水澡绝对是最好的药。"
+  ],
+  [
+   2,
+   "No, you don't know how to live. When my back hurts, I get my wife to give me a massage.",
+   "不，你不懂生活。我背疼的时候，就让我妻子给我按摩。"
+  ],
+  [
+   1,
+   "Grandmothers, massages... give me a break! It all sounds pretty weird to me.",
+   "奶奶、按摩……饶了我吧！我听着都挺怪的。"
+  ]
+ ],
+ "pts": [
+  [
+   "Give me a break!",
+   "饶了我吧！"
+  ],
+  [
+   "come down with",
+   "患上（病）"
+  ],
+  [
+   "You're kidding",
+   "你在开玩笑吧"
+  ],
+  [
+   "the last thing I want to do",
+   "我最不想做的事"
+  ]
+ ],
+ "source": {
+  "no": 168,
+  "file": "oral-pls-04.doc",
+  "author": "何福胜",
+  "keywords": [
+   "speaking",
+   "dialogue",
+   "health",
+   "illness",
+   "treatment"
+  ]
+ },
+ "zh_status": "approved",
+ "keys": [
+  [
+   "I have a runny nose",
+   "我流鼻涕"
+  ],
+  [
+   "Give me a break!",
+   "饶了我吧！"
+  ],
+  [
+   "come down with",
+   "患上（病）"
+  ],
+  [
+   "You're kidding",
+   "你在开玩笑吧"
+  ],
+  [
+   "the last thing I want to do",
+   "我最不想做的事"
+  ],
+  [
+   "does the trick",
+   "管用"
+  ]
+ ],
+ "src528": [
+  43,
+  273
+ ],
+ "qa_flags": [
+  "woven-528"
+ ]
+}

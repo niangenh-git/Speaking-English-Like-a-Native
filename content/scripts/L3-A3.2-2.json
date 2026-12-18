@@ -1,0 +1,145 @@
+{
+ "id": "L3-A3.2-2",
+ "level": 3,
+ "topic": "A03",
+ "subtopic": "A3.2",
+ "format": "discuss",
+ "title": "Declining an Invitation Gracefully",
+ "zh": "得体地拒绝邀请",
+ "names": [
+  "Prof. Lindqvist",
+  "Aisha",
+  "Tom",
+  "Dr. Park"
+ ],
+ "about": "Aisha practices saying no to a conference-organizing request in three registers: to a senior professor, to a colleague friend, and in a written-style spoken reply to the organizer.",
+ "tip": "Pay attention to how the refusal is cushioned. Count the softening words ('unfortunately', 'I'd love to, but'). Then try making the same refusal sound firmer without being rude.",
+ "lines": [
+  [
+   0,
+   "Aisha, the message is: 'I can't take on the extra committee role this term.' Say it to Dr. Park, the department chair, in a formal register.",
+   "Aisha，信息是：『这学期我不能再担任这个委员会职务。』用正式语体对系主任Park博士说。"
+  ],
+  [
+   1,
+   "Dr. Park, thank you very much for thinking of me. I'm honored by the invitation. Regrettably, I'm not in a position to take on additional duties this term, given my teaching load and my dissertation deadlines.",
+   "Park博士，非常感谢您想到我。受邀我深感荣幸。遗憾的是，鉴于教学负担和论文截止日期，我这学期无法承担额外职责。"
+  ],
+  [
+   3,
+   "I understand. Perhaps we could revisit it in the spring?",
+   "我理解。也许春季我们可以再谈？"
+  ],
+  [
+   1,
+   "I'd be glad to. Thank you for your understanding.",
+   "我很乐意。感谢您的理解。"
+  ],
+  [
+   0,
+   "Notice 'I'm not in a position to', which sounds official and removes personal blame. Next, to Tom, a colleague you're friendly with.",
+   "注意『I'm not in a position to』，听起来很官方，也免去个人责任。接着对你友善的同事Tom说。"
+  ],
+  [
+   1,
+   "Hey Tom, I'd love to, but I'm totally maxed out this term. You know what they say: jack of all trades, master of none. I can't squeeze one more thing in without something giving way.",
+   "嘿Tom，我很想，但这学期我已经满负荷了。俗话说得好：样样通，样样松。再多塞一件事，就肯定有别的要垮。"
+  ],
+  [
+   2,
+   "No worries. I figured you'd say that. Maybe next semester?",
+   "没事，我就猜你会这么说。也许下学期？"
+  ],
+  [
+   1,
+   "Yeah, definitely. Put me down for the fall.",
+   "好啊，一定。把我记在秋季。"
+  ],
+  [
+   0,
+   "'Maxed out', 'squeeze in', 'put me down' are everyday, close-peer language. Now the hardest: Professor Lindqvist, the senior scholar who asked you personally, and who might take it badly.",
+   "『Maxed out』『squeeze in』『put me down』是日常的同辈用语。最难的来了：Lindqvist教授，亲自邀请你的资深学者，可能会不高兴。"
+  ],
+  [
+   1,
+   "Professor Lindqvist, I'm very grateful that you thought of me, and I don't say this lightly. I've given it real thought, and I've concluded I couldn't do it justice this term. May I suggest Dr. Rao, who has the expertise? And I'd welcome the chance to contribute in a smaller way, perhaps by reviewing submissions.",
+   "Lindqvist教授，非常感谢您想到我，这话我不是随口说的。我认真考虑过，结论是这学期我无法胜任。我是否可以推荐Rao博士，他有这方面的专长？我也乐意以较小的方式贡献，比如审阅投稿。"
+  ],
+  [
+   0,
+   "That's a gracious way to decline. The pattern is thanks, reason, alternative. Tell me, Aisha, what changed across the three versions besides vocabulary?",
+   "这是个得体的拒绝方式。模式是：感谢、理由、替代方案。Aisha，三个版本除了词汇之外还有什么变化？"
+  ],
+  [
+   1,
+   "The amount of explanation. The closer I am to the person, the less I need to justify. With the professor, I had to give reasons and an alternative.",
+   "解释的多少。我与对方越亲近，需要的辩解越少。对教授，我必须给出理由和替代方案。"
+  ],
+  [
+   2,
+   "And if somebody pushes back after a polite no? Say it again, or give in?",
+   "如果有人在你礼貌拒绝后还追着？再说一遍，还是让步？"
+  ],
+  [
+   3,
+   "Repeat it, kindly. 'As I said, I really can't this term' is firm without being rude, and most people respect it.",
+   "友好地重复。『如我所说，这学期我真的不行』坚定而不失礼，大多数人会尊重。"
+  ]
+ ],
+ "pts": [
+  [
+   "maxed out",
+   "忙到极限了",
+   ""
+  ],
+  [
+   "I'm not in a position to",
+   "我目前不便……（正式婉拒）",
+   ""
+  ],
+  [
+   "I couldn't do it justice",
+   "我无法把它做好",
+   ""
+  ]
+ ],
+ "source": {
+  "no": null,
+  "file": "Claude AI original",
+  "author": "Claude AI",
+  "keywords": [
+   "declining",
+   "politeness",
+   "register",
+   "academia"
+  ]
+ },
+ "zh_status": "approved",
+ "keys": [
+  [
+   "maxed out",
+   "忙到极限了",
+   ""
+  ],
+  [
+   "I'm not in a position to",
+   "我目前不便……（正式婉拒）",
+   ""
+  ],
+  [
+   "I couldn't do it justice",
+   "我无法把它做好",
+   ""
+  ],
+  [
+   "I don't say this lightly",
+   "我不是随便说的",
+   ""
+  ],
+  [
+   "Jack of all trades, master of none.",
+   "样样通，样样松。",
+   ""
+  ]
+ ]
+}

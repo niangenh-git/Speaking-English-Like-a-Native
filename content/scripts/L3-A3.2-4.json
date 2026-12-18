@@ -1,0 +1,160 @@
+{
+ "id": "L3-A3.2-4",
+ "level": 3,
+ "topic": "A03",
+ "subtopic": "A3.2",
+ "format": "discuss",
+ "title": "Giving Critical Feedback Three Ways",
+ "zh": "三种方式给出批评意见",
+ "names": [
+  "Coach Nguyen",
+  "Sara",
+  "Mr. Hale",
+  "Brooke"
+ ],
+ "about": "Sara must tell people that a presentation was too long: first to a senior manager, then to a junior colleague, then to her close friend and co-presenter.",
+ "tip": "Notice how directness increases as the power distance and the relationship change. Try to explain why you would choose each version in your own workplace.",
+ "lines": [
+  [
+   0,
+   "Sara, your message: 'The presentation was too long and lost the audience.' Version one: to Mr. Hale, a senior manager who gave the talk.",
+   "Sara，你的信息：『演讲太长，听众走神了。』版本一：对做演讲的高级经理Hale先生说。"
+  ],
+  [
+   1,
+   "Mr. Hale, thank you for letting me share some thoughts. The content was clearly valuable. If I may offer one observation, the audience may have been more engaged had the presentation been somewhat shorter. Perhaps the final section could be condensed.",
+   "Hale先生，感谢您让我分享想法。内容显然很有价值。如果可以提一点观察，如果演讲稍短一些，听众可能会更投入。或许最后一部分可以压缩。"
+  ],
+  [
+   2,
+   "That's a fair observation. I did notice people checking their phones.",
+   "这是个合理的观察。我确实注意到有人在看手机。"
+  ],
+  [
+   0,
+   "Heavy hedging: 'may have been', 'somewhat', 'perhaps'. Version two: Brooke, a junior colleague you're mentoring. Supportive, clear.",
+   "大量缓和：『may have been』『somewhat』『perhaps』。版本二：Brooke，你指导的初级同事。支持而清晰。"
+  ],
+  [
+   1,
+   "Brooke, nice work overall. One thing to work on: it ran about ten minutes too long, and I think people drifted around the twenty-minute mark. Next time, pick your three best points and let the rest go. Less is more.",
+   "Brooke，总体不错。有一点要改进：超时了大约十分钟，我觉得大概二十分钟的时候大家开始走神。下次选出你最好的三点，其余的舍掉。少即是多。"
+  ],
+  [
+   3,
+   "That's helpful. I always want to include everything.",
+   "很有帮助。我总想把所有内容都放进去。"
+  ],
+  [
+   1,
+   "Everyone does. It's hard to cut your own material.",
+   "大家都这样。删自己的材料很难。"
+  ],
+  [
+   0,
+   "Notice the structure: praise, specific problem, concrete advice. Version three: a close friend and co-presenter, the person who will take it personally if you're careless.",
+   "注意结构：表扬、具体问题、具体建议。版本三：好朋友兼共同演讲者，如果你不小心，她会往心里去。"
+  ],
+  [
+   1,
+   "Okay, honest moment. We lost them. I think we crammed too much in, and I'm as guilty as you are. Let's cut the second half down next time. Deal?",
+   "好，说句实话。我们把听众弄丢了。我觉得我们塞得太多，我和你一样有责任。下次把后半部分砍短。说定了？"
+  ],
+  [
+   3,
+   "Ha, yeah, I saw the glazed eyes. Deal. But you're doing the slides.",
+   "哈，对，我看到了那些呆滞的眼神。说定。不过幻灯片你来做。"
+  ],
+  [
+   0,
+   "Notice the use of 'we' to share the blame, which protects the friendship. What principle connects all three versions, Sara?",
+   "注意用『we』分担责任，这保护了友谊。Sara，三个版本背后有什么共同原则？"
+  ],
+  [
+   1,
+   "Keep the message, but cushion the blow differently depending on the relationship and the power gap.",
+   "保持信息不变，但根据关系和权力差距，用不同方式缓和打击。"
+  ],
+  [
+   3,
+   "For me, the junior version works best, honestly. I'd rather hear exactly what to fix than have people beat around the bush with polite hints.",
+   "老实说，对我来说初级版本最有效。我宁愿听到到底要改什么，也不要别人拐弯抹角地给些礼貌的暗示。"
+  ],
+  [
+   2,
+   "And from the senior side, I'd say hints work too well. We sometimes miss them completely, so don't be too subtle with us either.",
+   "而从资深者的角度，暗示太容易被忽略。我们有时完全没发现，所以对我们也别太含蓄。"
+  ],
+  [
+   0,
+   "That's it. Hold on to that sentence.",
+   "没错，记住这句话。"
+  ]
+ ],
+ "pts": [
+  [
+   "glazed eyes",
+   "目光呆滞（听众走神）",
+   ""
+  ],
+  [
+   "cushion the blow",
+   "缓和打击，委婉表达",
+   ""
+  ],
+  [
+   "beat around the bush",
+   "拐弯抹角",
+   ""
+  ],
+  [
+   "Less is more.",
+   "少即是多",
+   "Robert Browning"
+  ]
+ ],
+ "source": {
+  "no": null,
+  "file": "Claude AI original",
+  "author": "Claude AI",
+  "keywords": [
+   "feedback",
+   "hedging",
+   "power distance",
+   "register"
+  ]
+ },
+ "zh_status": "approved",
+ "keys": [
+  [
+   "glazed eyes",
+   "目光呆滞（听众走神）",
+   ""
+  ],
+  [
+   "be as guilty as someone",
+   "和某人一样有责任",
+   ""
+  ],
+  [
+   "cushion the blow",
+   "缓和打击，委婉表达",
+   ""
+  ],
+  [
+   "beat around the bush",
+   "拐弯抹角",
+   ""
+  ],
+  [
+   "Praise in public, criticize in private.",
+   "当众表扬，私下批评",
+   ""
+  ],
+  [
+   "Less is more.",
+   "少即是多",
+   "Robert Browning"
+  ]
+ ]
+}

@@ -1,0 +1,100 @@
+{
+ "id": "L3-A9.2-3",
+ "level": 3,
+ "topic": "A09",
+ "subtopic": "A9.2",
+ "format": "speech",
+ "title": "Inflation, Explained Up the Ladder",
+ "zh": "从浅入深讲通货膨胀",
+ "names": [
+  "Marisol Vega"
+ ],
+ "about": "An economist demonstrates explaining inflation and interest rates to a high-school student, to a fellow analyst, and to a small-business owner deciding whether to expand.",
+ "tip": "Notice each tier's anchor: a pizza for the student, a mechanism for the analyst, a decision for the owner. Choose your own anchors when you practice.",
+ "lines": [
+  [
+   0,
+   "Today I'll explain how interest rates fight inflation, three times, three audiences, about ninety seconds each. First, a high schooler. Say your favorite pizza costs ten dollars one year, and eleven the next. That's inflation, prices creeping up. Money buys a little less each year.",
+   "今天我把利率如何对抗通货膨胀讲三遍，三类听众，每次大约九十秒。首先对象是高中生。假如你最爱的比萨今年十美元，明年十一美元。这就是通货膨胀，物价悄悄上涨。钱每年能买到的东西少一点。"
+  ],
+  [
+   0,
+   "When prices rise too fast, the central bank can raise interest rates. Borrowing gets more expensive, so people and companies spend less. When fewer people are buying pizza, the owner can't keep raising the price. Now a fellow analyst. The transmission mechanism runs through several channels: higher policy rates raise financing costs, dampen investment and durable consumption, strengthen the currency, and tighten financial conditions through asset prices.",
+   "当物价上涨太快时，央行可以提高利率。借钱变得更贵，所以个人和公司花得更少。买比萨的人少了，店主就没法一直涨价。接着是同行分析师。传导机制通过多个渠道发挥作用：政策利率上升提高融资成本，抑制投资和耐用品消费，使货币升值，并通过资产价格收紧金融环境。"
+  ],
+  [
+   0,
+   "But lags are long and variable, perhaps twelve to eighteen months, which is why central banks risk overshooting. And if inflation expectations de-anchor, then workers and firms build higher prices into contracts, and the problem feeds itself. I'd flag one disagreement in the field. Some of us attribute recent inflation mainly to supply shocks, which rate hikes address only indirectly. Others stress demand. The honest answer is probably a mix, and the shares are contested.",
+   "但滞后期长且不固定，也许十二到十八个月，所以央行有调控过度的风险。而且如果通胀预期失去锚定，工人和企业就会把更高的价格写进合同，问题会自我强化。我想指出这个领域的一个分歧。我们中有些人把近来的通胀主要归因于供给冲击，而加息只能间接地应对。另一些人强调需求。诚实的回答大概是两者兼有，而各自的比重存在争议。"
+  ],
+  [
+   0,
+   "Finally, a bakery owner thinking about opening a second location. What does this mean for you? Your loan will cost more. If you borrow two hundred thousand dollars, a two-point rate increase adds roughly four thousand dollars a year in interest. On the other hand, if rates are cooling inflation, your flour, butter and rent may stop climbing as fast. So the decision comes down to timing and cash flow. Can the new shop break even if sales start slow?",
+   "最后对象是一位考虑开第二家分店的面包店老板。这对你意味着什么？你的贷款会更贵。如果你借二十万美元，利率上升两个百分点，每年大约多出四千美元利息。另一方面，如果利率在给通胀降温，你的面粉、黄油和租金可能不会涨得那么快。所以决定取决于时机和现金流。如果开张时销售慢，新店能否保本？"
+  ],
+  [
+   0,
+   "My advice is to test demand before you commit. Run a pop-up stand for two months, negotiate a fixed-rate loan, and keep in reserve six months of expenses. That way, you're not betting the whole business on a forecast. Same mechanism, three vocabularies. The pizza gives you the picture, the channels give the logic, and the loan gives the decision.",
+   "我的建议是在投入之前先测试需求。先摆两个月的快闪摊位，谈一笔固定利率的贷款，并留出六个月的开支作为储备。这样你就不是把整个生意押在一个预测上。同一个机制，三套词汇。比萨给出画面，传导渠道给出逻辑，贷款给出决策。"
+  ]
+ ],
+ "pts": [
+  [
+   "lags are long and variable",
+   "(政策)时滞又长又不确定",
+   "Milton Friedman"
+  ],
+  [
+   "Inflation is always and everywhere a monetary phenomenon",
+   "通货膨胀无论何时何地都是货币现象",
+   "Milton Friedman"
+  ],
+  [
+   "break even",
+   "收支平衡、不赔不赚",
+   ""
+  ]
+ ],
+ "source": {
+  "no": null,
+  "file": "Claude AI original",
+  "author": "Claude AI",
+  "keywords": [
+   "inflation",
+   "interest rates",
+   "audience",
+   "register",
+   "analogy"
+  ]
+ },
+ "zh_status": "approved",
+ "keys": [
+  [
+   "lags are long and variable",
+   "(政策)时滞又长又不确定",
+   "Milton Friedman"
+  ],
+  [
+   "Inflation is always and everywhere a monetary phenomenon",
+   "通货膨胀无论何时何地都是货币现象",
+   "Milton Friedman"
+  ],
+  [
+   "break even",
+   "收支平衡、不赔不赚",
+   ""
+  ],
+  [
+   "keep in reserve",
+   "留作储备、备用",
+   ""
+  ],
+  [
+   "the problem feeds itself",
+   "问题自我强化、越滚越大",
+   ""
+  ]
+ ],
+ "voice": "f",
+ "para": true
+}

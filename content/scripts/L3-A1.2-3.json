@@ -1,0 +1,179 @@
+{
+ "id": "L3-A1.2-3",
+ "level": 3,
+ "topic": "A01",
+ "subtopic": "A1.2",
+ "format": "discuss",
+ "title": "Mid-Year Review: A Rising Star Stalls",
+ "zh": "年中评估:新星停滞",
+ "names": [
+  "Greg Palmer",
+  "Mei-Ling Tan",
+  "Naomi Shapiro"
+ ],
+ "about": "Greg gives mid-year feedback to Mei-Ling, a talented analyst whose work has become less reliable. A senior colleague, Naomi, who works closely with her, has been invited to share what she sees.",
+ "tip": "Notice the \"sandwich\" is not used here. Greg is warm but specific. Practice giving feedback with data, naming your own part, and asking an open question like \"What's getting in the way?\".",
+ "lines": [
+  [
+   0,
+   "Mei-Ling, thanks for coming. First, I want to say I'm glad you're on this team. Your analysis on the retention study was the best I've seen this year. I've asked Naomi to join because she works with you daily.",
+   "Mei-Ling,谢谢你来。首先,我想说我很高兴你在这个团队。你在留存研究上的分析是我今年见过最好的。我请Naomi一起参加,因为她每天都和你合作。"
+  ],
+  [
+   1,
+   "Thanks. Is something wrong? You sound serious.",
+   "谢谢。出什么事了吗?你听起来很严肃。"
+  ],
+  [
+   0,
+   "I'd like to talk about the last two months. In that time, three reports went out with errors, and two meetings started without your section ready. That's out of line with what I know you can do.",
+   "我想谈谈过去两个月。这期间有三份报告出现了错误,有两次会议开始时你的部分还没准备好。这与我所了解的你的水平不符。"
+  ],
+  [
+   1,
+   "I know. I've been working hard. It just feels like there's always something new.",
+   "我知道。我一直很努力。只是总感觉不断有新的事情。"
+  ],
+  [
+   2,
+   "If I can add something, Mei-Ling, I've noticed you saying yes to almost every request. Last week, you took on two new dashboards while finishing the quarterly report.",
+   "Mei-Ling,我可以补充一点,我注意到你几乎对每个请求都说好。上周你在做季度报告的同时,又接了两个新看板。"
+  ],
+  [
+   1,
+   "Well, they asked, and I didn't want to look like I can't handle it.",
+   "嗯,他们开口了,我不想让人觉得我应付不来。"
+  ],
+  [
+   0,
+   "That makes sense, and it comes from a good place. So let me check I've got this right. You've been taking on more than you can finish well; you bite off more than you can chew, partly because you don't want to disappoint anyone. Is that close?",
+   "这说得通,而且出发点是好的。让我确认一下我理解对不对。你承担了超出你能做好的工作量,总是贪多嚼不烂,部分原因是你不想让任何人失望。是这样吗?"
+  ],
+  [
+   1,
+   "Yes, that's close. And honestly, I'm tired.",
+   "是的,差不多。而且说实话,我很累。"
+  ],
+  [
+   0,
+   "Thank you for telling me. I also need to own something. I never set clear priorities for you, and I handed out work without asking what was already on your plate. That's on me.",
+   "谢谢你告诉我。我也需要承认一点。我从没为你设定清晰的优先级,分配工作时也没问你手头已有什么。这是我的责任。"
+  ],
+  [
+   1,
+   "I didn't expect you to say that.",
+   "我没想到你会这样说。"
+  ],
+  [
+   0,
+   "It's true. So what's getting in the way of saying \"not this week\" when something new comes in?",
+   "这是事实。那么在有新任务进来时,说\"这周不行\"最大的障碍是什么?"
+  ],
+  [
+   1,
+   "I think I worry it'll hurt my chances for promotion.",
+   "我想我担心这会影响我的晋升机会。"
+  ],
+  [
+   2,
+   "For what it's worth, the people who get promoted here are the ones whose work is trusted. Quality matters more than volume.",
+   "就我所知,这里被提拔的人是工作值得信赖的人。质量比数量更重要。"
+  ],
+  [
+   0,
+   "Exactly. Here's what I'd suggest. You and I meet for fifteen minutes every Monday to rank your priorities. Anything new goes through me. And in three months, we look at the error rate together.",
+   "没错。我的建议是:每周一你和我碰面十五分钟,给你的工作排优先级。任何新任务都经过我。三个月后,我们一起看看错误率。"
+  ],
+  [
+   1,
+   "That sounds manageable. Thank you, Greg.",
+   "听起来可行。谢谢你,Greg。"
+  ],
+  [
+   0,
+   "One last thing. If the workload gets heavy before our next Monday, send me a message. You won't be bothering me, and I'd rather hear it early.",
+   "最后一件事。如果在下周一之前工作量变大,给我发消息。你不会打扰我,我宁愿早点知道。"
+  ],
+  [
+   1,
+   "Okay, I'll do that. I feel a lot better than when I walked in.",
+   "好的,我会的。我现在比进来时感觉好多了。"
+  ],
+  [
+   2,
+   "And I'll help you draft a polite way to say \"not this week\" to the others.",
+   "我也会帮你拟一个礼貌地对其他人说\"这周不行\"的说法。"
+  ]
+ ],
+ "pts": [
+  [
+   "comes from a good place",
+   "出于好意",
+   ""
+  ],
+  [
+   "own something",
+   "担起一份责任",
+   ""
+  ],
+  [
+   "what's getting in the way",
+   "是什么在阻碍你",
+   ""
+  ],
+  [
+   "bite off more than you can chew",
+   "贪多嚼不烂;力不从心地揽事",
+   ""
+  ]
+ ],
+ "source": {
+  "no": null,
+  "file": "Claude AI original",
+  "author": "Claude AI",
+  "keywords": [
+   "performance review",
+   "workload",
+   "ownership",
+   "coaching"
+  ]
+ },
+ "zh_status": "approved",
+ "keys": [
+  [
+   "taking on more than",
+   "揽下过多的事",
+   ""
+  ],
+  [
+   "comes from a good place",
+   "出于好意",
+   ""
+  ],
+  [
+   "own something",
+   "担起一份责任",
+   ""
+  ],
+  [
+   "what's getting in the way",
+   "是什么在阻碍你",
+   ""
+  ],
+  [
+   "on your plate",
+   "在你手头/待处理",
+   ""
+  ],
+  [
+   "out of line with",
+   "与……不符",
+   ""
+  ],
+  [
+   "bite off more than you can chew",
+   "贪多嚼不烂;力不从心地揽事",
+   ""
+  ]
+ ]
+}

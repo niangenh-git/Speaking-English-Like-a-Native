@@ -1,0 +1,160 @@
+{
+ "id": "n233",
+ "level": 1,
+ "topic": "T13",
+ "subtopic": "13.3",
+ "format": "conv",
+ "title": "The New Haircut",
+ "zh": "新发型",
+ "names": [
+  "Woman",
+  "Man"
+ ],
+ "about": "The two speakers are in conflict about the man’s opinion of the woman’s haircut. The man wants the woman to take him literally, while the woman wants a more enthusiastic response to her haircut.",
+ "tip": "Play once with English hidden. Then role-play in pairs and swap roles.",
+ "lines": [
+  [
+   0,
+   "Honey, do you notice anything different?",
+   "亲爱的，你有没有发现我哪里不一样？"
+  ],
+  [
+   1,
+   "Um... is that a new dress?",
+   "呃……是新裙子吗？"
+  ],
+  [
+   0,
+   "I can't believe you can't tell!",
+   "我真不敢相信你看不出来！"
+  ],
+  [
+   1,
+   "Wait, I know! You got a haircut!",
+   "等等，我知道了！你剪头发了！"
+  ],
+  [
+   0,
+   "Yeah! So, how do you like it?",
+   "对！那你觉得怎么样？"
+  ],
+  [
+   1,
+   "Um, well... I guess it's okay.",
+   "呃，嗯……还行吧。"
+  ],
+  [
+   0,
+   "Okay? What do you mean, okay? Good okay or bad okay?",
+   "还行？什么叫还行？是好的还行，还是不好的还行？"
+  ],
+  [
+   1,
+   "It's okay. I mean, it's okay.",
+   "就是还行。我的意思就是还行。"
+  ],
+  [
+   0,
+   "Well, if you just think it's okay, you must not like it.",
+   "哼，如果你只觉得还行，那你肯定是不喜欢。"
+  ],
+  [
+   1,
+   "That's not what I said.",
+   "我可没这么说。"
+  ],
+  [
+   0,
+   "Then what do you mean?",
+   "那你到底什么意思？"
+  ],
+  [
+   1,
+   "Nothing! I don't mean anything! It doesn't make any sense to read so much into one word!",
+   "没什么！我没别的意思！为一个词想那么多，真是讲不通！"
+  ],
+  [
+   0,
+   "I knew it. Your face says it all. You hate it, don't you?",
+   "我就知道。你的表情说明了一切。你讨厌它，对不对？"
+  ],
+  [
+   1,
+   "Uh, I didn't say that.",
+   "呃，我没这么说。"
+  ],
+  [
+   0,
+   "No, but I know that when you don't say anything nice, it means you don't like it. I shouldn't have done it. I know you like my hair longer.",
+   "你是没说，可我知道，你要是不夸一句，就说明你不喜欢。我真不该剪的。我知道你喜欢我留长发。"
+  ],
+  [
+   1,
+   "I didn't mean it that way! It's just a haircut, and I think it looks fine.",
+   "我不是那个意思！这只是个发型，我觉得挺好看的。"
+  ]
+ ],
+ "pts": [
+  [
+   "That’s not what I said",
+   "我不是这个意思"
+  ],
+  [
+   "I knew it",
+   "我就知道"
+  ],
+  [
+   "Your face says it all.",
+   "你的表情说明了一切。"
+  ],
+  [
+   "It doesn't make any sense",
+   "讲不通，不合理"
+  ]
+ ],
+ "source": {
+  "no": 233,
+  "file": "haircut.doc",
+  "author": "Karen Carlisi & Susana Christie",
+  "keywords": [
+   "men and women",
+   "dialogue",
+   "conflict"
+  ]
+ },
+ "zh_status": "approved",
+ "keys": [
+  [
+   "notice anything different",
+   "注意到有什么不同"
+  ],
+  [
+   "I can’t believe you can’t tell",
+   "真不敢相信你看不出来"
+  ],
+  [
+   "That’s not what I said",
+   "我不是这个意思"
+  ],
+  [
+   "I knew it",
+   "我就知道"
+  ],
+  [
+   "Your face says it all.",
+   "你的表情说明了一切。"
+  ],
+  [
+   "It doesn't make any sense",
+   "讲不通，不合理"
+  ]
+ ],
+ "src528": [
+  73,
+  161,
+  437
+ ],
+ "qa_flags": [
+  "woven-528"
+ ]
+}

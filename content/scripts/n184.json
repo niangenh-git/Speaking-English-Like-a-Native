@@ -1,0 +1,130 @@
+{
+ "id": "n184",
+ "level": 1,
+ "topic": "T11",
+ "subtopic": "11.1",
+ "format": "conv",
+ "title": "What do you think of …",
+ "zh": "你觉得……怎么样",
+ "names": [
+  "Amy",
+  "Ben",
+  "Chloe",
+  "Dan"
+ ],
+ "about": "Four people are talking about what they plan to do over the weekend. Some prefer to go to the amusement park or go Bungee jumping, while others prefer to go shopping, or even stay at home and sleep.",
+ "tip": "Play once with English hidden. Then role-play in pairs and swap roles.",
+ "lines": [
+  [
+   0,
+   "What do you think of going to an amusement park?",
+   "你觉得去游乐园怎么样？"
+  ],
+  [
+   1,
+   "It sounds fantastic. I love amusement parks, especially the rides. Last time I went to an amusement park I rode the roller coaster five times.",
+   "听起来太棒了。我喜欢游乐园，尤其是游乐设施。上次去游乐园，我坐了五次过山车。"
+  ],
+  [
+   0,
+   "What do you think of seeing a magic show?",
+   "你觉得看魔术表演怎么样？"
+  ],
+  [
+   2,
+   "Um, a magic show? Not for me, thanks. I wouldn't find it interesting. Maybe ten years ago when I was a kid, but not now. Honestly, I'd rather stay home and sleep.",
+   "呃，魔术表演？不适合我，谢谢。我不会觉得有意思。也许十年前我小时候会，现在不会。说实话，我宁愿待在家里睡觉。"
+  ],
+  [
+   0,
+   "What do you think of going to the zoo?",
+   "你觉得去动物园怎么样？"
+  ],
+  [
+   3,
+   "Mmm. Actually, I'm not really into zoos. I hate seeing animals in cages, and the worst part is the smell! Yuck. I'd rather do something more exciting, like bungee jumping.",
+   "嗯。其实我不太喜欢动物园。我讨厌看到动物被关在笼子里，最糟的是那股味道！呃。我更想做点刺激的事，比如蹦极。"
+  ],
+  [
+   0,
+   "Bungee jumping! Wow! Are you serious?",
+   "蹦极！哇！你是认真的吗？"
+  ],
+  [
+   3,
+   "Totally! So, what do you think of playing tennis this weekend?",
+   "当然！那么，这个周末打网球你觉得怎么样？"
+  ],
+  [
+   0,
+   "Tennis? Honestly, that's not my cup of tea. It sounds boring. I'd rather meet up with some friends and check out the sales at the mall this weekend. We usually spend hours going from one store to another. It's fun.",
+   "网球？说实话，那不是我喜欢的类型，听起来很无聊。这个周末我宁愿跟朋友碰面，去商场看看打折。我们通常会从一家店逛到另一家，一逛就是好几个小时。很有意思。"
+  ],
+  [
+   3,
+   "Really? Well, let's see how the weekend goes, then.",
+   "真的吗？那好，我们看这个周末的情况再说吧。"
+  ]
+ ],
+ "pts": [
+  [
+   "Not for me, thanks",
+   "我就不去了，谢谢"
+  ],
+  [
+   "I'm not really into",
+   "我并不太喜欢"
+  ],
+  [
+   "I'd rather",
+   "我宁愿"
+  ]
+ ],
+ "source": {
+  "no": 184,
+  "file": "oral-pls-07.doc",
+  "author": "何福胜",
+  "keywords": [
+   "speaking",
+   "conversation",
+   "leisure",
+   "free time",
+   "activity",
+   "weekend",
+   "fun"
+  ]
+ },
+ "zh_status": "approved",
+ "keys": [
+  [
+   "Not for me, thanks",
+   "我就不去了，谢谢"
+  ],
+  [
+   "I'm not really into",
+   "我并不太喜欢"
+  ],
+  [
+   "I'd rather",
+   "我宁愿"
+  ],
+  [
+   "the worst part is",
+   "最糟的是"
+  ],
+  [
+   "What do you think of",
+   "你觉得……怎么样"
+  ],
+  [
+   "from one store to another",
+   "逛了一家又一家"
+  ]
+ ],
+ "src528": [
+  238
+ ],
+ "qa_flags": [
+  "woven-528"
+ ]
+}

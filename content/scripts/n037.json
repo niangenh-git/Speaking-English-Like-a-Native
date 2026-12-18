@@ -1,0 +1,121 @@
+{
+ "id": "n037",
+ "level": 2,
+ "topic": "T02",
+ "subtopic": "2.4",
+ "format": "conv",
+ "title": "Talking about Past Events",
+ "zh": "谈论过去的事",
+ "names": [
+  "John",
+  "Bob"
+ ],
+ "about": "Bob was telling John about something he experienced many years ago. He met a woman and seemed to fall in love with her at once. He asked her to marry him. Though they didn't get married, Bob remembered this past event clearly and might not forget it in his lifetime.",
+ "tip": "Play once with English hidden. Then role-play in pairs and swap roles.",
+ "lines": [
+  [
+   0,
+   "Say, Bob…",
+   "嘿，鲍勃……"
+  ],
+  [
+   1,
+   "Yeah?",
+   "嗯？"
+  ],
+  [
+   0,
+   "Didn’t you once almost get married, a long time before you met Mary?",
+   "你在认识玛丽的很久以前，是不是有一次差点结婚？"
+  ],
+  [
+   1,
+   "Oh, yeah, I did. That was a long time ago, but I'll never forget that. That was in, um, Philadelphia, of all places. I was twenty-one. I'd knocked back a few drinks, you know, so I was feeling pretty good by then, and I was out on the road working with some people, and there was this woman I really liked, blond, beautiful, real nice. So we were standing out in front of the hotel, about two in the morning, and I said, \"What do you think about getting married?\" I was crazy about her.",
+   "哦，是的，有过。那是很久以前的事了，不过我永远忘不了。那是在费城，偏偏是费城。我二十一岁。我喝了几杯，你知道，所以那会儿感觉相当不错，当时我在外面跑，和一些人一起工作，有个女人我特别喜欢，金发，漂亮，人真的很好。于是我们站在旅馆门前，大概凌晨两点，我说：“你觉得结婚怎么样？”我对她着迷死了。"
+  ],
+  [
+   0,
+   "Yeah? And what happened next?",
+   "是吗？后来怎么样了？"
+  ],
+  [
+   1,
+   "Uh, she said she was really flattered by the offer, and um... then I said, well, think about it, and I guess she did. We talked about it later on, but nothing ever came of it. Great woman! Real nice.",
+   "呃，她说她对我的求婚感到很荣幸，嗯……然后我说，好吧，你考虑考虑，我想她确实考虑了。后来我们谈过这件事，可是什么结果也没有。很棒的女人！真的很好。"
+  ],
+  [
+   0,
+   "What would you’ve done if she’d said yes? Would you have gone through with it? I mean, you were a little drunk then; maybe, uh if you’d sobered up.",
+   "如果她说愿意，你会怎么做？你会真的去结婚吗？我是说，你当时有点醉了；也许，呃，等你酒醒之后……"
+  ],
+  [
+   1,
+   "Yeah, yeah, I honestly don't know, but I think I would have. I think I would have. But later on I would probably have regretted it, you know, because we were really so different.",
+   "是啊，是啊，我真的不知道，不过我想我会的。我想我会的。不过后来我大概会后悔，你知道，因为我们真的太不一样了。"
+  ],
+  [
+   0,
+   "Hmm. That was a close call, then.",
+   "嗯。那这下真是好险。"
+  ]
+ ],
+ "pts": [
+  [
+   "of all places",
+   "偏偏是那个地方"
+  ],
+  [
+   "nothing ever came of it",
+   "后来不了了之"
+  ],
+  [
+   "I'll never forget that",
+   "我永远忘不了"
+  ]
+ ],
+ "source": {
+  "no": 37,
+  "file": "oral-foe-4.doc",
+  "author": "Leo Jones, C. von Baeyer",
+  "keywords": [
+   "oral English",
+   "dialogue",
+   "past events",
+   "experiences"
+  ]
+ },
+ "zh_status": "approved",
+ "keys": [
+  [
+   "I'll never forget that",
+   "我永远忘不了"
+  ],
+  [
+   "of all places",
+   "偏偏是那个地方"
+  ],
+  [
+   "knocked back a few drinks",
+   "灌了几杯酒"
+  ],
+  [
+   "flattered by the offer",
+   "对这个提议受宠若惊"
+  ],
+  [
+   "nothing ever came of it",
+   "后来不了了之"
+  ],
+  [
+   "gone through with it",
+   "把它做成，坚持到底"
+  ]
+ ],
+ "src528": [
+  33,
+  14
+ ],
+ "qa_flags": [
+  "woven-528"
+ ]
+}

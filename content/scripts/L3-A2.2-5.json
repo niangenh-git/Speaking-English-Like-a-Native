@@ -1,0 +1,155 @@
+{
+ "id": "L3-A2.2-5",
+ "level": 3,
+ "topic": "A02",
+ "subtopic": "A2.2",
+ "format": "discuss",
+ "title": "Defending the Price Rise",
+ "zh": "为涨价辩护",
+ "names": [
+  "Tessa",
+  "Mr. Brandt",
+  "Yusuf",
+  "Lena"
+ ],
+ "about": "Tessa, a sales director, presents a seven percent price increase to a skeptical board member, Mr. Brandt, along with Yusuf from finance and Lena from customer success.",
+ "tip": "Notice how Tessa reframes 'price increase' as 'value delivered' and uses 'I hear you' before disagreeing. Practice this soft turn-around under pressure.",
+ "lines": [
+  [
+   0,
+   "Thank you for having me. Over the past two years, we've added eleven features, cut response time by forty percent, and our customers are using the product twice as much. Yet our prices haven't moved. I'm proposing a seven percent adjustment, and I'll explain why it's justified.",
+   "谢谢邀请。过去两年里，我们增加了十一项功能，响应时间缩短了四成，客户使用量翻倍，但价格一直没动。我提议上调百分之七，我来解释为什么合理。"
+  ],
+  [
+   1,
+   "Tessa, I'll be direct. Raising prices during a slowdown looks tone-deaf, and it could be the straw that breaks the camel's back. Customers will leave.",
+   "Tessa，我直说。经济放缓时涨价显得不合时宜，可能成为压垮骆驼的最后一根稻草。客户会流失。"
+  ],
+  [
+   0,
+   "I hear you, Mr. Brandt, and that's the risk I've spent the most time on. So let me show you what I modeled. Even if we lose three percent of customers, which is higher than any past increase, we net about four percent more revenue.",
+   "我理解您的顾虑，Brandt先生，这也是我花时间最多的风险。我给您看看我的建模。即使我们流失百分之三的客户，这比以往任何一次涨价都高，我们净收入仍增加约百分之四。"
+  ],
+  [
+   2,
+   "Those numbers hold if the churn assumption is right. Where does the three percent come from?",
+   "这些数字要在流失率假设正确时才成立。三个百分点从哪来？"
+  ],
+  [
+   0,
+   "From our last two increases, which saw churn of one point two and one point eight percent. I tripled the worse case to be conservative.",
+   "来自我们过去两次涨价，流失率分别是百分之一点二和一点八。我把较差的情况翻了三倍以求保守。"
+  ],
+  [
+   3,
+   "If I may add something from customer success: our biggest complaints are not about price. They are about onboarding, which we've fixed. I think customers will accept the increase if we explain it well.",
+   "我从客户成功的角度补充一点：客户最大的抱怨不是价格，而是入门引导，而这个我们已经改好了。我认为只要解释得好，客户会接受涨价。"
+  ],
+  [
+   1,
+   "Explaining doesn't stop a competitor from offering a discount, though. And don't kill the goose that lays the golden eggs.",
+   "但解释并不能阻止竞争对手提供折扣。而且不要杀鸡取卵。"
+  ],
+  [
+   0,
+   "True, and I won't claim otherwise. Two competitors could undercut us. But our contracts are, on average, two years, so any switch costs the customer months of retraining. That's our protection, rather than the price tag.",
+   "没错，我不会否认。两家竞争对手可能压低价格。但我们的合同平均两年，任何切换都要让客户花几个月重新培训。这才是我们的保护，而不是价格本身。"
+  ],
+  [
+   2,
+   "Could we soften the blow? Phase the increase, say three percent now and four in the autumn?",
+   "能缓和一下冲击吗？分阶段涨，比如现在三个点，秋天四个点？"
+  ],
+  [
+   0,
+   "That's a reasonable compromise. It lowers the shock for customers, though it delays about a hundred and twenty thousand in revenue. I'd support it if we communicate both steps up front.",
+   "这是合理的折中。它能降低客户的冲击，不过会推迟大约十二万美元的收入。如果我们一开始就说明两步，我支持。"
+  ],
+  [
+   1,
+   "Hmm. That I can accept. Customers hate surprises more than they hate increases.",
+   "嗯，这个我能接受。客户讨厌意外甚过讨厌涨价。"
+  ],
+  [
+   2,
+   "I'd also want a script for the sales team. If every rep explains it differently, the message falls apart.",
+   "我还想为销售团队准备一份话术。如果每个销售讲法不同，信息就散了。"
+  ],
+  [
+   3,
+   "We can supply that. I'd add a short FAQ, plus a line for the three questions customers ask most.",
+   "我们可以提供。我建议再加一份简短常见问答，以及针对客户最常问的三个问题的回答。"
+  ],
+  [
+   0,
+   "Exactly. I'll draft the customer letter and the two-step schedule for your review by Wednesday. Thank you for challenging me. It's a stronger plan now.",
+   "没错。周三前我会拟好客户信和两步方案供您审阅。谢谢你们的质疑，现在方案更有力了。"
+  ]
+ ],
+ "pts": [
+  [
+   "tone-deaf",
+   "不合时宜、不识时务的",
+   ""
+  ],
+  [
+   "I hear you",
+   "我理解你的顾虑",
+   ""
+  ],
+  [
+   "the straw that breaks the camel's back",
+   "压垮骆驼的最后一根稻草",
+   ""
+  ],
+  [
+   "Don't kill the goose that lays the golden eggs.",
+   "不要杀鸡取卵。",
+   ""
+  ]
+ ],
+ "source": {
+  "no": null,
+  "file": "Claude AI original",
+  "author": "Claude AI",
+  "keywords": [
+   "pricing",
+   "objection",
+   "retention",
+   "compromise"
+  ]
+ },
+ "zh_status": "approved",
+ "keys": [
+  [
+   "tone-deaf",
+   "不合时宜、不识时务的",
+   ""
+  ],
+  [
+   "I hear you",
+   "我理解你的顾虑",
+   ""
+  ],
+  [
+   "soften the blow",
+   "缓和冲击",
+   ""
+  ],
+  [
+   "the message falls apart",
+   "说法就站不住脚了",
+   ""
+  ],
+  [
+   "the straw that breaks the camel's back",
+   "压垮骆驼的最后一根稻草",
+   ""
+  ],
+  [
+   "Don't kill the goose that lays the golden eggs.",
+   "不要杀鸡取卵。",
+   ""
+  ]
+ ]
+}

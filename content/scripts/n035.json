@@ -1,0 +1,185 @@
+{
+ "id": "n035",
+ "level": 2,
+ "topic": "T02",
+ "subtopic": "2.3",
+ "format": "conv",
+ "title": "Talking about Similarities, Differences, Stating Preferences",
+ "zh": "谈论相似、差异和表明偏好",
+ "names": [
+  "Ken",
+  "John"
+ ],
+ "about": "Ken and John were talking about their cars. They were talking about the similarities and differences between their cars. The two cars are similar in color but different in speed and power. They also talked about the advantage of buying small cars.",
+ "tip": "Play once with English hidden. Then role-play in pairs and swap roles.",
+ "lines": [
+  [
+   0,
+   "Hey John, that new Honda you’ve got is just beautiful.",
+   "嘿，约翰，你那辆新买的本田真漂亮。"
+  ],
+  [
+   1,
+   "Yeah, it's a nice car, isn't it? Yours is a lot fancier though. I really like that touchscreen and those heated seats. It's cool.",
+   "是啊，挺不错的，对吧？不过你的更高档，我特别喜欢那块触摸屏和座椅加热。太酷了。"
+  ],
+  [
+   0,
+   "Yeah, but our cars have something in common. Uh, they’re both blue!",
+   "是啊，不过我们的车有个共同点。呃，都是蓝色的！"
+  ],
+  [
+   1,
+   "That’s right. But they don't have much else in common.",
+   "没错。不过除此之外，它们就没什么共同点了。"
+  ],
+  [
+   0,
+   "How many miles to the gallon do you get?",
+   "你的油耗是多少英里每加仑？"
+  ],
+  [
+   1,
+   "Oh, I get about forty in town, a little more on the highway.",
+   "哦，市区大约四十英里，高速公路上稍微多一点。"
+  ],
+  [
+   0,
+   "Oh really? I don’t get anywhere near that. I only get about twenty.",
+   "真的吗？我可差得远了，只有二十英里左右。"
+  ],
+  [
+   1,
+   "Yeah, but look at the speed you've got in that thing. You can really take it up there.",
+   "是啊，但看看你那车的速度，你真能把速度飙上去。"
+  ],
+  [
+   0,
+   "Yeah, but it doesn't make any difference nowadays in speed or power. You can only go sixty-five on the highway anyway.",
+   "是啊，但如今速度和动力没什么区别。反正高速上也只能开六十五。"
+  ],
+  [
+   1,
+   "You're right about that. But you've got a lot more power. You can really accelerate.",
+   "你说得对。但你的动力强多了，加速很猛。"
+  ],
+  [
+   0,
+   "As far as I’m concerned, the only reason I have a lot of power in my car is…so I can haul my trailer.",
+   "就我而言，我的车之所以动力大，唯一的原因是……我得拉我的拖车。"
+  ],
+  [
+   1,
+   "Well, of course, you've got a lot more room in the trunk than I do, too.",
+   "嗯，当然，你的后备箱也比我大得多。"
+  ],
+  [
+   0,
+   "Mm. Yeah, but small cars are cheaper to run in the city.",
+   "嗯。是啊，不过小车在市区开起来更省钱。"
+  ],
+  [
+   1,
+   "That’s true. A Honda’s a lot better for me because I do a lot of city driving.",
+   "这倒是。本田对我来说好得多，因为我经常在市区开车。"
+  ],
+  [
+   0,
+   "And small cars are easier to find parking spaces for.",
+   "而且小车更容易找到停车位。"
+  ],
+  [
+   1,
+   "Yeah, but neither one is all that cheap to run when you think about the cost of insurance and maintenance…",
+   "是啊，但想想保险和保养的费用，哪辆车都不算便宜……"
+  ],
+  [
+   0,
+   "Mm-hm. We're in the same boat there.",
+   "嗯哼。这点我们处境相同。"
+  ],
+  [
+   1,
+   "and parking tickets and everything else.",
+   "还有停车罚单，以及其他种种费用。"
+  ],
+  [
+   0,
+   "You know what, John? I think I have an answer.",
+   "你知道吗，约翰？我想我有答案了。"
+  ],
+  [
+   1,
+   "What’s that?",
+   "什么答案？"
+  ],
+  [
+   0,
+   "Let’s take the bus.",
+   "我们坐公共汽车吧。"
+  ]
+ ],
+ "pts": [
+  [
+   "something in common",
+   "有共同点"
+  ],
+  [
+   "We're in the same boat.",
+   "我们处境相同。"
+  ],
+  [
+   "How many miles to the gallon",
+   "每加仑跑多少英里"
+  ]
+ ],
+ "source": {
+  "no": 35,
+  "file": "oral-foe-10.doc",
+  "author": "Leo Jones, C. von Baeyer",
+  "keywords": [
+   "oral English",
+   "dialogue",
+   "car",
+   "similarity",
+   "difference",
+   "preference"
+  ]
+ },
+ "zh_status": "approved",
+ "keys": [
+  [
+   "something in common",
+   "有共同点"
+  ],
+  [
+   "How many miles to the gallon",
+   "每加仑跑多少英里"
+  ],
+  [
+   "anywhere near that",
+   "差得远，远没那么多"
+  ],
+  [
+   "take it up there",
+   "把速度提上去"
+  ],
+  [
+   "We're in the same boat.",
+   "我们处境相同。"
+  ],
+  [
+   "neither one is all that cheap to run",
+   "两种都不怎么省钱"
+  ]
+ ],
+ "qa_flags": [
+  "dated-modernized",
+  "woven-528"
+ ],
+ "src528": [
+  306,
+  46,
+  39
+ ]
+}

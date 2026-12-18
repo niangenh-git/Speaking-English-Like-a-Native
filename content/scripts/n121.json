@@ -1,0 +1,107 @@
+{
+ "id": "n121",
+ "level": 3,
+ "topic": "A01",
+ "subtopic": "A1.1",
+ "format": "speech",
+ "title": "How to Be Successful in a Job Interview",
+ "zh": "如何在求职面试中取得成功",
+ "names": [
+  "Speaker"
+ ],
+ "about": "This talk suggests some personal and professional qualities to show during a job interview, including proper dress, a good manner of speaking, and a sense of self-confidence and enthusiasm for work.",
+ "tip": "Read aloud once, then have learners repeat it sentence by sentence. Discuss the occasion and the audience.",
+ "lines": [
+  [
+   0,
+   "To be successful in a job interview, you should demonstrate certain personal and professional qualities. You need to create a good image in the limited time available, usually 20 to 30 minutes, whether you're in the room or on a video call. Remember, you never get a second chance to make a first impression. You must make a positive impression that the interviewer will remember while they interview other candidates.",
+   "要在求职面试中取得成功，你应该展示出某些个人和专业素质。你需要在有限的时间内，通常是二十到三十分钟，无论是当面还是视频面试，都要树立良好的形象。记住，第一印象只有一次机会。你必须给面试官留下积极的印象，让他们在面试其他候选人时仍然记得你。"
+  ],
+  [
+   0,
+   "The following are some qualities you should especially pay attention to during an interview. First of all, you should take care to appear to be properly dressed. The right clothes worn at the right time can win the interviewer's respect and their confidence in your judgment.",
+   "以下是你在面试中应特别注意的一些素质。首先，你应该注意让自己衣着得体。在合适的场合穿上合适的衣服，可以赢得面试官的尊重和他们对你判断力的信任。"
+  ],
+  [
+   0,
+   "It may not be true that clothes make the man, but the first and often last impression of you is determined by the clothes you wear. Secondly, you should pay close attention to your manner of speaking, since speech is a reflection of personality. You should reflect confidence by speaking in a clear voice, loud enough to be heard, without being aggressive or overpowering.",
+   "“人靠衣装”也许不一定对，但别人对你的第一印象，往往也是最后印象，就取决于你所穿的衣服。其次，你应该密切注意自己的说话方式，因为言谈是个性的反映。你应该用清晰的声音、足以让人听见的音量说话，既不咄咄逼人，也不盛气凌人，从而体现出自信。"
+  ],
+  [
+   0,
+   "You should be prepared to talk knowledgeably about the requirements of the position you are applying for. Finally, to be really impressive you must convey a sense of self-confidence and enthusiasm for work. If you show these qualities, and with just a little luck, you will very likely succeed in a typical job interview.",
+   "你应该准备好对你所申请职位的要求发表有见地的看法。最后，要想真正给人留下深刻印象，你必须传达出自信和对工作的热情。如果你展现出这些品质，再加上一点点运气，你很可能会在一场典型的面试中取得成功。"
+  ]
+ ],
+ "pts": [
+  [
+   "Clothes make the man",
+   "人靠衣装",
+   ""
+  ],
+  [
+   "make a positive impression",
+   "给人留下好印象",
+   ""
+  ],
+  [
+   "You never get a second chance to make a first impression",
+   "第一印象只有一次机会",
+   ""
+  ],
+  [
+   "Speech is the mirror of the soul; as a man speaks, so is he",
+   "言为心声,言如其人",
+   "Publilius Syrus"
+  ]
+ ],
+ "source": {
+  "no": 121,
+  "file": "interview.doc",
+  "author": "严诚忠、戚元方 编著",
+  "keywords": [
+   "giving information",
+   "speech",
+   "job interview"
+  ]
+ },
+ "zh_status": "approved",
+ "keys": [
+  [
+   "Clothes make the man",
+   "人靠衣装",
+   ""
+  ],
+  [
+   "make a positive impression",
+   "给人留下好印象",
+   ""
+  ],
+  [
+   "You never get a second chance to make a first impression",
+   "第一印象只有一次机会",
+   ""
+  ],
+  [
+   "convey a sense of",
+   "传达出……的感觉",
+   ""
+  ],
+  [
+   "Speech is the mirror of the soul; as a man speaks, so is he",
+   "言为心声,言如其人",
+   "Publilius Syrus"
+  ],
+  [
+   "Fortune favors the bold",
+   "幸运眷顾勇者",
+   "Virgil"
+  ]
+ ],
+ "qa_flags": [
+  "dated-modernized"
+ ],
+ "voice": "m",
+ "voice_note": "speaker unspecified; guess m",
+ "para": true
+}

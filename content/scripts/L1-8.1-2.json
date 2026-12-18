@@ -1,0 +1,128 @@
+{
+ "id": "L1-8.1-2",
+ "level": 1,
+ "topic": "T08",
+ "subtopic": "8.1",
+ "format": "conv",
+ "title": "Welcome, Please Sit",
+ "zh": "欢迎，请坐",
+ "names": [
+  "Tina",
+  "Mr. Evans"
+ ],
+ "about": "At a reception desk, Tina greets Mr. Evans, who has a meeting with her boss.",
+ "tip": "Practice the front-desk phrases: \"Do you have an appointment?\" and \"Please have a seat.\" They are useful in any office.",
+ "lines": [
+  [
+   0,
+   "Good morning. Welcome to Bright Tech. How can I help you?",
+   "早上好，欢迎来到Bright Tech。有什么可以帮您？"
+  ],
+  [
+   1,
+   "Good morning. I'm Mark Evans. I have a meeting with Ms. Chen at ten.",
+   "早上好。我是Mark Evans，我和Chen女士十点有个会。"
+  ],
+  [
+   0,
+   "Um, let me check. Yes, I see your name. Thank you for coming, Mr. Evans.",
+   "呃，我查一下。对，我看到您的名字了。谢谢您前来，埃文斯先生。"
+  ],
+  [
+   1,
+   "Uh, I'm a little early. Is that okay?",
+   "呃，我早到了一点，可以吗？"
+  ],
+  [
+   0,
+   "Not at all. Please have a seat. Ms. Chen will be ready in five minutes.",
+   "没关系。请坐。陈女士五分钟后就准备好了。"
+  ],
+  [
+   1,
+   "Thank you. Could I have a glass of water, please?",
+   "谢谢。可以给我一杯水吗？"
+  ],
+  [
+   0,
+   "Of course. Here you are. Would you like some coffee or tea too? Whatever you prefer.",
+   "当然。给您。您还想要咖啡或茶吗？您随意。"
+  ],
+  [
+   1,
+   "No, thanks. Water is fine. Is there Wi-Fi here?",
+   "不用了，谢谢，水就好。这里有无线网络吗？"
+  ],
+  [
+   0,
+   "Yes. The network is \"Guest,\" and the password is on this card.",
+   "有的。网络名叫“Guest”，密码在这张卡片上。"
+  ],
+  [
+   1,
+   "Great. Thanks for your help.",
+   "太好了，谢谢你的帮助。"
+  ],
+  [
+   0,
+   "You're welcome. Oh, here comes Ms. Chen now.",
+   "不客气。哦，Chen女士来了。"
+  ]
+ ],
+ "pts": [
+  [
+   "I have a meeting with Ms. Chen",
+   "我和陈女士有个会议"
+  ],
+  [
+   "Please have a seat.",
+   "请坐。"
+  ],
+  [
+   "Let me check.",
+   "我查一下。"
+  ]
+ ],
+ "source": {
+  "no": null,
+  "file": "Claude AI original",
+  "author": "Claude AI",
+  "keywords": [
+   "business",
+   "reception",
+   "appointment",
+   "greeting"
+  ]
+ },
+ "zh_status": "approved",
+ "keys": [
+  [
+   "I have a meeting with Ms. Chen",
+   "我和陈女士有个会议"
+  ],
+  [
+   "Let me check.",
+   "我查一下。"
+  ],
+  [
+   "Thank you for coming",
+   "谢谢您前来"
+  ],
+  [
+   "Please have a seat.",
+   "请坐。"
+  ],
+  [
+   "the password is on this card",
+   "密码在这张卡片上"
+  ],
+  [
+   "a little early",
+   "有点早"
+  ]
+ ],
+ "src528": [],
+ "qa_flags": [
+  "woven-528"
+ ]
+}

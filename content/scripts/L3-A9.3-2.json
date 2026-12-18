@@ -1,0 +1,144 @@
+{
+ "id": "L3-A9.3-2",
+ "level": 3,
+ "topic": "A09",
+ "subtopic": "A9.3",
+ "format": "discuss",
+ "title": "Downtown Without Cars",
+ "zh": "没有汽车的市中心",
+ "names": [
+  "Coach Marcus",
+  "Imani"
+ ],
+ "about": "In an impromptu-speaking drill, a coach asks Imani whether a city should ban cars downtown, then switches her to the viewpoint of a shop owner at the one-minute mark.",
+ "tip": "Practice the pivot line: 'That changes the angle, so let me adjust.' Then reuse your earlier points, but through the new person's eyes. Don't start over.",
+ "lines": [
+  [
+   0,
+   "Imani, here's your prompt: 'Cities should ban cars from downtown.' Two minutes, and I'll interrupt once. Whenever you're ready.",
+   "Imani，你的题目是：“城市应该禁止汽车进入市中心。”两分钟，我会打断你一次。准备好就开始。"
+  ],
+  [
+   1,
+   "Well, let me begin with something I noticed last spring. I was in Barcelona, on a street that had just been closed to cars, and people were happy to linger. Kids, dogs, a guy playing the guitar. It felt like a different city.",
+   "嗯，让我从去年春天的一件事说起。我在巴塞罗那，一条刚刚禁止汽车通行的街上，人们乐于在那里逗留。孩子、狗，还有一个弹吉他的人。感觉像是另一座城市。"
+  ],
+  [
+   1,
+   "Now, that raises a real tension. A car-free street is delightful to visit, but a city isn't only for visiting. People have to get to work, to hospitals, to school, and not everyone can walk or bike. A grandmother with a walker doesn't want a lecture on emissions.",
+   "这就引出了一个真实的张力。无车的街道游览起来令人愉快，但城市不只是用来游览的。人们要去上班、去医院、去上学，而不是人人都能步行或骑车。拄着助行器的老奶奶不想听关于排放的说教。"
+  ],
+  [
+   1,
+   "So my stance is, I'd support banning cars downtown, but only if we first make the alternatives genuinely good. Frequent buses, safe bike lanes, drop-off zones for people with disabilities.",
+   "所以我的立场是，我支持禁止汽车进入市中心，但前提是先把替代方案做得真正好。班次密集的公交、安全的自行车道、为残障人士设置的上下客区。"
+  ],
+  [
+   0,
+   "That's a minute. Switch: you're now the owner of a downtown hardware store, and you've been listening.",
+   "一分钟了。换角色：你现在是市中心一家五金店的老板，而且你一直在听。"
+  ],
+  [
+   1,
+   "That changes the angle, so let me adjust. As a hardware store owner, my customers buy lumber, paint, a new sink. They don't carry that on a bike. Honestly, my first reaction is fear. If they can't park, they'll drive to the big store outside town.",
+   "这改变了角度，所以让我调整一下。作为五金店老板，我的顾客买木材、油漆、新水槽。他们没法用自行车载这些。老实说，我的第一反应是担忧。如果他们不能停车，就会开车去城外的大型商店。"
+  ],
+  [
+   1,
+   "But I'd also be fair. Studies in several cities found that shops on pedestrian streets often did better, because walkers visit more often, even if they spend less each time. I'd want to see that evidence for my own street, though, not somebody else's.",
+   "但我也要公平地说。几个城市的研究发现，步行街上的商店往往业绩更好，因为步行者来得更频繁，哪怕每次花得少。不过我想看到的是我自己这条街的证据，而不是别人那条街的。"
+  ],
+  [
+   1,
+   "So as the owner, here's my stance. Try it, but give me a loading zone behind the shop, a delivery window early in the morning, and a six-month trial with real sales numbers. If my sales drop, change the plan.",
+   "所以作为老板，我的立场是这样的。可以试，但要给我店后面一个装卸区，清晨一个送货时段，一次为期六个月并附真实销售数据的试行。如果我的销售下降，就调整方案。"
+  ],
+  [
+   1,
+   "The implication, for both versions of me, is that the question isn't cars or no cars. It's whether the city treats this as a negotiation with the people it affects, or as something done to them.",
+   "对我的这两个身份来说，结论都是，问题不在于有车还是没车。而在于城市是把它当作与受影响者的协商，还是当作强加给他们的事。"
+  ],
+  [
+   0,
+   "Time's up. How did the switch feel?",
+   "时间到了。切换的感觉怎么样？"
+  ],
+  [
+   1,
+   "Uncomfortable at first, but useful. They say you have to walk a mile in someone else's shoes. Once I became the shop owner, I realized my first argument had a blind spot. It sounded great from a visitor's seat.",
+   "起初不舒服，但有用。人们说，你得设身处地为别人着想。当我成了店主以后，我意识到我最初的论证有盲点。从游客的座位上听起来很棒。"
+  ],
+  [
+   0,
+   "That's what the exercise is for. A new angle should sharpen your view, not just change your costume.",
+   "这个练习就是为此设计的。新角度应该让你的观点更敏锐，而不只是换件衣服。"
+  ]
+ ],
+ "pts": [
+  [
+   "a blind spot",
+   "盲点",
+   ""
+  ],
+  [
+   "walk a mile in someone else's shoes",
+   "设身处地为别人着想",
+   ""
+  ],
+  [
+   "You never really understand a person until you consider things from his point of view",
+   "除非你从一个人的角度看问题,否则你永远不会真正理解他",
+   "Harper Lee"
+  ],
+  [
+   "Cities have the capability of providing something for everybody, only because, and only when, they are created by everybody",
+   "城市之所以能为每个人提供点什么,唯一的原因和条件是它由每个人共同创造",
+   "Jane Jacobs"
+  ]
+ ],
+ "source": {
+  "no": null,
+  "file": "Claude AI original",
+  "author": "Claude AI",
+  "keywords": [
+   "impromptu",
+   "pivot",
+   "cities",
+   "angle",
+   "stance"
+  ]
+ },
+ "zh_status": "approved",
+ "keys": [
+  [
+   "a blind spot",
+   "盲点",
+   ""
+  ],
+  [
+   "raises a real tension",
+   "引出一个真实的矛盾",
+   ""
+  ],
+  [
+   "linger",
+   "逗留、流连不去",
+   ""
+  ],
+  [
+   "walk a mile in someone else's shoes",
+   "设身处地为别人着想",
+   ""
+  ],
+  [
+   "You never really understand a person until you consider things from his point of view",
+   "除非你从一个人的角度看问题,否则你永远不会真正理解他",
+   "Harper Lee"
+  ],
+  [
+   "Cities have the capability of providing something for everybody, only because, and only when, they are created by everybody",
+   "城市之所以能为每个人提供点什么,唯一的原因和条件是它由每个人共同创造",
+   "Jane Jacobs"
+  ]
+ ]
+}

@@ -1,0 +1,170 @@
+{
+ "id": "L3-A3.1-1",
+ "level": 3,
+ "topic": "A03",
+ "subtopic": "A3.1",
+ "format": "discuss",
+ "title": "Testing a Claim About Homework",
+ "zh": "检验关于家庭作业的论断",
+ "names": [
+  "Prof. Alvarez",
+  "Nina",
+  "Tobias",
+  "Wen"
+ ],
+ "about": "In a graduate education seminar, Nina presents a paper arguing that homework improves achievement. Professor Alvarez, Tobias and Wen respond.",
+ "tip": "Notice the hedges ('arguably', 'it seems to me') and the pattern 'While X holds true under..., it overlooks...'. Practice using one in every reply this week.",
+ "lines": [
+  [
+   0,
+   "Thank you, Nina. That was a clear presentation. Let's open the floor. Tobias, you had your hand up first.",
+   "谢谢你，Nina。报告很清楚。我们开放讨论。Tobias，你先举的手。"
+  ],
+  [
+   2,
+   "Thanks. I thought the correlation was striking. Students who do more homework score higher. But correlation does not imply causation, and I'm wondering whether the causal arrow could run the other way. Motivated students may simply do more homework in the first place.",
+   "谢谢。我觉得这个相关性很显著。做更多作业的学生分数更高。但相关不等于因果，我在想因果箭头会不会反过来：有动力的学生本来就会做更多作业。"
+  ],
+  [
+   1,
+   "That's a fair concern, and I did try to address it. I controlled for prior grades, which, arguably, handles some of the selection problem. But I concede it can't remove it entirely.",
+   "这个顾虑合理，我确实尝试处理过。我控制了先前成绩，这在某种程度上可以说处理了部分选择问题，但我承认无法完全消除。"
+  ],
+  [
+   3,
+   "If I may build on that, I think the finding holds true under certain conditions, say, for older students in math. But it overlooks the age effect. In the primary years, the research is much weaker.",
+   "如果我可以补充，我认为这个发现在某些条件下成立，比如针对数学科目的年长学生。但它忽略了年龄效应。在小学阶段，研究的证据要弱得多。"
+  ],
+  [
+   1,
+   "Wen, that's helpful. My sample was mostly middle school, so I'd be cautious about generalizing downward. I should probably say that more clearly in the limitations.",
+   "Wen，这很有帮助。我的样本主要是初中生，所以我会谨慎推广到更低年级。我也许应该在局限性部分说得更清楚。"
+  ],
+  [
+   0,
+   "Let me push on the framework, if I may. You draw on Cooper's synthesis, but that work treats homework as a single variable. Does it make sense to treat a ten-minute worksheet and a three-hour project as the same thing?",
+   "请允许我就理论框架追问一下。你引用了Cooper的综述，但那项工作把作业当作单一变量。把十分钟的练习单和三小时的项目当作同一件事，合理吗？"
+  ],
+  [
+   1,
+   "Honestly, no. It seems to me that quality matters more than quantity, and my dataset only measures minutes. That's a real limitation of the measurement.",
+   "老实说，不合理。我认为质量比数量更重要，而我的数据集只测量时长。这是测量上的真正局限。"
+  ],
+  [
+   2,
+   "Could you operationalize quality? For instance, by whether teachers give feedback on the work?",
+   "你能把质量操作化吗？比如，看老师有没有对作业给反馈？"
+  ],
+  [
+   1,
+   "That's a promising idea, Tobias. In the survey there's one item on feedback, and I could use it as a proxy. It's crude, though, so I'd treat any results as suggestive rather than conclusive.",
+   "这个想法有前景，Tobias。问卷里有一道关于反馈的题，我可以把它当作替代指标。不过比较粗糙，所以我会把任何结果当作提示性的，而不是定论。"
+  ],
+  [
+   3,
+   "I'd go further. There's also an equity question. Homework presumes a quiet space and help at home, so the benefits may accrue unevenly. A study that averages across students might hide that.",
+   "我想更进一步。还有公平性问题。作业预设了安静的空间和家庭帮助，所以受益可能不均。对学生取平均的研究可能掩盖了这一点。"
+  ],
+  [
+   0,
+   "That's an important point, and it connects to Bourdieu's work on cultural capital. Nina, how might you incorporate it?",
+   "这点很重要，也与布迪厄关于文化资本的研究相连。Nina，你会如何纳入？"
+  ],
+  [
+   1,
+   "I could split the analysis by household income and see whether the effect differs. If it does, the policy implication changes, from 'assign more homework' to 'make homework support available at school.'",
+   "我可以按家庭收入拆分分析，看效果是否不同。如果不同，政策含义就从『多布置作业』变成『在学校提供作业辅导』。"
+  ],
+  [
+   3,
+   "You might also check whether the effect holds in schools with a strong homework policy versus those with none. That's a natural comparison.",
+   "你也可以检查在有严格作业政策的学校和没有政策的学校，效果是否一致。这是个自然的比较。"
+  ],
+  [
+   2,
+   "Right, and I'd report effect sizes, not only significance. Lies, damned lies, and statistics: a tiny effect can be statistically significant with a large sample.",
+   "对，我建议报告效应量，而不仅是显著性。谎言、该死的谎言，还有统计数字，统计可以误导人：样本大时，很小的效应也可能在统计上显著。"
+  ],
+  [
+   0,
+   "Good. That's a stronger paper. Let's make that the revision plan and take a short break.",
+   "很好，这就是一篇更强的论文。我们把这当作修改计划，休息一下。"
+  ]
+ ],
+ "pts": [
+  [
+   "the causal arrow could run the other way",
+   "因果关系可能是反过来的",
+   ""
+  ],
+  [
+   "operationalize",
+   "把概念转化为可测量的指标",
+   ""
+  ],
+  [
+   "suggestive rather than conclusive",
+   "有提示性但不是定论",
+   ""
+  ],
+  [
+   "Correlation does not imply causation.",
+   "相关不等于因果。",
+   ""
+  ]
+ ],
+ "source": {
+  "no": null,
+  "file": "Claude AI original",
+  "author": "Claude AI",
+  "keywords": [
+   "seminar",
+   "causation",
+   "hedging",
+   "critique"
+  ]
+ },
+ "zh_status": "approved",
+ "keys": [
+  [
+   "open the floor",
+   "开放发言",
+   ""
+  ],
+  [
+   "the causal arrow could run the other way",
+   "因果关系可能是反过来的",
+   ""
+  ],
+  [
+   "operationalize",
+   "把概念转化为可测量的指标",
+   ""
+  ],
+  [
+   "use it as a proxy",
+   "用它作为替代指标",
+   ""
+  ],
+  [
+   "suggestive rather than conclusive",
+   "有提示性但不是定论",
+   ""
+  ],
+  [
+   "accrue unevenly",
+   "受益不均",
+   ""
+  ],
+  [
+   "Correlation does not imply causation.",
+   "相关不等于因果。",
+   ""
+  ],
+  [
+   "Lies, damned lies, and statistics.",
+   "谎言、该死的谎言，还有统计数字（统计可以误导人）。",
+   ""
+  ]
+ ]
+}

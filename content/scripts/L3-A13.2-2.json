@@ -1,0 +1,144 @@
+{
+ "id": "L3-A13.2-2",
+ "level": 3,
+ "topic": "A13",
+ "subtopic": "A13.2",
+ "format": "interview",
+ "title": "Why Gig Work Feels Free",
+ "zh": "零工为何看似自由",
+ "names": [
+  "Host Lauren Ng",
+  "Prof. Samuel Ade"
+ ],
+ "about": "A labor economist explains to a podcast host why gig work appeals to so many people even when its pay is unstable, using one driver's story and a few broader findings.",
+ "tip": "Notice the host's simplifications ('So people are just being fooled?') and how the guest gently reframes them. Practice answering with 'It's partly that, but...'",
+ "lines": [
+  [
+   0,
+   "Professor Ade, you've studied gig work for fifteen years. Let me start with a provocative question. People drive for apps, earn less than they'd like, and call it freedom. Are they just fooling themselves?",
+   "Ade教授,您研究零工工作已经十五年了。我先问个挑衅性的问题。人们给平台开车,收入低于期望,却称之为自由。他们是在自欺欺人吗?"
+  ],
+  [
+   1,
+   "It's partly that, but I'd resist the framing. Let me tell you about a driver I'll call Marisol. She was a hospital billing clerk, steady paycheck, nine to five. Then her mother got sick.",
+   "有一部分是这样,但我不接受这种说法。我给你讲一位我称她为Marisol的司机。她以前是医院的账务文员,有稳定的薪水,朝九晚五。后来她母亲生病了。"
+  ],
+  [
+   0,
+   "Go on, tell me about her.",
+   "请讲,说说她的事。"
+  ],
+  [
+   1,
+   "She needed to be free at two in the afternoon on Tuesdays for dialysis. A fixed schedule couldn't give her that. Driving could. She earned about a fifth less, and she told me it was the best trade she ever made.",
+   "她需要每周二下午两点有空去陪母亲做透析。固定的工作时间做不到。开车可以。她收入少了大约五分之一,她告诉我这是她做过最好的交换。"
+  ],
+  [
+   0,
+   "So the freedom is real.",
+   "所以自由是真实的。"
+  ],
+  [
+   1,
+   "It's real, yes, and that's the part commentators miss. Control over when you work has genuine value, and many workers will pay for it. But here's the other half. Marisol also had no health insurance, no sick pay, and no say in her per-ride rate, which changed weekly.",
+   "是真实的,没错,这正是评论者忽略的部分。对工作时间的掌控有真正的价值,许多劳动者愿意为此付出代价。但这里还有另一半。Marisol也没有医疗保险、没有病假工资,对她每单的价格也没有发言权,价格每周都在变。"
+  ],
+  [
+   0,
+   "So it's both. Freedom and insecurity.",
+   "所以两者都有。自由和不安全。"
+  ],
+  [
+   1,
+   "Yes, but let me sharpen it. The freedom is individual and visible. The insecurity is statistical and hidden. Each driver sees her own flexibility every day, but the risks of a bad month only show up in the averages.",
+   "对,但让我说得更精确些。自由是个人的、可见的。不安全是统计性的、隐藏的。每位司机每天都看得到自己的灵活性,而糟糕月份的风险只在平均数里显现。"
+  ],
+  [
+   0,
+   "That's interesting. Does that mean regulating gig work would hurt people like Marisol?",
+   "这很有意思。这是否意味着对零工工作加以监管会伤害像Marisol这样的人?"
+  ],
+  [
+   1,
+   "That's the question I'm most uncertain about. Some regulations, like portable benefits, could add security without taking flexibility. Others, like fixed shifts, could destroy what people value. I wouldn't claim to know which approach wins.",
+   "这是我最不确定的问题。有些规定,比如可携带的福利,可以在不牺牲灵活性的情况下增加保障。另一些,比如固定班次,可能毁掉人们看重的东西。我不敢说哪种方法更好。"
+  ],
+  [
+   0,
+   "That's refreshingly honest for an expert.",
+   "对一位专家来说,这种坦率令人耳目一新。"
+  ],
+  [
+   1,
+   "Well, I've been wrong before. I once predicted that most gig workers would leave within a year. Many stayed for several. My model had missed how much they valued the autonomy.",
+   "嗯,我以前也错过。我曾预测大多数零工劳动者一年内会离开,结果许多人待了好几年。我的模型没有考虑到他们多么看重自主权。"
+  ],
+  [
+   0,
+   "What would you say to a policymaker listening right now?",
+   "对正在收听的一位决策者,您想说什么?"
+  ],
+  [
+   1,
+   "Ask workers what they'd trade away and what they wouldn't. Start from Marisol's Tuesday afternoons. Design the protections around the flexibility, not against it.",
+   "去问问劳动者,什么愿意放弃,什么不愿放弃。从Marisol的周二下午出发。围绕灵活性来设计保障,而不是与之对立。"
+  ],
+  [
+   0,
+   "Marisol's Tuesday afternoons. I think I'll remember that. Thank you, Professor.",
+   "Marisol的周二下午。我想我会记住这句话。谢谢您,教授。"
+  ]
+ ],
+ "pts": [
+  [
+   "resist the framing",
+   "不接受这种说法的框架",
+   ""
+  ],
+  [
+   "no say in",
+   "在……上没有发言权",
+   ""
+  ],
+  [
+   "fool oneself",
+   "自欺欺人",
+   ""
+  ]
+ ],
+ "source": {
+  "no": null,
+  "file": "Claude AI original",
+  "author": "Claude AI",
+  "keywords": [
+   "gig work",
+   "anecdote",
+   "reframing",
+   "humility",
+   "podcast"
+  ]
+ },
+ "zh_status": "approved",
+ "keys": [
+  [
+   "fool oneself",
+   "自欺欺人",
+   ""
+  ],
+  [
+   "resist the framing",
+   "不接受这种说法的框架",
+   ""
+  ],
+  [
+   "no say in",
+   "在……上没有发言权",
+   ""
+  ],
+  [
+   "show up in the averages",
+   "只在平均数里才显现",
+   ""
+  ]
+ ]
+}

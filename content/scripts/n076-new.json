@@ -1,0 +1,136 @@
+{
+ "id": "n076-new",
+ "level": 2,
+ "topic": "T04",
+ "subtopic": "4.4",
+ "title": "How I Think About Money",
+ "zh": "我是怎样看待金钱的",
+ "about": "A young professional shares a down-to-earth view of money: earn it honestly, save a little every month, and spend on what really matters.",
+ "lines": [
+  [
+   0,
+   "Good evening, everyone. Today I'd like to talk about something we all think about but rarely discuss: money.",
+   "晚上好，各位。今天我想聊一个我们都会想、却很少谈的话题：钱。"
+  ],
+  [
+   0,
+   "When I got my first job, I was thrilled. But by the middle of the month, my pay was gone, and I had no idea where it went.",
+   "我找到第一份工作时特别开心。可是到了月中，工资就花光了，我也不知道钱都花到哪儿去了。"
+  ],
+  [
+   0,
+   "That was a wake-up call. I realized I was living paycheck to paycheck, and I didn't like how it felt.",
+   "那是一记警钟。我意识到自己是“月光族”，而且我不喜欢那种感觉。"
+  ],
+  [
+   0,
+   "So I started to keep track of every dollar I spent. It was boring at first, but it opened my eyes.",
+   "于是我开始记录每一笔开销。起初很枯燥，但这让我大开眼界。"
+  ],
+  [
+   0,
+   "I found out that small things, like daily coffee and delivery food, were eating up a big part of my budget.",
+   "我发现，像每天一杯咖啡、点外卖这些小事，吃掉了我很大一部分预算。"
+  ],
+  [
+   0,
+   "Now I try to put money aside every month, even if it's only a small amount. I think of it as paying myself first.",
+   "现在我每个月都尽量存一点钱，哪怕不多。我把它当作先付钱给自己。"
+  ],
+  [
+   0,
+   "It's important to have something saved for a rainy day. When my laptop died last year, I could replace it without any stress.",
+   "手头留一笔钱以备不时之需很重要。去年我的电脑坏了，我能毫不费力地换一台。"
+  ],
+  [
+   0,
+   "That kind of peace of mind is worth more than any new gadget.",
+   "这种安心的感觉，比任何新款电子产品都更有价值。"
+  ],
+  [
+   0,
+   "Don't get me wrong. I'm not saying we should never enjoy ourselves. I cut back on little things so that I can splurge on what matters.",
+   "别误会，我不是说我们不能享受生活。我削减小开销，是为了能在真正重要的事情上大方一点。"
+  ],
+  [
+   0,
+   "For example, I saved up for six months to take my parents on a trip. It was worth every penny.",
+   "比如，我攒了半年的钱，带父母出去旅行。那真是物超所值。"
+  ],
+  [
+   0,
+   "I also try to avoid impulse buys. If I want something, I wait a few days. Most of the time, I forget about it.",
+   "我也尽量避免冲动消费。如果我想要某样东西，就先等几天。多数时候，我很快就忘了它。"
+  ],
+  [
+   0,
+   "Of course, money isn't everything. It can't buy good friends, good health, or a happy family.",
+   "当然，钱不是一切。它买不来好朋友、好身体，也买不来幸福的家庭。"
+  ],
+  [
+   0,
+   "But it does give us choices, and that's a kind of freedom. So my advice is simple: spend wisely, save steadily, and don't let money run your life. Thank you.",
+   "但钱确实给了我们选择，而选择就是一种自由。所以我的建议很简单：花得明智，存得稳定，别让钱支配你的生活。谢谢大家。"
+  ]
+ ],
+ "keys": [
+  [
+   "paycheck to paycheck",
+   "月光族；靠工资勉强度日"
+  ],
+  [
+   "a wake-up call",
+   "警钟；当头一棒"
+  ],
+  [
+   "put money aside",
+   "把钱存起来"
+  ],
+  [
+   "a rainy day",
+   "不时之需；困难的日子"
+  ],
+  [
+   "cut back on",
+   "削减；减少"
+  ],
+  [
+   "worth every penny",
+   "物超所值"
+  ]
+ ],
+ "pts": [
+  [
+   "paycheck to paycheck",
+   "月光族；靠工资勉强度日"
+  ],
+  [
+   "put money aside",
+   "把钱存起来"
+  ],
+  [
+   "a rainy day",
+   "不时之需；困难的日子"
+  ],
+  [
+   "cut back on",
+   "削减；减少"
+  ]
+ ],
+ "names": [
+  "Speaker"
+ ],
+ "tip": "Read aloud once, then have learners repeat it sentence by sentence. Discuss the occasion and the audience.",
+ "zh_status": "approved",
+ "format": "speech",
+ "source": {
+  "no": null,
+  "file": "Claude AI original",
+  "author": "Claude AI",
+  "keywords": [
+   "giving opinions",
+   "speech",
+   "money"
+  ]
+ }
+}

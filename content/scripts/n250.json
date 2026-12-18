@@ -1,0 +1,180 @@
+{
+ "id": "n250",
+ "level": 2,
+ "topic": "T14",
+ "subtopic": "14.3",
+ "format": "conv",
+ "title": "What’s Your Idea of Luxury?",
+ "zh": "你心目中的奢侈是什么？",
+ "names": [
+  "Paul",
+  "Howard",
+  "Sheila",
+  "Dan"
+ ],
+ "about": "Four people are discussing what is luxury. It is agreed that one doesn't have to be rich to enjoy luxury. Luxury is basically to have one’s desires fulfilled.",
+ "tip": "Play once with English hidden. Then role-play in pairs and swap roles.",
+ "lines": [
+  [
+   0,
+   "I think, you know, it’s not so much riches, but you need assets. In some form or another you’ve got to have assets to be able to turn around and do something you don’t normally do – ’cause that’s what luxury’s about.",
+   "我想，你知道，不一定是财富，但你需要一些资产。不管以什么形式，你得有点资产，才能转过身去做平时不做的事——因为奢侈就是这么回事。"
+  ],
+  [
+   1,
+   "But not necessarily very extensive assets. I mean, an afternoon off work, a good book and a bottle of Beaujolais might be… Or, I love anything sugary, so a box of good chocolates.",
+   "但不一定要很多资产。我是说，休一个下午的假、一本好书加一瓶博若莱红酒，也许就是……或者，我爱吃甜食，所以一盒上好的巧克力。"
+  ],
+  [
+   2,
+   "Yes, and I don’t agree that it’s something that you don’t normally do. For some people, you should be able to say: “Oh, they live a life of luxury.” I mean, it depends what you mean by luxury.",
+   "是的，而且我不同意奢侈是你平时不做的事。对有些人来说，你应该能说：“哦，他们过着奢侈的生活。”我是说，这取决于你所说的奢侈是什么。"
+  ],
+  [
+   3,
+   "The idea that somebody leads a life of luxury is just that it seems like luxury to you, isn’t it? It’s purely subjective. It’s not a life of luxury to them.",
+   "说某人过着奢侈的生活，只是因为在你看来那是奢侈，不是吗？这纯粹是主观的。对他们来说并不是奢侈的生活。"
+  ],
+  [
+   2,
+   "Hmm, true, and I can’t get away from the idea of silk cushions and harems and sipping sherbet and things like that, and it doesn’t really appeal to me much.",
+   "嗯，没错，我总摆脱不了丝绸垫子、后宫、啜饮冰果子露这类的想法，而它们对我并没有多大吸引力。"
+  ],
+  [
+   0,
+   "Yes, I mean they’re two things, aren’t they? There’s your own idea of luxury, as put forward in fairy stories. And then there’s what you think you’d actually like to do, and you might define that as luxury, but…",
+   "是的，我是说这是两回事，不是吗？一是你自己对奢侈的想法，就像童话故事里描绘的那样。另一个是你认为自己真正想做什么，你可以把它定义为奢侈，不过……"
+  ],
+  [
+   2,
+   "Right. Fair enough.",
+   "对。有道理。"
+  ],
+  [
+   0,
+   "… and that’s far more interesting, I think.",
+   "……而且我认为那有趣得多。"
+  ],
+  [
+   3,
+   "Well, luxury by your definition is more or less the same as self-indulgence, isn’t it? How you’d indulge yourself if you had the means to do it, rather than how somebody else might.",
+   "嗯，按你的定义，奢侈差不多就是自我放纵，不是吗？如果你有能力的话，你会怎样放纵自己，而不是别人可能怎样做。"
+  ],
+  [
+   0,
+   "Yes.",
+   "是的。"
+  ],
+  [
+   3,
+   "Well, how would you indulge yourself?",
+   "那么，你会怎样放纵自己？"
+  ],
+  [
+   0,
+   "Just to travel, you know. And this is the thing. I have no great desire to be cruising around the Mediterranean on a yacht. I’m just as happy slogging it on foot. I'm easy to please, really. But here’s the problem: you might not have particularly great desires or demands, but you need security – or at least, if you demand security as well, you’ve got problems. Because the two don’t go together.",
+   "就是去旅行，你知道。事情就是这样。我没有特别想乘游艇在地中海漂游。我同样乐意步行跋涉。我其实很随和，不挑剔。但问题在于：你可能没有特别大的欲望或要求，但你需要安全感——或者至少，如果你还要求安全感，你就有麻烦了。因为这两者不能兼得。"
+  ],
+  [
+   3,
+   "Yes, I must admit, my idea of luxury would be not having to do anything I don’t want to do, which, um…",
+   "是的，我得承认，我心目中的奢侈就是不必做任何我不想做的事，这个嗯……"
+  ],
+  [
+   2,
+   "And to have all your desires fulfilled.",
+   "并且让你所有的愿望得到满足。"
+  ],
+  [
+   3,
+   "Yes.",
+   "是的。"
+  ],
+  [
+   2,
+   "I mean, not just a negative aspect of luxury.",
+   "我是说，不只是奢侈的消极方面。"
+  ],
+  [
+   3,
+   "Yes. Yes. And it doesn’t really require a lot of money. Money can't buy happiness, after all.",
+   "是的。是的。而且这其实并不需要很多钱。毕竟钱买不到幸福。"
+  ],
+  [
+   2,
+   "No. In fact in some cases it might require no money at all.",
+   "不。事实上，在有些情况下可能完全不需要钱。"
+  ],
+  [
+   0,
+   "No, it doesn’t. Not at all.",
+   "不，不需要。完全不需要。"
+  ]
+ ],
+ "pts": [
+  [
+   "purely subjective",
+   "纯属主观"
+  ],
+  [
+   "more or less",
+   "差不多；大体上"
+  ],
+  [
+   "Money can't buy happiness",
+   "钱买不到幸福"
+  ]
+ ],
+ "source": {
+  "no": 250,
+  "file": "luxury.doc",
+  "author": "L. G. Alexander et al.",
+  "keywords": [
+   "giving opinions",
+   "dialogue",
+   "luxury"
+  ]
+ },
+ "zh_status": "approved",
+ "keys": [
+  [
+   "a life of luxury",
+   "奢侈的生活"
+  ],
+  [
+   "purely subjective",
+   "纯属主观"
+  ],
+  [
+   "it depends what you mean by",
+   "这要看你所说的……指什么"
+  ],
+  [
+   "can’t get away from the idea of",
+   "摆脱不了……的想法"
+  ],
+  [
+   "doesn’t really appeal to me",
+   "对我没多大吸引力"
+  ],
+  [
+   "more or less",
+   "差不多；大体上"
+  ],
+  [
+   "I must admit",
+   "我得承认"
+  ],
+  [
+   "Money can't buy happiness",
+   "钱买不到幸福"
+  ]
+ ],
+ "qa_flags": [
+  "dated-modernized",
+  "woven-528"
+ ],
+ "src528": [
+  87
+ ]
+}

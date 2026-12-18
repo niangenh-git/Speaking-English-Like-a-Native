@@ -1,0 +1,190 @@
+{
+ "id": "n238",
+ "level": 2,
+ "topic": "T14",
+ "subtopic": "14.1",
+ "format": "conv",
+ "title": "Changing Clothing Styles",
+ "zh": "服装风格的变化",
+ "names": [
+  "Beth",
+  "Chen",
+  "Bob",
+  "Zhang"
+ ],
+ "about": "Beth, Chen, Bob and Zhang are talking about clothing styles. In China, clothing styles are changing rapidly. Beth also talks about the latest trend of clothing style in America.",
+ "tip": "Play once with English hidden. Then role-play in pairs and swap roles.",
+ "lines": [
+  [
+   0,
+   "Wow, you look great today. I love your hair like that.",
+   "哇，你今天看起来真棒。我喜欢你这个发型。"
+  ],
+  [
+   1,
+   "Thanks, That's kind of you. But it's really nothing special. Yours is nicer.",
+   "谢谢，您真客气。不过真的没什么特别的。你的更好看。"
+  ],
+  [
+   0,
+   "Thanks. I've noticed there's such a variety of hairstyles in Shanghai, and so many people wear brand-name stuff.",
+   "谢谢。我注意到上海的发型特别多样，而且好多人穿名牌。"
+  ],
+  [
+   2,
+   "When did all this start?",
+   "这一切是什么时候开始的？"
+  ],
+  [
+   1,
+   "Since the reform and opening-up policies began to be put into practice.",
+   "自从改革开放政策开始实施以来。"
+  ],
+  [
+   2,
+   "Oh, you mean since the 80s?",
+   "哦，你是说从80年代开始？"
+  ],
+  [
+   3,
+   "I'd say it started in the 80s, but it really took off in the 90s.",
+   "我会说是从80年代开始的，但真正快速发展是在90年代。"
+  ],
+  [
+   2,
+   "Is that because more Western fashion has been introduced to China?",
+   "是因为更多的西方时尚被引进中国了吗？"
+  ],
+  [
+   3,
+   "I guess that's partly true. But more importantly, it's the rapid social change in China that has changed the way people dress.",
+   "我觉得这有一部分原因。但更重要的是，中国社会的快速变化改变了人们的穿着方式。"
+  ],
+  [
+   1,
+   "I agree. For one thing, there are so many more social events now, like parties, seminars and business conferences. People need different outfits to suit these occasions.",
+   "我同意。一方面，现在的社交活动多多了，比如聚会、研讨会和商务会议。人们需要不同的着装来适应这些场合。"
+  ],
+  [
+   0,
+   "It's the same in the U.S.",
+   "美国也是这样。"
+  ],
+  [
+   1,
+   "What's the latest trend in American fashion?",
+   "美国最新的服装潮流是什么？"
+  ],
+  [
+   2,
+   "Hmm. It's hard to pin down one trend, because lots of Americans just wear whatever they like. Honestly, I couldn't care less about trends.",
+   "嗯。很难说出某一种潮流，因为很多美国人就爱穿什么穿什么。说实话，我对潮流一点也不在乎。"
+  ],
+  [
+   0,
+   "Well, I've heard people call the 60s a rebellious decade and the 70s the \"Me Decade.\"",
+   "嗯，我听说有人把60年代称为叛逆的十年，把70年代称为“我世代”。"
+  ],
+  [
+   1,
+   "Sorry, I didn't catch that. Did you say \"my decade\"?",
+   "抱歉，我没听清。你说的是“我的十年”吗？"
+  ],
+  [
+   0,
+   "No, \"Me Decade,\" meaning everyone picked their own style. The 80s were called a \"decade of greed and excess.\" These days I'd say the trend is \"comfy but put-together.\"",
+   "不是，是“我世代”，意思是每个人都选自己的风格。80年代被称为“贪婪与过度的十年”。现在我会说，潮流是“舒服但不邋遢”。"
+  ],
+  [
+   3,
+   "Hmm, I see what you mean, but don't you think \"put-together\" is pretty vague? You could define it in a lot of ways.",
+   "嗯，我明白你的意思，但你不觉得“不邋遢”挺含糊的吗？这个词可以有很多种理解。"
+  ],
+  [
+   2,
+   "How about \"smart casual\"? I'm basing it on the fact that most people at work like clothes that look professional but are still comfortable.",
+   "“休闲得体”怎么样？我这么说是因为大多数上班族喜欢既显得专业、又穿着舒服的衣服。"
+  ],
+  [
+   0,
+   "And for weekends, everybody lives in athleisure, because it's so comfortable.",
+   "到了周末，大家都穿运动休闲装，因为太舒服了。"
+  ],
+  [
+   1,
+   "I guess that's why a lot of Americans like cotton clothes. But in China, many people think cotton is so cheap that you look shabby wearing it.",
+   "我想这就是很多美国人喜欢棉质衣服的原因。可在中国，很多人觉得棉太廉价，穿了会显得寒酸。"
+  ],
+  [
+   0,
+   "That's interesting! To me, cotton is soft and smooth. It looks great! Beauty is in the eye of the beholder, I guess.",
+   "真有意思！对我来说，棉布又软又滑，看起来很棒！我想这就是情人眼里出西施吧。"
+  ],
+  [
+   3,
+   "I think what Chen is talking about is the older generation's attitude. Most young people love cotton shirts, jeans and jackets. Don't you think so?",
+   "我觉得陈说的是老一辈的看法。大多数年轻人都爱穿棉衬衫、牛仔裤和夹克。你不这么认为吗？"
+  ],
+  [
+   1,
+   "Absolutely. There's definitely a generation gap in clothing styles.",
+   "绝对是这样。在穿衣风格上，代沟确实存在。"
+  ]
+ ],
+ "pts": [
+  [
+   "pin down",
+   "明确指出、确定"
+  ],
+  [
+   "Beauty is in the eye of the beholder",
+   "情人眼里出西施"
+  ],
+  [
+   "I didn’t catch that.",
+   "我没听清。"
+  ]
+ ],
+ "source": {
+  "no": 238,
+  "file": "oral-bsc-7.doc",
+  "author": "左焕琪",
+  "keywords": [
+   "oral English",
+   "conversation",
+   "fashion",
+   "clothing",
+   "style"
+  ]
+ },
+ "zh_status": "approved",
+ "keys": [
+  [
+   "pin down",
+   "明确指出、确定"
+  ],
+  [
+   "I didn’t catch that.",
+   "我没听清。"
+  ],
+  [
+   "put-together",
+   "穿着得体、有条理的"
+  ],
+  [
+   "smart casual",
+   "休闲得体"
+  ],
+  [
+   "Beauty is in the eye of the beholder",
+   "情人眼里出西施"
+  ]
+ ],
+ "qa_flags": [
+  "dated-modernized",
+  "woven-528"
+ ],
+ "src528": [
+  176
+ ]
+}

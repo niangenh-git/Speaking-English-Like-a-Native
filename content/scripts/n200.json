@@ -1,0 +1,153 @@
+{
+ "id": "n200",
+ "level": 2,
+ "topic": "T11",
+ "subtopic": "11.3",
+ "format": "conv",
+ "title": "The Olympic Games",
+ "zh": "奥林匹克运动会",
+ "names": [
+  "Gordon",
+  "Robert",
+  "Helen",
+  "Martin",
+  "Ruth"
+ ],
+ "about": "Five people discuss why the Olympic Games are exciting. They also point out that the Games can be exploited for political ends and have drifted from the original classical ideal.",
+ "tip": "Play once with English hidden. Then role-play in pairs and swap roles.",
+ "lines": [
+  [
+   0,
+   "Who would really care if we got rid of the Olympic Games?",
+   "要是我们取消奥运会，谁会真正在乎？"
+  ],
+  [
+   1,
+   "Oh, I would. I think it’s the best thing on TV all year.",
+   "哦，我会。我觉得它是一年里电视上最精彩的节目。"
+  ],
+  [
+   2,
+   "Oh, really? Hours and hours glued to a screen. What do you get out of it?",
+   "哦，真的吗？一连几个小时盯着屏幕。你从中得到什么？"
+  ],
+  [
+   1,
+   "I think nearly all the events are really exciting, and I get totally caught up in it.",
+   "我觉得几乎所有项目都特别精彩，我看得完全入了迷。"
+  ],
+  [
+   3,
+   "Hmm. What’s so exciting about it for you?",
+   "嗯。它对你来说刺激在哪里？"
+  ],
+  [
+   1,
+   "The skill. You know, watching people run faster, jump higher, and play better than anyone ever has.",
+   "他们的技艺。你知道，看着人们跑得更快、跳得更高、比赛得比以往任何人都好。"
+  ],
+  [
+   2,
+   "But why is it exciting to watch somebody run faster?",
+   "可看一个人跑得更快，为什么会让人兴奋？"
+  ],
+  [
+   1,
+   "I have no idea. I’m just so busy watching, wondering whether they’re going to win...",
+   "我不知道。我只是忙着看，忙着猜他们会不会赢……"
+  ],
+  [
+   3,
+   "I get why it’s exciting to watch a fantastic footballer on the ball, kicking, scoring goals. But watching somebody run a race flat out? Oh, come on! What are you admiring in that?",
+   "我明白看一个出色的足球运动员带球、射门为什么刺激。但看一个人全速跑步？得了吧！你在欣赏什么？"
+  ],
+  [
+   1,
+   "I just want to watch it. I think it’s great fun.",
+   "我就是想看。我觉得特别好玩。"
+  ],
+  [
+   4,
+   "You can’t deny that it takes a tremendous amount of self-discipline to achieve all that. You have to admire that, at least.",
+   "你不能否认，要做到这一切需要极大的自律。至少这一点值得钦佩。"
+  ],
+  [
+   3,
+   "But the truth is, a lot of athletes use drugs and steroids to build up that kind of strength. Every Games there’s another doping scandal.",
+   "但事实是，很多运动员靠药物和类固醇来增强体力。每届奥运会都有新的兴奋剂丑闻。"
+  ],
+  [
+   4,
+   "I don’t think that has anything to do with it. What matters is that the very best people compete against each other, and not just, as in the past, the ones who could afford to be amateurs.",
+   "我认为这和这件事没关系。重要的是最优秀的人同场竞技，而不再像过去那样，只有负担得起业余身份的人才能参加。"
+  ],
+  [
+   2,
+   "Don’t you think, though, that too much is made of nationality? You know, how many gold medals each country has won?",
+   "不过你不觉得人们太强调国籍了吗？就是每个国家赢了多少金牌。"
+  ],
+  [
+   4,
+   "True enough. That part doesn’t appeal to me very much.",
+   "确实。这一点我不太喜欢。"
+  ],
+  [
+   0,
+   "Well, of course the Olympics can always be exploited for political ends. I mean, we’ve come a long way from the original intention, the classical ideal...",
+   "嗯，当然，奥运会总是容易被利用于政治目的。我是说，我们已经远离了最初的意图，那种古典的理想……"
+  ]
+ ],
+ "pts": [
+  [
+   "glued to a screen",
+   "盯着屏幕不放"
+  ],
+  [
+   "What do you get out of it",
+   "你从中得到什么"
+  ],
+  [
+   "caught up in it",
+   "沉浸其中"
+  ]
+ ],
+ "source": {
+  "no": 200,
+  "file": "olympic.doc",
+  "author": "L. G. Alexander et al.",
+  "keywords": [
+   "giving opinions",
+   "dialogue",
+   "sports",
+   "the Olympic Games"
+  ]
+ },
+ "zh_status": "approved",
+ "keys": [
+  [
+   "glued to a screen",
+   "盯着屏幕不放"
+  ],
+  [
+   "What do you get out of it",
+   "你从中得到什么"
+  ],
+  [
+   "caught up in it",
+   "沉浸其中"
+  ],
+  [
+   "You can't deny that",
+   "你不能否认"
+  ],
+  [
+   "come a long way from",
+   "与……相去甚远"
+  ]
+ ],
+ "qa_flags": [
+  "dated-modernized",
+  "woven-528"
+ ],
+ "src528": []
+}

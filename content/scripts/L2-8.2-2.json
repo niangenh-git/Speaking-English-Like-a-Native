@@ -1,0 +1,144 @@
+{
+ "id": "L2-8.2-2",
+ "level": 2,
+ "topic": "T08",
+ "subtopic": "8.2",
+ "format": "conv",
+ "title": "Fixing the Ad",
+ "zh": "改进广告",
+ "names": [
+  "Wendy",
+  "Aaron"
+ ],
+ "about": "A marketing manager, Wendy, reviews a draft online ad with designer Aaron for a local bike shop.",
+ "tip": "Practice giving feedback in a friendly sandwich: something positive, the problem, then a suggestion. Try \"What if we...?\" for suggestions.",
+ "lines": [
+  [
+   0,
+   "Okay, Aaron, I've looked at the draft for the bike shop. First off, I love the photo. That red bike really pops.",
+   "好的，Aaron，我看了单车店的广告草稿。首先，我很喜欢那张照片，那辆红色单车很醒目。"
+  ],
+  [
+   1,
+   "Um, thanks! I shot it downtown at sunset. I wanted it to feel adventurous.",
+   "呃，谢谢！我在市中心日落时拍的，想让它有冒险的感觉。"
+  ],
+  [
+   0,
+   "Well, it works. My concern is the text. There's a lot going on. Three offers, two phone numbers, and a long slogan.",
+   "嗯，很有效。我担心的是文字，信息太多了：三种优惠、两个电话号码，还有一句很长的口号。"
+  ],
+  [
+   1,
+   "Yeah, the owner kept adding things. He wants to cram everything in.",
+   "是啊，老板一直往里加东西，他想把所有内容都塞进去。"
+  ],
+  [
+   0,
+   "I get that, but people scroll fast. They give an ad about two seconds. What if we pick one offer and make it big?",
+   "我明白，但人们刷得很快，一条广告只看大约两秒。要不我们选一个优惠，把它放大？"
+  ],
+  [
+   1,
+   "Hmm. Fair enough. Which one? The tune-up special, or the ten percent off for students?",
+   "嗯，有道理。选哪个呢？是保养特惠，还是学生九折？"
+  ],
+  [
+   0,
+   "I'd go with the tune-up. It brings people into the shop, and then we can sell them other things.",
+   "我选保养特惠，它能把人吸引到店里，之后我们还能推销别的东西。"
+  ],
+  [
+   1,
+   "Exactly. What about the button? Right now it says \"Learn More.\"",
+   "没错。那按钮呢？现在上面写的是“了解更多”。"
+  ],
+  [
+   0,
+   "That's kind of vague. Let's try \"Book a Tune-Up.\" It tells people exactly what to do.",
+   "有点模糊。试试“预约保养”吧，直接告诉人们该做什么。"
+  ],
+  [
+   1,
+   "I like that. Should I keep the slogan?",
+   "我喜欢。口号要保留吗？"
+  ],
+  [
+   0,
+   "Shorten it. \"Ride More, Worry Less\" is plenty. And let's run two versions and see which gets more clicks.",
+   "缩短一下。“多骑行，少烦恼”就够了。我们再做两个版本，看哪个点击更多。"
+  ],
+  [
+   1,
+   "An A/B test. Sounds good. Consider it done. I'll have the new version to you by Thursday.",
+   "A/B测试。听起来不错。包在我身上。周四前我会把新版本发给你。"
+  ],
+  [
+   0,
+   "Perfect. This is the bottom line, Aaron: one offer, one button. And nice work. Don't let the owner talk you out of the changes!",
+   "太好了。Aaron，这就是底线：一个优惠，一个按钮。另外，做得不错。别让老板说服你放弃这些修改！"
+  ]
+ ],
+ "pts": [
+  [
+   "really pops",
+   "特别醒目"
+  ],
+  [
+   "cram everything in",
+   "把所有内容塞进去"
+  ],
+  [
+   "talk you out of",
+   "劝你放弃……"
+  ],
+  [
+   "This is the bottom line.",
+   "这就是底线（最关键的一点）。"
+  ]
+ ],
+ "source": {
+  "no": null,
+  "file": "Claude AI original",
+  "author": "Claude AI",
+  "keywords": [
+   "advertising",
+   "feedback",
+   "design",
+   "social media"
+  ]
+ },
+ "zh_status": "approved",
+ "keys": [
+  [
+   "really pops",
+   "特别醒目"
+  ],
+  [
+   "There's a lot going on.",
+   "东西太多、太杂了。"
+  ],
+  [
+   "My concern is",
+   "我担心的是……"
+  ],
+  [
+   "cram everything in",
+   "把所有内容塞进去"
+  ],
+  [
+   "talk you out of",
+   "劝你放弃……"
+  ],
+  [
+   "This is the bottom line.",
+   "这就是底线（最关键的一点）。"
+  ]
+ ],
+ "src528": [
+  417
+ ],
+ "qa_flags": [
+  "woven-528"
+ ]
+}

@@ -1,0 +1,168 @@
+{
+ "id": "L3-A15.3-1",
+ "level": 3,
+ "topic": "A15",
+ "subtopic": "A15.3",
+ "format": "discuss",
+ "title": "Cooling the City with Trees",
+ "zh": "用树木给城市降温",
+ "names": [
+  "Camila Ortiz",
+  "Visitor"
+ ],
+ "about": "At a graduate research poster session, Camila Ortiz presents her study of tree canopy and street temperatures to a conference visitor who has only a minute or two to spare.",
+ "tip": "Point at your visuals with words: 'If you look at the lower-left...'. Then deliver one takeaway sentence before any detail. Keep each answer under fifteen seconds.",
+ "lines": [
+  [
+   1,
+   "Hi, I only have a minute. What's this poster about?",
+   "你好，我只有一分钟。这张海报讲的是什么？"
+  ],
+  [
+   0,
+   "Happy to be quick. In one sentence: shade from trees cools a block much more than I expected, and the benefit depends on where the trees are planted, not just how many there are.",
+   "很乐意简短介绍。一句话：树荫给街区降温的效果比我预想的大得多，而且好处取决于树种在哪里，而不只是数量多少。"
+  ],
+  [
+   0,
+   "If you look at the map on the left, you'll see surface temperatures across our city on a July afternoon. The red patches are about eight degrees hotter than the blue ones, and they line up with streets that have almost no canopy.",
+   "请看左边的地图，上面是我们城市七月某个下午的地表温度。红色区域比蓝色区域高出约八度，而且和几乎没有树冠的街道重合。"
+  ],
+  [
+   0,
+   "Now, the scatterplot in the center is the heart of it. Each dot is a city block. As canopy cover rises along the horizontal axis, temperature falls. But notice the curve flattens past about forty percent, so the first trees do the most work.",
+   "现在，中间的散点图是核心。每个点是一个街区。沿横轴树冠覆盖率上升，温度下降。但请注意，超过大约百分之四十后曲线趋平，所以最初的那些树起的作用最大。"
+  ],
+  [
+   1,
+   "So what should a city do with that?",
+   "那么城市应该怎么利用这一点？"
+  ],
+  [
+   0,
+   "Prioritize the lowest-canopy blocks first. The box at the bottom right is the takeaway: planting on the ten hottest blocks would cool more people than spreading the same trees evenly.",
+   "优先处理树冠最少的街区。右下角的方框就是结论：把树种在最热的十个街区，比把同样数量的树均匀分布能让更多人感到凉快。"
+  ],
+  [
+   1,
+   "Did you account for pavement type?",
+   "你考虑过路面类型吗？"
+  ],
+  [
+   0,
+   "Good question, short answer: yes. I controlled for asphalt versus concrete and for building height. Canopy still held up as an independent effect.",
+   "好问题，简单回答：考虑了。我控制了沥青与混凝土路面以及建筑高度，树冠仍然是独立的影响因素。"
+  ],
+  [
+   1,
+   "How was temperature measured?",
+   "温度是怎么测量的？"
+  ],
+  [
+   0,
+   "Satellite thermal imagery, which we cross-check against forty street-level sensors. The satellite gives coverage, and the sensors tell us it isn't lying.",
+   "卫星热成像，我们再用四十个街道级传感器进行交叉核对。卫星提供覆盖范围，传感器则证明它没有出错。"
+  ],
+  [
+   1,
+   "What's the biggest limitation?",
+   "最大的局限是什么？"
+  ],
+  [
+   0,
+   "It's one city and one summer. I can't say the forty percent threshold would hold in a humid climate. That's why the final panel invites collaborators from other regions.",
+   "只有一座城市、一个夏天。我不能说在潮湿气候下四十的阈值仍然成立。所以最后一块展板邀请其他地区的合作者加入。"
+  ],
+  [
+   1,
+   "And who benefits most if the city follows your advice?",
+   "如果城市采纳你的建议，谁受益最大？"
+  ],
+  [
+   0,
+   "Mostly residents of older, lower-income neighborhoods, where indoor cooling is often limited. On hot nights, a few degrees of difference can mean sleeping safely versus not sleeping at all. That's why I frame this as an equity question, not just an environmental one.",
+   "主要是较老、收入较低社区的居民，那里的室内降温条件往往有限。在炎热的夜晚，几度的差别可能意味着能安稳入睡还是根本睡不着。所以我把它当作公平问题来讨论，而不只是环境问题。"
+  ],
+  [
+   1,
+   "Is there a catch? Trees take decades to grow.",
+   "有什么陷阱吗？树要长几十年。"
+  ],
+  [
+   0,
+   "That's the honest tradeoff. The best time to plant a tree was twenty years ago. The second best time is now. In the short term, the poster's last panel recommends shade structures and reflective roofs on those same hot blocks, while the trees mature. Think of it as a bridge strategy, not either-or.",
+   "这是诚实的权衡。种树的最佳时间是二十年前，其次是现在。短期内，海报最后一块展板建议在这些同样炎热的街区设置遮阳结构和反光屋顶，等树木长大。可以把它看作过渡策略，而不是二选一。"
+  ],
+  [
+   1,
+   "Great. Can I grab your contact info?",
+   "太好了。我能要一下你的联系方式吗？"
+  ],
+  [
+   0,
+   "Of course. There's a QR code at the bottom of the poster, or take a card. Thanks for stopping by!",
+   "当然可以。海报底部有二维码，或者拿一张名片。谢谢你驻足！"
+  ]
+ ],
+ "pts": [
+  [
+   "the heart of it",
+   "核心所在;关键所在",
+   ""
+  ],
+  [
+   "One generation plants the trees; another gets the shade.",
+   "前人栽树,后人乘凉",
+   ""
+  ],
+  [
+   "cross-check against",
+   "与……交叉核对",
+   ""
+  ]
+ ],
+ "source": {
+  "no": null,
+  "file": "Claude AI original",
+  "author": "Claude AI",
+  "keywords": [
+   "poster",
+   "visual signposting",
+   "takeaway",
+   "Q&A"
+  ]
+ },
+ "zh_status": "approved",
+ "keys": [
+  [
+   "the heart of it",
+   "核心所在;关键所在",
+   ""
+  ],
+  [
+   "cross-check against",
+   "与……交叉核对",
+   ""
+  ],
+  [
+   "the curve flattens",
+   "曲线趋平(收益递减)",
+   ""
+  ],
+  [
+   "a bridge strategy",
+   "过渡性策略;权宜之计",
+   ""
+  ],
+  [
+   "One generation plants the trees; another gets the shade.",
+   "前人栽树,后人乘凉",
+   ""
+  ],
+  [
+   "The best time to plant a tree was twenty years ago. The second best time is now.",
+   "种树的最佳时间是二十年前,其次是现在(行动不嫌晚)",
+   ""
+  ]
+ ]
+}

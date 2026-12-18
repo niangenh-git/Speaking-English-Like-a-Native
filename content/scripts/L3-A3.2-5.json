@@ -1,0 +1,155 @@
+{
+ "id": "L3-A3.2-5",
+ "level": 3,
+ "topic": "A03",
+ "subtopic": "A3.2",
+ "format": "discuss",
+ "title": "Asking for a Raise in Three Registers",
+ "zh": "三种语域谈加薪",
+ "names": [
+  "Coach Moreau",
+  "Pedro",
+  "Ms. Choi",
+  "Anya"
+ ],
+ "about": "Pedro practices asking for a raise: first to his manager Ms. Choi, then rehearsing with his sister Anya, then summarizing for a formal HR letter.",
+ "tip": "Notice how the formal version builds evidence before the request, while the casual one states the wish first. Try both orders with your own request.",
+ "lines": [
+  [
+   0,
+   "Pedro, the core message: 'I've taken on more responsibility, and I'd like my salary to reflect that.' First, your manager, Ms. Choi. Consultative.",
+   "Pedro，核心信息：『我承担了更多责任，希望薪水能反映这一点。』先对经理Choi女士说，咨询式语气。"
+  ],
+  [
+   1,
+   "Ms. Choi, thanks for making time. Over the past year, I've been glad to take on responsibility: I've taken over two major accounts and trained three new team members. Given that, I'd like to discuss whether my compensation could be adjusted to reflect the added responsibility.",
+   "Choi女士，谢谢您抽空。过去一年我乐于承担责任：我接管了两个主要客户，并培训了三名新成员。鉴于此，我想谈谈我的薪酬能否调整，以反映增加的责任。"
+  ],
+  [
+   2,
+   "That's a reasonable request, and you clearly know how to lay out a case. What range did you have in mind?",
+   "这个请求合理，你也很懂得条理清楚地陈述理由。你心里有什么范围？"
+  ],
+  [
+   1,
+   "Based on market data for similar roles, I'd say somewhere between eight and twelve percent.",
+   "根据类似职位的市场数据，我想是在百分之八到十二之间。"
+  ],
+  [
+   0,
+   "Good. Evidence first, request second, range last. Now Anya, your sister. She's blunt.",
+   "很好。先证据，再请求，最后范围。现在是你妹妹Anya，她说话直接。"
+  ],
+  [
+   3,
+   "So are you finally going to ask for a raise, or are you going to chicken out again?",
+   "那你终于要要求加薪了，还是又要临阵退缩？"
+  ],
+  [
+   1,
+   "Okay, okay. I'm going in tomorrow. I'm basically doing two jobs for one paycheck, and I think I deserve a bump in pay. I just don't want to sound greedy.",
+   "好好好。我明天就去。我基本上一份薪水干两份活，我觉得应该小幅加薪。我只是不想显得贪心。"
+  ],
+  [
+   3,
+   "Asking for what you earned isn't greedy. Say it like you mean it.",
+   "要求你应得的不叫贪心。说话要有底气。"
+  ],
+  [
+   0,
+   "Casual, emotional, and the request comes first. Now the third task: say the same message as a formal sentence for an HR letter.",
+   "随意、有情绪，请求先说。现在是第三项任务：把同样的信息说成一句正式的话，用于人事信函。"
+  ],
+  [
+   1,
+   "I am writing to request a review of my compensation in light of the expanded scope of my role, as outlined below.",
+   "我写信请求依据我职责范围扩大的情况，对我的薪酬进行复核，具体如下。"
+  ],
+  [
+   0,
+   "Notice 'in light of' and 'as outlined below', which belong to written, institutional English. Which of the three would you actually use in the room with Ms. Choi?",
+   "注意『in light of』和『as outlined below』，属于书面的机构化英语。在Choi女士面前你实际会用哪一种？"
+  ],
+  [
+   1,
+   "The first one, with a few words from the second for warmth. I want to sound confident, not cold.",
+   "第一种，再从第二种借几个词增加亲切感。我想听起来自信而不冷淡。"
+  ],
+  [
+   3,
+   "What if she says no? Do you have a plan B?",
+   "如果她说不行呢？你有备选方案吗？"
+  ],
+  [
+   2,
+   "If I may jump in as Ms. Choi: the best candidates always have one. Ask for training budget or an extra week of vacation, and you leave with something.",
+   "容我以Choi女士的身份插一句：最好的候选人总有备选。要培训预算或多一周假期，这样你不会空手而归。"
+  ],
+  [
+   0,
+   "That blend is exactly what advanced speakers do. Let's rehearse once more at full speed.",
+   "这种融合正是高级说话者的做法。我们再全速排练一遍。"
+  ]
+ ],
+ "pts": [
+  [
+   "chicken out",
+   "临阵退缩，打退堂鼓",
+   ""
+  ],
+  [
+   "in light of",
+   "鉴于，考虑到（正式书面语）",
+   ""
+  ],
+  [
+   "take on (responsibility)",
+   "承担（责任、工作）",
+   ""
+  ]
+ ],
+ "source": {
+  "no": null,
+  "file": "Claude AI original",
+  "author": "Claude AI",
+  "keywords": [
+   "raise",
+   "negotiation",
+   "register",
+   "formal vs casual"
+  ]
+ },
+ "zh_status": "approved",
+ "keys": [
+  [
+   "chicken out",
+   "临阵退缩，打退堂鼓",
+   ""
+  ],
+  [
+   "take on (responsibility)",
+   "承担（责任、工作）",
+   ""
+  ],
+  [
+   "lay out (a case)",
+   "条理清楚地陈述",
+   ""
+  ],
+  [
+   "in light of",
+   "鉴于，考虑到（正式书面语）",
+   ""
+  ],
+  [
+   "a bump (in pay)",
+   "小幅加薪（口语）",
+   ""
+  ],
+  [
+   "Plan B",
+   "备选方案",
+   ""
+  ]
+ ]
+}

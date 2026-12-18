@@ -1,0 +1,162 @@
+{
+ "id": "n028",
+ "level": 2,
+ "topic": "T02",
+ "subtopic": "2.1",
+ "format": "conv",
+ "title": "Conversation Techniques",
+ "zh": "交谈技巧",
+ "names": [
+  "Sue",
+  "John",
+  "Mary",
+  "Bob"
+ ],
+ "about": "Sue, John, Mary and Bob are talking about city development. Sue is against developers taking the best farmland to build high-rises, while John thinks people need housing and industry has to be developed. The talk shows conversation techniques such as hesitating, keeping others from interrupting, and interrupting politely.",
+ "tip": "Play once with English hidden. Then role-play in pairs and swap roles.",
+ "lines": [
+  [
+   0,
+   "You know, John, I feel that the developers are using up the best farmland building high-rises.",
+   "你知道吗，约翰，我觉得开发商把最好的农田都用来盖高楼了。"
+  ],
+  [
+   1,
+   "Mm.",
+   "嗯。"
+  ],
+  [
+   0,
+   "In fact, I just joined this group. It's called The Citizens Against Overdevelopment, and they have a really good point.",
+   "其实我刚加入了一个团体，叫“反过度开发市民会”，他们的观点很有道理。"
+  ],
+  [
+   1,
+   "Yes, you're right, but…",
+   "是的，你说得对，不过……"
+  ],
+  [
+   0,
+   "Oh, but that's not the issue. I mean, of course we need places for people to live, but do they have to take some of the best farmland to build them?",
+   "哦，但这不是问题的关键。我是说，我们当然需要住的地方，可他们非得占用最好的农田来盖吗？"
+  ],
+  [
+   1,
+   "Well, I know, but the fact is, we have more people, and they need housing, and industry has to be developed.",
+   "嗯，我知道，但事实是，人口多了，需要住房，工业也得发展。"
+  ],
+  [
+   0,
+   "Yes, but the way I see it is you don't have to take the best farmland to build high-rises.",
+   "是的，但在我看来，盖高楼不一定非得占用最好的农田。"
+  ],
+  [
+   2,
+   "You know, Sue, I think you're right about that. Now, now John, what you were saying is right too, but I think if… well, if everybody just got together and talked about it, I think everything would work out. We'll just have to wait and see.",
+   "你知道吗，苏，我觉得你说得对。约翰，你说的也没错，不过我想，要是大家能坐在一起谈谈，我想事情总会解决的。我们只能拭目以待。"
+  ],
+  [
+   0,
+   "Well, see, the thing is, is that the developers have had their way long enough, and it's…",
+   "嗯，问题是，开发商已经为所欲为够久了，现在……"
+  ],
+  [
+   2,
+   "That's right.",
+   "没错。"
+  ],
+  [
+   0,
+   "…time for people to fight back! We must fight for our rights.",
+   "……是人们起来反击的时候了！我们必须争取自己的权利。"
+  ],
+  [
+   2,
+   "Yes.",
+   "是的。"
+  ],
+  [
+   1,
+   "Bob, you've been very quiet up to now. What do you think about all this?",
+   "鲍勃，你到现在一直没怎么说话。你对这一切怎么看？"
+  ],
+  [
+   3,
+   "[laughs] Well, I, you know, uh the thing is, uh, John, uh I pretty well like to mind my own business, and uh… [laughs]",
+   "（笑）嗯，我，你知道，呃，问题是，呃，约翰，呃，我这个人比较喜欢少管闲事，呃……（笑）"
+  ],
+  [
+   0,
+   "You mean you're not interested in politics?",
+   "你的意思是你对政治不感兴趣？"
+  ],
+  [
+   3,
+   "Uh, well no, I'm, I'm, you know, well, I'm really, uh",
+   "呃，嗯，不是，我，我，你知道，嗯，我真的，呃……"
+  ],
+  [
+   2,
+   "I'm sorry to interrupt, everybody, but it's time for coffee!",
+   "抱歉打断一下，各位，该喝咖啡了！"
+  ]
+ ],
+ "pts": [
+  [
+   "the way I see it",
+   "在我看来"
+  ],
+  [
+   "fight back",
+   "反击"
+  ],
+  [
+   "That's not the issue.",
+   "这不是问题的关键。"
+  ]
+ ],
+ "source": {
+  "no": 28,
+  "file": "oral-foe-5.doc",
+  "author": "Leo Jones, C. von Baeyer",
+  "keywords": [
+   "oral English",
+   "dialogue",
+   "conversation techniques"
+  ]
+ },
+ "zh_status": "approved",
+ "keys": [
+  [
+   "the way I see it",
+   "在我看来"
+  ],
+  [
+   "everything would work out",
+   "一切都会解决"
+  ],
+  [
+   "fight back",
+   "反击"
+  ],
+  [
+   "I'm sorry to interrupt",
+   "抱歉打断一下"
+  ],
+  [
+   "That's not the issue.",
+   "这不是问题的关键。"
+  ],
+  [
+   "We must fight for our rights.",
+   "我们必须争取自己的权利。"
+  ]
+ ],
+ "src528": [
+  267,
+  450
+ ],
+ "qa_flags": [
+  "woven-528"
+ ]
+}

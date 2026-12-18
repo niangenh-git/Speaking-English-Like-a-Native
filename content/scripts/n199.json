@@ -1,0 +1,135 @@
+{
+ "id": "n199",
+ "level": 2,
+ "topic": "T11",
+ "subtopic": "11.2",
+ "format": "conv",
+ "title": "Talking about a movie",
+ "zh": "谈论一部电影",
+ "names": [
+  "Narrator",
+  "Henry",
+  "Jean"
+ ],
+ "about": "Two movie critics, Jean and Henry, argue about a new movie called The Final Chapter on their TV review show.",
+ "tip": "Play once with English hidden. Then role-play in pairs and swap roles.",
+ "lines": [
+  [
+   0,
+   "Welcome to another edition of the Critical Eye. Tonight, Jean Lovett and Henry Pandit will give you their opinions on three movies that will be opening soon in theaters across America.",
+   "欢迎收看新一期《批判之眼》。今晚，琼·洛维特和亨利·潘迪特将就即将在全美各地影院上映的三部电影发表他们的看法。"
+  ],
+  [
+   1,
+   "Good evening, America, and good evening, Jean.",
+   "晚上好，美国观众，晚上好，琼。"
+  ],
+  [
+   2,
+   "Evening, Henry. The first movie we’re going to talk about tonight is The Final Chapter. Of course, I don’t want to reveal too much, but it involves politics, murder, and a writer who uncovers some deadly secrets. This movie has everything: mystery, suspense, romance, and action. The problem is, the movie just doesn’t work.",
+   "晚上好，亨利。今晚我们要谈的第一部电影是《最后一章》。当然，我不想透露太多，不过它涉及政治、谋杀，还有一位发现了致命秘密的作家。这部电影什么都有：悬疑、紧张、浪漫和动作。问题是，这部电影就是不成功。"
+  ],
+  [
+   1,
+   "Oh? Why didn’t you like it? I thought it was a great story. It kept my attention. There were a lot of details to remember, but it never got confusing. I thought the story was excellent.",
+   "哦？你为什么不喜欢？我觉得这是个很棒的故事。它一直吸引着我。有很多细节要记，但从没让人觉得混乱。我觉得故事非常精彩。"
+  ],
+  [
+   2,
+   "You did? I didn’t. I thought there were too many details. I found it really slow-moving and frustrating. I mean, they didn’t need the romance between the detective and the writer.",
+   "你觉得吗？我可不这么觉得。我认为细节太多了。我觉得节奏很慢，让人沮丧。我是说，他们根本不需要侦探和作家之间的那段爱情。"
+  ],
+  [
+   1,
+   "Maybe so, but I think they wanted the characters to have more personality. I liked the characters more because of the romance.",
+   "也许吧，不过我想他们是想让角色更有个性。因为这段爱情，我更喜欢这些角色。"
+  ],
+  [
+   2,
+   "Well, I didn’t like them. But, I thought the acting was good. I really liked Sam Foster’s acting.",
+   "嗯，我不喜欢他们。不过，我觉得演技不错。我真的很喜欢山姆·福斯特的表演。"
+  ],
+  [
+   1,
+   "You liked him? I didn’t. He was okay. It’s too bad: two good characters almost ruined by two weak performances. I honestly thought newcomer Cassie Lane, as the writer, was a bore!",
+   "你喜欢他？我可不。他还行。太可惜了：两个好角色差点被两场平庸的表演毁掉。说实话，我觉得新人凯茜·莱恩扮演的作家太无聊了！"
+  ],
+  [
+   2,
+   "Well, I have to say, don’t waste your money on this one! Honestly, the story is confusing and the characters are silly. Even good acting couldn’t save it!",
+   "嗯，我得说，别在这部片子上浪费钱！说实话，故事让人糊涂，角色很愚蠢。再好的演技也救不了它！"
+  ],
+  [
+   1,
+   "And I say the acting isn’t that great, but the story and the characters are good enough to keep you entertained. It’s a hit in my book.",
+   "而我要说，演技也没那么好，但故事和角色已足以让你看得开心。在我看来，它很受欢迎。"
+  ],
+  [
+   2,
+   "Now it’s up to you, America! You’ve heard our opinions.",
+   "现在就看你们的了，美国观众！你们已经听到了我们的意见。"
+  ],
+  [
+   1,
+   "Now the final decision is yours!",
+   "现在最后的决定权在你们手中！"
+  ]
+ ],
+ "pts": [
+  [
+   "just doesn't work",
+   "就是不成功"
+  ],
+  [
+   "kept my attention",
+   "一直吸引着我"
+  ],
+  [
+   "It’s a hit",
+   "它很受欢迎"
+  ]
+ ],
+ "source": {
+  "no": 199,
+  "file": "oral-pls-13.doc",
+  "author": "何福胜",
+  "keywords": [
+   "speaking",
+   "dialogue",
+   "movie"
+  ]
+ },
+ "zh_status": "approved",
+ "keys": [
+  [
+   "just doesn't work",
+   "就是不成功"
+  ],
+  [
+   "kept my attention",
+   "一直吸引着我"
+  ],
+  [
+   "don't waste your money on this one",
+   "别在这部片子上浪费钱"
+  ],
+  [
+   "keep you entertained",
+   "让你看得开心"
+  ],
+  [
+   "The problem is",
+   "问题是"
+  ],
+  [
+   "It’s a hit",
+   "它很受欢迎"
+  ]
+ ],
+ "src528": [
+  393
+ ],
+ "qa_flags": [
+  "woven-528"
+ ]
+}

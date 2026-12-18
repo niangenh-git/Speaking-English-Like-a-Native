@@ -1,0 +1,179 @@
+{
+ "id": "n130",
+ "level": 2,
+ "topic": "T07",
+ "subtopic": "7.2",
+ "format": "conv",
+ "title": "Introducing Departmental Structure",
+ "zh": "介绍部门结构",
+ "names": [
+  "Presenter",
+  "Philip Knight"
+ ],
+ "about": "The General Manager of Biopaint is introducing the company’s departmental structure, how it is organized.",
+ "tip": "Play once with English hidden. Then role-play in pairs and swap roles.",
+ "lines": [
+  [
+   0,
+   "Today we are talking to Philip Knight about the structure of Biopaints International. Philip’s the General Manager of the Perth factory. Philip, do you think you could tell us something about the way Biopaints is actually organized?",
+   "今天我们和菲利普·奈特谈谈国际生物涂料公司的结构。菲利普是珀斯工厂的总经理。菲利普，你能给我们讲讲生物涂料公司实际上是怎样组织的吗？"
+  ],
+  [
+   1,
+   "Yes, certainly. Er...we employ about two thousand people in all in two different locations. Most people work here at our headquarters plant. And this is where we have the administrative departments, of course.",
+   "好的，当然。呃……我们在两个不同的地点共雇用了大约两千人。大多数人在这里的总部工厂工作。当然，这里也有行政部门。"
+  ],
+  [
+   0,
+   "Well, perhaps you could say something about the departmental structure?",
+   "嗯，也许你可以谈谈部门结构？"
+  ],
+  [
+   1,
+   "Yes, certainly. Well, now first of all, as you know we’ve got two factories, one here in Perth, Australia, and the other in Singapore. Lee Boon Eng is the other General Manager, over there in Singapore.",
+   "好的，当然。嗯，首先，如你所知，我们有两家工厂，一家在澳大利亚的珀斯，另一家在新加坡。李文英是另一位总经理，在新加坡那边。"
+  ],
+  [
+   0,
+   "And you are completely independent of each other, is that right?",
+   "你们两家是完全独立的，对吗？"
+  ],
+  [
+   1,
+   "Oh, yes. Our two plants are fairly independent. I mean, I am responsible to George Harris, the Production Manager, and we have to co-operate closely with Rosemary Broom, the Marketing Manager.",
+   "哦，是的。我们两家工厂相当独立。我是说，我对生产经理乔治·哈里斯负责，我们还必须与营销经理罗斯玛丽·布鲁姆密切合作。"
+  ],
+  [
+   0,
+   "Mm, yeah.",
+   "嗯，是的。"
+  ],
+  [
+   1,
+   "But otherwise, as far as day to day running is concerned, we're pretty much left alone to get on with the job. At this plant, the buck stops here, with me. Oh, and I forgot to mention finance. The Finance Director is Weimin Tan. She's a very important woman. And her task is to make sure the money side of things is OK. The accountant and such people, they report to her directly.",
+   "但除此之外，就日常运作而言，我们基本上是放手让我们自己去干。在这家工厂，责任到此为止，由我负责。哦，我忘了提财务。财务总监是谭伟民。她是一位非常重要的女士。她的任务是确保资金方面一切正常。会计和类似的人员都直接向她汇报。"
+  ],
+  [
+   0,
+   "I see, I follow you. Is that all?",
+   "我明白，我懂了。就这些吗？"
+  ],
+  [
+   1,
+   "Oh, no, no. There’s Personnel too.",
+   "哦，不，不。还有人事部。"
+  ],
+  [
+   0,
+   "Oh, yes.",
+   "哦，是的。"
+  ],
+  [
+   1,
+   "That’s quite separate. Deirdre Spencer is Personnel Manager. And the Training Manager reports to her, of course.",
+   "那是完全独立的。迪尔德丽·斯潘塞是人事经理。当然，培训经理向她汇报。"
+  ],
+  [
+   0,
+   "What about Research and Development? Isn’t that a separate department?",
+   "研发部呢？那不是一个独立的部门吗？"
+  ],
+  [
+   1,
+   "Well, in terms of the laboratories, there are two: one at each production plant. But it’s a separate department and it has a separate head. And that’s Dr Tarcisius Chin.",
+   "嗯，就实验室而言，有两个：每个生产工厂一个。但它是一个独立的部门，有独立的负责人。就是塔西修斯·陈博士。"
+  ],
+  [
+   0,
+   "Are there any other features worth mentioning?",
+   "还有其他值得一提的特点吗？"
+  ],
+  [
+   1,
+   "There’s the planning department---Chow Fung is in charge of that. And a purchasing department----they buy in the materials for production.",
+   "有计划部——周峰负责。还有采购部——他们购买生产所用的原材料。"
+  ],
+  [
+   0,
+   "Yes, and what about the board of directors and the chairman?",
+   "是的，那董事会和董事长呢？"
+  ],
+  [
+   1,
+   "Yes, well they're at the top, aren't they, of course? Frankly, they have the final say. I mean, a couple of the executives are directors themselves. The Managing Director, of course, that's Robert Leaf and then there's...",
+   "是的，他们当然是在最上层，对吧？坦白说，他们说了算。我是说，有几位高管本身就是董事。董事总经理，当然就是罗伯特·利夫，然后还有……"
+  ]
+ ],
+ "pts": [
+  [
+   "responsible to",
+   "对……负责"
+  ],
+  [
+   "report to her directly",
+   "直接向她汇报"
+  ],
+  [
+   "in charge of",
+   "负责"
+  ],
+  [
+   "in terms of",
+   "就……而言"
+  ]
+ ],
+ "source": {
+  "no": 130,
+  "file": "syz11.doc",
+  "author": "（未注明）",
+  "keywords": [
+   "oral English",
+   "dialogue",
+   "introduction",
+   "department",
+   "organization",
+   "company"
+  ]
+ },
+ "zh_status": "approved",
+ "keys": [
+  [
+   "responsible to",
+   "对……负责"
+  ],
+  [
+   "co-operate closely with",
+   "与……密切合作"
+  ],
+  [
+   "left alone to get on with the job",
+   "不受干扰地干自己的活"
+  ],
+  [
+   "report to her directly",
+   "直接向她汇报"
+  ],
+  [
+   "in charge of",
+   "负责"
+  ],
+  [
+   "in terms of",
+   "就……而言"
+  ],
+  [
+   "board of directors",
+   "董事会"
+  ],
+  [
+   "The buck stops here.",
+   "责任到此为止，由我负责。"
+  ]
+ ],
+ "src528": [
+  241
+ ],
+ "qa_flags": [
+  "woven-528"
+ ]
+}

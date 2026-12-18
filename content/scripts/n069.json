@@ -1,0 +1,225 @@
+{
+ "id": "n069",
+ "level": 2,
+ "topic": "T04",
+ "subtopic": "4.3",
+ "format": "conv",
+ "title": "Chinese Cuisine and American Food",
+ "zh": "中餐与美国食物",
+ "names": [
+  "Wu",
+  "Bob",
+  "Zhang",
+  "Liu",
+  "Qian"
+ ],
+ "about": "Wu and other students invite Bob to a party, a potluck actually. Bob enjoys the food very much. They make comparisons between the seafood in America and the fresh water fish in China. They also compare the ways of cooking between the two countries, and the different ways of making salad.",
+ "tip": "Play once with English hidden. Then role-play in pairs and swap roles.",
+ "lines": [
+  [
+   0,
+   "Hi, Bob. How've you been?",
+   "嗨，鲍勃。你最近怎么样？"
+  ],
+  [
+   1,
+   "Fine, thanks. How’s everything with you?",
+   "很好，谢谢。你怎么样？"
+  ],
+  [
+   0,
+   "Good. The mid-term is over. We're going to have a party this Saturday. Everyone will bring a dish. Would you be interested?",
+   "挺好。期中考试结束了。我们这个星期六要办个聚会。每人带一道菜。你有兴趣吗？"
+  ],
+  [
+   1,
+   "Oh, are you gonna have a potluck? That sounds like fun. Is there anything I can bring?",
+   "哦，你们要办“百乐餐”吗？听起来很有意思。我能带点什么吗？"
+  ],
+  [
+   0,
+   "Don’t worry about it. Just bring yourself. You are our guest.",
+   "别担心。你人来就行。你是我们的客人。"
+  ],
+  [
+   1,
+   "Okay, I’ll bring some fruit. What time will the party start?",
+   "好，那我带些水果。聚会几点开始？"
+  ],
+  [
+   0,
+   "6 p.m. at the lounge of the Students' Club. I'll text you the details. See you then.",
+   "下午6点，在学生俱乐部的休息室。我把详情发短信给你。到时候见。"
+  ],
+  [
+   1,
+   "See you. (Saturday 8 p.m. at the lounge of the Students’ Club.)",
+   "回头见。（星期六晚上八点，学生俱乐部休息室。）"
+  ],
+  [
+   0,
+   "How did you like the food tonight, Bob?",
+   "鲍勃，你觉得今晚的菜怎么样？"
+  ],
+  [
+   1,
+   "It's cool! I can't wait to dig in, just looking at the table. The sweet and sour fish is so fresh and delicious. It's different from the fish I had in Washington. What fish is it?",
+   "太棒了！光看着这一桌子，我就迫不及待想开动了。糖醋鱼又新鲜又好吃，和我在华盛顿吃的鱼不一样。这是什么鱼？"
+  ],
+  [
+   2,
+   "That’s mandarin fish from fresh water. It’s especially good when fried or steamed. What kind of seafood do you eat in America?",
+   "那是淡水里的鳜鱼。炸着吃或蒸着吃特别好。你们在美国吃什么海鲜？"
+  ],
+  [
+   1,
+   "We often eat shrimp and fish like tuna, catfish, flounder and salmon at home. Once or twice a year we eat Maryland spicy crabs in a restaurant.",
+   "我们在家常吃虾和金枪鱼、鲶鱼、比目鱼、三文鱼之类的鱼。一年有一两次，我们在餐馆吃马里兰辣螃蟹。"
+  ],
+  [
+   3,
+   "Do you steam and fry fish a lot?",
+   "你们经常蒸鱼和炸鱼吗？"
+  ],
+  [
+   1,
+   "Yeah, but we also grill and bake fish. Um, baking is probably the most common way of cooking fish in the U.S.",
+   "是的，不过我们也烤鱼、焗鱼。嗯，在美国，焗烤大概是最常见的做鱼方式。"
+  ],
+  [
+   4,
+   "What do you guys think of the Chinese vegetable salad I made?",
+   "你们觉得我做的中式蔬菜沙拉怎么样？"
+  ],
+  [
+   1,
+   "It tastes great! I love sesame oil. We eat vegetable salad almost every day, but we seldom use sesame oil as its dressing.",
+   "味道好极了！我喜欢香油。我们几乎每天都吃蔬菜沙拉，但很少用香油做调味汁。"
+  ],
+  [
+   3,
+   "I hear your salad has raw vegetables as ingredients. Is that true?",
+   "我听说你的沙拉用生蔬菜做原料。是真的吗？"
+  ],
+  [
+   1,
+   "Oh, yeah. They are very fresh and healthy.",
+   "哦，是的。它们非常新鲜、健康。"
+  ],
+  [
+   4,
+   "But I can’t eat raw vegetables.",
+   "可我不能吃生蔬菜。"
+  ],
+  [
+   1,
+   "Hmm. Didn't you put raw carrots and cucumbers in your salad? Actually, the salad you made is similar to the American vegetable salad.",
+   "嗯。你的沙拉里不是放了生胡萝卜和黄瓜吗？其实你做的沙拉和美国的蔬菜沙拉很像。"
+  ],
+  [
+   4,
+   "I mean I can’t swallow raw mushrooms and bean sprouts.",
+   "我是说我咽不下生蘑菇和豆芽。"
+  ],
+  [
+   2,
+   "I don’t mind trying some raw vegetables, but I want to make sure they are clean.",
+   "我不介意尝试一些生蔬菜，但我想确保它们是干净的。"
+  ],
+  [
+   1,
+   "Fair enough. You'll love them after you get to America in August.",
+   "有道理。你到了八月去美国之后会喜欢上它们的。"
+  ],
+  [
+   2,
+   "I hope so.",
+   "希望如此。"
+  ],
+  [
+   3,
+   "Bob, I noticed you use the fork with your right hand. That’s different from the way Europeans use the fork at the table, isn’t it?",
+   "鲍勃，我注意到你用右手拿叉子。这和欧洲人在餐桌上用叉子的方式不同，是吧？"
+  ],
+  [
+   1,
+   "Uh, I guess it is. Even if we have to use a knife to cut food with the right hand, we transfer the fork to the right hand after the food is cut. I feel a lot easier to do it this way, rather than to hold the fork in the left hand all the time, as Europeans do.",
+   "呃，我想是的。即使要用右手拿刀切东西，切完后我们也会把叉子换到右手。我觉得这样比像欧洲人那样一直用左手拿叉子要轻松得多。"
+  ],
+  [
+   4,
+   "Mm. That may keep you pretty busy at the table.",
+   "嗯。这样在餐桌上可能够你忙的。"
+  ],
+  [
+   1,
+   "Yes, it may look like that, but we're used to it.",
+   "是的，看起来可能是这样，但我们已经习惯了。"
+  ],
+  [
+   0,
+   "Well, every country does it differently. That's what makes the world interesting!",
+   "嗯，每个国家的做法都不同。这正是世界有趣的地方！"
+  ]
+ ],
+ "pts": [
+  [
+   "potluck",
+   "聚餐（各自带菜）"
+  ],
+  [
+   "keep you pretty busy",
+   "够你忙的"
+  ],
+  [
+   "sounds like fun",
+   "听起来很有趣"
+  ]
+ ],
+ "source": {
+  "no": 69,
+  "file": "oral-bsc-4.doc",
+  "author": "左焕琪",
+  "keywords": [
+   "oral English",
+   "conversation",
+   "cuisine",
+   "cooking",
+   "food."
+  ]
+ },
+ "zh_status": "approved",
+ "keys": [
+  [
+   "potluck",
+   "聚餐（各自带菜）"
+  ],
+  [
+   "sounds like fun",
+   "听起来很有趣"
+  ],
+  [
+   "I noticed",
+   "我注意到"
+  ],
+  [
+   "keep you pretty busy",
+   "够你忙的"
+  ],
+  [
+   "we're used to it",
+   "我们习惯了"
+  ],
+  [
+   "I don't mind trying",
+   "我不介意试试"
+  ]
+ ],
+ "qa_flags": [
+  "dated-modernized",
+  "woven-528"
+ ],
+ "src528": [
+  306
+ ]
+}

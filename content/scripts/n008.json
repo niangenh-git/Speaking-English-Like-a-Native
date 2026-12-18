@@ -1,0 +1,134 @@
+{
+ "id": "n008",
+ "level": 1,
+ "topic": "T01",
+ "subtopic": "1.3",
+ "format": "conv",
+ "title": "Dinner Invitation by Phone",
+ "zh": "电话邀请共进晚餐",
+ "names": [
+  "Nancy",
+  "Wang"
+ ],
+ "about": "Wang has just come back from a short trip to Europe. Her friend Nancy calls to welcome her back and invites her to dinner at her new house.",
+ "tip": "Play once with English hidden. Then role-play in pairs and swap roles.",
+ "lines": [
+  [
+   0,
+   "Wang! Welcome back! When did you get in?",
+   "小王！欢迎回来！你什么时候到的？"
+  ],
+  [
+   1,
+   "Hi, Nancy! Yesterday, late in the evening. I'm still a bit jet-lagged.",
+   "嗨，南希！昨天深夜到的。我还有点倒时差。"
+  ],
+  [
+   0,
+   "I bet. So how was the trip?",
+   "我猜也是。旅途怎么样？"
+  ],
+  [
+   1,
+   "Oh, it's a long story, but it was great, especially the stopover in Paris. That was the highlight!",
+   "哦，说来话长，不过太棒了，尤其是在巴黎中转的那段，那是最精彩的部分！"
+  ],
+  [
+   0,
+   "Paris! That's really something. Listen, we'd love you to come over for dinner. What are you up to tomorrow evening?",
+   "巴黎啊！真了不起。听着，我们很想请你来吃晚饭。你明天晚上有什么安排？"
+  ],
+  [
+   1,
+   "Um, nothing special. You bet! I'd love to come. But how do I get to your new house?",
+   "呃，没什么特别的。当然！我很想去。不过怎么去你们的新家呢？"
+  ],
+  [
+   0,
+   "Oh, no problem. My husband's office isn't far from your place. He'll swing by and pick you up on his way home.",
+   "没问题。我丈夫的办公室离你家不远，他下班回家路上顺道接你。"
+  ],
+  [
+   1,
+   "That sounds great. About what time? How does 5:30 sound?",
+   "太好了。大概几点？五点半怎么样？"
+  ],
+  [
+   0,
+   "Mm. Just fine. I'll text you the address anyway, in case you want to meet us there.",
+   "嗯，正好。我还是把地址发给你，万一你想直接过去。"
+  ],
+  [
+   1,
+   "Perfect. Thanks, Nancy! I'll be looking forward to it. See you tomorrow.",
+   "太好了。谢谢你，南希！我会很期待的。明天见。"
+  ]
+ ],
+ "pts": [
+  [
+   "the highlight",
+   "最精彩的部分"
+  ],
+  [
+   "swing by",
+   "顺道拜访／顺路来接"
+  ],
+  [
+   "jet-lagged",
+   "有时差反应的"
+  ],
+  [
+   "It's a long story.",
+   "说来话长。"
+  ]
+ ],
+ "source": {
+  "no": 8,
+  "file": "syz26.doc",
+  "author": "（未注明）",
+  "keywords": [
+   "oral English",
+   "dialogue",
+   "dinner invitation",
+   "phone",
+   "appointment"
+  ]
+ },
+ "zh_status": "approved",
+ "keys": [
+  [
+   "the highlight",
+   "最精彩的部分"
+  ],
+  [
+   "What are you up to tomorrow",
+   "你明天有什么安排？"
+  ],
+  [
+   "swing by",
+   "顺道拜访／顺路来接"
+  ],
+  [
+   "jet-lagged",
+   "有时差反应的"
+  ],
+  [
+   "It's a long story.",
+   "说来话长。"
+  ],
+  [
+   "That's really something.",
+   "真了不起。"
+  ]
+ ],
+ "qa_flags": [
+  "rewritten",
+  "woven-528"
+ ],
+ "src528": [
+  62,
+  101,
+  107,
+  34
+ ]
+}

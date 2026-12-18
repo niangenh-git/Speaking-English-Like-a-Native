@@ -1,0 +1,130 @@
+{
+ "id": "n158",
+ "level": 2,
+ "topic": "T09",
+ "subtopic": "9.2",
+ "format": "conv",
+ "title": "Should One Study a Wide Range of Subjects?",
+ "zh": "应该学习广泛的科目吗？",
+ "names": [
+  "John James",
+  "Peter Davies"
+ ],
+ "about": "John James and Peter Davies argue about whether one should study a wide range of subjects. John believes that one should while Peter thinks life gets so complicated that one has to be specialized in some aspect.",
+ "tip": "Play once with English hidden. Then role-play in pairs and swap roles.",
+ "lines": [
+  [
+   0,
+   "I disagree, Peter. To be blunt, I don't think your educational background matters that much. Anyone who's bright enough is going to do well, whatever their education.",
+   "我不同意，彼得。直说吧，我不认为教育背景有那么重要。只要足够聪明的人，无论受什么教育都会做得好。"
+  ],
+  [
+   1,
+   "But John--",
+   "可是约翰——"
+  ],
+  [
+   0,
+   "In fact, I think some people stay in school when they'd be much better off getting out there and building their own careers, learning things in real life.",
+   "事实上，我认为有些人其实不如走出校门，在现实生活中学东西、开始打造自己的事业，那样会好得多。"
+  ],
+  [
+   1,
+   "Mm. Yes, but the whole point is that life's getting so much more complicated these days that, unless you carry on studying, you just can't cope.",
+   "嗯。是的，但关键在于，如今生活复杂多了，如果你不继续学习，就根本应付不了。"
+  ],
+  [
+   0,
+   "Well, not always. For certain things and certain people, sure. But to my mind, the big problem in education is that you specialize too early. I mean, in England you start specializing from the third year of secondary school, when you're about 14, and it just gets narrower and narrower until you do your A levels in only two or three subjects. You do languages, or natural sciences, or social sciences.",
+   "嗯，不一定。对某些事情和某些人来说，当然。但在我看来，教育的大问题是专业化太早。我是说，在英国你从中学三年级，也就是大约十四岁就开始专攻，而且范围越来越窄，直到你只考两三门A级科目。你要么学语言，要么学自然科学，要么学社会科学。"
+  ],
+  [
+   1,
+   "But surely you have to these days, John. You can't possibly study everything. There's just too much.",
+   "但如今你肯定得这样，约翰。你不可能什么都学，内容实在太多了。"
+  ],
+  [
+   0,
+   "Yes, but how many sixteen-year-olds really know what they want to do? How many of them are sure the three subjects they've picked, or been steered toward, are the ones that'll let them follow the careers they end up choosing?",
+   "是的，但十六岁的孩子里有多少真正知道自己想做什么？有多少人能确定自己选的、或别人引导他们选的那三门课，能让他们从事最终选择的职业？"
+  ],
+  [
+   1,
+   "Oh, I think most young people who stay on at school have a fair idea of what they want to do.",
+   "哦，我认为大多数留在学校的年轻人对自己想做什么都有个大概的想法。"
+  ],
+  [
+   0,
+   "I'm not so sure, Peter. And that's not even the end of it. When they get to university in England, the subjects are so narrow that they're only good for one thing, so they're stuck with it.",
+   "我没那么肯定，彼得。而且这还不算完。到了英国的大学，科目窄到只对一件事有用，所以他们就被困在里面了。"
+  ],
+  [
+   1,
+   "I see where you're coming from, John, but I don't see what the alternative is if people are going to learn enough to be competent in their field. They've got to specialize early, and I suppose the ones who realize they've made a mistake can always switch to something else.",
+   "我明白你的出发点，约翰，但如果人们要学到足够的知识来胜任自己的领域，我看不出还有什么别的办法。他们必须早点专攻，而那些意识到选错了的人，我想总是可以改学别的。"
+  ],
+  [
+   0,
+   "Ah, but that's just it. They can't. Say you study languages at university and then decide you're not cut out for it and you'd rather be a doctor. You've burned your bridges. You can't just change horses in midstream. You've got to go right back to the beginning and lose years. I think the American system is much better.",
+   "啊，问题就在这儿。他们做不到。假设你在大学学语言，然后决定自己不适合，想当医生。你已经断了后路。你不能中途换马，必须从头来过，白白损失好几年。我认为美国的制度要好得多。"
+  ]
+ ],
+ "pts": [
+  [
+   "better off",
+   "境况更好"
+  ],
+  [
+   "burned your bridges",
+   "破釜沉舟；断了后路"
+  ],
+  [
+   "change horses in midstream",
+   "中途换马；半途改变"
+  ]
+ ],
+ "source": {
+  "no": 158,
+  "file": "syz61.doc",
+  "author": "（未注明）",
+  "keywords": [
+   "oral English",
+   "dialogue",
+   "education",
+   "learning，language",
+   "science",
+   "university"
+  ]
+ },
+ "zh_status": "approved",
+ "keys": [
+  [
+   "better off",
+   "境况更好"
+  ],
+  [
+   "burned your bridges",
+   "破釜沉舟；断了后路"
+  ],
+  [
+   "change horses in midstream",
+   "中途换马；半途改变"
+  ],
+  [
+   "that's just it",
+   "问题正在这里"
+  ],
+  [
+   "the whole point is",
+   "关键是"
+  ],
+  [
+   "I'm not so sure",
+   "我不太确定"
+  ]
+ ],
+ "src528": [],
+ "qa_flags": [
+  "woven-528"
+ ]
+}

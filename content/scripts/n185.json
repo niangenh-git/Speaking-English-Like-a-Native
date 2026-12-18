@@ -1,0 +1,171 @@
+{
+ "id": "n185",
+ "level": 1,
+ "topic": "T11",
+ "subtopic": "11.1",
+ "format": "conv",
+ "title": "What's Your Hobby?",
+ "zh": "你的爱好是什么？",
+ "names": [
+  "Eric",
+  "Tim"
+ ],
+ "about": "Eric and Tim are talking about hobbies. Tim likes to make decorations from cardboard. But Eric says he has no free time. He used to collect coins at school, but now work takes up most of his time. In his spare time he just scrolls on his phone or watches Netflix.",
+ "tip": "Play once with English hidden. Then role-play in pairs and swap roles.",
+ "lines": [
+  [
+   0,
+   "What’s that you’re doing now, Tim?",
+   "蒂姆，你现在在做什么？"
+  ],
+  [
+   1,
+   "Cutting some figures from this cardboard to make a mobile.",
+   "在用这块硬纸板剪一些人形，做个风铃饰品。"
+  ],
+  [
+   0,
+   "Make a what?",
+   "做个什么？"
+  ],
+  [
+   1,
+   "A mobile. You know, a decoration that you hang from the ceiling made of pieces of cardboard or paper looped together on a wire. I like making all sorts of things like posters, puppets and toys.",
+   "一个“mobile”。你知道，就是挂在天花板上的装饰品，用纸板或纸片串在铁丝上做成的。我喜欢做各种各样的东西，比如海报、木偶和玩具。"
+  ],
+  [
+   0,
+   "Oh, I see. That's neat. Do you sell them? Like on Etsy or something?",
+   "哦，我明白了。真不错。你卖吗？比如在Etsy上之类的？"
+  ],
+  [
+   1,
+   "Oh no. I do these things for fun. I keep some of them and give others away. It's my hobby, you see. What do you do in your free time?",
+   "哦，不卖。我做这些是为了好玩。有些自己留着，有些送人。你看，这是我的爱好。你空闲时间做什么？"
+  ],
+  [
+   0,
+   "Haven’t got any.",
+   "我没有空闲。"
+  ],
+  [
+   1,
+   "Haven’t got any what?",
+   "你没有什么？"
+  ],
+  [
+   0,
+   "Free time.",
+   "空闲时间。"
+  ],
+  [
+   1,
+   "Oh, come on, we all have some downtime. Don't you have any hobbies?",
+   "得了吧，我们都有些空闲时间。你就没有什么爱好吗？"
+  ],
+  [
+   0,
+   "No, I try to do as little as possible. To be honest, being idle is my hobby.",
+   "不，我尽量少做事。说实话，闲着就是我的爱好。"
+  ],
+  [
+   1,
+   "Are you pulling my leg? There must be something you like doing when you’ve got time off.",
+   "你在开我玩笑吧？你有空闲的时候肯定有喜欢做的事。"
+  ],
+  [
+   0,
+   "Um, not particularly. I used to collect coins when I was at school.",
+   "嗯，没有特别的。我上学的时候集过硬币。"
+  ],
+  [
+   1,
+   "There, you see. I knew you had a hobby. Most people have.",
+   "你看，我就知道你有爱好。大多数人都有。"
+  ],
+  [
+   0,
+   "Oh no, I gave that up. Work takes up most of my time.",
+   "哦不，那个我早就放弃了。工作占去了我大部分时间。"
+  ],
+  [
+   1,
+   "No spare time at all?",
+   "一点空余时间也没有吗？"
+  ],
+  [
+   0,
+   "Oh yes, the odd hour here and there.",
+   "哦，有，零零星星一两个小时。"
+  ],
+  [
+   1,
+   "Well, what do you do then?",
+   "那你那时做什么？"
+  ],
+  [
+   0,
+   "I just sit around, scroll on my phone or watch Netflix. That's all.",
+   "我就坐着刷刷手机，或者看看Netflix。就这些。"
+  ]
+ ],
+ "pts": [
+  [
+   "for fun",
+   "为了好玩"
+  ],
+  [
+   "gave that up",
+   "放弃了"
+  ],
+  [
+   "takes up most of my time",
+   "占去我大部分时间"
+  ]
+ ],
+ "source": {
+  "no": 185,
+  "file": "oral-syt-21.doc",
+  "author": "J. F. de Freitas",
+  "keywords": [
+   "oral English",
+   "dialogue",
+   "hobby",
+   "work"
+  ]
+ },
+ "zh_status": "approved",
+ "keys": [
+  [
+   "for fun",
+   "为了好玩"
+  ],
+  [
+   "Not particularly",
+   "不怎么特别"
+  ],
+  [
+   "gave that up",
+   "放弃了"
+  ],
+  [
+   "takes up most of my time",
+   "占去我大部分时间"
+  ],
+  [
+   "the odd hour here and there",
+   "偶尔零星的一小时"
+  ],
+  [
+   "scroll on my phone",
+   "刷手机"
+  ]
+ ],
+ "qa_flags": [
+  "dated-modernized",
+  "woven-528"
+ ],
+ "src528": [
+  64
+ ]
+}

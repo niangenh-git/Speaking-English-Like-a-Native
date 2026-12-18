@@ -1,0 +1,156 @@
+{
+ "id": "L2-12.3-2",
+ "level": 2,
+ "topic": "T12",
+ "subtopic": "12.3",
+ "format": "conv",
+ "title": "You're on Mute",
+ "zh": "你静音了",
+ "names": [
+  "Greg",
+  "Tasha",
+  "Mr. Alvarez"
+ ],
+ "about": "Three coworkers start a video call, and Greg has trouble with his microphone and screen sharing. Tasha helps him while their boss waits.",
+ "tip": "Notice the quick, friendly fixes people use on calls: 'Can you hear me?' and 'Try refreshing.' Practice a light tone, as if nothing is a big deal.",
+ "lines": [
+  [
+   0,
+   "Hello? Can everybody hear me? Hello?",
+   "喂？大家听得到我吗？喂？"
+  ],
+  [
+   1,
+   "Greg, I can see your mouth moving, but nothing's coming out. I think you're on mute.",
+   "格雷格，我看到你的嘴在动，但没有声音。我想你静音了。"
+  ],
+  [
+   0,
+   "Um, wait. Where's the button? It was right here a second ago.",
+   "呃，等等。按钮在哪儿？一秒钟前还在这儿呢。"
+  ],
+  [
+   1,
+   "Bottom left, the little microphone with a line through it. Click that.",
+   "左下角，那个划了一道线的小麦克风。点它。"
+  ],
+  [
+   0,
+   "There we go. Sorry, everyone. I'm still getting the hang of this new software.",
+   "好了。抱歉各位。我还在摸索这个新软件怎么用。"
+  ],
+  [
+   2,
+   "No worries, Greg. Happens to the best of us. Shall we get started?",
+   "别担心，格雷格。谁都会这样。我们开始吧？"
+  ],
+  [
+   0,
+   "Sure. I'll share my screen so you can see the sales numbers. Hang on.",
+   "好的。我共享屏幕，你们就能看到销售数据了。稍等。"
+  ],
+  [
+   1,
+   "Uh, we can see your email inbox instead of the slides.",
+   "呃，我们看到的是你的邮箱，不是幻灯片。"
+  ],
+  [
+   0,
+   "Oh no. Let me stop sharing. I don't seem to have any luck today. Sorry, that's embarrassing.",
+   "哦不。让我停止共享。我今天好像运气不佳。抱歉，真尴尬。"
+  ],
+  [
+   2,
+   "Take your time. And maybe close any private windows before you try again.",
+   "别着急。再试之前，也许先把私人窗口都关掉。"
+  ],
+  [
+   0,
+   "Good call. Okay, I'm sharing just the presentation window this time. Can you see it now?",
+   "好主意。好，这次我只共享演示文稿窗口。你们现在能看到吗？"
+  ],
+  [
+   1,
+   "Yes, but it's a little blurry. Could you zoom in?",
+   "能看到，不过有点模糊。你能放大一下吗？"
+  ],
+  [
+   0,
+   "Let me adjust it. How's that?",
+   "我来调整一下。这样如何？"
+  ],
+  [
+   2,
+   "Ah, much better. Your voice is breaking up a bit, though. Is your Wi-Fi okay?",
+   "啊，好多了。不过你的声音有点断断续续。你的Wi-Fi还好吗？"
+  ],
+  [
+   0,
+   "I'll switch to wired. Give me one second.",
+   "我换成有线网络。给我一秒钟。"
+  ],
+  [
+   1,
+   "While he's doing that, I'll pull up the budget file so we don't waste time.",
+   "他弄的时候，我把预算文件调出来，免得浪费时间。"
+  ]
+ ],
+ "pts": [
+  [
+   "on mute",
+   "静音了"
+  ],
+  [
+   "Happens to the best of us.",
+   "谁都会这样。"
+  ],
+  [
+   "I'm still getting the hang of",
+   "我还在摸索怎么用"
+  ]
+ ],
+ "source": {
+  "no": null,
+  "file": "Claude AI original",
+  "author": "Claude AI",
+  "keywords": [
+   "video call",
+   "mute",
+   "screen share",
+   "coworkers"
+  ]
+ },
+ "zh_status": "approved",
+ "keys": [
+  [
+   "on mute",
+   "静音了"
+  ],
+  [
+   "I'm still getting the hang of",
+   "我还在摸索怎么用"
+  ],
+  [
+   "Happens to the best of us.",
+   "谁都会这样。"
+  ],
+  [
+   "share my screen",
+   "共享我的屏幕"
+  ],
+  [
+   "Good call.",
+   "这主意好。"
+  ],
+  [
+   "breaking up",
+   "断断续续"
+  ]
+ ],
+ "src528": [
+  201
+ ],
+ "qa_flags": [
+  "woven-528"
+ ]
+}

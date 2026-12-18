@@ -1,0 +1,165 @@
+{
+ "id": "L3-A2.2-1",
+ "level": 3,
+ "topic": "A02",
+ "subtopic": "A2.2",
+ "format": "discuss",
+ "title": "Selling the Subscription Shift",
+ "zh": "推销订阅模式转型",
+ "names": [
+  "Nadia",
+  "Greg",
+  "Ingrid",
+  "Paul"
+ ],
+ "about": "Nadia, head of product, pitches a move from one-time sales to subscriptions to the CEO Greg, CFO Ingrid and board adviser Paul.",
+ "tip": "Study how Nadia opens with a hook, concedes the weakness first, and then turns the cost into an investment. Practice the 'upfront cost, long-term return' reframe.",
+ "lines": [
+  [
+   0,
+   "Thanks for your time. I'll start with one number: forty percent of our customers buy once and never come back. Today I want to show you how we turn a one-time sale into a relationship, and what that's worth.",
+   "感谢各位抽时间。我先说一个数字：四成客户买一次就不再回来。今天我要向各位展示，如何把一次性交易变成长期关系，以及它的价值。"
+  ],
+  [
+   1,
+   "That's a catchy opening, Nadia, but I've seen a lot of subscription pitches. What makes this one different?",
+   "开场很吸引人，Nadia，但我见过很多订阅模式的提案。这个有什么不同？"
+  ],
+  [
+   0,
+   "Fair question. Two things. First, our product gets better with use, so the value grows each month. Second, I won't pretend there's no downside, and you can't make an omelet without breaking eggs: in year one, revenue will actually drop about eighteen percent, because we're trading upfront cash for recurring cash.",
+   "问得好。有两点。第一，我们的产品越用越好，所以价值逐月增长。第二，我不会假装没有缺点，而不打破鸡蛋做不成蛋卷：第一年收入实际上会下降约百分之十八，因为我们是在用一次性现金换取持续性现金。"
+  ],
+  [
+   2,
+   "Eighteen percent is not a rounding error. My concern is the cash gap. How do we fund operations while we wait for the recurring revenue to build?",
+   "百分之十八可不是小数目。我担心的是现金缺口。在等待持续收入积累期间，我们怎么维持运营？"
+  ],
+  [
+   0,
+   "Good, that's the right question, Ingrid. We'd need a bridge of about four million dollars over eighteen months. I'd frame it not as a cost but as an investment: by month twenty-four, we break even, and from then on, every customer is worth roughly three times what they are today.",
+   "问得好，Ingrid。我们需要大约四百万美元、为期十八个月的过渡资金。我不把它看作成本，而是投资：到第二十四个月我们打平，此后每位客户的价值大约是现在的三倍。"
+  ],
+  [
+   3,
+   "Three times is a bold claim. What is it based on?",
+   "三倍是个大胆的说法。依据是什么？"
+  ],
+  [
+   0,
+   "A pilot with twelve hundred customers over nine months. Retention was eighty-four percent, and the average customer spent more, not less. I can share the cohort data after this meeting.",
+   "一个有一千二百位客户、历时九个月的试点。留存率百分之八十四，而且平均客户的花费更多而不是更少。会后我可以分享分组数据。"
+  ],
+  [
+   1,
+   "But a pilot is a friendly sample. People who sign up for a pilot already like us. What happens when it's the whole customer base?",
+   "但试点是一个友好的样本。报名参加试点的人本来就喜欢我们。面对全体客户会怎样？"
+  ],
+  [
+   0,
+   "You're right, and I'd rather say that than hide it. The pilot likely overstates retention. That's why my recommendation is a phased rollout: new customers first, existing ones in the second year. If retention falls below seventy percent, we pause.",
+   "你说得对，我宁可直说也不隐瞒。试点很可能高估了留存。所以我建议分阶段推出：先面向新客户，第二年再推到老客户。如果留存低于百分之七十，我们就暂停。"
+  ],
+  [
+   2,
+   "A stop-loss clause. I like that. What about competitors? If someone undercuts us at half the price?",
+   "止损条款，我喜欢。竞争对手呢？如果有人用一半的价格压低我们呢？"
+  ],
+  [
+   0,
+   "Then we compete on outcomes, not on price. Our customers don't buy the cheapest option. They buy the one that saves them time, and our data shows time saved is the top reason they renew.",
+   "那我们就比成效，不比价格。我们的客户不买最便宜的，他们买最省时间的，而数据显示省时间是他们续订的首要原因。"
+  ],
+  [
+   3,
+   "I'm not convinced yet, but nothing ventured, nothing gained, and you've been candid about the risks, which counts for something.",
+   "我还没被说服，但不入虎穴，焉得虎子，而且你对风险很坦率，这一点值得肯定。"
+  ],
+  [
+   1,
+   "Send the cohort data to Ingrid, and let's reconvene Friday. Good pitch, Nadia.",
+   "把分组数据发给Ingrid，我们周五再碰头。提案不错，Nadia。"
+  ],
+  [
+   0,
+   "Thank you. To recap: a four-million-dollar bridge, a phased rollout, and a clear exit if retention drops. I'll have the numbers to Ingrid by tomorrow noon.",
+   "谢谢。回顾一下：四百万美元的过渡资金、分阶段推出，以及留存下降时的明确退出机制。我明天中午前把数字发给Ingrid。"
+  ]
+ ],
+ "pts": [
+  [
+   "not a rounding error",
+   "可不是微不足道的零头",
+   ""
+  ],
+  [
+   "a bridge",
+   "过渡性资金",
+   ""
+  ],
+  [
+   "a stop-loss clause",
+   "止损条款",
+   ""
+  ],
+  [
+   "You can't make an omelet without breaking eggs.",
+   "不打破鸡蛋做不成蛋卷（有付出才有成果）。",
+   ""
+  ]
+ ],
+ "source": {
+  "no": null,
+  "file": "Claude AI original",
+  "author": "Claude AI",
+  "keywords": [
+   "pitch",
+   "ROI",
+   "subscription",
+   "pushback"
+  ]
+ },
+ "zh_status": "approved",
+ "keys": [
+  [
+   "not a rounding error",
+   "可不是微不足道的零头",
+   ""
+  ],
+  [
+   "a bridge",
+   "过渡性资金",
+   ""
+  ],
+  [
+   "a stop-loss clause",
+   "止损条款",
+   ""
+  ],
+  [
+   "undercut",
+   "以更低价格压价竞争",
+   ""
+  ],
+  [
+   "a friendly sample",
+   "带有偏向的样本（受访者本来就喜欢我们）",
+   ""
+  ],
+  [
+   "reconvene",
+   "重新召集开会",
+   ""
+  ],
+  [
+   "You can't make an omelet without breaking eggs.",
+   "不打破鸡蛋做不成蛋卷（有付出才有成果）。",
+   ""
+  ],
+  [
+   "Nothing ventured, nothing gained.",
+   "不入虎穴，焉得虎子。",
+   ""
+  ]
+ ]
+}

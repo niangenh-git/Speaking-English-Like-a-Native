@@ -1,0 +1,130 @@
+{
+ "id": "n099",
+ "level": 1,
+ "topic": "T06",
+ "subtopic": "6.2",
+ "format": "conv",
+ "title": "Lost and Found",
+ "zh": "失物招领",
+ "names": [
+  "Mr. Smith",
+  "Gary"
+ ],
+ "about": "A hotel staff member is giving Mr. Smith his wallet that was lost earlier. The staff member insists that Mr. Smith check if there’s anything missing inside and refuses to be tipped.",
+ "tip": "Play once with English hidden. Then role-play in pairs and swap roles.",
+ "lines": [
+  [
+   0,
+   "(hearing a knock at the door) Come in.",
+   "（听到敲门声）请进。"
+  ],
+  [
+   1,
+   "Sorry to disturb you, Mr. Smith. We found this wallet and we believe it was yours.",
+   "史密斯先生，打扰了。我们找到了这个钱包，我们认为是您的。"
+  ],
+  [
+   0,
+   "Oh, yes, it is. I must have left it in the restaurant.",
+   "哦，是的，是我的。我一定是落在餐厅了。"
+  ],
+  [
+   1,
+   "Yes, the attendant found it just after you left. Will you please see if there’s anything missing?",
+   "是的，服务员在您刚离开后发现的。请您看看有没有少什么东西，好吗？"
+  ],
+  [
+   0,
+   "No, that’s quite unnecessary.",
+   "不，完全没必要。"
+  ],
+  [
+   1,
+   "I'd rather you did. I mean it.",
+   "我宁愿您查一下。我是认真的。"
+  ],
+  [
+   0,
+   "Well, if you insist… Everything is here. Thank you very much. I'm very sorry to have caused you so much trouble. It’s my fault.",
+   "好吧，既然您坚持……东西都在。非常感谢。万分抱歉给你们添了这么多麻烦。是我的错。"
+  ],
+  [
+   1,
+   "No trouble at all. It's my pleasure.",
+   "一点也不麻烦。这是我的荣幸。"
+  ],
+  [
+   0,
+   "(taking out a ten-yuan note) Will you give this to the attendant as a token of my appreciation?",
+   "（拿出一张十元钞票）请把这个交给服务员，作为我的一点谢意好吗？"
+  ],
+  [
+   1,
+   "We don't accept tips here.",
+   "我们这里不收小费。"
+  ],
+  [
+   0,
+   "Oh, I see. In that case, please give him my sincere thanks.",
+   "哦，我明白了。那么请替我向他转达真诚的谢意。"
+  ]
+ ],
+ "pts": [
+  [
+   "I mean it.",
+   "我是认真的。"
+  ],
+  [
+   "if you insist",
+   "既然您坚持"
+  ],
+  [
+   "a token of my appreciation",
+   "谢意的表示"
+  ]
+ ],
+ "source": {
+  "no": 99,
+  "file": "lostfound.doc",
+  "author": "齐伟钧 主编",
+  "keywords": [
+   "dialogue",
+   "hotel"
+  ]
+ },
+ "zh_status": "approved",
+ "keys": [
+  [
+   "Sorry to disturb you",
+   "打扰了"
+  ],
+  [
+   "I must have left it",
+   "我一定是把它落下了"
+  ],
+  [
+   "I'd rather you did.",
+   "我宁愿您查一下。"
+  ],
+  [
+   "I mean it.",
+   "我是认真的。"
+  ],
+  [
+   "if you insist",
+   "既然您坚持"
+  ],
+  [
+   "a token of my appreciation",
+   "谢意的表示"
+  ]
+ ],
+ "src528": [
+  111,
+  139,
+  271
+ ],
+ "qa_flags": [
+  "woven-528"
+ ]
+}
