@@ -10,7 +10,7 @@
   "A",
   "B"
  ],
- "about": "There are five short dialogues for asking for and giving directions to a certain room.",
+ "about": "Someone asks where the print room is and learns that it can be opened only with a key card.",
  "tip": "Play once with English hidden. Then role-play in pairs and swap roles.",
  "lines": [
   [
@@ -56,7 +56,7 @@
  ],
  "pts": [
   [
-   "may I bother you for a moment?",
+   "May I bother you for a moment?",
    "打扰一下可以吗？"
   ],
   [
@@ -85,7 +85,7 @@
  "zh_status": "approved",
  "keys": [
   [
-   "may I bother you for a moment?",
+   "May I bother you for a moment?",
    "打扰一下可以吗？"
   ],
   [

@@ -4,13 +4,13 @@
  "topic": "T02",
  "subtopic": "2.3",
  "format": "conv",
- "title": "Talking about Similarities, Differences, Stating Preferences",
+ "title": "Talking About Similarities and Differences, Stating Preferences",
  "zh": "谈论相似、差异和表明偏好",
  "names": [
   "Ken",
   "John"
  ],
- "about": "Ken and John were talking about their cars. They were talking about the similarities and differences between their cars. The two cars are similar in color but different in speed and power. They also talked about the advantage of buying small cars.",
+ "about": "Ken and John compare their cars: the color, the size, the power and the cost of running them. They also discuss why small cars are better in the city.",
  "tip": "Play once with English hidden. Then role-play in pairs and swap roles.",
  "lines": [
   [
@@ -100,7 +100,7 @@
   ],
   [
    1,
-   "and parking tickets and everything else.",
+   "And parking tickets and everything else.",
    "还有停车罚单，以及其他种种费用。"
   ],
   [

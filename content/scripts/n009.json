@@ -4,13 +4,13 @@
  "topic": "T01",
  "subtopic": "1.3",
  "format": "conv",
- "title": "Gift-Exchanging",
+ "title": "Exchanging Gifts",
  "zh": "互赠礼物",
  "names": [
   "W",
   "S"
  ],
- "about": "Mr. Smith is about to leave China. Mr Wang and Mr. Smith exchange gifts. Mr. Smith wants to thank Mr. Wang for taking good care of him.",
+ "about": "Mr. Smith is leaving China tomorrow. He thanks Mr. Wang for taking good care of him, and the two of them exchange gifts and promise to stay in touch.",
  "tip": "Play once with English hidden. Then role-play in pairs and swap roles.",
  "lines": [
   [
@@ -70,8 +70,13 @@
   ],
   [
    1,
-   "Sounds good. Safe travels!",
-   "好的。一路平安！"
+   "Sounds good.",
+   "好的。"
+  ],
+  [
+   0,
+   "Safe travels, Mr. Smith!",
+   "一路平安，史密斯先生！"
   ]
  ],
  "pts": [

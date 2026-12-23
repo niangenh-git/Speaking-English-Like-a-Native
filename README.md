@@ -1,14 +1,25 @@
 # Speaking English Like a Native
 
-A free, browser-based speaking practice site for learners of English. Three levels, from everyday conversations to discussions, interviews and speeches: 512 lessons with Chinese translations, key phrases and practice points, listening, repeat-after-me with scoring, and role-play. A few speeches include the original recording, played paragraph by paragraph.
+A free, browser-based speaking practice site for learners of English. Three levels, from everyday conversations to discussions, interviews and speeches: 512 lessons with Chinese translations, key phrases, practice points and teaching notes, listening, repeat-after-me with scoring, and role-play. A few speeches include the original recording, played paragraph by paragraph.
 
 **Live page:** https://niangenh-git.github.io/Speaking-English-Like-a-Native/
 
+**Created, designed, and developed by Prof. Neil Huang**
+
+## About the designer
+**Prof. Neil Huang** has taught English for five decades. Over those years he has prepared professional lesson plans and worked closely on English teaching curricula and syllabi.
+
+This website brings that experience to learners everywhere. The idea, the teaching aims and the course design are his: three levels that lead from everyday conversation to discussion, interview and public speaking. He wrote, collected, selected and organized the English resources behind the lessons, set the standards they must meet, and reviewed and proofread the materials.
+
+**What this means for students:** you practise contemporary English in a clear order, with hard points and cultural background explained along the way.
+
+**What this means for teachers:** you get ready-made lessons arranged by level, topic and subtopic, with key phrases, practice points and notes to use in class.
+
 ## How to use
-1. Choose a topic. Its subtopics appear right below it.
-2. Choose a subtopic, then a format button (for example **Conversations**, **Discussions**, **Interviews**, **Speeches** or **Key Phrases**) and a lesson.
-3. Pick a mode and press **Start**: **Listen** plays the whole lesson (tap Listen on any line to hear it again; where a lesson has an original recording, that recording plays). **Repeat after me** plays a line, then you say it and your words are scored. **Role-play**: choose Mia or Ben; the page speaks the other part and waits for you.
-4. Tick **中文 Show Chinese** for translations, or **Hide English** for a listening challenge.
+1. Choose a topic. Its subtopics appear right below it. Or type a word in the **search box** beside the level buttons, in English or Chinese, to find topics and lessons at all levels.
+2. Choose a subtopic, then a format button (for example **Conversations**, **Discussions**, **Interviews**, **Speeches**, **Notes** or **Key Phrases**) and a lesson. **Notes** explains hard points and cultural background.
+3. Press **Overview** to see what the lesson is about and what you will practise. Then pick a mode and press **Start**: **Listen** plays the whole lesson (tap Listen on any line to hear it again; where a lesson has an original recording, that recording plays). **Repeat after me** plays a line, then you say it and your words are scored. **Role-play**: choose a speaker; the page speaks the other part and waits for you. Words in grey italics, such as *(laughs)*, are reminders and are not scored.
+4. Tick **Show Chinese** for translations, or **Hide English** for a listening challenge.
 5. **Speed** (0.75, 1, 1.25) sets how fast the voices speak.
 6. The page remembers where you stopped. Next time a **Welcome back** card offers **Continue**.
 
@@ -21,21 +32,28 @@ A free, browser-based speaking practice site for learners of English. Three leve
 - Safari on iPhone is not fully supported yet.
 
 ## Sending your practice to a teacher
-- **My practice log** (at the bottom of the page) keeps your rounds and best scores on this device only.
+- **My practice log** (at the bottom of the page) records the lessons you open, how often you press Start, Listen and Say it, your visits to Notes and Key Phrases, the rounds you finish and your best scores. Reviews are counted too.
+- You may type your name or nickname. If you do not, your teacher can recognise your report by its learner code.
+- The record stays in one browser on one device, and clearing the browser data deletes it.
 - Press **Copy report** and send it to your teacher by email or message.
-- Questions, corrections or suggestions about this site: email **niangenh@gmail.com**.
+- Questions, corrections or suggestions about this site: email **niangenh@gmail.com** (USA) or **niangenh@126.com** (China).
 
 ## For teachers
-Each lesson has three tabs: *What it is about*, *Practice points* and *For teachers*. Ask learners to aim for 70% or more on each line in Repeat mode, and to send you their copied practice report.
+**Overview** introduces each lesson, **Notes** explains hard points and cultural background, and **Practice points** are below the lesson text. Ask learners to aim for 70% or more on each line in Repeat mode, and to send you their copied practice report.
 
-## About and licence
-Designed by **Prof. Neil Huang** (designer). Built with **Claude AI**, Anthropic (contributor). © 2026 Neil Huang.
+## Credits and licence
+Copyright © 2026 Prof. Neil Huang.  
+**Created, designed, and developed by Prof. Neil Huang.**  
+Built with assistance from AI models, chiefly Claude (Anthropic).  
+Contact: niangenh@gmail.com (USA) · niangenh@126.com (China)
 
-Free for personal study and non-commercial classroom teaching, as long as this credit is kept. **No commercial use, sale or resale. No adaptation, copying into other products or republishing without the designer's written permission** (niangenh@gmail.com). Terms follow Creative Commons BY-NC-ND 4.0 (creativecommons.org/licenses/by-nc-nd/4.0), and permission for more can be requested.
+AI models assisted with programming and with drafting some lessons, translations and notes, under Prof. Huang's direction.
+
+This website is free for personal study and non-commercial classroom teaching, provided that this credit is kept. Commercial use, adaptation, translation, copying into other products, and republishing or redistributing any part of it require Prof. Huang's prior written permission.
+
+All rights in third-party material remain with their respective owners. The website is provided "as is", without warranty of any kind.
 
 Full terms: see [LICENSE.md](LICENSE.md).
-
-**Disclaimer.** Some expressions and example sentences may be selected or adapted from common usage and from published English-language reference materials. Those materials remain the property of their authors and publishers, and no ownership of them is claimed here. This site is for learning and is provided “as is”, with no guarantee that content or scores are error-free. To report an error or ask for a passage to be changed or removed, email niangenh@gmail.com.
 
 ## For the site owner
 - **Updating the site:** the site is `index.html`, the `css` folder, the `js` folder and the `content` folder (lessons in `content/scripts`, recordings in `content/recordings`). Replace them in this repository (GitHub Desktop is easiest, because the web page accepts only about 100 files per upload). The live page updates within a minute or two. Do not delete `LICENSE.md` or this README.

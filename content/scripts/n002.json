@@ -4,13 +4,13 @@
  "topic": "T01",
  "subtopic": "1.1",
  "format": "conv",
- "title": "Getting Acquaintance",
+ "title": "Getting Acquainted",
  "zh": "相识",
  "names": [
   "Jack",
   "Martin"
  ],
- "about": "Jack and Martin are invited to a Christmas party. They haven’t met before. Now they hope they could make acquaintance with each other. And they happen to be in the same club.",
+ "about": "Martin and Jack meet at a big club party. They introduce themselves, discover that they both know Professor White, and arrange to keep in touch.",
  "tip": "Play once with English hidden. Then role-play in pairs and swap roles.",
  "lines": [
   [
@@ -118,7 +118,7 @@
  "zh_status": "approved",
  "keys": [
   [
-   "nice party, isn't it?",
+   "Nice party, isn't it?",
    "这聚会不错，是吧？（搭讪常用）"
   ],
   [

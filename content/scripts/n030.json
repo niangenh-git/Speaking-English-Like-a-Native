@@ -4,7 +4,7 @@
  "topic": "T02",
  "subtopic": "2.1",
  "format": "conv",
- "title": "Talking about Yourself, Starting a Conversation, Making a Date",
+ "title": "Talking About Yourself, Starting a Conversation, Making a Date",
  "zh": "谈谈自己、开始交谈、约会",
  "names": [
   "John",
@@ -144,7 +144,7 @@
    "查一下放映时间"
   ],
   [
-   "is anybody sitting here?",
+   "Is anybody sitting here?",
    "这儿有人坐吗？"
   ]
  ],
@@ -161,7 +161,7 @@
  "zh_status": "approved",
  "keys": [
   [
-   "is anybody sitting here?",
+   "Is anybody sitting here?",
    "这儿有人坐吗？"
   ],
   [

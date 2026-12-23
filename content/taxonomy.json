@@ -9,27 +9,27 @@
    "subs": [
     {
      "id": "2.1",
-     "en": "Small talk",
+     "en": "Small Talk",
      "zh": "寒暄闲聊"
     },
     {
      "id": "2.2",
-     "en": "Asking & offering",
+     "en": "Asking & Offering",
      "zh": "询问与提供"
     },
     {
      "id": "2.3",
-     "en": "Opinions & suggestions",
+     "en": "Opinions & Suggestions",
      "zh": "观点与建议"
     },
     {
      "id": "2.4",
-     "en": "Describing & explaining",
+     "en": "Describing & Explaining",
      "zh": "描述与说明"
     },
     {
      "id": "2.5",
-     "en": "Complaints & apologies",
+     "en": "Complaints & Apologies",
      "zh": "抱怨与道歉"
     }
    ]
@@ -42,7 +42,7 @@
    "subs": [
     {
      "id": "1.1",
-     "en": "Greetings & farewells",
+     "en": "Greetings & Farewells",
      "zh": "问候与告别"
     },
     {
@@ -52,22 +52,22 @@
     },
     {
      "id": "1.3",
-     "en": "Invitations & gifts",
+     "en": "Invitations & Gifts",
      "zh": "邀请与礼物"
     },
     {
      "id": "1.4",
-     "en": "Requests & offers",
+     "en": "Requests & Offers",
      "zh": "请求与帮助"
     },
     {
      "id": "1.5",
-     "en": "Friends & compliments",
+     "en": "Friends & Compliments",
      "zh": "朋友与赞美"
     },
     {
      "id": "1.6",
-     "en": "Feelings & comfort",
+     "en": "Feelings & Comfort",
      "zh": "情绪与安慰"
     }
    ]
@@ -80,12 +80,12 @@
    "subs": [
     {
      "id": "3.1",
-     "en": "Calls & appointments",
+     "en": "Calls & Appointments",
      "zh": "通话与预约"
     },
     {
      "id": "3.2",
-     "en": "Phone enquiries",
+     "en": "Phone Inquiries",
      "zh": "电话咨询"
     }
    ]
@@ -108,12 +108,12 @@
     },
     {
      "id": "4.3",
-     "en": "Food & eating habits",
+     "en": "Food & Eating Habits",
      "zh": "饮食文化"
     },
     {
      "id": "4.4",
-     "en": "Banking & money",
+     "en": "Banking & Money",
      "zh": "银行与金钱"
     }
    ]
@@ -131,7 +131,7 @@
     },
     {
      "id": "5.2",
-     "en": "Home & moving",
+     "en": "Home & Moving",
      "zh": "居家与搬家"
     },
     {
@@ -149,7 +149,7 @@
    "subs": [
     {
      "id": "6.1",
-     "en": "Planning & booking",
+     "en": "Planning & Booking",
      "zh": "计划与预订"
     },
     {
@@ -159,12 +159,12 @@
     },
     {
      "id": "6.3",
-     "en": "Transport & directions",
+     "en": "Transport & Directions",
      "zh": "交通与问路"
     },
     {
      "id": "6.4",
-     "en": "Places & trips",
+     "en": "Places & Trips",
      "zh": "地方与见闻"
     }
    ]
@@ -177,12 +177,12 @@
    "subs": [
     {
      "id": "7.1",
-     "en": "Job interviews",
+     "en": "Job Interviews",
      "zh": "求职面试"
     },
     {
      "id": "7.2",
-     "en": "Office talk",
+     "en": "Office Talk",
      "zh": "职场沟通"
     },
     {
@@ -200,12 +200,12 @@
    "subs": [
     {
      "id": "8.1",
-     "en": "Meetings & hosting",
+     "en": "Meetings & Hosting",
      "zh": "会谈与接待"
     },
     {
      "id": "8.2",
-     "en": "Markets & advertising",
+     "en": "Markets & Advertising",
      "zh": "市场与广告"
     }
    ]
@@ -218,12 +218,12 @@
    "subs": [
     {
      "id": "9.1",
-     "en": "Campus life",
+     "en": "Campus Life",
      "zh": "校园生活"
     },
     {
      "id": "9.2",
-     "en": "Education debates",
+     "en": "Education Debates",
      "zh": "教育观点"
     },
     {
@@ -241,17 +241,17 @@
    "subs": [
     {
      "id": "10.1",
-     "en": "Doctors & illness",
+     "en": "Doctors & Illness",
      "zh": "就医与疾病"
     },
     {
      "id": "10.2",
-     "en": "Fitness & diet",
+     "en": "Fitness & Diet",
      "zh": "健身与饮食"
     },
     {
      "id": "10.3",
-     "en": "Bad habits",
+     "en": "Bad Habits",
      "zh": "烟酒与不良习惯"
     }
    ]
@@ -269,7 +269,7 @@
     },
     {
      "id": "11.2",
-     "en": "Film & music",
+     "en": "Film & Music",
      "zh": "影视与音乐"
     },
     {
@@ -287,17 +287,17 @@
    "subs": [
     {
      "id": "12.1",
-     "en": "News & media",
+     "en": "News & Media",
      "zh": "新闻与媒体"
     },
     {
      "id": "12.2",
-     "en": "Internet & phones",
+     "en": "Internet & Phones",
      "zh": "网络与通信"
     },
     {
      "id": "12.3",
-     "en": "Using devices",
+     "en": "Using Devices",
      "zh": "设备使用"
     }
    ]
@@ -310,22 +310,22 @@
    "subs": [
     {
      "id": "13.1",
-     "en": "Family & generations",
+     "en": "Family & Generations",
      "zh": "家庭与代际"
     },
     {
      "id": "13.2",
-     "en": "Love & marriage",
+     "en": "Love & Marriage",
      "zh": "爱情与婚姻"
     },
     {
      "id": "13.3",
-     "en": "Men & women",
+     "en": "Men & Women",
      "zh": "男女沟通"
     },
     {
      "id": "13.4",
-     "en": "Women's roles",
+     "en": "Women's Roles",
      "zh": "女性角色"
     }
    ]
@@ -338,17 +338,17 @@
    "subs": [
     {
      "id": "14.1",
-     "en": "Festivals & customs",
+     "en": "Festivals & Customs",
      "zh": "节日与习俗"
     },
     {
      "id": "14.2",
-     "en": "Social issues",
+     "en": "Social Issues",
      "zh": "社会热点"
     },
     {
      "id": "14.3",
-     "en": "Values & attitudes",
+     "en": "Values & Attitudes",
      "zh": "人生观与价值观"
     }
    ]
@@ -361,12 +361,12 @@
    "subs": [
     {
      "id": "15.1",
-     "en": "Crime & police",
+     "en": "Crime & Police",
      "zh": "犯罪与警务"
     },
     {
      "id": "15.2",
-     "en": "Safety debates",
+     "en": "Safety Debates",
      "zh": "公共安全争论"
     }
    ]
@@ -384,7 +384,7 @@
     },
     {
      "id": "16.2",
-     "en": "Science & ethics",
+     "en": "Science & Ethics",
      "zh": "科学与伦理"
     }
    ]
@@ -397,12 +397,12 @@
    "subs": [
     {
      "id": "17.1",
-     "en": "Everyday experiences",
+     "en": "Everyday Experiences",
      "zh": "日常经历"
     },
     {
      "id": "17.2",
-     "en": "Stories & anecdotes",
+     "en": "Stories & Anecdotes",
      "zh": "故事与趣闻"
     }
    ]

@@ -4,12 +4,12 @@
  "topic": "A08",
  "subtopic": "A8.1",
  "format": "speech",
- "title": "Speech of Response (to Welcome)",
- "zh": "答谢词（回应欢迎）",
+ "title": "Responding to a Welcome Speech",
+ "zh": "答谢欢迎词",
  "names": [
   "Speaker"
  ],
- "about": "This is a speech in response to a speech of welcome. The speaker, on behalf of the delegates, expresses gratitude and happiness.",
+ "about": "The speaker thanks the hosts of a conference for their warm welcome on behalf of all the delegates.",
  "tip": "Read aloud once, then have learners repeat it sentence by sentence. Discuss the occasion and the audience.",
  "lines": [
   [

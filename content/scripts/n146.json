@@ -4,14 +4,15 @@
  "topic": "T09",
  "subtopic": "9.1",
  "format": "conv",
- "title": "Meeting officials",
+ "title": "Meeting Officials",
  "zh": "拜见官员",
  "names": [
   "Ms. Gao",
   "Ms. Makin",
-  "Dr. Brown"
+  "Dr. Brown",
+  "Laurie"
  ],
- "about": "Ms. Gao goes to the foreign student office and speaks first to the secretary Ms. Makin in the office. Ms. Gao is the faculty exchange scholar from Sichuan Foreign language Institute. Ms. Makin introduces Dr. Brown to her and also makes some necessary arrangements for her.",
+ "about": "Ms. Gao, an exchange teacher from Sichuan, visits Ms. Makin's office and gets some forms to fill out. Then she meets Dr. Brown, who tells her about her teaching for the semester.",
  "tip": "Play once with English hidden. Then role-play in pairs and swap roles.",
  "lines": [
   [
@@ -20,9 +21,9 @@
    "你好，呃，打扰一下。我是高女士。梅金女士给我发邮件，让我过来一趟。她在吗？"
   ],
   [
-   1,
-   "Yes, Ms. Gao. Welcome. Won’t you .have a seat?",
-   "可以，高女士。欢迎。请坐好吗？"
+   3,
+   "Yes, Ms. Gao. Welcome. Won't you have a seat?",
+   "在的，高女士。欢迎。请坐。"
   ],
   [
    0,
@@ -32,7 +33,7 @@
   [
    1,
    "Hello, Ms. Gao. I am Mary Makin. Please step into my office.",
-   "你好，高女士。我是玛丽·马金。请到我办公室来。"
+   "你好，高女士。我是玛丽·梅金。请到我办公室来。"
   ],
   [
    0,
@@ -66,7 +67,7 @@
   ],
   [
    1,
-   "Dr. Brown, this is Ms. Gao. She is the faculty exchange scholar from Sichuan For­eign Language Institute.",
+   "Dr. Brown, this is Ms. Gao. She is the faculty exchange scholar from Sichuan Foreign Language Institute.",
    "布朗博士，这位是高女士。她是四川外语学院来的教师交流学者。"
   ],
   [

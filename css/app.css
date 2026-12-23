@@ -263,3 +263,84 @@ dialog#helpDlg::backdrop{background:rgba(10,20,30,.45)}
 
 .orig{display:flex;flex-wrap:wrap;gap:8px 12px;align-items:center;margin:8px 0;padding:8px 12px;border-radius:10px;background:var(--accent-soft);border:1px solid var(--line)}
 .orig b{font-size:.9rem}.orig audio{flex:1 1 260px;max-width:100%;height:36px}
+
+/* v18.0 Teaching notes */
+.notes{margin:8px 0 10px;border:1px solid var(--lg-line);border-left:5px solid var(--lg-acc);border-radius:12px;padding:10px 14px;background:var(--lg-bg);font-size:.92rem;line-height:1.5}
+.notes .nhead{display:flex;justify-content:space-between;align-items:center;gap:10px}
+.notes h3{margin:10px 0 4px;font-size:.95rem;color:var(--lg-acc)}
+.notes ul{margin:0;padding-left:20px}
+.notes li{margin:5px 0}
+.notes p{margin:6px 0}
+.notes .nzh{display:none;color:var(--muted);font-size:.88rem}
+.notes .nsay{padding:6px 10px;border-radius:8px;background:var(--surface)}
+.notes .nfoot,.ncome,.nloading{color:var(--muted);font-size:.8rem}
+.ncome,.nloading{margin:8px 0}
+.notes .nlink{border:0;background:none;padding:0;color:var(--accent);text-decoration:underline;cursor:pointer;font:inherit}
+.notes .nsee{font-size:.88rem}
+.notes .nfollow{margin:8px 0;padding:6px 10px;border-radius:8px;background:var(--surface);border:1px dashed var(--lg-line)}
+.notes li.hl{background:var(--warnbg);border-radius:6px;padding:2px 6px}
+.notes .nseeh{margin:6px 0 2px;font-size:.8rem;font-weight:700;color:var(--muted)}
+.notes .nzh{display:none}
+body.zh-on .notes .nzh,.notes .nitem.open .nzh{display:block}
+.notes .nzb{padding:0 7px;min-height:22px;font-size:.78rem;margin-left:4px;vertical-align:baseline}
+.notes .nhead .chk{margin-left:auto}
+.aboutbox{margin:4px 0 8px;padding:10px 14px;border:1px solid var(--line);border-left:5px solid var(--accent);border-radius:12px;background:var(--surface);line-height:1.5}
+.aboutbox p{margin:0}
+.aboutbox .abpts{margin-top:6px;color:var(--muted);font-size:.9rem}
+.aboutbox{border-left-color:var(--warn);background:var(--warnbg)}
+
+/* v18.9: hanging indent for topic cards and lesson titles; Overview in the practice row */
+.tcard .tl{display:flex;align-items:baseline;min-width:0}
+.tcard .tl em{font-style:normal}
+.tcard .tl .ic,.tcard .tl .no{flex:none}
+.tcard .tl .no{margin-right:.3em}
+.tcard .tl .tt{flex:1;min-width:0}
+.ltitle{display:flex;align-items:baseline}
+.ltitle .ic{flex:none;font-size:1.2rem;line-height:1.15;margin-right:8px}
+.ltitle>div{flex:1;min-width:0}
+#aboutBtn{font-weight:700;border-color:var(--warn);background:var(--warnbg);color:var(--warn)}
+#aboutBtn[aria-expanded="true"]{background:var(--warn);color:var(--warnbg)}
+
+/* v18.11: learner name fields in the practice log */
+.who-row{display:flex;flex-wrap:wrap;gap:8px 14px;margin:0 0 8px}
+.who-row label{display:grid;gap:2px;flex:1 1 220px;font-size:.8rem;color:var(--muted)}
+.who-row input{font:inherit;font-size:.9rem;color:var(--ink);background:var(--surface);border:1px solid var(--line);border-radius:8px;padding:5px 8px;min-height:32px;width:100%}
+.log textarea{min-height:170px}
+
+/* v18.12: choices shown on the line where a round is waiting */
+.pausebar{display:flex;flex-wrap:wrap;gap:6px;align-items:center;margin-top:5px;color:var(--ink);font-weight:400}
+
+/* v18.13: speaker reminders, and colours for the third to sixth speaker */
+.cue{font-style:italic;font-size:.9em;color:var(--muted)}
+.av.a2{background:#2B7F4F}.av.a3{background:#7A52C7}.av.a4{background:#B0560A}.av.a5{background:#0F7482}
+
+/* v18.14: search box in the level row */
+.lvlset{display:flex;flex-wrap:wrap;gap:6px;align-items:center}
+.find{position:relative;flex:1 1 240px;max-width:380px;margin-left:auto}
+.find .fico{position:absolute;left:10px;top:50%;transform:translateY(-50%);font-size:.8rem;pointer-events:none}
+.find input{width:100%;font:inherit;font-size:.88rem;min-height:32px;padding:3px 10px 3px 32px;border-radius:99px;border:1px solid var(--lv-line);background:var(--surface);color:var(--ink)}
+.find input:focus-visible{outline:2px solid var(--lv-acc);outline-offset:1px}
+.findlist{position:absolute;z-index:30;top:calc(100% + 6px);right:0;width:max(100%,min(560px,92vw));max-height:min(60vh,480px);overflow:auto;background:var(--surface);color:var(--ink);border:1px solid var(--line);border-radius:12px;box-shadow:0 10px 30px rgba(0,0,0,.18);padding:6px}
+.fh{margin:6px 8px 3px;font-size:.76rem;font-weight:700;color:var(--lv-acc)}
+.fitem{display:grid;gap:1px;width:100%;text-align:left;font:inherit;color:inherit;background:none;border:0;border-radius:8px;padding:6px 8px;cursor:pointer}
+.fitem:hover,.fitem:focus-visible{background:var(--lv-bg);outline:none}
+.fitem:focus-visible{box-shadow:inset 0 0 0 2px var(--lv-acc)}
+.fen{font-size:.93rem;font-weight:700}.fen small{font-weight:400;font-size:.85em;color:var(--muted)}
+.fat{font-size:.78rem;color:var(--muted)}
+.fnone{margin:8px;font-size:.9rem}
+@media (max-width:560px){.find{flex-basis:100%;max-width:none}.findlist{left:0;right:auto;width:100%}}
+
+/* v18.15: the speaker column is narrow, to leave room for the text: at most 116px, then the name wraps, and a very long word is hyphenated */
+.who{line-height:1.2}
+.who .nm{min-width:0;overflow-wrap:anywhere;hyphens:manual}
+@supports (grid-template-columns:subgrid){
+  @media (min-width:561px){
+    .lines:not(.passage){grid-template-columns:fit-content(116px) minmax(0,1fr) auto}
+    .lines:not(.passage)>li{grid-column:1/-1}
+    .lines:not(.passage)>.line{grid-template-columns:subgrid;column-gap:10px}
+    .lines:not(.passage) .who{min-width:72px}
+  }
+}
+@supports not (grid-template-columns:subgrid){
+  @media (min-width:561px){.line{grid-template-columns:116px minmax(0,1fr) auto}}
+}

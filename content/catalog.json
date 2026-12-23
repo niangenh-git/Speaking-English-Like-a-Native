@@ -1,5 +1,5 @@
 {
- "version": "9.0.0",
+ "version": "18.17",
  "levels": {
   "1": [
    {
@@ -10,7 +10,7 @@
     "subs": [
      {
       "id": "1.1",
-      "en": "Greetings & farewells",
+      "en": "Greetings & Farewells",
       "zh": "问候与告别",
       "scripts": [
        {
@@ -21,13 +21,13 @@
        },
        {
         "id": "n001",
-        "title": "A party",
+        "title": "A Party",
         "zh": "派对",
         "format": "conv"
        },
        {
         "id": "n002",
-        "title": "Getting Acquaintance",
+        "title": "Getting Acquainted",
         "zh": "相识",
         "format": "conv"
        },
@@ -66,7 +66,7 @@
      },
      {
       "id": "1.3",
-      "en": "Invitations & gifts",
+      "en": "Invitations & Gifts",
       "zh": "邀请与礼物",
       "scripts": [
        {
@@ -95,7 +95,7 @@
        },
        {
         "id": "n009",
-        "title": "Gift-Exchanging",
+        "title": "Exchanging Gifts",
         "zh": "互赠礼物",
         "format": "conv"
        },
@@ -115,7 +115,7 @@
      },
      {
       "id": "1.4",
-      "en": "Requests & offers",
+      "en": "Requests & Offers",
       "zh": "请求与帮助",
       "scripts": [
        {
@@ -132,7 +132,7 @@
        },
        {
         "id": "n016",
-        "title": "Offering A Lift",
+        "title": "Offering a Lift",
         "zh": "提议送一程",
         "format": "conv"
        }
@@ -140,7 +140,7 @@
      },
      {
       "id": "1.5",
-      "en": "Friends & compliments",
+      "en": "Friends & Compliments",
       "zh": "朋友与赞美",
       "scripts": [
        {
@@ -157,7 +157,7 @@
        },
        {
         "id": "n020",
-        "title": "Talking about our friends",
+        "title": "Talking About Our Friends",
         "zh": "谈论我们的朋友",
         "format": "conv"
        }
@@ -165,7 +165,7 @@
      },
      {
       "id": "1.6",
-      "en": "Feelings & comfort",
+      "en": "Feelings & Comfort",
       "zh": "情绪与安慰",
       "scripts": [
        {
@@ -182,14 +182,14 @@
        },
        {
         "id": "n023",
-        "title": "Complain of the Monotony",
+        "title": "Complaining About Monotony",
         "zh": "抱怨单调乏味",
         "format": "conv"
        },
        {
         "id": "n024",
-        "title": "Complaining about Revealing the Secrets",
-        "zh": "抱怨泄露了秘密",
+        "title": "Complaining About a Leaked Secret",
+        "zh": "抱怨秘密被泄露",
         "format": "conv"
        },
        {
@@ -200,7 +200,7 @@
        },
        {
         "id": "n026",
-        "title": "Girlfriend Leaving",
+        "title": "My Girlfriend Is Leaving Me",
         "zh": "女朋友要离开了",
         "format": "conv"
        }
@@ -216,7 +216,7 @@
     "subs": [
      {
       "id": "3.1",
-      "en": "Calls & appointments",
+      "en": "Calls & Appointments",
       "zh": "通话与预约",
       "scripts": [
        {
@@ -233,7 +233,7 @@
        },
        {
         "id": "n044",
-        "title": "Looking For MacDougal",
+        "title": "Looking for MacDougal",
         "zh": "找麦克杜格尔",
         "format": "conv"
        }
@@ -241,7 +241,7 @@
      },
      {
       "id": "3.2",
-      "en": "Phone enquiries",
+      "en": "Phone Inquiries",
       "zh": "电话咨询",
       "scripts": [
        {
@@ -258,7 +258,7 @@
        },
        {
         "id": "n050",
-        "title": "Checking Theatre Schedule by Phone",
+        "title": "Checking the Theater Schedule by Phone",
         "zh": "电话查询剧院节目表",
         "format": "conv"
        }
@@ -309,7 +309,7 @@
        },
        {
         "id": "n055",
-        "title": "Window-shopping",
+        "title": "Window Shopping",
         "zh": "逛街看橱窗",
         "format": "conv"
        }
@@ -346,14 +346,14 @@
        },
        {
         "id": "n061",
-        "title": "In a restaurant",
-        "zh": "在餐厅",
+        "title": "In a Restaurant (1)",
+        "zh": "在餐厅（1）",
         "format": "conv"
        },
        {
         "id": "n062",
-        "title": "In a Restaurant",
-        "zh": "在餐厅",
+        "title": "In a Restaurant (2)",
+        "zh": "在餐厅（2）",
         "format": "conv"
        },
        {
@@ -372,7 +372,7 @@
      },
      {
       "id": "4.3",
-      "en": "Food & eating habits",
+      "en": "Food & Eating Habits",
       "zh": "饮食文化",
       "scripts": [
        {
@@ -403,7 +403,7 @@
      },
      {
       "id": "4.4",
-      "en": "Banking & money",
+      "en": "Banking & Money",
       "zh": "银行与金钱",
       "scripts": [
        {
@@ -453,7 +453,7 @@
        },
        {
         "id": "n080",
-        "title": "Finding a room",
+        "title": "Finding a Room",
         "zh": "找房子",
         "format": "conv"
        },
@@ -473,7 +473,7 @@
      },
      {
       "id": "5.2",
-      "en": "Home & moving",
+      "en": "Home & Moving",
       "zh": "居家与搬家",
       "scripts": [
        {
@@ -531,7 +531,7 @@
     "subs": [
      {
       "id": "6.1",
-      "en": "Planning & booking",
+      "en": "Planning & Booking",
       "zh": "计划与预订",
       "scripts": [
        {
@@ -542,7 +542,7 @@
        },
        {
         "id": "n091",
-        "title": "Obtaining Information about Holidays",
+        "title": "Obtaining Information About Holidays",
         "zh": "咨询假期信息",
         "format": "conv"
        },
@@ -561,14 +561,14 @@
       "scripts": [
        {
         "id": "n095",
-        "title": "A Complaint about the Noise",
+        "title": "A Complaint About the Noise",
         "zh": "关于噪音的投诉",
         "format": "conv"
        },
        {
         "id": "n096",
         "title": "An Important Video Call to Brussels",
-        "zh": "一个重要的布鲁塞尔视频会议",
+        "zh": "与布鲁塞尔的重要视频通话",
         "format": "conv"
        },
        {
@@ -579,8 +579,8 @@
        },
        {
         "id": "n098",
-        "title": "Could I See the Manager",
-        "zh": "我能见见经理吗",
+        "title": "Could I See the Manager?",
+        "zh": "我能见见经理吗？",
         "format": "conv"
        },
        {
@@ -591,15 +591,15 @@
        },
        {
         "id": "n100",
-        "title": "What Seems to be the Trouble",
-        "zh": "出了什么问题",
+        "title": "What Seems to Be the Trouble?",
+        "zh": "出了什么问题？",
         "format": "conv"
        }
       ]
      },
      {
       "id": "6.3",
-      "en": "Transport & directions",
+      "en": "Transport & Directions",
       "zh": "交通与问路",
       "scripts": [
        {
@@ -654,7 +654,7 @@
      },
      {
       "id": "6.4",
-      "en": "Places & trips",
+      "en": "Places & Trips",
       "zh": "地方与见闻",
       "scripts": [
        {
@@ -665,7 +665,7 @@
        },
        {
         "id": "n111",
-        "title": "Coming back from America",
+        "title": "Coming Back From America",
         "zh": "从美国回来",
         "format": "conv"
        },
@@ -705,7 +705,7 @@
     "subs": [
      {
       "id": "7.1",
-      "en": "Job interviews",
+      "en": "Job Interviews",
       "zh": "求职面试",
       "scripts": [
        {
@@ -716,7 +716,7 @@
        },
        {
         "id": "n124",
-        "title": "Talking About Job-Hunting",
+        "title": "Talking About Job Hunting",
         "zh": "谈找工作",
         "format": "conv"
        }
@@ -724,7 +724,7 @@
      },
      {
       "id": "7.2",
-      "en": "Office talk",
+      "en": "Office Talk",
       "zh": "职场沟通",
       "scripts": [
        {
@@ -735,13 +735,13 @@
        },
        {
         "id": "n127",
-        "title": "Disagreement with a Supervisor",
+        "title": "Disagreement With a Supervisor",
         "zh": "与上司意见不合",
         "format": "conv"
        },
        {
         "id": "n128",
-        "title": "First-Week Working Experience",
+        "title": "My First Week at Work",
         "zh": "第一周的工作经历",
         "format": "conv"
        }
@@ -755,7 +755,7 @@
        {
         "id": "L1-7.3-3",
         "title": "What Job Do You Want?",
-        "zh": "你想做什么工作",
+        "zh": "你想做什么工作？",
         "format": "conv"
        },
        {
@@ -782,7 +782,7 @@
     "subs": [
      {
       "id": "8.1",
-      "en": "Meetings & hosting",
+      "en": "Meetings & Hosting",
       "zh": "会谈与接待",
       "scripts": [
        {
@@ -815,18 +815,18 @@
     "subs": [
      {
       "id": "9.1",
-      "en": "Campus life",
+      "en": "Campus Life",
       "zh": "校园生活",
       "scripts": [
        {
         "id": "n147",
-        "title": "Mr. Benson’s Class",
+        "title": "Mr. Benson's Class",
         "zh": "本森先生的课",
         "format": "conv"
        },
        {
         "id": "n148",
-        "title": "Physical Exercises",
+        "title": "Physical Exercise",
         "zh": "体育锻炼",
         "format": "conv"
        },
@@ -846,7 +846,7 @@
      },
      {
       "id": "9.2",
-      "en": "Education debates",
+      "en": "Education Debates",
       "zh": "教育观点",
       "scripts": [
        {
@@ -857,7 +857,7 @@
        },
        {
         "id": "n159",
-        "title": "Talking about Public Schools and Private Ones",
+        "title": "Talking About Public and Private Schools",
         "zh": "谈谈公立学校和私立学校",
         "format": "conv"
        }
@@ -876,7 +876,7 @@
        },
        {
         "id": "n160",
-        "title": "English Learning",
+        "title": "Learning English",
         "zh": "学英语",
         "format": "conv"
        },
@@ -898,7 +898,7 @@
     "subs": [
      {
       "id": "10.1",
-      "en": "Doctors & illness",
+      "en": "Doctors & Illness",
       "zh": "就医与疾病",
       "scripts": [
        {
@@ -915,13 +915,13 @@
        },
        {
         "id": "n165",
-        "title": "A call to a doctor’s office",
+        "title": "A Call to a Doctor's Office",
         "zh": "给医生办公室打电话",
         "format": "conv"
        },
        {
         "id": "n166",
-        "title": "Cut down on Your Drinking",
+        "title": "Cut Down on Your Drinking",
         "zh": "少喝点酒",
         "format": "conv"
        },
@@ -933,7 +933,7 @@
        },
        {
         "id": "n168",
-        "title": "What do you do when you have a cold?",
+        "title": "What Do You Do When You Have a Cold?",
         "zh": "你感冒时怎么办？",
         "format": "conv"
        }
@@ -941,7 +941,7 @@
      },
      {
       "id": "10.2",
-      "en": "Fitness & diet",
+      "en": "Fitness & Diet",
       "zh": "健身与饮食",
       "scripts": [
        {
@@ -953,20 +953,20 @@
        {
         "id": "L1-10.2-2",
         "title": "What's for Lunch?",
-        "zh": "午饭吃什么",
+        "zh": "午饭吃什么？",
         "format": "conv"
        },
        {
         "id": "n170",
-        "title": "The Reasons for Americans Being Overweight",
-        "zh": "美国人超重的原因",
+        "title": "Why Are So Many Americans Overweight?",
+        "zh": "为什么这么多美国人超重？",
         "format": "conv"
        }
       ]
      },
      {
       "id": "10.3",
-      "en": "Bad habits",
+      "en": "Bad Habits",
       "zh": "烟酒与不良习惯",
       "scripts": [
        {
@@ -983,7 +983,7 @@
        },
        {
         "id": "n175",
-        "title": "Getting Rid of Alcoholism",
+        "title": "Overcoming Alcoholism",
         "zh": "戒酒",
         "format": "conv"
        }
@@ -1016,8 +1016,8 @@
        },
        {
         "id": "n181",
-        "title": "Hobby",
-        "zh": "爱好",
+        "title": "Talking About Hobbies",
+        "zh": "谈谈爱好",
         "format": "conv"
        },
        {
@@ -1028,8 +1028,8 @@
        },
        {
         "id": "n184",
-        "title": "What do you think of …",
-        "zh": "你觉得……怎么样",
+        "title": "What Do You Think of ...?",
+        "zh": "你觉得……怎么样？",
         "format": "conv"
        },
        {
@@ -1042,7 +1042,7 @@
      },
      {
       "id": "11.2",
-      "en": "Film & music",
+      "en": "Film & Music",
       "zh": "影视与音乐",
       "scripts": [
        {
@@ -1071,8 +1071,8 @@
        },
        {
         "id": "n195",
-        "title": "Music or Money",
-        "zh": "音乐还是金钱",
+        "title": "Music or Money?",
+        "zh": "音乐还是金钱？",
         "format": "conv"
        }
       ]
@@ -1112,7 +1112,7 @@
     "subs": [
      {
       "id": "12.1",
-      "en": "News & media",
+      "en": "News & Media",
       "zh": "新闻与媒体",
       "scripts": [
        {
@@ -1125,13 +1125,13 @@
      },
      {
       "id": "12.3",
-      "en": "Using devices",
+      "en": "Using Devices",
       "zh": "设备使用",
       "scripts": [
        {
         "id": "L1-12.3-3",
         "title": "Can I Borrow a Charger?",
-        "zh": "可以借个充电器吗",
+        "zh": "可以借个充电器吗？",
         "format": "conv"
        },
        {
@@ -1158,7 +1158,7 @@
     "subs": [
      {
       "id": "13.1",
-      "en": "Family & generations",
+      "en": "Family & Generations",
       "zh": "家庭与代际",
       "scripts": [
        {
@@ -1171,7 +1171,7 @@
      },
      {
       "id": "13.2",
-      "en": "Love & marriage",
+      "en": "Love & Marriage",
       "zh": "爱情与婚姻",
       "scripts": [
        {
@@ -1196,7 +1196,7 @@
      },
      {
       "id": "13.3",
-      "en": "Men & women",
+      "en": "Men & Women",
       "zh": "男女沟通",
       "scripts": [
        {
@@ -1227,7 +1227,7 @@
      },
      {
       "id": "13.4",
-      "en": "Women's roles",
+      "en": "Women's Roles",
       "zh": "女性角色",
       "scripts": [
        {
@@ -1244,7 +1244,7 @@
        },
        {
         "id": "n237",
-        "title": "Women's Place",
+        "title": "A Woman's Place",
         "zh": "女性的位置",
         "format": "conv"
        }
@@ -1260,7 +1260,7 @@
     "subs": [
      {
       "id": "14.3",
-      "en": "Values & attitudes",
+      "en": "Values & Attitudes",
       "zh": "人生观与价值观",
       "scripts": [
        {
@@ -1272,7 +1272,7 @@
        {
         "id": "L1-14.3-2",
         "title": "What Makes You Happy?",
-        "zh": "什么让你快乐",
+        "zh": "什么让你快乐？",
         "format": "conv"
        }
       ]
@@ -1287,7 +1287,7 @@
     "subs": [
      {
       "id": "15.1",
-      "en": "Crime & police",
+      "en": "Crime & Police",
       "zh": "犯罪与警务",
       "scripts": [
        {
@@ -1304,8 +1304,8 @@
        },
        {
         "id": "n254",
-        "title": "You Saw the Man out of the Bank?",
-        "zh": "你看到那个人从银行出来了？",
+        "title": "Did You See the Man Leave the Bank?",
+        "zh": "你看到那个人离开银行了吗？",
         "format": "conv"
        }
       ]
@@ -1347,7 +1347,7 @@
     "subs": [
      {
       "id": "17.1",
-      "en": "Everyday experiences",
+      "en": "Everyday Experiences",
       "zh": "日常经历",
       "scripts": [
        {
@@ -1358,7 +1358,7 @@
        },
        {
         "id": "n269",
-        "title": "Back from Vacation",
+        "title": "Back From Vacation",
         "zh": "度假归来",
         "format": "conv"
        },
@@ -1372,7 +1372,7 @@
      },
      {
       "id": "17.2",
-      "en": "Stories & anecdotes",
+      "en": "Stories & Anecdotes",
       "zh": "故事与趣闻",
       "scripts": [
        {
@@ -1407,7 +1407,7 @@
     "subs": [
      {
       "id": "2.1",
-      "en": "Small talk",
+      "en": "Small Talk",
       "zh": "寒暄闲聊",
       "scripts": [
        {
@@ -1436,7 +1436,7 @@
        },
        {
         "id": "n030",
-        "title": "Talking about Yourself, Starting a Conversation, Making a Date",
+        "title": "Talking About Yourself, Starting a Conversation, Making a Date",
         "zh": "谈谈自己、开始交谈、约会",
         "format": "conv"
        }
@@ -1444,7 +1444,7 @@
      },
      {
       "id": "2.2",
-      "en": "Asking & offering",
+      "en": "Asking & Offering",
       "zh": "询问与提供",
       "scripts": [
        {
@@ -1481,13 +1481,13 @@
      },
      {
       "id": "2.3",
-      "en": "Opinions & suggestions",
+      "en": "Opinions & Suggestions",
       "zh": "观点与建议",
       "scripts": [
        {
         "id": "L2-2.3-1",
         "title": "Which Laptop Should I Buy?",
-        "zh": "该买哪台电脑",
+        "zh": "该买哪台电脑？",
         "format": "conv"
        },
        {
@@ -1498,19 +1498,19 @@
        },
        {
         "id": "n033",
-        "title": "Giving opinions, Agreeing and Disagreeing, Discussing",
+        "title": "Giving Opinions, Agreeing and Disagreeing, Discussing",
         "zh": "发表意见、赞同与反对、讨论",
         "format": "conv"
        },
        {
         "id": "n034",
-        "title": "Making Suggestions and Giving advice, Persuading",
+        "title": "Making Suggestions, Giving Advice, Persuading",
         "zh": "提出建议、给予劝告、说服",
         "format": "conv"
        },
        {
         "id": "n035",
-        "title": "Talking about Similarities, Differences, Stating Preferences",
+        "title": "Talking About Similarities and Differences, Stating Preferences",
         "zh": "谈论相似、差异和表明偏好",
         "format": "conv"
        }
@@ -1518,18 +1518,18 @@
      },
      {
       "id": "2.4",
-      "en": "Describing & explaining",
+      "en": "Describing & Explaining",
       "zh": "描述与说明",
       "scripts": [
        {
         "id": "n036",
-        "title": "Describing things, Instructing, Checking understanding",
+        "title": "Describing Things, Instructing, Checking Understanding",
         "zh": "描述事物、给予指导、确认理解",
         "format": "conv"
        },
        {
         "id": "n037",
-        "title": "Talking about Past Events",
+        "title": "Talking About Past Events",
         "zh": "谈论过去的事",
         "format": "conv"
        },
@@ -1555,7 +1555,7 @@
      },
      {
       "id": "2.5",
-      "en": "Complaints & apologies",
+      "en": "Complaints & Apologies",
       "zh": "抱怨与道歉",
       "scripts": [
        {
@@ -1584,7 +1584,7 @@
        },
        {
         "id": "n042",
-        "title": "Dealing with Moods and Feelings",
+        "title": "Dealing With Moods and Feelings",
         "zh": "应对情绪和感受",
         "format": "conv"
        }
@@ -1600,12 +1600,12 @@
     "subs": [
      {
       "id": "1.1",
-      "en": "Greetings & farewells",
+      "en": "Greetings & Farewells",
       "zh": "问候与告别",
       "scripts": [
        {
         "id": "n005",
-        "title": "Getting Acquaintance",
+        "title": "Getting Acquainted",
         "zh": "认识新朋友",
         "format": "conv"
        }
@@ -1632,7 +1632,7 @@
      },
      {
       "id": "1.3",
-      "en": "Invitations & gifts",
+      "en": "Invitations & Gifts",
       "zh": "邀请与礼物",
       "scripts": [
        {
@@ -1649,26 +1649,26 @@
        },
        {
         "id": "n014",
-        "title": "What Shall We Bring",
-        "zh": "我们带什么去",
+        "title": "What Shall We Bring?",
+        "zh": "我们带什么去？",
         "format": "conv"
        }
       ]
      },
      {
       "id": "1.4",
-      "en": "Requests & offers",
+      "en": "Requests & Offers",
       "zh": "请求与帮助",
       "scripts": [
        {
         "id": "n015",
-        "title": "Asking permission",
+        "title": "Asking Permission",
         "zh": "请求许可",
         "format": "conv"
        },
        {
         "id": "n017",
-        "title": "Offering to help",
+        "title": "Offering to Help",
         "zh": "主动帮忙",
         "format": "conv"
        }
@@ -1676,7 +1676,7 @@
      },
      {
       "id": "1.5",
-      "en": "Friends & compliments",
+      "en": "Friends & Compliments",
       "zh": "朋友与赞美",
       "scripts": [
        {
@@ -1695,7 +1695,7 @@
      },
      {
       "id": "1.6",
-      "en": "Feelings & comfort",
+      "en": "Feelings & Comfort",
       "zh": "情绪与安慰",
       "scripts": [
        {
@@ -1716,12 +1716,12 @@
     "subs": [
      {
       "id": "3.1",
-      "en": "Calls & appointments",
+      "en": "Calls & Appointments",
       "zh": "通话与预约",
       "scripts": [
        {
         "id": "n047",
-        "title": "Three telephone calls",
+        "title": "Three Telephone Calls",
         "zh": "三通电话",
         "format": "conv"
        },
@@ -1735,7 +1735,7 @@
      },
      {
       "id": "3.2",
-      "en": "Phone enquiries",
+      "en": "Phone Inquiries",
       "zh": "电话咨询",
       "scripts": [
        {
@@ -1747,7 +1747,7 @@
        {
         "id": "L2-3.2-2",
         "title": "Is the Apartment Still Available?",
-        "zh": "房子还在吗",
+        "zh": "房子还在吗？",
         "format": "conv"
        }
       ]
@@ -1773,26 +1773,26 @@
        },
        {
         "id": "n056",
-        "title": "Retail giants and convenience stores",
+        "title": "Retail Giants and Convenience Stores",
         "zh": "零售巨头与便利店",
         "format": "conv"
        },
        {
         "id": "n058",
-        "title": "Supermarket and Free Food Markets",
-        "zh": "超市与自由市场",
+        "title": "Supermarkets and Farmers' Markets",
+        "zh": "超市与农贸市场",
         "format": "conv"
        }
       ]
      },
      {
       "id": "4.3",
-      "en": "Food & eating habits",
+      "en": "Food & Eating Habits",
       "zh": "饮食文化",
       "scripts": [
        {
         "id": "n068",
-        "title": "An Interview about Fast Food",
+        "title": "An Interview About Fast Food",
         "zh": "关于快餐的采访",
         "format": "interview"
        },
@@ -1804,7 +1804,7 @@
        },
        {
         "id": "n070",
-        "title": "Fast-food Chains and Traditional Restaurants",
+        "title": "Fast-Food Chains and Traditional Restaurants",
         "zh": "快餐连锁店与传统餐馆",
         "format": "conv"
        },
@@ -1818,7 +1818,7 @@
      },
      {
       "id": "4.4",
-      "en": "Banking & money",
+      "en": "Banking & Money",
       "zh": "银行与金钱",
       "scripts": [
        {
@@ -1850,13 +1850,13 @@
       "scripts": [
        {
         "id": "n083",
-        "title": "Showing around the house",
+        "title": "Showing Someone Around a House",
         "zh": "带人参观房子",
         "format": "conv"
        },
        {
         "id": "n084",
-        "title": "Telephone Conversation on House-Renting",
+        "title": "A Phone Call About Renting a Room",
         "zh": "租房电话交谈",
         "format": "conv"
        }
@@ -1864,7 +1864,7 @@
      },
      {
       "id": "5.2",
-      "en": "Home & moving",
+      "en": "Home & Moving",
       "zh": "居家与搬家",
       "scripts": [
        {
@@ -1875,7 +1875,7 @@
        },
        {
         "id": "n086",
-        "title": "Moving into an apartment",
+        "title": "Moving Into an Apartment",
         "zh": "搬进公寓",
         "format": "conv"
        }
@@ -1910,7 +1910,7 @@
     "subs": [
      {
       "id": "6.1",
-      "en": "Planning & booking",
+      "en": "Planning & Booking",
       "zh": "计划与预订",
       "scripts": [
        {
@@ -1921,7 +1921,7 @@
        },
        {
         "id": "n094",
-        "title": "Tour of London",
+        "title": "A Tour of London",
         "zh": "伦敦之旅",
         "format": "conv"
        }
@@ -1929,13 +1929,13 @@
      },
      {
       "id": "6.3",
-      "en": "Transport & directions",
+      "en": "Transport & Directions",
       "zh": "交通与问路",
       "scripts": [
        {
         "id": "n103",
-        "title": "Air Transport and Travel by Train",
-        "zh": "航空运输与火车旅行",
+        "title": "Traveling by Air and by Train",
+        "zh": "乘飞机与乘火车旅行",
         "format": "conv"
        },
        {
@@ -1946,14 +1946,14 @@
        },
        {
         "id": "n107",
-        "title": "Interview on Traffic Control",
+        "title": "An Interview on Traffic Control",
         "zh": "关于交通管制的采访",
         "format": "interview"
        },
        {
         "id": "n108",
-        "title": "Transport by Road, Automobiles and Public Buses",
-        "zh": "公路运输、汽车与公共汽车",
+        "title": "Road Transport: Cars and Public Buses",
+        "zh": "公路交通：汽车与公交车",
         "format": "conv"
        },
        {
@@ -1974,24 +1974,24 @@
     "subs": [
      {
       "id": "7.1",
-      "en": "Job interviews",
+      "en": "Job Interviews",
       "zh": "求职面试",
       "scripts": [
        {
         "id": "n118",
-        "title": "A job interview",
-        "zh": "求职面试",
+        "title": "A Job Interview (1)",
+        "zh": "求职面试（1）",
         "format": "interview"
        },
        {
         "id": "n119",
-        "title": "A Job Interview",
-        "zh": "求职面试",
+        "title": "A Job Interview (2)",
+        "zh": "求职面试（2）",
         "format": "conv"
        },
        {
         "id": "n120",
-        "title": "Advice about Job Interviews",
+        "title": "Advice About Job Interviews",
         "zh": "关于求职面试的建议",
         "format": "interview"
        },
@@ -2003,13 +2003,13 @@
        },
        {
         "id": "n125",
-        "title": "Talking about your job",
+        "title": "Talking About Your Job",
         "zh": "谈谈你的工作",
         "format": "interview"
        },
        {
         "id": "n126",
-        "title": "Who will be offered the job?",
+        "title": "Who Will Be Offered the Job?",
         "zh": "谁会得到这份工作？",
         "format": "conv"
        }
@@ -2017,18 +2017,18 @@
      },
      {
       "id": "7.2",
-      "en": "Office talk",
+      "en": "Office Talk",
       "zh": "职场沟通",
       "scripts": [
        {
         "id": "L2-7.2-1",
         "title": "Can You Cover Friday?",
-        "zh": "周五能顶班吗",
+        "zh": "周五能顶班吗？",
         "format": "conv"
        },
        {
         "id": "n130",
-        "title": "Introducing Departmental Structure",
+        "title": "Introducing the Departmental Structure",
         "zh": "介绍部门结构",
         "format": "conv"
        }
@@ -2063,7 +2063,7 @@
     "subs": [
      {
       "id": "8.1",
-      "en": "Meetings & hosting",
+      "en": "Meetings & Hosting",
       "zh": "会谈与接待",
       "scripts": [
        {
@@ -2074,7 +2074,7 @@
        },
        {
         "id": "n141",
-        "title": "Trade Exhibition",
+        "title": "A Trade Exhibition",
         "zh": "贸易展览会",
         "format": "conv"
        }
@@ -2082,7 +2082,7 @@
      },
      {
       "id": "8.2",
-      "en": "Markets & advertising",
+      "en": "Markets & Advertising",
       "zh": "市场与广告",
       "scripts": [
        {
@@ -2100,7 +2100,7 @@
        {
         "id": "L2-8.2-3",
         "title": "Where Should Our Ad Money Go?",
-        "zh": "广告预算花在哪里",
+        "zh": "广告预算花在哪里？",
         "format": "discuss"
        },
        {
@@ -2127,7 +2127,7 @@
     "subs": [
      {
       "id": "9.1",
-      "en": "Campus life",
+      "en": "Campus Life",
       "zh": "校园生活",
       "scripts": [
        {
@@ -2138,7 +2138,7 @@
        },
        {
         "id": "n146",
-        "title": "Meeting officials",
+        "title": "Meeting Officials",
         "zh": "拜见官员",
         "format": "conv"
        }
@@ -2146,12 +2146,12 @@
      },
      {
       "id": "9.2",
-      "en": "Education debates",
+      "en": "Education Debates",
       "zh": "教育观点",
       "scripts": [
        {
         "id": "n154",
-        "title": "Comparing American Educational System with the English One",
+        "title": "Comparing the American and English Education Systems",
         "zh": "美国与英国教育制度比较",
         "format": "conv"
        },
@@ -2198,12 +2198,12 @@
     "subs": [
      {
       "id": "10.1",
-      "en": "Doctors & illness",
+      "en": "Doctors & Illness",
       "zh": "就医与疾病",
       "scripts": [
        {
         "id": "n169",
-        "title": "Two mothers are talking about their sons",
+        "title": "Two Mothers Talking About Their Sons",
         "zh": "两位母亲谈论她们的儿子",
         "format": "conv"
        }
@@ -2211,7 +2211,7 @@
      },
      {
       "id": "10.2",
-      "en": "Fitness & diet",
+      "en": "Fitness & Diet",
       "zh": "健身与饮食",
       "scripts": [
        {
@@ -2222,7 +2222,7 @@
        },
        {
         "id": "n171",
-        "title": "An interview between a reporter and a model",
+        "title": "An Interview Between a Reporter and a Model",
         "zh": "记者与模特的访谈",
         "format": "conv"
        }
@@ -2230,7 +2230,7 @@
      },
      {
       "id": "10.3",
-      "en": "Bad habits",
+      "en": "Bad Habits",
       "zh": "烟酒与不良习惯",
       "scripts": [
        {
@@ -2262,25 +2262,25 @@
       "scripts": [
        {
         "id": "n186",
-        "title": "Interview on What to Do in One's Spare Time",
+        "title": "An Interview on Spare-Time Activities",
         "zh": "采访：业余时间做什么",
         "format": "interview"
        },
        {
         "id": "n188",
-        "title": "What do you do in your free time?",
+        "title": "What Do You Do in Your Free Time?",
         "zh": "你空闲时做什么？",
         "format": "conv"
        },
        {
         "id": "n189",
-        "title": "What Shall We Do This Week-end?",
+        "title": "What Shall We Do This Weekend?",
         "zh": "这个周末我们做什么？",
         "format": "conv"
        },
        {
         "id": "n190",
-        "title": "What sort of interests do you have?",
+        "title": "What Sort of Interests Do You Have?",
         "zh": "你有什么兴趣爱好？",
         "format": "conv"
        }
@@ -2288,7 +2288,7 @@
      },
      {
       "id": "11.2",
-      "en": "Film & music",
+      "en": "Film & Music",
       "zh": "影视与音乐",
       "scripts": [
        {
@@ -2305,7 +2305,7 @@
        },
        {
         "id": "n199",
-        "title": "Talking about a movie",
+        "title": "Talking About a Movie",
         "zh": "谈论一部电影",
         "format": "conv"
        }
@@ -2324,7 +2324,7 @@
        },
        {
         "id": "n201",
-        "title": "Too old at Twenty",
+        "title": "Too Old at Twenty",
         "zh": "二十岁就太老了",
         "format": "interview"
        }
@@ -2340,7 +2340,7 @@
     "subs": [
      {
       "id": "12.1",
-      "en": "News & media",
+      "en": "News & Media",
       "zh": "新闻与媒体",
       "scripts": [
        {
@@ -2363,7 +2363,7 @@
        },
        {
         "id": "n208",
-        "title": "TV Talk Show",
+        "title": "A TV Talk Show",
         "zh": "电视访谈节目",
         "format": "talk"
        },
@@ -2377,7 +2377,7 @@
      },
      {
       "id": "12.2",
-      "en": "Internet & phones",
+      "en": "Internet & Phones",
       "zh": "网络与通信",
       "scripts": [
        {
@@ -2414,7 +2414,7 @@
      },
      {
       "id": "12.3",
-      "en": "Using devices",
+      "en": "Using Devices",
       "zh": "设备使用",
       "scripts": [
        {
@@ -2441,7 +2441,7 @@
     "subs": [
      {
       "id": "13.1",
-      "en": "Family & generations",
+      "en": "Family & Generations",
       "zh": "家庭与代际",
       "scripts": [
        {
@@ -2452,8 +2452,8 @@
        },
        {
         "id": "n219",
-        "title": "Family Life? Today and Yesterday",
-        "zh": "家庭生活：今与昔",
+        "title": "Family Life: Yesterday and Today",
+        "zh": "家庭生活：昔与今",
         "format": "conv"
        },
        {
@@ -2472,13 +2472,13 @@
      },
      {
       "id": "13.2",
-      "en": "Love & marriage",
+      "en": "Love & Marriage",
       "zh": "爱情与婚姻",
       "scripts": [
        {
         "id": "L2-13.2-3",
         "title": "Is Living Together First Smart?",
-        "zh": "婚前同居明智吗?",
+        "zh": "婚前同居明智吗？",
         "format": "discuss"
        },
        {
@@ -2491,20 +2491,20 @@
      },
      {
       "id": "13.3",
-      "en": "Men & women",
+      "en": "Men & Women",
       "zh": "男女沟通",
       "scripts": [
        {
         "id": "L2-13.3-1",
         "title": "Listen, Don't Fix",
-        "zh": "倾听,别急着解决",
+        "zh": "倾听，别急着解决",
         "format": "conv"
        }
       ]
      },
      {
       "id": "13.4",
-      "en": "Women's roles",
+      "en": "Women's Roles",
       "zh": "女性角色",
       "scripts": [
        {
@@ -2516,7 +2516,7 @@
        {
         "id": "L2-13.4-2",
         "title": "Who Does the Dishes?",
-        "zh": "谁来洗碗?",
+        "zh": "谁来洗碗？",
         "format": "conv"
        }
       ]
@@ -2531,7 +2531,7 @@
     "subs": [
      {
       "id": "14.1",
-      "en": "Festivals & customs",
+      "en": "Festivals & Customs",
       "zh": "节日与习俗",
       "scripts": [
        {
@@ -2554,7 +2554,7 @@
        },
        {
         "id": "n241",
-        "title": "Mid-autumn Festival in China and Thanksgiving in America",
+        "title": "Mid-Autumn Festival in China and Thanksgiving in America",
         "zh": "中国的中秋节和美国的感恩节",
         "format": "conv"
        },
@@ -2568,7 +2568,7 @@
      },
      {
       "id": "14.2",
-      "en": "Social issues",
+      "en": "Social Issues",
       "zh": "社会热点",
       "scripts": [
        {
@@ -2605,12 +2605,12 @@
      },
      {
       "id": "14.3",
-      "en": "Values & attitudes",
+      "en": "Values & Attitudes",
       "zh": "人生观与价值观",
       "scripts": [
        {
         "id": "n248",
-        "title": "So You Think You’re Honest?",
+        "title": "So You Think You're Honest?",
         "zh": "你认为自己诚实吗？",
         "format": "conv"
        },
@@ -2622,7 +2622,7 @@
        },
        {
         "id": "n250",
-        "title": "What’s Your Idea of Luxury?",
+        "title": "What's Your Idea of Luxury?",
         "zh": "你心目中的奢侈是什么？",
         "format": "conv"
        }
@@ -2638,7 +2638,7 @@
     "subs": [
      {
       "id": "15.1",
-      "en": "Crime & police",
+      "en": "Crime & Police",
       "zh": "犯罪与警务",
       "scripts": [
        {
@@ -2657,25 +2657,25 @@
      },
      {
       "id": "15.2",
-      "en": "Safety debates",
+      "en": "Safety Debates",
       "zh": "公共安全争论",
       "scripts": [
        {
         "id": "L2-15.2-1",
         "title": "Cameras on Every Corner?",
-        "zh": "街角都装摄像头吗",
+        "zh": "街角都装摄像头吗？",
         "format": "discuss"
        },
        {
         "id": "L2-15.2-2",
         "title": "Should Kids Walk to School?",
-        "zh": "孩子该自己走路上学吗",
+        "zh": "孩子该自己走路上学吗？",
         "format": "discuss"
        },
        {
         "id": "L2-15.2-3",
         "title": "Helmet Laws for Everyone?",
-        "zh": "该强制所有人戴头盔吗",
+        "zh": "该强制所有人戴头盔吗？",
         "format": "discuss"
        },
        {
@@ -2707,7 +2707,7 @@
       "scripts": [
        {
         "id": "n258",
-        "title": "Are Natural Disasters Man-made?",
+        "title": "Are Natural Disasters Man-Made?",
         "zh": "自然灾害是人为的吗？",
         "format": "interview"
        },
@@ -2719,45 +2719,45 @@
        },
        {
         "id": "n263",
-        "title": "The Dangers We Face from Air Pollutants",
-        "zh": "空气污染物给我们带来的危害",
+        "title": "The Dangers of Air Pollution",
+        "zh": "空气污染的危害",
         "format": "interview"
        }
       ]
      },
      {
       "id": "16.2",
-      "en": "Science & ethics",
+      "en": "Science & Ethics",
       "zh": "科学与伦理",
       "scripts": [
        {
         "id": "L2-16.2-1",
         "title": "Should We Edit Genes?",
-        "zh": "该不该编辑基因?",
+        "zh": "该不该编辑基因？",
         "format": "discuss"
        },
        {
         "id": "L2-16.2-2",
         "title": "Can We Trust the Robot Doctor?",
-        "zh": "能信任机器人医生吗?",
+        "zh": "能信任机器人医生吗？",
         "format": "discuss"
        },
        {
         "id": "L2-16.2-3",
         "title": "Animal Testing: Necessary or Cruel?",
-        "zh": "动物实验:必要还是残忍?",
+        "zh": "动物实验：必要还是残忍？",
         "format": "discuss"
        },
        {
         "id": "L2-16.2-4",
         "title": "Who Owns Your DNA Data?",
-        "zh": "谁拥有你的DNA数据?",
+        "zh": "谁拥有你的DNA数据？",
         "format": "discuss"
        },
        {
         "id": "L2-16.2-5",
         "title": "Should We Bring Back Extinct Animals?",
-        "zh": "该让灭绝的动物复活吗?",
+        "zh": "该让灭绝的动物复活吗？",
         "format": "discuss"
        }
       ]
@@ -2772,7 +2772,7 @@
     "subs": [
      {
       "id": "17.1",
-      "en": "Everyday experiences",
+      "en": "Everyday Experiences",
       "zh": "日常经历",
       "scripts": [
        {
@@ -2791,7 +2791,7 @@
      },
      {
       "id": "17.2",
-      "en": "Stories & anecdotes",
+      "en": "Stories & Anecdotes",
       "zh": "故事与趣闻",
       "scripts": [
        {
@@ -2826,13 +2826,13 @@
        {
         "id": "L3-A1.1-1",
         "title": "Director Interview: Fixing the Warehouse",
-        "zh": "运营总监面试:整顿仓库",
+        "zh": "运营总监面试：整顿仓库",
         "format": "interview"
        },
        {
         "id": "L3-A1.1-2",
         "title": "Promotion Panel: Senior Director",
-        "zh": "晋升答辩:高级总监",
+        "zh": "晋升答辩：高级总监",
         "format": "discuss"
        },
        {
@@ -2849,8 +2849,8 @@
        },
        {
         "id": "n135",
-        "title": "How Much for Doing What?",
-        "zh": "做什么该拿多少钱？",
+        "title": "How Much Should Each Job Pay?",
+        "zh": "每种工作该拿多少钱？",
         "format": "discuss"
        }
       ]
@@ -2875,13 +2875,13 @@
        {
         "id": "L3-A1.2-3",
         "title": "Mid-Year Review: A Rising Star Stalls",
-        "zh": "年中评估:新星停滞",
+        "zh": "年中评估：新星停滞",
         "format": "discuss"
        },
        {
         "id": "L3-A1.2-4",
         "title": "Support Versus Sales: Who Dropped It?",
-        "zh": "客服与销售:谁漏了这件事?",
+        "zh": "客服与销售：谁漏了这件事？",
         "format": "discuss"
        },
        {
@@ -2950,7 +2950,7 @@
        },
        {
         "id": "L3-A2.2-2",
-        "title": "Hard Questions from an Investor",
+        "title": "Hard Questions From an Investor",
         "zh": "投资人的尖锐提问",
         "format": "discuss"
        },
@@ -3083,8 +3083,8 @@
        },
        {
         "id": "n143",
-        "title": "Radio Program on Television and Tobacco Advertisement",
-        "zh": "电视广播节目与烟草广告",
+        "title": "A Radio Program on TV and Tobacco Advertising",
+        "zh": "关于电视与烟草广告的广播节目",
         "format": "discuss"
        },
        {
@@ -3126,7 +3126,7 @@
        },
        {
         "id": "n210-new",
-        "title": "Living with Smart Machines",
+        "title": "Living With Smart Machines",
         "zh": "与智能机器共处",
         "format": "speech"
        },
@@ -3262,7 +3262,7 @@
        {
         "id": "L3-A7.1-4",
         "title": "A Pig Kidney for Mr. Reyes",
-        "zh": "给Reyes先生的猪肾脏",
+        "zh": "给雷耶斯先生的猪肾脏",
         "format": "speech"
        },
        {
@@ -3312,19 +3312,19 @@
        },
        {
         "id": "n278",
-        "title": "Presenting the Governor’s Award",
+        "title": "Presenting the Governors Award",
         "zh": "颁发理事奖",
         "format": "speech"
        },
        {
         "id": "n279",
-        "title": "A Birthday Speech (2)",
-        "zh": "生日致辞（2）",
+        "title": "A Birthday Speech",
+        "zh": "生日致辞",
         "format": "speech"
        },
        {
         "id": "n280",
-        "title": "A Thank Speech",
+        "title": "A Thank-You Speech",
         "zh": "感谢致辞",
         "format": "speech"
        },
@@ -3336,8 +3336,8 @@
        },
        {
         "id": "n282",
-        "title": "Speech of Response (to Welcome)",
-        "zh": "答谢词（回应欢迎）",
+        "title": "Responding to a Welcome Speech",
+        "zh": "答谢欢迎词",
         "format": "speech"
        },
        {
@@ -3375,7 +3375,7 @@
        },
        {
         "id": "n116",
-        "title": "View on Tourism",
+        "title": "Views on Tourism",
         "zh": "对旅游业的看法",
         "format": "speech"
        },
@@ -3399,13 +3399,13 @@
        },
        {
         "id": "n187",
-        "title": "Talking about the Activities",
-        "zh": "谈谈各种活动",
+        "title": "Talking About Campus Activities",
+        "zh": "谈谈校园活动",
         "format": "speech"
        },
        {
         "id": "n247",
-        "title": "Don’t Fear Failure",
+        "title": "Don't Fear Failure",
         "zh": "不要害怕失败",
         "format": "speech"
        },
@@ -3518,7 +3518,7 @@
       "scripts": [
        {
         "id": "n151",
-        "title": "Should School Children Take Part-time Jobs?",
+        "title": "Should Schoolchildren Take Part-Time Jobs?",
         "zh": "在校学生该不该打零工？",
         "format": "discuss"
        },
@@ -3542,7 +3542,7 @@
        },
        {
         "id": "n262",
-        "title": "Talking about Environmental Protection",
+        "title": "Talking About Environmental Protection",
         "zh": "谈论环境保护",
         "format": "discuss"
        }
@@ -3556,19 +3556,19 @@
        {
         "id": "L3-A10.2-1",
         "title": "Why Are Subscribers Leaving?",
-        "zh": "用户为什么流失?",
+        "zh": "用户为什么流失？",
         "format": "discuss"
        },
        {
         "id": "L3-A10.2-2",
         "title": "The Late Pharmacy Deliveries",
-        "zh": "药房配送为何延误?",
+        "zh": "药房配送为何延误？",
         "format": "discuss"
        },
        {
         "id": "L3-A10.2-3",
         "title": "Where Did the Enrollment Go?",
-        "zh": "生源为什么下滑?",
+        "zh": "生源为什么下滑？",
         "format": "discuss"
        },
        {
@@ -3601,13 +3601,13 @@
        {
         "id": "L3-A11.1-1",
         "title": "Should Downtowns Ban Cars?",
-        "zh": "市中心该禁行汽车吗?",
+        "zh": "市中心该禁行汽车吗？",
         "format": "discuss"
        },
        {
         "id": "L3-A11.1-2",
         "title": "Make Voting Mandatory?",
-        "zh": "投票该强制吗?",
+        "zh": "投票该强制吗？",
         "format": "discuss"
        },
        {
@@ -3618,7 +3618,7 @@
        },
        {
         "id": "n267",
-        "title": "Should we experiment on animals?",
+        "title": "Should We Experiment on Animals?",
         "zh": "我们应该拿动物做实验吗？",
         "format": "discuss"
        }
@@ -3706,7 +3706,7 @@
        },
        {
         "id": "n078",
-        "title": "To Spend What You Have Earned or to Overdraw",
+        "title": "Spend What You Earn, or Borrow?",
         "zh": "花掉赚来的钱，还是透支？",
         "format": "speech"
        }
@@ -3720,13 +3720,13 @@
        {
         "id": "L3-A12.2-1",
         "title": "Did the New Logo Work?",
-        "zh": "新标志真的有效吗?",
+        "zh": "新标志真的有效吗？",
         "format": "discuss"
        },
        {
         "id": "L3-A12.2-2",
         "title": "Art or Teachers, Not Both?",
-        "zh": "要艺术课还是要老师?",
+        "zh": "要艺术课还是要老师？",
         "format": "discuss"
        },
        {
@@ -3782,13 +3782,13 @@
        },
        {
         "id": "L3-A13.1-4",
-        "title": "Food Bank Fifteen Seconds",
+        "title": "Fifteen Seconds for the Food Bank",
         "zh": "食物银行的十五秒",
         "format": "interview"
        },
        {
         "id": "n144",
-        "title": "Radio Interview about the Sportswear Industry",
+        "title": "A Radio Interview About the Sportswear Industry",
         "zh": "关于运动服装行业的电台访谈",
         "format": "interview"
        }
@@ -3819,13 +3819,13 @@
        },
        {
         "id": "n272",
-        "title": "A story in the supermarket",
+        "title": "A Story in the Supermarket",
         "zh": "超市里的故事",
         "format": "discuss"
        },
        {
         "id": "n273",
-        "title": "Kathy, Ralph and mice",
+        "title": "Kathy, Ralph and the Mice",
         "zh": "凯西、拉尔夫和老鼠",
         "format": "discuss"
        }
@@ -3876,19 +3876,19 @@
        },
        {
         "id": "n286",
-        "title": "Abraham Lincoln’s Farewell Speech",
+        "title": "Abraham Lincoln's Farewell Speech",
         "zh": "亚伯拉罕·林肯的告别演说",
         "format": "speech"
        },
        {
         "id": "n287",
-        "title": "President George H. W. Bush’s Address before a Joint Session of the Congress on the State of the Union (Text)",
-        "zh": "乔治·H·W·布什总统在国会两院联席会议上的国情咨文（文本）",
+        "title": "President George H. W. Bush's State of the Union Address",
+        "zh": "乔治·H·W·布什总统的国情咨文",
         "format": "speech"
        },
        {
         "id": "n289",
-        "title": "President's Message to the Iraqi People",
+        "title": "The President's Message to the Iraqi People",
         "zh": "总统致伊拉克人民的讲话",
         "format": "speech"
        },
@@ -3900,8 +3900,8 @@
        },
        {
         "id": "n293",
-        "title": "Acceptance Speech",
-        "zh": "获奖感言",
+        "title": "William Faulkner's Nobel Prize Acceptance Speech",
+        "zh": "威廉·福克纳诺贝尔奖获奖感言",
         "format": "speech"
        },
        {
@@ -3912,8 +3912,8 @@
        },
        {
         "id": "n297",
-        "title": "Hillary Clinton Remarks for the United Nations Fourth World Conference on Women (Text)",
-        "zh": "希拉里·克林顿在联合国第四次世界妇女大会上的讲话（文本）",
+        "title": "Hillary Clinton's Remarks at the UN Fourth World Conference on Women",
+        "zh": "希拉里·克林顿在联合国第四次世界妇女大会上的讲话",
         "format": "speech"
        }
       ]
@@ -3976,8 +3976,8 @@
        },
        {
         "id": "L3-A15.2-2",
-        "title": "Why Do Critical Periods Matter",
-        "zh": "语言学习关键期之争",
+        "title": "Why Do Critical Periods Matter?",
+        "zh": "语言学习关键期之争？",
         "format": "discuss"
        },
        {
@@ -4007,7 +4007,7 @@
       "scripts": [
        {
         "id": "L3-A15.3-1",
-        "title": "Cooling the City with Trees",
+        "title": "Cooling the City With Trees",
         "zh": "用树木给城市降温",
         "format": "discuss"
        },
@@ -4059,7 +4059,7 @@
        {
         "id": "L3-A16.1-2",
         "title": "Should We Buy Northwind?",
-        "zh": "是否收购 Northwind 的简报",
+        "zh": "是否收购 Northwind 的决策简报",
         "format": "discuss"
        },
        {
